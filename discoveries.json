@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T21:59:45+00:00",
+  "updated": "2026-11-28T22:58:36+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
     {
@@ -315,6 +315,15 @@
       "source": "St. Galler Tagblatt",
       "language": "de",
       "published": "2026-11-10",
+      "verified": false
+    },
+    {
+      "id": "99b78ab9a9d3f65dbf",
+      "name": "A Talent for Murder» – Concours - OutNow",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9vanBDM1MwN244S2xIMkRMNDBrV0RzdE44WTVWWXJRalIxeUF5Tk5FZzJvSm43R3BrV3FvcUxweVhMOVJ1VDdkSzJrTlp3eWk4X010c3BaakVibDlPVEt5ZTVsdGRQQUF0?oc=5",
+      "source": "OutNow",
+      "language": "fr",
+      "published": "2026-11-09",
       "verified": false
     },
     {
