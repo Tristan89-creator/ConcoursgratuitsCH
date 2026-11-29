@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T17:58:32+00:00",
+  "updated": "2026-11-29T19:13:15+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
     {
@@ -9,6 +9,15 @@
       "source": "rts.ch",
       "language": "fr",
       "published": "2026-11-28",
+      "verified": false
+    },
+    {
+      "id": "c0225a5083deb8adb4",
+      "name": "Kampf um Ruhm, Ehre oder das eigene Überleben: Die zehn besten Wettbewerbe der Filmgeschichte - OutNow",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZ2xlRklCZVl0aGdQYnNtZURCdW5EbzdfemJPLXFNaXJnZDh6ZmliUEhlcTE2UzRlaG0tUHZfNHBZM29jMmJ4aDhBN25ENi1HV1pjWE11QmRXZnV1T1lLUHJqbVk4X1hjU3F5bkI2eHpnQUxvby14RWtRdDlaczVRYWdEX3c1QVRXbFRYRlhVRFIzcm5GSktkd0tncmt4UE83N3M0aVZQX05IWG5PSTA5WWU5dm4ybDI1YjcyNU5RNWNPbEpS?oc=5",
+      "source": "OutNow",
+      "language": "de",
+      "published": "2026-11-27",
       "verified": false
     },
     {
@@ -120,6 +129,15 @@
       "verified": false
     },
     {
+      "id": "b7b0f0d783a5cf90b9",
+      "name": "Concours: gagnez l'afternoon tea du Beau-Rivage Palace pour deux personnes à emporter - www.gaultmillau.ch",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRktqVlN3dE1welFtb1ZyM0Z2UENJMTdrNkhWaTdHUks1bFIyV29JNzNoVnhIay1fNlVwSzgtdnQ1TFpuNS1XWVpFY1pvQ1c5UE1Sbnh2emkyNnM0ZDJKWTZpQ2MyUzN4bXRFbnBORnNTUEtieG5YZW9FZmZ5UFJEeUQ0WlJFb1k0?oc=5",
+      "source": "www.gaultmillau.ch",
+      "language": "fr",
+      "published": "2026-11-22",
+      "verified": false
+    },
+    {
       "id": "cf0263bc475818561f",
       "name": "Boca Juniors gewinnen Copa Sudamericana - Radio Central",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZm0wdTBhV3FmcFRyU0VJd2NLbTF0UUZXc09yZWtteW5FcVRENWNoTk5sSWpkTVFkNUJfRWZ5T0VQZHo5ekF4VXBYajFyM1I1TmptSEtjV0gxN0FkMGFQR2hSTllJOXlOMTVPWjVhekc5aWpRWmRZLVB1WldFaGVCLXhhdGJ3cWNreHBPTw?oc=5",
@@ -165,10 +183,10 @@
       "verified": false
     },
     {
-      "id": "6f657c1c41888f0753",
-      "name": "HCAP vs. SC Rapperswil-Jona Lakers: Sitzplatz-Tickets zu gewinnen - Aargauer Zeitung",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1lQkw4c2M1eWF2U1dCVUhlVGNZMWRQQWswRkJmTVVON0cyU21nODk0VWVPWXduZkNBUWotSktZbFQ5SmtGc0hDYmlvTExteklnRUtWSWN5T0xwUWJseWd6QTY5WGRXcXBYSUdkdnFEMGJfNDRQWkRndQ?oc=5",
-      "source": "Aargauer Zeitung",
+      "id": "77848ebbadaefaf80a",
+      "name": "HCAP vs. SC Rapperswil-Jona Lakers: Sitzplatz-Tickets zu gewinnen - Badener Tagblatt",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE91QzFKQnVScU1OR3N1Q2h1SFZEWi1GYXlCUGNaZXFOMVdxVzFFbGd4S2NiNmxsbWRmcXJaMWVkTnF6TXFYNS1uVV8zYmlvb2taNWFKSTMySGJjOXlZbXZ2Y3VKeGZmdEZQRk8tLTZ1SUI0bHRMUlJUbw?oc=5",
+      "source": "Badener Tagblatt",
       "language": "de",
       "published": "2026-11-20",
       "verified": false
@@ -237,15 +255,6 @@
       "verified": false
     },
     {
-      "id": "15d25a170e485af848",
-      "name": "Concours: Défi Cheat Meal par Aligro - Le Matin",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1YZXFDNnFHTzRLQ25DR2ZrN0dVb1dfQS1acmNOWUZ1LXM5b3Vnc0hDenhuYUFnbWt3VGE3Q2VnN0xlSEJnOHUzeXNFOW52ak5RVGlsdDVxN2JJNlhDc2gxRVhzTjRNOFc4Sm1md1J5REhwZzhnZGd0NHQwc1VsT0E?oc=5",
-      "source": "Le Matin",
-      "language": "fr",
-      "published": "2026-11-17",
-      "verified": false
-    },
-    {
       "id": "bf76a4b730678bc260",
       "name": "5x2 Tickets für die «HEIMWEH | Fründschaft - Die grosse Jubiläumstournee» im SAL zu gewinnen - Vaterland online",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5TMk1QN0t2VE5TZWlwYlctczN1YTd0eVNtTjVNLTVxcVhQRUtpeFpKQzRnekZYWjZSalZXT3ZWaThZQ2ZqZFlZY1RpSGVfaFJPS0oxRG55eDVjQzV1aXk5S2s5OEVzY3BZOFE?oc=5",
@@ -309,15 +318,6 @@
       "verified": false
     },
     {
-      "id": "ba65fc0f77c90fcafd",
-      "name": "80e Concours de Genève – Finale 2 – Orchestre de la Suisse Romande, Victoria Hall, Genève - Unidivers",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQN0VXanVhUUNpLUJtdmdnSVc0RXdkWC1WMmQ2b2NMcXdDLU1Mb3BkQ01kR05UbF9EVlBENG04QzN6WmRBWTFKLTlNcHE5UnI2bFBHQk53M2dVbmpwN1Y1aUFRcnJTaHpDUk1GSkp1ZndtYXU2NTYzZnh5YmNPd2hlSFlHMnJvUmlNTzBUVUM5c0lrVGNpOHNWcG9OUWVtWlozbmZ4VDFIU0E4MFI3elV0NHE2Y1UtSmI0TG5sNEpXd2x3NkVGODZFQ2NUVmlvUQ?oc=5",
-      "source": "Unidivers",
-      "language": "fr",
-      "published": "2026-11-13",
-      "verified": false
-    },
-    {
       "id": "2fcd9e9bb18552c93a",
       "name": "EVZ vs. EHC Kloten: Stehplatz-Tickets zu gewinnen - St. Galler Tagblatt",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBGM2RLOC05b1A1TGMyajFsNFlVU3Q1UkNyZUtxYkVSZktmR1ZuaXRLM1hEbE0xaHRLSkVOUThLZm1nZ01tTlMzTDhYRDd5TjQzS1JFRUZjdHFMSWN2bXRjZ2MxU1I0cGw0ZGZrTFUyaw?oc=5",
@@ -342,15 +342,6 @@
       "source": "NZZ Bellevue",
       "language": "de",
       "published": "2026-11-12",
-      "verified": false
-    },
-    {
-      "id": "f961cfc4f21f8b04d5",
-      "name": "80e Concours de Genève – Finale 1 – Orchestre de la Suisse Romande, Victoria Hall, Genève - Unidivers",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPalFxcTRQVDIxbEtHTGtfYnF3Mjlab0F1U0dOTzlTUnRjQ0QtREpaeVlIX0RSQlQ4RGtuek5LTmVjYXZJYzVkcENVVkx4aTV3RHhNZC1wT2dwU29Ma216YVNYSXp0TWY1c0pKWXVNcUZWb25RWEV2R0ZOS3hYYXV6TmRwM0ppVEZrR240azFsRTFJSzEtMzVZNVlKMEJONlJjcTVJcjNIQjVqTTZGcUNUZXBRajRiaW83dkU3Wmhjb1Y3azd2TmFzNVZYVkpDUQ?oc=5",
-      "source": "Unidivers",
-      "language": "fr",
-      "published": "2026-11-11",
       "verified": false
     },
     {
