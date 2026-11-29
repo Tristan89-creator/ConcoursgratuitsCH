@@ -1,23 +1,14 @@
 {
-  "updated": "2026-11-29T22:02:27+00:00",
+  "updated": "2026-11-29T23:01:42+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
-    {
-      "id": "7cbc3671ba10315ee0",
-      "name": "Sandro Hauswirth a obtenu son premier podium de Coupe du monde sur le grand tremplin de Ruka. Le Suisse a terminé 2e lors d'un concours remporté par l'Autrichien Stephan Embacher -",
-      "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxQR1Y1T0p5SFNvWktmSURhVV9kWHZULVZSZWtWQ2N1VHE0UlkyQko4SS02bnpkOEdMUWhkUHRSNlNoNi1oRU9EWWl1eXgtN29TSUZVSHlPZC1ESTJHQlBQckZWV3RZdTdiNWt4bnNBcDltN0hEdTRNOXFOY1ZnYXg3X3JKQndGRzBNbFVFR3ZOWk93dWpKU0FUbTNWbWJnZk5MS2JZT1Z4QmxQclRPNnQ2aVZSa1lLYzd0eTdKZWswaXMxLWd5RC1yVGpkWW9aQWNNNWtmUk9sQWM4STNLbnVPR3RDeW91OURJT3ZjN2U2NXlfQ2VReGd4TDVxQ1J0eF9HaFp6S3c0THczLTEtTE5jYlB6XzhOa05faTJzQ3Q0WEg0SC1xazBpeENXZUVyVlNkNkxUZS1SUnRxQVdGWExtbnMteUlRTk5JNzhPT2pMbC1HVDA?oc=5",
-      "source": "rts.ch",
-      "language": "fr",
-      "published": "2026-11-28",
-      "verified": false
-    },
     {
       "id": "8b7afd5ebbd0decbe6",
       "name": "Adventswettbewerb – 1. Advent - BauernZeitung",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1fd3FZR2kzdzMyOWZ2eTJFM0Z2dEdZQTYzYmNyb0NaTHJDcWI4YlVCNzBLNWFOSlJkMzZQamZkTmtDYUZlYkJaX0R5cVBvVkUzUzRiVXExSThzeHFxR0l5ZXhnYWlPNXdQX20tUzgtV1J6UWYxY0V6aTd2Wk9udw?oc=5",
       "source": "BauernZeitung",
       "language": "de",
-      "published": "2026-11-28",
+      "published": "2026-11-29",
       "verified": false
     },
     {
@@ -39,10 +30,10 @@
       "verified": false
     },
     {
-      "id": "0d47bfd351863c23bb",
-      "name": "Zuschauer-Wettbewerb «Ski Alpin Weltcup» Saison 2026/2027 - SRF",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNnItNnB4SGRXaHN1blBpMjlEY3U2QWRlQVhybm8yZWdsY1B3amhLRWlFVllwamtVcjRwTEJKWkpxSk5jZ1o0cGNnZnhwZFJlVDktOWNaMGNIdWtvMnFSRWtXSUtMMF9YcC05ektQV3NKUUdEQmItdklqeG13UzNUQnBybGIwNUktUmJURkx1YWhFYzFKV3V3REs1bHFwVVRGTWZHeWxFSG1PLUlJ?oc=5",
-      "source": "SRF",
+      "id": "92ecd53a323b9477cd",
+      "name": "Jetzt Tickets für MUSIKTHEATER Wil gewinnen! - Thurgauer Zeitung",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMHVGM0NQaHA0SlQzblUwSXZpaDROcWQtVkdodWJrTDRsNG5QeFA0UVk0Zi05MnhHMFp3Vk5PdklXTWhnbkJlN2dHeUhVUjM2cm9LbExSTklRaXpBRnJCWDh1eERQc1hLeHVkRFZ5cTJ6Wl80S2JKdFU3S1JtR1ZIWERBUlJ2S1QtMHRVWm82RmdkUjU1bTJoR1pjOGp3Q24zNV91dHI2SFJGa0k?oc=5",
+      "source": "Thurgauer Zeitung",
       "language": "de",
       "published": "2026-11-26",
       "verified": false
@@ -52,15 +43,6 @@
       "name": "Jetzt Tickets für MUSIKTHEATER Wil gewinnen! - Appenzeller Zeitung",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZm1VTWFkRTRIaGI5VVYxWGhEbXlVeFY1aTAyTHJWdTVxOE1CNzJOSVRGVEF1enZEWWFMSW5MRVAyekZzcEFBMmVTQVZnQkpRSFFXZEpSWjh4bzkxWDBXVUxLZ0lSUHkyanYxUXp1NC05N3JPZEZySVRNUHMwa1pfRjdBc2ZFYlVqbHdkMmh3RlRoVGNNRHd1Snd5MmdRR1c0RjV2TndzSng5QXJt?oc=5",
       "source": "Appenzeller Zeitung",
-      "language": "de",
-      "published": "2026-11-26",
-      "verified": false
-    },
-    {
-      "id": "92ecd53a323b9477cd",
-      "name": "Jetzt Tickets für MUSIKTHEATER Wil gewinnen! - Thurgauer Zeitung",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMHVGM0NQaHA0SlQzblUwSXZpaDROcWQtVkdodWJrTDRsNG5QeFA0UVk0Zi05MnhHMFp3Vk5PdklXTWhnbkJlN2dHeUhVUjM2cm9LbExSTklRaXpBRnJCWDh1eERQc1hLeHVkRFZ5cTJ6Wl80S2JKdFU3S1JtR1ZIWERBUlJ2S1QtMHRVWm82RmdkUjU1bTJoR1pjOGp3Q24zNV91dHI2SFJGa0k?oc=5",
-      "source": "Thurgauer Zeitung",
       "language": "de",
       "published": "2026-11-26",
       "verified": false
@@ -246,15 +228,6 @@
       "verified": false
     },
     {
-      "id": "15d25a170e485af848",
-      "name": "Concours: Défi Cheat Meal par Aligro - Le Matin",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1YZXFDNnFHTzRLQ25DR2ZrN0dVb1dfQS1acmNOWUZ1LXM5b3Vnc0hDenhuYUFnbWt3VGE3Q2VnN0xlSEJnOHUzeXNFOW52ak5RVGlsdDVxN2JJNlhDc2gxRVhzTjRNOFc4Sm1md1J5REhwZzhnZGd0NHQwc1VsT0E?oc=5",
-      "source": "Le Matin",
-      "language": "fr",
-      "published": "2026-11-17",
-      "verified": false
-    },
-    {
       "id": "bf76a4b730678bc260",
       "name": "5x2 Tickets für die «HEIMWEH | Fründschaft - Die grosse Jubiläumstournee» im SAL zu gewinnen - Vaterland online",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5TMk1QN0t2VE5TZWlwYlctczN1YTd0eVNtTjVNLTVxcVhQRUtpeFpKQzRnekZYWjZSalZXT3ZWaThZQ2ZqZFlZY1RpSGVfaFJPS0oxRG55eDVjQzV1aXk5S2s5OEVzY3BZOFE?oc=5",
@@ -277,15 +250,6 @@
       "name": "5 x 2 Sitzplatztickets für FCSG 1879 vs. Grasshoppers zu gewinnen! - St. Galler Tagblatt",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0xZHV5SmpVZ0FVWlQ1anpfbEZWSzVzTnM4Q0ZnS0xwT2FHVW9jaWc3RWJoR2ZlNXJWVFZUN2FTa09zZnVnVmw0cHcyOTRrMmQtM1A2cWRSU0dnRUZZd0FRYi1DaVBMWk0taUhhVy1QUQ?oc=5",
       "source": "St. Galler Tagblatt",
-      "language": "de",
-      "published": "2026-11-16",
-      "verified": false
-    },
-    {
-      "id": "e514d35c9cc0ace609",
-      "name": "Gewinnen Sie den offiziellen Schwingerkalender 2027 - BauernZeitung",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9lTTZvM1JqUllJSnVMWjdYb09heHZ0TThKdWJGWXQ1cDdockVOa1pvNnk1dUczWS1uOTdxb1ctaGlZVW4xR3BKNzNIRlFobW9pQmdRWWJJTng1cVg0OVQ0SG5lT3o4Um43ZG9TdmhwZ0Jrd3IxLV9qUg?oc=5",
-      "source": "BauernZeitung",
       "language": "de",
       "published": "2026-11-16",
       "verified": false
