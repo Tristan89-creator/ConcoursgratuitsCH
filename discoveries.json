@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T11:24:27+00:00",
+  "updated": "2026-11-30T13:40:02+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
     {
@@ -273,10 +273,28 @@
       "verified": false
     },
     {
+      "id": "be1a1627b489c1e3d8",
+      "name": "Concorso: vinci un pacchetto di premi per rinnovare la tua primavera - Gentleman's Journal",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQVlkbFhqQjFyUWNnSXJwWHVILVFoMExzcTJvaFRtcXcyOGpJeEx5bGtVTkJMQkJuaTJNR1FOTzhnc2FTQW5Cang1RVFoUVBsalZFNDlLNDB0U012cXpqWXFsOExmejMyalpYMlBYOXZtdjNKZW40V0Jpem1FUXJmWXBNU2x2Wkx0SFpXWWhyelExT2toaUNDVjlUUVpJcjczTWJ3cUtNNkxuNmgteXBrRWtTTTZlVmc?oc=5",
+      "source": "Gentleman's Journal",
+      "language": "it",
+      "published": "2026-11-17",
+      "verified": false
+    },
+    {
       "id": "15099b875950967552",
       "name": "KI bildet, Musik verbindet: «Vireo» und «MusikSpitex» gewinnen Age Innovation Prize - LEADER Digital",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOY0kySWdRSjVIc1NqOXRjeGgwVURaTWpJdWl0NGc1a09hZ0tBV2RlV0RpbTcxYjJLYjdmOVZuS19JWElXSU13OWU0OG96dkZXZmh0S0NBT3JoYk41Yzc1NWQ4SkpVei0xbllLM0RsbWowR1htd1lCXzNLTWg3d2w5bjV2cDR3M0dGalFKYXFFOUZpTVVWOWlhNWRIUmV1b0JXTDFVT1RoSHJyakZEcHZYbEEzUGRvZWl1XzdLVk5lRQ?oc=5",
       "source": "LEADER Digital",
+      "language": "de",
+      "published": "2026-11-16",
+      "verified": false
+    },
+    {
+      "id": "d1420da03787562270",
+      "name": "Zürich: KI-Lerncoach und MusikSpitex gewinnen Age Innovation Prize - Nau",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZjJGWVFDak9fOHB2SS1EUG1wVVctNmNya21odEtJTXBraHpQbGc2bHlaZ2hYUFYtRUsxWk50NWJLOVF0blBvQnViSmVMRXhJQTQwUVlXNTd2R0pzcUVKUXVCcWJSTWpwLXVIdTQ0MkE5dFZLR3Fjd0g3Y3NyemZ1b3M0Smd4LWt3YzFXaXFCOXpWLWtPRTlyWkRtbTFrZjlvV09iTHBsZw?oc=5",
+      "source": "Nau",
       "language": "de",
       "published": "2026-11-16",
       "verified": false
@@ -318,10 +336,28 @@
       "verified": false
     },
     {
+      "id": "14bbacb7e1356ca1af",
+      "name": "«The Original USA Gospel Singers & Band» in Hochdorf – Tickets zu gewinnen - Luzerner Zeitung",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWUlPQlQzaWF3NDdZUHFmb0NVYlE3OURfeERTZzRfUjRRc3pUTF9IR1hsVzJKVFdXcjhUN1FRcGFWYnE4RlFaMDZGbUMtbWFjZGpld09aTWhFWHQ5QlMtUWRzTkxDcVRXdVZmRGVuR3Rtc01NQWczbG1feEpmWkJMdlNwaHVnaWRWMEoxQVU1SzNEX0ZYTmJ3eWJhQ0h1ZHhTb19HeE1VUjE?oc=5",
+      "source": "Luzerner Zeitung",
+      "language": "de",
+      "published": "2026-11-13",
+      "verified": false
+    },
+    {
       "id": "f5d90019a85d5ecbe1",
       "name": "5'000 CHF à gagner avec LFM : et si vous terminiez l'année avec une belle surprise ? - Radio LFM",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdGRBUlVwTjRrV3dkLVBjY2JTdHZkZDduejBNbktjQmhjTkZITFo2bkpHNWFlNi1WaERVeUFma0pNbjFFXzRYdWo3eUt2VnpvdHFPV2p1Z3JpajJZN1I3VlZyNkhRZTdBYnlhbHJudURZLWFvRzFnZ1N2SF9FWnNLLTQwMDRhZjBUOVZuVzVWR09RcmZaZEd0Rkl1Q1JESE9zV3UxY1RURjBIVDQ?oc=5",
       "source": "Radio LFM",
+      "language": "fr",
+      "published": "2026-11-12",
+      "verified": false
+    },
+    {
+      "id": "c6e804755244bac725",
+      "name": "Gagnez un voyage au Japon en 2027 avec les livres Kanpai ! - Jeu concours en septembre-octobre 2026 - Kanpai",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE51LVJkR0xVdVNaUkdmcHo0NFV6N0t2TUt4aXRHXzFZc0NYUFJ3czRKbHl4c1ozN2hhOGNCUUJvZXZ3bkcwRDZwd2FvMFZMVHB1V3I0XzlkcVFlcTdFREVRWE0xR1FJaUt1U0lDa0tiY2xoNUxXUjVTZXVB?oc=5",
+      "source": "Kanpai",
       "language": "fr",
       "published": "2026-11-12",
       "verified": false
