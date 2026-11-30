@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T05:30:52+00:00",
+  "updated": "2026-11-30T07:54:34+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
     {
@@ -84,6 +84,15 @@
       "verified": false
     },
     {
+      "id": "28feecf57d507483b0",
+      "name": "Concours Faites le plein de Sport chez Décathlon 1000$ à Gagner avec Salut Bonjour! - Concours du Jour",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZUl0YnkydnR6Y3h2Z1lQZFcwQWkycjVHMkRTYUJvRlpBNVF5WlpwVW5hVV9pU3RUTUdaNTROYmd2ZTE4bTR0V0JhY0NwVW9JZ1JaZldSNkRxQ2RkaTJrNV9VZGhPV3dEOF9FRWpLbExVX0JFbDQzakRQOHVfSWNLRldwcGtDSW9NX3JPcU5SNktqVmE0ZkVYa1QwcFR1S1EyQUpQMTRqbVRPSkdhRGFqdUg3OA?oc=5",
+      "source": "Concours du Jour",
+      "language": "fr",
+      "published": "2026-11-23",
+      "verified": false
+    },
+    {
       "id": "c428e444b5dbb6283a",
       "name": "Wettbewerb: Preise für 3690 Franken zu gewinnen! | - aboutFLEET",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQnVsQzN6bkhrTDZWRl9LMGFsajVWcXdMS0VPRk1NODhJNkhYX0I0eF9EeTdJLTNKV1BuS3M5XzlEcUN5dFJFRF9iWjNWTUNCaXd5Z1F1eXhlUHVfcWwwQ2FFWWJMU05ZeVprSV9wSEEtSFNzZlBkZzk0azNEVkkyOA?oc=5",
@@ -99,6 +108,15 @@
       "source": "Luzerner Zeitung",
       "language": "de",
       "published": "2026-11-23",
+      "verified": false
+    },
+    {
+      "id": "b7b0f0d783a5cf90b9",
+      "name": "Concours: gagnez l'afternoon tea du Beau-Rivage Palace pour deux personnes à emporter - www.gaultmillau.ch",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRktqVlN3dE1welFtb1ZyM0Z2UENJMTdrNkhWaTdHUks1bFIyV29JNzNoVnhIay1fNlVwSzgtdnQ1TFpuNS1XWVpFY1pvQ1c5UE1Sbnh2emkyNnM0ZDJKWTZpQ2MyUzN4bXRFbnBORnNTUEtieG5YZW9FZmZ5UFJEeUQ0WlJFb1k0?oc=5",
+      "source": "www.gaultmillau.ch",
+      "language": "fr",
+      "published": "2026-11-22",
       "verified": false
     },
     {
@@ -124,15 +142,6 @@
       "name": "EVZ vs. HC Davos: Stehplatz-Tickets zu gewinnen - Obwaldner Zeitung",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdFdQejhOZ3B1WmJwWGdxdWlhcHJIRlBTVm5rYWItQjlseHdHbV8yWnV3OURIajNBUHM3eUNqUHd4SFdBT1NLVjM4YWlBMEdkRHM5MXU3X0htUmJGWlFxYnRTQmM4NzktV2hBN3RETUp6MGxDNjJaQkFwZmk0OW13ZlM4bktmR2djN2RlNGFBSGNiYXB3d0RRWk9GR1ZjcWxnLTdibUtzNVNyMUxGUFNucUJaTV9tOFE?oc=5",
       "source": "Obwaldner Zeitung",
-      "language": "de",
-      "published": "2026-11-20",
-      "verified": false
-    },
-    {
-      "id": "8cfc91bee52c7f26bf",
-      "name": "Grosse Gefühle auf der Kinoleinwand: Gewinnen Sie Tickets für «Gabin» und «Buure» - BauernZeitung",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNN3RBdm12LWI3RC1OTDhGQkhJZk1pNlZ6YWl1cldSZjNrVkhkRjBZQXNVNnpCbTg1MEVxZnlLY0tWcmlRUElqRWVDWFR3V2RlNnZ2SFBVbjdCWjJpV3ZzNWJpVDVhd3NoaXN1VVRBUWc2bmhLWGs2M05TSHViVzZSa2JlWm9uZFRzOE93RGlIZzJGM0ZFM0lBdWRxOFpsMUJTS244NzFkazJlV1RUZEl1MEpZVQ?oc=5",
-      "source": "BauernZeitung",
       "language": "de",
       "published": "2026-11-20",
       "verified": false
@@ -174,20 +183,20 @@
       "verified": false
     },
     {
-      "id": "4c9276e655fca114a2",
-      "name": "Gewinnen Sie 2x 2 Tickets für die Vorstellung von Mike Müller - Badener Tagblatt",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAzdm5PTU50LUZSYkt1dmRRd3dndWFZVzJlaVNtWFBrbU83bXhjeF84NDBDM0NxLUlXX3pibmhQc1ZtTzlCc2lZTVhfcC1QV0VyaVZ2YXE4bkhUZjBodzc2T3ZyRW04cFJjZkdOaXdRc0k4aG92cTVNbQ?oc=5",
-      "source": "Badener Tagblatt",
-      "language": "de",
-      "published": "2026-11-18",
-      "verified": false
-    },
-    {
       "id": "68bca2ab801ee9b71c",
       "name": "Jeu King Jouet KPop Demon Hunters : 11 box de cadeaux à gagner - EchantillonsClub.com",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPd0pKVlJ0TTVQWEZTNW1TUnBTSktsaG9RMDFDZW1Xa3dnSTE2YUQ3dTRYTzFmLWNPc0VNVERtanVabTlCR243WmR3N25LbHpSdkVEYXhseV8zVGpEek9NNllLcGI0Zzc3ZFhNc3pSZFFpcXV4SnBBLXltdHExLVhEeUx5UzJUdjhzWUVaUGplWWFralRzMXN4WWU3LTlNcVpldzlHQW1fTG4?oc=5",
       "source": "EchantillonsClub.com",
       "language": "fr",
+      "published": "2026-11-17",
+      "verified": false
+    },
+    {
+      "id": "be1a1627b489c1e3d8",
+      "name": "Concorso: vinci un pacchetto di premi per rinnovare la tua primavera - Gentleman's Journal",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQVlkbFhqQjFyUWNnSXJwWHVILVFoMExzcTJvaFRtcXcyOGpJeEx5bGtVTkJMQkJuaTJNR1FOTzhnc2FTQW5Cang1RVFoUVBsalZFNDlLNDB0U012cXpqWXFsOExmejMyalpYMlBYOXZtdjNKZW40V0Jpem1FUXJmWXBNU2x2Wkx0SFpXWWhyelExT2toaUNDVjlUUVpJcjczTWJ3cUtNNkxuNmgteXBrRWtTTTZlVmc?oc=5",
+      "source": "Gentleman's Journal",
+      "language": "it",
       "published": "2026-11-17",
       "verified": false
     },
@@ -255,15 +264,6 @@
       "verified": false
     },
     {
-      "id": "ba65fc0f77c90fcafd",
-      "name": "80e Concours de Genève – Finale 2 – Orchestre de la Suisse Romande, Victoria Hall, Genève - Unidivers",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQN0VXanVhUUNpLUJtdmdnSVc0RXdkWC1WMmQ2b2NMcXdDLU1Mb3BkQ01kR05UbF9EVlBENG04QzN6WmRBWTFKLTlNcHE5UnI2bFBHQk53M2dVbmpwN1Y1aUFRcnJTaHpDUk1GSkp1ZndtYXU2NTYzZnh5YmNPd2hlSFlHMnJvUmlNTzBUVUM5c0lrVGNpOHNWcG9OUWVtWlozbmZ4VDFIU0E4MFI3elV0NHE2Y1UtSmI0TG5sNEpXd2x3NkVGODZFQ2NUVmlvUQ?oc=5",
-      "source": "Unidivers",
-      "language": "fr",
-      "published": "2026-11-13",
-      "verified": false
-    },
-    {
       "id": "2fcd9e9bb18552c93a",
       "name": "EVZ vs. EHC Kloten: Stehplatz-Tickets zu gewinnen - St. Galler Tagblatt",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBGM2RLOC05b1A1TGMyajFsNFlVU3Q1UkNyZUtxYkVSZktmR1ZuaXRLM1hEbE0xaHRLSkVOUThLZm1nZ01tTlMzTDhYRDd5TjQzS1JFRUZjdHFMSWN2bXRjZ2MxU1I0cGw0ZGZrTFUyaw?oc=5",
@@ -291,12 +291,21 @@
       "verified": false
     },
     {
-      "id": "f961cfc4f21f8b04d5",
-      "name": "80e Concours de Genève – Finale 1 – Orchestre de la Suisse Romande, Victoria Hall, Genève - Unidivers",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPalFxcTRQVDIxbEtHTGtfYnF3Mjlab0F1U0dOTzlTUnRjQ0QtREpaeVlIX0RSQlQ4RGtuek5LTmVjYXZJYzVkcENVVkx4aTV3RHhNZC1wT2dwU29Ma216YVNYSXp0TWY1c0pKWXVNcUZWb25RWEV2R0ZOS3hYYXV6TmRwM0ppVEZrR240azFsRTFJSzEtMzVZNVlKMEJONlJjcTVJcjNIQjVqTTZGcUNUZXBRajRiaW83dkU3Wmhjb1Y3azd2TmFzNVZYVkpDUQ?oc=5",
-      "source": "Unidivers",
+      "id": "c6e804755244bac725",
+      "name": "Gagnez un voyage au Japon en 2027 avec les livres Kanpai ! - Jeu concours en septembre-octobre 2026 - Kanpai",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE51LVJkR0xVdVNaUkdmcHo0NFV6N0t2TUt4aXRHXzFZc0NYUFJ3czRKbHl4c1ozN2hhOGNCUUJvZXZ3bkcwRDZwd2FvMFZMVHB1V3I0XzlkcVFlcTdFREVRWE0xR1FJaUt1U0lDa0tiY2xoNUxXUjVTZXVB?oc=5",
+      "source": "Kanpai",
       "language": "fr",
-      "published": "2026-11-11",
+      "published": "2026-11-12",
+      "verified": false
+    },
+    {
+      "id": "80ff337c5d8bca7b00",
+      "name": "Gewinnen Sie eine Flasche Cristal von Louis Roederer - NZZ Bellevue",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWmw1RlBkQklHeVVJZ0FQWHFkRlNybjloTmNHWmNVV2pOejJGa1R6Vk5vZGdHRUF2WHp3cHIzN1RjMEFBUFdVN2toRkJGU1B4Y3p3QWx3Slg5SFpzaXlibUE2QzlhTG1jeGdPbkR4enZ4YWFKR0x0em5VNnlRd2ViV1gwNnFXUWdvOTdsV3d0dTF5Tkw2ZlBhZTItTjNNanhCbElxMS14b1dmeTZySVAwV1RXTW8xazFTVFQ4cg?oc=5",
+      "source": "NZZ Bellevue",
+      "language": "de",
+      "published": "2026-11-12",
       "verified": false
     },
     {
