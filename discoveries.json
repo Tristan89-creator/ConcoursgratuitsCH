@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T21:13:29+00:00",
+  "updated": "2026-12-01T22:57:14+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
     {
@@ -7,6 +7,15 @@
       "name": "Concours: Six hockeyeurs romands dévoilent leur Cheat Meal - Le Matin",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNmgtNS1RLUpJV1p3V3o4S3B5c0JkNTBSODJRd2VCUERkRFhfbmhaWGxkU25kclJnd2d0YWJhYm1VRkhIeVh5NVZiXzlvb1pEcWF6SzV6cm9Fck4ySS1ONzlUaGk4RlE5NXJPT3daOUpjQVFCdzRLSDhqdWwzNWtsWGJURmQ1LXQtdldyVjlPczRWVm5Pa2xUTVZtTFE?oc=5",
       "source": "Le Matin",
+      "language": "fr",
+      "published": "2026-12-01",
+      "verified": false
+    },
+    {
+      "id": "a0625408339103db44",
+      "name": "Jeu-concours de l’Avent 2026 : quatre lots créatifs à gagner chez Alja - Alja.ch",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSlJab0RvemZUa2RPREtLcUFrdVZTVGU4RTJIUG02d29PS29VX0Qwcl9WTlRnRlEtaUNoSktTN3NkeUhjeXg3LXdnV01lTFgySUdpSGtUQTdxTmRFbEFxRlFtUFFXaGJRNmNMb01Sal9sUGZaR05hRnlBOXdndFNNc21EQmlRUTg1eDV5QVhzMEVZX09fUklwQkdteVE1aDQ?oc=5",
+      "source": "Alja.ch",
       "language": "fr",
       "published": "2026-12-01",
       "verified": false
@@ -21,10 +30,10 @@
       "verified": false
     },
     {
-      "id": "261f7cabd42fba3524",
-      "name": "Le jeu concours - Maître Macaron",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBkajN5NmtYbjR5MDFQRUdMbnJJYWc4eVJnTkFTck4xNlZxemNkTWgxczRpdEIwb0JVTG9RNE1iNjBLQ2dDc3VhbA?oc=5",
-      "source": "Maître Macaron",
+      "id": "ed2d6fe962c62d99e0",
+      "name": "Concours Calendrier de l'Avent Vinum - Gagnez des beaux cadeaux - Concours.ch",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTV9BMk9PNVp1WFZmT0dYQnpZNFJxajNEMFdJNGhER25yRWpWYkVmeWMwOTN5TWNSQTY4MkNiN0VOc2wzS0R0Y2tGNWhXbFQ4YjZWRV8ybVZDUEtVaDNUVHlyOGYxLU9wcWZrMTNJeGE1QTJKWVVhV3BMc3ROVENxQmZjN1JTcmNqZUZz?oc=5",
+      "source": "Concours.ch",
       "language": "fr",
       "published": "2026-12-01",
       "verified": false
@@ -36,15 +45,6 @@
       "source": "Zürioberland24: News vom Zürcher Oberland",
       "language": "de",
       "published": "2026-12-01",
-      "verified": false
-    },
-    {
-      "id": "4afa704685265ae708",
-      "name": "Calendrier de l’Avent Wiamedia 2026 : un concours par jour - Wiamedia",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBKMDF6eUhaN3o4cFpqbEY3NUtkdzRSTnFraFpDVzFkbWE5LUpXeFVvUEZlQW1RMWtfVnJIZnlna2h0VmJnUy02VWk2V2pLVTFVcVVpbkktZGk0bVRVRTBKSmR1TnZGVXhsVl9nVjRFREJsV05OVk5MOQ?oc=5",
-      "source": "Wiamedia",
-      "language": "fr",
-      "published": "2026-11-30",
       "verified": false
     },
     {
@@ -174,6 +174,15 @@
       "verified": false
     },
     {
+      "id": "a4a05625d17c408cd1",
+      "name": "Calendrier de l’Avent de l’Outlet Aubonne: 6 000 CHF de cadeaux à gagner! - Outlet Aubonne",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNWptV2xNMnFYN0Z5Z2hDa1RxYTFiVWwwcW9CeEZRNVhRdF90U3RjanBJMTVhRVREX2FFa1lKcnpqUE5BekFCUHBrc09BOFdnQURCaEE2MDh2MHExRXNHQ3dFTUdLaHNSUTNFZE8wR0hjMS1Wa0c2QlJwMUkxZjhKUzJHaGNPbmdmMXZBTEdzZw?oc=5",
+      "source": "Outlet Aubonne",
+      "language": "fr",
+      "published": "2026-11-24",
+      "verified": false
+    },
+    {
       "id": "c428e444b5dbb6283a",
       "name": "Wettbewerb: Preise für 3690 Franken zu gewinnen! | - aboutFLEET",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQnVsQzN6bkhrTDZWRl9LMGFsajVWcXdMS0VPRk1NODhJNkhYX0I0eF9EeTdJLTNKV1BuS3M5XzlEcUN5dFJFRF9iWjNWTUNCaXd5Z1F1eXhlUHVfcWwwQ2FFWWJMU05ZeVprSV9wSEEtSFNzZlBkZzk0azNEVkkyOA?oc=5",
@@ -237,6 +246,15 @@
       "verified": false
     },
     {
+      "id": "ef0ca7f8bda584c00d",
+      "name": "HC Kriens-Luzern: Tickets für Heimspiel zu gewinnen - Nidwaldner Zeitung",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRGpsOFkyTFg2cEd6cV8tVEw3N2lBeVY0c2IzOVdyWWdoMmppOXB6aDZLdlpqWjh1VU5sU25vUGlQU2hnMkhtZTN5UDlEcnlkckZrTVp1NkpxQVY4d2dkUEdqMVV1Y0UzcDVsSThxbTNYRHVUNG0yeXdhTzRlTXRGM28zSDdvcDFTSVk2Vk1qZTlIYkxDdEIyaUtZSHQ?oc=5",
+      "source": "Nidwaldner Zeitung",
+      "language": "de",
+      "published": "2026-11-20",
+      "verified": false
+    },
+    {
       "id": "77848ebbadaefaf80a",
       "name": "HCAP vs. SC Rapperswil-Jona Lakers: Sitzplatz-Tickets zu gewinnen - Badener Tagblatt",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE91QzFKQnVScU1OR3N1Q2h1SFZEWi1GYXlCUGNaZXFOMVdxVzFFbGd4S2NiNmxsbWRmcXJaMWVkTnF6TXFYNS1uVV8zYmlvb2taNWFKSTMySGJjOXlZbXZ2Y3VKeGZmdEZQRk8tLTZ1SUI0bHRMUlJUbw?oc=5",
@@ -252,24 +270,6 @@
       "source": "TF1+",
       "language": "fr",
       "published": "2026-11-19",
-      "verified": false
-    },
-    {
-      "id": "7903fca1a7749dce86",
-      "name": "Tickets nur zu gewinnen: 20 Minuten lädt 3'000 Gäste zu einem Überraschungs-Event in Dübendorf - 20 Minuten",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUHptdC1FLWlfZW5JNWpJNTJuSklzS0ZtV001dUk4aXJhRjFObUUtWW9TRTdsUzZ0c2JhSzRXN2d1X2liNEl5TkwzSHJwdHkzSXZaVkNqUWlNYU1WajNTNzNiZE81ZGQzcmJycFNHUkw3ZW5hRTBHSFZzTTVPOWgtWGxGSFRRbXA3S1RjRzdXVGVqMWhmLVUwMDZtTDM5bDNtRF9EMjlndXM?oc=5",
-      "source": "20 Minuten",
-      "language": "de",
-      "published": "2026-11-19",
-      "verified": false
-    },
-    {
-      "id": "bda6dd6adaf912f9c9",
-      "name": "Schweizer Genussmomente: Aufenthalt & RAUSCH-Verwöhnpakete gewinnen! - weekend.at",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1xU091dWhENkdhSmV0eTlrRXJDUU15c1BKcGVVWW10bXRXTW5Ycm1Zb28zUnpyUjc0dTBnYmNfVzdfbE1OQjc4dTAtUmNDbjVfOC1YVF9mRFN0VVJvZU9SUTB4NGtQZEZnMldVdnJraHVFeExfTFZ4U0hB?oc=5",
-      "source": "weekend.at",
-      "language": "de",
-      "published": "2026-11-18",
       "verified": false
     },
     {
@@ -309,6 +309,15 @@
       "verified": false
     },
     {
+      "id": "6aa56b072f64724778",
+      "name": "Die Gewinner des Folklorenachwuchs-Wettbewerbs 2026 stehen fest - SRF",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPLTJVVHphSWp1bEFxN1M0dlo2M2RFWkJCQ0xjb1NhUkFTbmd1STBlWE1kY3pDbF9JNTRWaDFYa0M5VHhpQmtTdXp4ak8wRWlGeVlkVFRmRVpzZEhPOS1RcmRHT2RJZmlvNU84S2hIMGFxdWpKaEZEY2k0bkUtOTFoMWY1bVZrZXBWUkFRaExqdDk4TmNISWl6ZVFEYm0zUjZPQW1SZ0pTdnh2ODBoN1ZBSTg5cnEwVV9qMDFnRWJObkRUVjJ5?oc=5",
+      "source": "SRF",
+      "language": "de",
+      "published": "2026-11-17",
+      "verified": false
+    },
+    {
       "id": "bf76a4b730678bc260",
       "name": "5x2 Tickets für die «HEIMWEH | Fründschaft - Die grosse Jubiläumstournee» im SAL zu gewinnen - Vaterland online",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5TMk1QN0t2VE5TZWlwYlctczN1YTd0eVNtTjVNLTVxcVhQRUtpeFpKQzRnekZYWjZSalZXT3ZWaThZQ2ZqZFlZY1RpSGVfaFJPS0oxRG55eDVjQzV1aXk5S2s5OEVzY3BZOFE?oc=5",
@@ -340,6 +349,15 @@
       "name": "Un pack famille pour Bô Noël Lausanne à gagner - Terre&Nature",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdnFxZDdqMUN0Ry1ZOUZiaDhlMFBjWE8wRHcxOXQyU3k4eFExcE9Idnc4VURkMTVTSlpQWVhpQTMycVlrS2FQejMyYnY0LWNYQ3U0cnVzV09JREJfOF9zTDZSeUtWRlNFMHBkMUhkb2g1NnFjRjhqVjk4dzh0a1pmOVY5RlktMkVydE04?oc=5",
       "source": "Terre&Nature",
+      "language": "fr",
+      "published": "2026-11-16",
+      "verified": false
+    },
+    {
+      "id": "eafab0946602db9901",
+      "name": "Jeu concours - metiersformation.ch",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ocGx4SmFpZ3pwSE1IcUQ4WmIxd2pDMVVvR1JKc1IxQThhdjRMYnY3OTRhczhDNzJhZzEwWmhPb2VwVFpaU0ZDTGVOeG9xR2JuWGJCM0JYSWVZWnp1OGc4V2Fhck5WQQ?oc=5",
+      "source": "metiersformation.ch",
       "language": "fr",
       "published": "2026-11-16",
       "verified": false
@@ -390,10 +408,28 @@
       "verified": false
     },
     {
+      "id": "dae10260506a4d8aec",
+      "name": "Concours et tirages au sort - welovesnow.ch",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBVZUgyOEFxS1N3ZXhtMnpCX1Z1eS0yeF9WWldrS3hZV3E1cGxNeG1lUVBUazhTaGVUZERRRmhGeFVMVlVCQl9vMzZvMDdNQjVRbHFTMnlnYUdIV2h2YUZiU0dLNA?oc=5",
+      "source": "welovesnow.ch",
+      "language": "fr",
+      "published": "2026-11-14",
+      "verified": false
+    },
+    {
       "id": "d67494e9ad06d2bdb0",
       "name": "L'Allemand Mats Thiersch remporte le prix de direction d'orchestre du 80e Concours de Genève - rts.ch",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPYnRxeDMzWG51bmp3M2JPM0t5VU9jRzhGdzhVa1ZyaWZXYzNlak42dkRRSFZoWVQtWjFkUjI1ME52X2NhRXFubnd6elFyYk1BalRZUDZ5SDdHcWJGNjM2VHlERjhlX3poYUc3V2lmUGQ5djRhX1dWRmpTR2dYSVVLNFBCZW1IV3l4Q1ZqN3BiYktxNHUtZDY3RFlyREZEZTZndDF6SWQ1UmhTaDNFQlB5QTJidXhmcEU5bGdnNkNGNWkzOE05Y2NreERPTDNzVFk?oc=5",
       "source": "rts.ch",
+      "language": "fr",
+      "published": "2026-11-13",
+      "verified": false
+    },
+    {
+      "id": "ba65fc0f77c90fcafd",
+      "name": "80e Concours de Genève – Finale 2 – Orchestre de la Suisse Romande, Victoria Hall, Genève - Unidivers",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQN0VXanVhUUNpLUJtdmdnSVc0RXdkWC1WMmQ2b2NMcXdDLU1Mb3BkQ01kR05UbF9EVlBENG04QzN6WmRBWTFKLTlNcHE5UnI2bFBHQk53M2dVbmpwN1Y1aUFRcnJTaHpDUk1GSkp1ZndtYXU2NTYzZnh5YmNPd2hlSFlHMnJvUmlNTzBUVUM5c0lrVGNpOHNWcG9OUWVtWlozbmZ4VDFIU0E4MFI3elV0NHE2Y1UtSmI0TG5sNEpXd2x3NkVGODZFQ2NUVmlvUQ?oc=5",
+      "source": "Unidivers",
       "language": "fr",
       "published": "2026-11-13",
       "verified": false
@@ -441,6 +477,15 @@
       "source": "NZZ Bellevue",
       "language": "de",
       "published": "2026-11-12",
+      "verified": false
+    },
+    {
+      "id": "f961cfc4f21f8b04d5",
+      "name": "80e Concours de Genève – Finale 1 – Orchestre de la Suisse Romande, Victoria Hall, Genève - Unidivers",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPalFxcTRQVDIxbEtHTGtfYnF3Mjlab0F1U0dOTzlTUnRjQ0QtREpaeVlIX0RSQlQ4RGtuek5LTmVjYXZJYzVkcENVVkx4aTV3RHhNZC1wT2dwU29Ma216YVNYSXp0TWY1c0pKWXVNcUZWb25RWEV2R0ZOS3hYYXV6TmRwM0ppVEZrR240azFsRTFJSzEtMzVZNVlKMEJONlJjcTVJcjNIQjVqTTZGcUNUZXBRajRiaW83dkU3Wmhjb1Y3azd2TmFzNVZYVkpDUQ?oc=5",
+      "source": "Unidivers",
+      "language": "fr",
+      "published": "2026-11-11",
       "verified": false
     },
     {
@@ -552,39 +597,12 @@
       "verified": false
     },
     {
-      "id": "610fb51b8d4ad060ad",
-      "name": "Concours: Gagnez des invitations pour le film « UN BON PATRON » - Daily Movies",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB0OE9WdXQ0N2ZUM0Y4aldfQ0o3QUZZYjhmb3pvemJzWFRjeUthMkJpZTFFX2ZoeXdrQkRMYkM3RlYzMUZsaXJaOEotcWVSWU54ZEFsajBXdlZyNGZvQkcxTVdzSHlmak4xOVlRREFwdEt0N3B3TXR3ZUJiYVlTUdIBgwFBVV95cUxOeGF2Zk5kV3F6MlNZYmdRNGhtZWR2RXZ6ejJxWS0zb1k1bVFWZm1wWFdzWG9YSEd0cm1qazVwVUVhTUM1dWl4NDkzZjdMamlNdjk0NFByWVI3dG1ESHFERFNCVEVISmNWZWxxZWtpMFJWU0JqNTZ1YnV3NTJNNWQyZnduSQ?oc=5",
-      "source": "Daily Movies",
-      "language": "fr",
-      "published": "2026-11-03",
-      "verified": false
-    },
-    {
-      "id": "a463f2b8b88faa90b7",
-      "name": "Concours : Des invitations pour le film « RAMAYANA » - Daily Movies",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1qcXgza2RWNk9MejZNb3dHeDlzNFdvTDg5Y1BUXzBuQm4tSmoxbFNQLVJmbUpjXzlIMmhlOUtEcjlFbnNqdHNSYm82ejRKc0hHdWFkbDB0Qm1XRl81T1FwaEVNU09BOWxDSzBlRHgzMlpOTnlGQjloeFZYbGl1Q0HSAYQBQVVfeXFMTWhiZzBFd2lMNjlPUmFsV3ppa2RXa2ZodFpPVXRJOEpCeGFoSjNTQmZ1RFkydzhJbVVySHAzajhYVm52OXNrNUVybVN2b0NSakJrZmZNX19HemlYc3Jtdi1OeGdYVGdDbzFxMnIwejhSc3Y4c19tNktob1ZObUtkc0FHN0Zt?oc=5",
-      "source": "Daily Movies",
-      "language": "fr",
-      "published": "2026-11-03",
-      "verified": false
-    },
-    {
       "id": "583c0674837e541b8f",
       "name": "Wettbewerb: Der Record Store Day sucht euer Design - DIFFUS",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4tUmoyeDE2SGNJM1preFNKSmJnSDNYZ29RQllvUENqWFRnZU5MYmljaG1lRk9OeklvRUZSazhLekYxUEt3OTJVdFJnbGs1ZG9vQmhrVjFiYUZOTklvdFZiNnVOa0RWN1dOTVdmSDNXQkpKdzI3VWp1MnRR?oc=5",
       "source": "DIFFUS",
       "language": "de",
       "published": "2026-11-03",
-      "verified": false
-    },
-    {
-      "id": "9f912acd76786336cf",
-      "name": "Miles & More Gewinnspiel: 100 × 100.000 Meilen zum Lufthansa-Jubiläum - meilenoptimieren",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZngwSS01bUlOZjEyVFg3SUdLbXhZeDc5Yy1tdjUzbkVLSlM1S0xlakJZQWJ6bUVoQ3p2VHMybzl3bkVBd0otM1J0VlVBdXIzMlFDTGUxWnlBbWFMTVBmdktjVGQzLW5mbldYWk9PdHc1d2pnenpWMVRvd0p3SDhaVDNn?oc=5",
-      "source": "meilenoptimieren",
-      "language": "de",
-      "published": "2026-11-02",
       "verified": false
     },
     {
