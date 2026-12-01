@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T16:19:23+00:00",
+  "updated": "2026-12-01T19:03:33+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
     {
@@ -21,15 +21,6 @@
       "verified": false
     },
     {
-      "id": "7e0e25c1e53b716150",
-      "name": "Concours : Gagnez des invitations pour le film » ASTERIX – LE ROYAUME DE NUBIE » - Daily Movies",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSUs5bi05bDQ1VURNVW0yWFRRX0w4dkpVODdSVHU3S2JtWHByNGF5dXFzcHpZZjJQcWhJNW94WHJtcVlEQk5PQ3BFaGxWWmhwa3cxY2FUZkgyaXZkWHlyNVFzZ1BkMzZGY2swVl9IaERUUnhKVEVNQ2UwQVFfcEIwbzJXNmpnTjVMYXhFYWZPMErSAZYBQVVfeXFMT2Vrcl9NdS1vUFN0R2xuRGZpcjVvclI0ZmNxdk5FVDFJUlRiSFg4ODUtYk80R2JvWlYzQUEzenpub1M5VjRDQWtzRVA1ZjRZSVpJaFZlZ3lRaWVnTXAxUUhNUzRuZDVpZGthQjlNUDZEd21vTjVPZHphSHNFc3BuZlZFTHJUdklrdmRCZWZQSE1jLWU1MzRB?oc=5",
-      "source": "Daily Movies",
-      "language": "fr",
-      "published": "2026-12-01",
-      "verified": false
-    },
-    {
       "id": "28610c3d15f4dd4a5f",
       "name": "Heute zu gewinnen: Restaurant-Gutschein - Zürioberland24: News vom Zürcher Oberland",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPd3BPRnVpemNkUkh5b0NzSlRueHRveEszaVlwRTEzUVJ3ZzFLWGhNRGtHWnZvaUlMaXBTLV95T0pqazlBWE1WeDRHMmxqaUFDeVA2dE11UDZrZHBRSm53ejFDTTVPMXlXOHgySS1FVFVJdGRkOFdMTFJZT3VVNUJWS3RhT1hXWU91?oc=5",
@@ -43,15 +34,6 @@
       "name": "Des cartes cadeaux Migros à gagner | Famigros - migros.ch",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9lM2gtQ1ZvWU5GMGx4UGJUTjl5ci12a1VmTUlpU2llS3ZxTTVnbDZvWmpGMUVSdmFWTGdfX29COHhPSHNmRmRuaGFhYXdBMVBmQ2xxR2JTU0dNck5iTjd5VXJ0cl9MX19OcWxWeEhoMFMzc1ZCUk5laGZ3?oc=5",
       "source": "migros.ch",
-      "language": "fr",
-      "published": "2026-11-30",
-      "verified": false
-    },
-    {
-      "id": "4afa704685265ae708",
-      "name": "Calendrier de l’Avent Wiamedia 2026 : un concours par jour - Wiamedia",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBKMDF6eUhaN3o4cFpqbEY3NUtkdzRSTnFraFpDVzFkbWE5LUpXeFVvUEZlQW1RMWtfVnJIZnlna2h0VmJnUy02VWk2V2pLVTFVcVVpbkktZGk0bVRVRTBKSmR1TnZGVXhsVl9nVjRFREJsV05OVk5MOQ?oc=5",
-      "source": "Wiamedia",
       "language": "fr",
       "published": "2026-11-30",
       "verified": false
@@ -99,6 +81,15 @@
       "source": "BauernZeitung",
       "language": "de",
       "published": "2026-11-28",
+      "verified": false
+    },
+    {
+      "id": "b63e618b6351fa5b46",
+      "name": "Concours: Dessine ton Noël de rêve - La Côte",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcDNKR0g1RTN2cG1qVEdEczFhSTRPWFFhZjZYZ0tub2xnTmt1YXR0aEsxcEk2YmZFQ2JJLTJhMUVTQWo4VVBuMFJ0MUxnSnBZWFMwQWRHQ25UYU9Hd1N6UHVxUVppbVRwVnlxTlMxelJiMkFFUFZLdnhEUzR2dmVrR0NFOVBHMUJfN1h1Vg?oc=5",
+      "source": "La Côte",
+      "language": "fr",
+      "published": "2026-11-26",
       "verified": false
     },
     {
@@ -160,6 +151,15 @@
       "name": "Concours Gottéron: gagne tes places! - Frapp",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE16Ny1WdDJuNUY4Mkx2cDdQTHBYWjBreHF6MGtNc1QtVW9WNVBLQlJlS1pfTEpBUm56OHNxQkRwWWROMkJGdDhraU00MjJ6Nk9jSmFUcXFqMTdtM1JCTG5RaGZ3N1RXTDh3b1ZJRDd3RlZ6c3YtM2k5ejNaYi0?oc=5",
       "source": "Frapp",
+      "language": "fr",
+      "published": "2026-11-23",
+      "verified": false
+    },
+    {
+      "id": "cc219a8ac8c6e3afce",
+      "name": "Un noël magique, avec à la clef, une voiture à gagner ! - Le Câro Bulle",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4zRUEtQUEtMHZmZWExYzdVbzdnRlpHcnV5Y2czLWFNRVJKd3JhUldBT1NBRUI0YmdZX2w2S094V2tfWlZfalJKYlc0c1pyRlFWZmpEV3ZyNUJfSzF2b2xIZ1BycURHQQ?oc=5",
+      "source": "Le Câro Bulle",
       "language": "fr",
       "published": "2026-11-23",
       "verified": false
@@ -381,10 +381,28 @@
       "verified": false
     },
     {
+      "id": "dae10260506a4d8aec",
+      "name": "Concours et tirages au sort - welovesnow.ch",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBVZUgyOEFxS1N3ZXhtMnpCX1Z1eS0yeF9WWldrS3hZV3E1cGxNeG1lUVBUazhTaGVUZERRRmhGeFVMVlVCQl9vMzZvMDdNQjVRbHFTMnlnYUdIV2h2YUZiU0dLNA?oc=5",
+      "source": "welovesnow.ch",
+      "language": "fr",
+      "published": "2026-11-14",
+      "verified": false
+    },
+    {
       "id": "d67494e9ad06d2bdb0",
       "name": "L'Allemand Mats Thiersch remporte le prix de direction d'orchestre du 80e Concours de Genève - rts.ch",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPYnRxeDMzWG51bmp3M2JPM0t5VU9jRzhGdzhVa1ZyaWZXYzNlak42dkRRSFZoWVQtWjFkUjI1ME52X2NhRXFubnd6elFyYk1BalRZUDZ5SDdHcWJGNjM2VHlERjhlX3poYUc3V2lmUGQ5djRhX1dWRmpTR2dYSVVLNFBCZW1IV3l4Q1ZqN3BiYktxNHUtZDY3RFlyREZEZTZndDF6SWQ1UmhTaDNFQlB5QTJidXhmcEU5bGdnNkNGNWkzOE05Y2NreERPTDNzVFk?oc=5",
       "source": "rts.ch",
+      "language": "fr",
+      "published": "2026-11-13",
+      "verified": false
+    },
+    {
+      "id": "ba65fc0f77c90fcafd",
+      "name": "80e Concours de Genève – Finale 2 – Orchestre de la Suisse Romande, Victoria Hall, Genève - Unidivers",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQN0VXanVhUUNpLUJtdmdnSVc0RXdkWC1WMmQ2b2NMcXdDLU1Mb3BkQ01kR05UbF9EVlBENG04QzN6WmRBWTFKLTlNcHE5UnI2bFBHQk53M2dVbmpwN1Y1aUFRcnJTaHpDUk1GSkp1ZndtYXU2NTYzZnh5YmNPd2hlSFlHMnJvUmlNTzBUVUM5c0lrVGNpOHNWcG9OUWVtWlozbmZ4VDFIU0E4MFI3elV0NHE2Y1UtSmI0TG5sNEpXd2x3NkVGODZFQ2NUVmlvUQ?oc=5",
+      "source": "Unidivers",
       "language": "fr",
       "published": "2026-11-13",
       "verified": false
@@ -435,6 +453,15 @@
       "verified": false
     },
     {
+      "id": "f961cfc4f21f8b04d5",
+      "name": "80e Concours de Genève – Finale 1 – Orchestre de la Suisse Romande, Victoria Hall, Genève - Unidivers",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPalFxcTRQVDIxbEtHTGtfYnF3Mjlab0F1U0dOTzlTUnRjQ0QtREpaeVlIX0RSQlQ4RGtuek5LTmVjYXZJYzVkcENVVkx4aTV3RHhNZC1wT2dwU29Ma216YVNYSXp0TWY1c0pKWXVNcUZWb25RWEV2R0ZOS3hYYXV6TmRwM0ppVEZrR240azFsRTFJSzEtMzVZNVlKMEJONlJjcTVJcjNIQjVqTTZGcUNUZXBRajRiaW83dkU3Wmhjb1Y3azd2TmFzNVZYVkpDUQ?oc=5",
+      "source": "Unidivers",
+      "language": "fr",
+      "published": "2026-11-11",
+      "verified": false
+    },
+    {
       "id": "e965b3a067cbdbcf01",
       "name": "Concours: Gagner des invitations pour le film « COMMENT BRAQUER UNE BANQUE » - Daily Movies",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQy1zZE45ZUxWS19EaTVkOFBLVzYzQnFiWHFnYVo5YVg0QnYzUDZmbG5kUUVGYVpwS01WOGswa0xSSm1od1pnbjFSUXJ3NXpSRmIweHRsVVVsSWNjUmdDUEphMTd3N2dfc05nLUFHN3VnZ3JXajladlJYbUFQSFFwY3BuOXJ4Q1dST2k2SlA3MkFQV2xCaFJsSlhvMGtQZndf0gGmAUFVX3lxTE40U3VaVWhZOHdZTmlyUlBpWG9WTjdCcGd4Z09MMXNyWG1waDU0SnBhYUhQUjhkbWxLSWNRSmVsMXNKQXRQejVJWXdITThDMmo2cGoyVTdmNTk0S0JncFdZeUR5bFN2b0p5LWU2SW5ndHYzdG5EVWIxS2RmZE1xZ3A3TzJzSHFYa29aekVGZDU1RU93NVE5ODZ5Z2NlR1hmUzlBMzR2UGc?oc=5",
@@ -457,15 +484,6 @@
       "name": "Jeu-concours Black November - Swiss Bankers",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9QQXYyQXVKMGh2aU56S3c2Z1ZjaVU5bFJLLTU2MWZIVHhReE5BWUt2MkV2R2xNZDE0SmhFVngzQXQtTFU3alNTQWxZRjBZR3E4ZERmMGpINnY?oc=5",
       "source": "Swiss Bankers",
-      "language": "fr",
-      "published": "2026-11-10",
-      "verified": false
-    },
-    {
-      "id": "feff8831b189181937",
-      "name": "Concours : Gagnez des invitations pour le film « EBENEZER SCROOGE » - Daily Movies",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMjlKdUtmVDFZc2VHVEp5ZDhqdXNIN0dJS3dNQVZBaGFIbGM2RG9SSjVIN0JSWXhPbHF6dHQwNHpqaU85NjlYdWxfa1dLcEdGbGp2UzhxaFlUNWFuLURtUDR3VU0xclB3LXlET0UtZjEwNjExejE2WEtyN1dwTlA0X2JKMmE4OUZ00gGOAUFVX3lxTE01bEhveDZWR2NzVzhuMlhYNG1WTzdJTWkyeXc4SjY0MkUzMnFnbEliWGlEYnRMNHJQQ2lRLV9WR3ljR3NpT1RZNXEwbXcyM3pWVnBzRTBHVDhCUlg4aHRsZkplRkdUOFl2THUwNmVZM3J5SjdXamtCVnlLcDNDd1Rtc0hMaENaRnluU2t1Z2c?oc=5",
-      "source": "Daily Movies",
       "language": "fr",
       "published": "2026-11-10",
       "verified": false
@@ -529,33 +547,6 @@
       "name": "*TERMINÉ*Gagnez vos entrées pour les Automnales ! - Radio Lac",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQc2FtNTNvNUhHRDNTdkIzSXJ2YWVqYktnTXdob0JTM1p4bDFfWVI3SHMzY0VDTWZiemhfR0JSSWwzcF9Qak9BWmlYMVBkM3JJMkozR3pDSFQtTW1Wd2hHUEdUT20yeGIyY2pjaTJGTlk3Q00tZ2FpeFZLU0toU2diNTVaZkhaM05X?oc=5",
       "source": "Radio Lac",
-      "language": "fr",
-      "published": "2026-11-03",
-      "verified": false
-    },
-    {
-      "id": "610fb51b8d4ad060ad",
-      "name": "Concours: Gagnez des invitations pour le film « UN BON PATRON » - Daily Movies",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB0OE9WdXQ0N2ZUM0Y4aldfQ0o3QUZZYjhmb3pvemJzWFRjeUthMkJpZTFFX2ZoeXdrQkRMYkM3RlYzMUZsaXJaOEotcWVSWU54ZEFsajBXdlZyNGZvQkcxTVdzSHlmak4xOVlRREFwdEt0N3B3TXR3ZUJiYVlTUdIBgwFBVV95cUxOeGF2Zk5kV3F6MlNZYmdRNGhtZWR2RXZ6ejJxWS0zb1k1bVFWZm1wWFdzWG9YSEd0cm1qazVwVUVhTUM1dWl4NDkzZjdMamlNdjk0NFByWVI3dG1ESHFERFNCVEVISmNWZWxxZWtpMFJWU0JqNTZ1YnV3NTJNNWQyZnduSQ?oc=5",
-      "source": "Daily Movies",
-      "language": "fr",
-      "published": "2026-11-03",
-      "verified": false
-    },
-    {
-      "id": "a463f2b8b88faa90b7",
-      "name": "Concours : Des invitations pour le film « RAMAYANA » - Daily Movies",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1qcXgza2RWNk9MejZNb3dHeDlzNFdvTDg5Y1BUXzBuQm4tSmoxbFNQLVJmbUpjXzlIMmhlOUtEcjlFbnNqdHNSYm82ejRKc0hHdWFkbDB0Qm1XRl81T1FwaEVNU09BOWxDSzBlRHgzMlpOTnlGQjloeFZYbGl1Q0HSAYQBQVVfeXFMTWhiZzBFd2lMNjlPUmFsV3ppa2RXa2ZodFpPVXRJOEpCeGFoSjNTQmZ1RFkydzhJbVVySHAzajhYVm52OXNrNUVybVN2b0NSakJrZmZNX19HemlYc3Jtdi1OeGdYVGdDbzFxMnIwejhSc3Y4c19tNktob1ZObUtkc0FHN0Zt?oc=5",
-      "source": "Daily Movies",
-      "language": "fr",
-      "published": "2026-11-03",
-      "verified": false
-    },
-    {
-      "id": "88dd92d6495eabdcff",
-      "name": "Keller Fahnen Jeu-concours - win4win.ch",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1jWXJ5OWtzRlNsX3MyXzVqVTRRVlBOT3BHOVJCaHM1S1lQQXpQb2lWMXhxSEdkdlVtS3pwQ2xHQ3p1b3FvY0pEcTNTc0pKWE1YSDFiUUpxeTZuS3J2VTFGVk5rV2VIXzhaNmhCMw?oc=5",
-      "source": "win4win.ch",
       "language": "fr",
       "published": "2026-11-03",
       "verified": false
