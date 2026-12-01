@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T13:22:22+00:00",
+  "updated": "2026-12-01T16:19:23+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
     {
@@ -30,21 +30,21 @@
       "verified": false
     },
     {
-      "id": "048e52f2041c18261a",
-      "name": "Adventskalender 2026: Jetzt mitmachen und gewinnen! - connect.de",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQd2ZhM3hDMHRjWTJlM1NxUkhaYi11eVRTRThuUW9fY3lRYVItVFdMeU5velpSaXFpenJ1OU1SUzBvZVVEVFR2VDMtbndxVFVEZVgtc3ZKdVZGdjhnLTZWc1dZLWN0aGFtelY2Sk43N29kUDl5NkF5SkJiZDNTaWEzLVl1LXZxRkVJYnlRaUVCQWNkSm40Uk5XVk03M3VlYzlfSlBidDNCMFpqdWlIcmc?oc=5",
-      "source": "connect.de",
-      "language": "de",
-      "published": "2026-12-01",
-      "verified": false
-    },
-    {
       "id": "28610c3d15f4dd4a5f",
       "name": "Heute zu gewinnen: Restaurant-Gutschein - Zürioberland24: News vom Zürcher Oberland",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPd3BPRnVpemNkUkh5b0NzSlRueHRveEszaVlwRTEzUVJ3ZzFLWGhNRGtHWnZvaUlMaXBTLV95T0pqazlBWE1WeDRHMmxqaUFDeVA2dE11UDZrZHBRSm53ejFDTTVPMXlXOHgySS1FVFVJdGRkOFdMTFJZT3VVNUJWS3RhT1hXWU91?oc=5",
       "source": "Zürioberland24: News vom Zürcher Oberland",
       "language": "de",
       "published": "2026-12-01",
+      "verified": false
+    },
+    {
+      "id": "80eb39172ffc9e7052",
+      "name": "Des cartes cadeaux Migros à gagner | Famigros - migros.ch",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9lM2gtQ1ZvWU5GMGx4UGJUTjl5ci12a1VmTUlpU2llS3ZxTTVnbDZvWmpGMUVSdmFWTGdfX29COHhPSHNmRmRuaGFhYXdBMVBmQ2xxR2JTU0dNck5iTjd5VXJ0cl9MX19OcWxWeEhoMFMzc1ZCUk5laGZ3?oc=5",
+      "source": "migros.ch",
+      "language": "fr",
+      "published": "2026-11-30",
       "verified": false
     },
     {
@@ -70,15 +70,6 @@
       "name": "«Mit diesem Erfolg haben wir nicht gerechnet»: Zürcher Geigenbauer gewinnen in Cleveland zweimal Doppelgold - 20 Minuten",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObTdiMUVkVlljMGJid0FBUi02UDRDVkVhOEo5NjBVNVZ5MEQ1UDFpYm5KZ2pBWGEyeVhqNFhqa1hMWlY0SUdMT0JNWHhhQlJBN1hnaVRmTXJ0Qjh1VFFKaGxnUS1GRi1TeXhLVUt3Tk1iQi11TEVIVmt6Tkc4dHNZRU1kdUhCSlJ4NzNiOGJ5dC1FRmU0WkdIak1DWmNGd2thTUhDUnhQT1lIUTQ?oc=5",
       "source": "20 Minuten",
-      "language": "de",
-      "published": "2026-11-30",
-      "verified": false
-    },
-    {
-      "id": "0f2980642dae00a4c4",
-      "name": "2x2 Tickets für «Historia Nativitatis» im Kammermusiksaal des KKV Vitznau zu gewinnen! - www.bote.ch",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQWlNXMF9MV2ZNVUNGTUkwY1poQ2lpUmNWWmV5R24zOEdXUTJtOGsxYWFCQVVhU29zWklQaTRnT2x3RGJxaEVEdVE5STVULUkyU0J0RWxHVnRfQlRsMFlWdXdQR1RVX1phYmVrT2lqRU5CUjFtVTZXelhkX3d5d1ZtbGxXZDQxeHdISy1SZ0xYZlEtWjl5UEUzejhzQkVTX1RGSi1Gb3EwZG9mREpEd0lickdSRUxabHYyY0JzYVFtYTVsWnR5SW4yMHhJM1ZXVmdNS2lmUzgzREZUZzQwcHlnZzRHWDJEVkQ0SHpld2Vfc04yQQ?oc=5",
-      "source": "www.bote.ch",
       "language": "de",
       "published": "2026-11-30",
       "verified": false
@@ -192,15 +183,6 @@
       "verified": false
     },
     {
-      "id": "b7b0f0d783a5cf90b9",
-      "name": "Concours: gagnez l'afternoon tea du Beau-Rivage Palace pour deux personnes à emporter - www.gaultmillau.ch",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRktqVlN3dE1welFtb1ZyM0Z2UENJMTdrNkhWaTdHUks1bFIyV29JNzNoVnhIay1fNlVwSzgtdnQ1TFpuNS1XWVpFY1pvQ1c5UE1Sbnh2emkyNnM0ZDJKWTZpQ2MyUzN4bXRFbnBORnNTUEtieG5YZW9FZmZ5UFJEeUQ0WlJFb1k0?oc=5",
-      "source": "www.gaultmillau.ch",
-      "language": "fr",
-      "published": "2026-11-22",
-      "verified": false
-    },
-    {
       "id": "9ac700847a02ea76be",
       "name": "Vier junge Pianistinnen aus dem Kosovo gewinnen Preise bei einem internationalen Klavierwettbewerb in Wien - Albinfo",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOOVRYcTdzOWVBVXJxQnBjM1JfTVpCNVFqTGxyTTJiYzNzQldqS3lXeklsZTNKYl93bmUtU3pMTU9ZcU1FZUxoYWhtYThwcmdmTnlTOHlDcmtrVE1FZlJyVk1EWE92aXJUcnRySlJQQWdiN0RoRE5ZTHlxb292VVZvSXlPbGpxTWRfdDJBZjZIM2FWOExwUDBfZV9yZG1STjhUVGQ2MGVUUDYzd1h3X2MzTHdSQkFzRWM?oc=5",
@@ -241,6 +223,15 @@
       "name": "EVZ vs. HC Davos: Stehplatz-Tickets zu gewinnen - Obwaldner Zeitung",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdFdQejhOZ3B1WmJwWGdxdWlhcHJIRlBTVm5rYWItQjlseHdHbV8yWnV3OURIajNBUHM3eUNqUHd4SFdBT1NLVjM4YWlBMEdkRHM5MXU3X0htUmJGWlFxYnRTQmM4NzktV2hBN3RETUp6MGxDNjJaQkFwZmk0OW13ZlM4bktmR2djN2RlNGFBSGNiYXB3d0RRWk9GR1ZjcWxnLTdibUtzNVNyMUxGUFNucUJaTV9tOFE?oc=5",
       "source": "Obwaldner Zeitung",
+      "language": "de",
+      "published": "2026-11-20",
+      "verified": false
+    },
+    {
+      "id": "8cfc91bee52c7f26bf",
+      "name": "Grosse Gefühle auf der Kinoleinwand: Gewinnen Sie Tickets für «Gabin» und «Buure» - BauernZeitung",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNN3RBdm12LWI3RC1OTDhGQkhJZk1pNlZ6YWl1cldSZjNrVkhkRjBZQXNVNnpCbTg1MEVxZnlLY0tWcmlRUElqRWVDWFR3V2RlNnZ2SFBVbjdCWjJpV3ZzNWJpVDVhd3NoaXN1VVRBUWc2bmhLWGs2M05TSHViVzZSa2JlWm9uZFRzOE93RGlIZzJGM0ZFM0lBdWRxOFpsMUJTS244NzFkazJlV1RUZEl1MEpZVQ?oc=5",
+      "source": "BauernZeitung",
       "language": "de",
       "published": "2026-11-20",
       "verified": false
@@ -306,15 +297,6 @@
       "source": "Gentleman's Journal",
       "language": "it",
       "published": "2026-11-17",
-      "verified": false
-    },
-    {
-      "id": "36f86a85131fc4656e",
-      "name": "Concours & Shopping - carteb.ch",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE16Sk0xak5mdjcweWN2ZVEwMVlFbWpJeU5Kdkd5enVfODRlZ1NzaFUyWUFkRFo3RzFCVEZjOWZHZjdpWXhI?oc=5",
-      "source": "carteb.ch",
-      "language": "fr",
-      "published": "2026-11-16",
       "verified": false
     },
     {
@@ -430,15 +412,6 @@
       "name": "5'000 CHF à gagner avec LFM : et si vous terminiez l'année avec une belle surprise ? - Radio LFM",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdGRBUlVwTjRrV3dkLVBjY2JTdHZkZDduejBNbktjQmhjTkZITFo2bkpHNWFlNi1WaERVeUFma0pNbjFFXzRYdWo3eUt2VnpvdHFPV2p1Z3JpajJZN1I3VlZyNkhRZTdBYnlhbHJudURZLWFvRzFnZ1N2SF9FWnNLLTQwMDRhZjBUOVZuVzVWR09RcmZaZEd0Rkl1Q1JESE9zV3UxY1RURjBIVDQ?oc=5",
       "source": "Radio LFM",
-      "language": "fr",
-      "published": "2026-11-12",
-      "verified": false
-    },
-    {
-      "id": "c6e804755244bac725",
-      "name": "Gagnez un voyage au Japon en 2027 avec les livres Kanpai ! - Jeu concours en septembre-octobre 2026 - Kanpai",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE51LVJkR0xVdVNaUkdmcHo0NFV6N0t2TUt4aXRHXzFZc0NYUFJ3czRKbHl4c1ozN2hhOGNCUUJvZXZ3bkcwRDZwd2FvMFZMVHB1V3I0XzlkcVFlcTdFREVRWE0xR1FJaUt1U0lDa0tiY2xoNUxXUjVTZXVB?oc=5",
-      "source": "Kanpai",
       "language": "fr",
       "published": "2026-11-12",
       "verified": false
@@ -585,24 +558,6 @@
       "source": "win4win.ch",
       "language": "fr",
       "published": "2026-11-03",
-      "verified": false
-    },
-    {
-      "id": "b3bb4bc40c88c76564",
-      "name": "Concours : Gagnez des invitations pour le film « GODZILLA MINUS ZERO » - Daily Movies",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNOUNZRkM4RExvZWxoX2locUhtaEpTbzVkam1zQ0NpVTdCOEhmcGZvczNrbHBmNUR1TjM5MWR5TmFIOHg0VTRMcDZ6QmM5dGtGYVRmdXc5ZnFlbndUaGlueDNrQ1BQcDU1NTdXTjFiNmZWS3g0RVViODBoNzNQb1J1M1R2RWdNOERQQzI2enpoenpzbnM5Uk9F0gGcAUFVX3lxTFBfT3lvT2JqU1Y5bEVmZEpSNE9hbkdsWTJCWEJiX0VhV3RnMEFYMkMyTlBFNTZUeHFSZ0pvLTgzSVJKTmVWdG5DLW1VZ2dwXy12UE9halU0TmhCbVZzTWFMeWs0czdvcEpwZnhkUHZ0dWJxQVBDeHlQWDRJUlA2NzhCMGZtOE1Sd0x3dUZJdWZRZlVObVNjeV96MExvVg?oc=5",
-      "source": "Daily Movies",
-      "language": "fr",
-      "published": "2026-11-03",
-      "verified": false
-    },
-    {
-      "id": "2fb1b4ffe88452181d",
-      "name": "Gagnez 5x 2 places pour Fribourg Gottéron-EHC Kloten - TCS Gazette Fribourg",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWmY5anFDY1h5Z0lxcFZaU0s1SjdwVjk5TGFXVnVnWlpRYnQ4c2hzQk00NEgzY19jSTJvZTBQeFNXTzdLcXU2T1R5VG1hYUVIbm1hWXV4TnpZcW1wM085UzBGd3F2djJyM1lzTmJJd25ZVjRTV3lmdTljYUlENlhwQWcxREhEWXBIOEFLTFh6bm52a2xKQ2JxRXl6REpiN0w5Z2M2LTVzZ0xwZGJMMGEwTWlRaGI?oc=5",
-      "source": "TCS Gazette Fribourg",
-      "language": "fr",
-      "published": "2026-11-02",
       "verified": false
     },
     {
