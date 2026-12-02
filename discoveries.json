@@ -1,7 +1,16 @@
 {
-  "updated": "2026-12-02T15:30:18+00:00",
+  "updated": "2026-12-02T18:07:51+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
+    {
+      "id": "165b83724f20d343fb",
+      "name": "Concours de Noël - animalia.ch",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE52aXBMVzc2S1JKXzNvMWpKUmhfLUw0Q1ZPbEFlY0hGaG1JNWlYaDZadHpya2ZZNlp0bEJ1OUJKUy03R2R1T3VXMFlJZWpkbjBRaTQtMHFhYzI?oc=5",
+      "source": "animalia.ch",
+      "language": "fr",
+      "published": "2026-12-02",
+      "verified": false
+    },
     {
       "id": "49f7c6fe09bdb93853",
       "name": "HCAP vs. HC Ajoie Sitzplatz-Tickets zu gewinnen - Luzerner Zeitung",
@@ -66,6 +75,15 @@
       "verified": false
     },
     {
+      "id": "4afa704685265ae708",
+      "name": "Calendrier de l’Avent Wiamedia 2026 : un concours par jour - Wiamedia",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBKMDF6eUhaN3o4cFpqbEY3NUtkdzRSTnFraFpDVzFkbWE5LUpXeFVvUEZlQW1RMWtfVnJIZnlna2h0VmJnUy02VWk2V2pLVTFVcVVpbkktZGk0bVRVRTBKSmR1TnZGVXhsVl9nVjRFREJsV05OVk5MOQ?oc=5",
+      "source": "Wiamedia",
+      "language": "fr",
+      "published": "2026-11-30",
+      "verified": false
+    },
+    {
       "id": "f9a96458ed706ec6ce",
       "name": "Zürich: Junge Musiktalente gewinnen den MKZ Förderpreis Klassik - Nau",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNenRvYWpkREk0SzViS3B6NU1UcG9JRndzZ3hZamRjN1dhS3BWWHp1VDU1dk15YWlIUTV6dllaR25oTmxIcGQzYWZGQXFkSXdxRC1pRUx2TFVlVHpoOVlfaUxhV2RlYmRxeVVpYzF3MXl4X0FSaG5pMDdqTjU4WWZNMHZxWC1Ua0xuZ0thYlNneUFjdnNqbDVkU1ZwemxDSGVDbGZn?oc=5",
@@ -108,15 +126,6 @@
       "source": "BauernZeitung",
       "language": "de",
       "published": "2026-11-28",
-      "verified": false
-    },
-    {
-      "id": "b63e618b6351fa5b46",
-      "name": "Concours: Dessine ton Noël de rêve - La Côte",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcDNKR0g1RTN2cG1qVEdEczFhSTRPWFFhZjZYZ0tub2xnTmt1YXR0aEsxcEk2YmZFQ2JJLTJhMUVTQWo4VVBuMFJ0MUxnSnBZWFMwQWRHQ25UYU9Hd1N6UHVxUVppbVRwVnlxTlMxelJiMkFFUFZLdnhEUzR2dmVrR0NFOVBHMUJfN1h1Vg?oc=5",
-      "source": "La Côte",
-      "language": "fr",
-      "published": "2026-11-26",
       "verified": false
     },
     {
@@ -165,15 +174,6 @@
       "verified": false
     },
     {
-      "id": "a4a05625d17c408cd1",
-      "name": "Calendrier de l’Avent de l’Outlet Aubonne: 6 000 CHF de cadeaux à gagner! - Outlet Aubonne",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNWptV2xNMnFYN0Z5Z2hDa1RxYTFiVWwwcW9CeEZRNVhRdF90U3RjanBJMTVhRVREX2FFa1lKcnpqUE5BekFCUHBrc09BOFdnQURCaEE2MDh2MHExRXNHQ3dFTUdLaHNSUTNFZE8wR0hjMS1Wa0c2QlJwMUkxZjhKUzJHaGNPbmdmMXZBTEdzZw?oc=5",
-      "source": "Outlet Aubonne",
-      "language": "fr",
-      "published": "2026-11-24",
-      "verified": false
-    },
-    {
       "id": "c428e444b5dbb6283a",
       "name": "Wettbewerb: Preise für 3690 Franken zu gewinnen! | - aboutFLEET",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQnVsQzN6bkhrTDZWRl9LMGFsajVWcXdMS0VPRk1NODhJNkhYX0I0eF9EeTdJLTNKV1BuS3M5XzlEcUN5dFJFRF9iWjNWTUNCaXd5Z1F1eXhlUHVfcWwwQ2FFWWJMU05ZeVprSV9wSEEtSFNzZlBkZzk0azNEVkkyOA?oc=5",
@@ -198,6 +198,15 @@
       "source": "Albinfo",
       "language": "de",
       "published": "2026-11-21",
+      "verified": false
+    },
+    {
+      "id": "557574bb50eb2a6dec",
+      "name": "Gagnez votre descente Fantasticable - Loisirs.ch",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNb1F0NVNwdHI3RjRmS05zQUE5XzEwN3MxTHY5elNvdnZZS1hrQWducEQtS3Z2NVY3aGN6WWttVFRwSExUZlVVaHZDOTRMNEZHRHZiYmk0ZzVkdlZXd3VvcGEwTGRKMzhZMHV4RUxyNU9EMEhpNHBNWGFMLWVhMW1vYnp5SVM?oc=5",
+      "source": "Loisirs.ch",
+      "language": "fr",
+      "published": "2026-11-20",
       "verified": false
     },
     {
@@ -426,15 +435,6 @@
       "verified": false
     },
     {
-      "id": "dae10260506a4d8aec",
-      "name": "Concours et tirages au sort - welovesnow.ch",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBVZUgyOEFxS1N3ZXhtMnpCX1Z1eS0yeF9WWldrS3hZV3E1cGxNeG1lUVBUazhTaGVUZERRRmhGeFVMVlVCQl9vMzZvMDdNQjVRbHFTMnlnYUdIV2h2YUZiU0dLNA?oc=5",
-      "source": "welovesnow.ch",
-      "language": "fr",
-      "published": "2026-11-14",
-      "verified": false
-    },
-    {
       "id": "d67494e9ad06d2bdb0",
       "name": "L'Allemand Mats Thiersch remporte le prix de direction d'orchestre du 80e Concours de Genève - rts.ch",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPYnRxeDMzWG51bmp3M2JPM0t5VU9jRzhGdzhVa1ZyaWZXYzNlak42dkRRSFZoWVQtWjFkUjI1ME52X2NhRXFubnd6elFyYk1BalRZUDZ5SDdHcWJGNjM2VHlERjhlX3poYUc3V2lmUGQ5djRhX1dWRmpTR2dYSVVLNFBCZW1IV3l4Q1ZqN3BiYktxNHUtZDY3RFlyREZEZTZndDF6SWQ1UmhTaDNFQlB5QTJidXhmcEU5bGdnNkNGNWkzOE05Y2NreERPTDNzVFk?oc=5",
@@ -471,6 +471,15 @@
       "verified": false
     },
     {
+      "id": "c6e804755244bac725",
+      "name": "Gagnez un voyage au Japon en 2027 avec les livres Kanpai ! - Jeu concours en septembre-octobre 2026 - Kanpai",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE51LVJkR0xVdVNaUkdmcHo0NFV6N0t2TUt4aXRHXzFZc0NYUFJ3czRKbHl4c1ozN2hhOGNCUUJvZXZ3bkcwRDZwd2FvMFZMVHB1V3I0XzlkcVFlcTdFREVRWE0xR1FJaUt1U0lDa0tiY2xoNUxXUjVTZXVB?oc=5",
+      "source": "Kanpai",
+      "language": "fr",
+      "published": "2026-11-12",
+      "verified": false
+    },
+    {
       "id": "5a6a0b97e1452193f2",
       "name": "Les concours - Socialize Magazine",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE91cXR5RlpOdm1URXZzeGtfZ0dxdkpOWGNDVGlZV1FjQzZWWUdzSFBCRXJHNzg0WV9wd3pKT2R2YmVJUzBvbUM0Zm5ZNExwd3di?oc=5",
@@ -486,6 +495,15 @@
       "source": "BauernZeitung",
       "language": "de",
       "published": "2026-11-12",
+      "verified": false
+    },
+    {
+      "id": "f961cfc4f21f8b04d5",
+      "name": "80e Concours de Genève – Finale 1 – Orchestre de la Suisse Romande, Victoria Hall, Genève - Unidivers",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPalFxcTRQVDIxbEtHTGtfYnF3Mjlab0F1U0dOTzlTUnRjQ0QtREpaeVlIX0RSQlQ4RGtuek5LTmVjYXZJYzVkcENVVkx4aTV3RHhNZC1wT2dwU29Ma216YVNYSXp0TWY1c0pKWXVNcUZWb25RWEV2R0ZOS3hYYXV6TmRwM0ppVEZrR240azFsRTFJSzEtMzVZNVlKMEJONlJjcTVJcjNIQjVqTTZGcUNUZXBRajRiaW83dkU3Wmhjb1Y3azd2TmFzNVZYVkpDUQ?oc=5",
+      "source": "Unidivers",
+      "language": "fr",
+      "published": "2026-11-11",
       "verified": false
     },
     {
@@ -574,15 +592,6 @@
       "name": "*TERMINÉ*Gagnez vos entrées pour les Automnales ! - Radio Lac",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQc2FtNTNvNUhHRDNTdkIzSXJ2YWVqYktnTXdob0JTM1p4bDFfWVI3SHMzY0VDTWZiemhfR0JSSWwzcF9Qak9BWmlYMVBkM3JJMkozR3pDSFQtTW1Wd2hHUEdUT20yeGIyY2pjaTJGTlk3Q00tZ2FpeFZLU0toU2diNTVaZkhaM05X?oc=5",
       "source": "Radio Lac",
-      "language": "fr",
-      "published": "2026-11-03",
-      "verified": false
-    },
-    {
-      "id": "88dd92d6495eabdcff",
-      "name": "Keller Fahnen Jeu-concours - win4win.ch",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1jWXJ5OWtzRlNsX3MyXzVqVTRRVlBOT3BHOVJCaHM1S1lQQXpQb2lWMXhxSEdkdlVtS3pwQ2xHQ3p1b3FvY0pEcTNTc0pKWE1YSDFiUUpxeTZuS3J2VTFGVk5rV2VIXzhaNmhCMw?oc=5",
-      "source": "win4win.ch",
       "language": "fr",
       "published": "2026-11-03",
       "verified": false
