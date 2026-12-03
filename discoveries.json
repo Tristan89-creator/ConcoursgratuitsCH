@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T17:19:24+00:00",
+  "updated": "2026-12-03T20:14:51+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
     {
@@ -24,15 +24,6 @@
       "id": "46295b88b64c6c2555",
       "name": "Concours Coop Pronto : 3 bons d’achat sluups de CHF 100.– - Avantages Familles",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbUhESmZYT1piU3FxVjd2Q2syeG1ic0hiLVpGbzJVZVlNVDRXTWpJNENtVXBvM0ctcmZwRlNSU0dnT2lUbFpvVG9Ddm5qSW9wTTNPT053TGdNR25HTTdwS2VQV1owY0VUTzZmR2dYeGo0N0x2dlpjWWdvQ2h0N2FjUFEzQkw5S0lDczBmNWM0VHdtZVpqb3RmVkRvR253ak80NXc?oc=5",
-      "source": "Avantages Familles",
-      "language": "fr",
-      "published": "2026-12-03",
-      "verified": false
-    },
-    {
-      "id": "3028b11f71d9fda9f5",
-      "name": "Grand concours de Noël Migros Neuchâtel-Fribourg - Avantages Familles",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQldtTVFKelFDcXFrRExqZGFSc0hxMGtSWjB2enBZTEdKSmdsZGdyWjNOMlE1a1RSTjIyLUk4cVI0RmxySTNvSGVZMl9nZGlxczhfdTFXZG43Wlg5MEh6UndrVHhKTDY2YTBoYUpNYkNaV2psVGRNbk9uNjkxc0QyRjBNQ2JvaktsZVZJOUhHYV9yYkNVNW5NXw?oc=5",
       "source": "Avantages Familles",
       "language": "fr",
       "published": "2026-12-03",
@@ -93,6 +84,15 @@
       "verified": false
     },
     {
+      "id": "076c887c480ffadd05",
+      "name": "Concours: «Ray Gunn» - OutNow",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1jNHVmaC1uVDlGTV9sbzc4eVlhR3dfcHBsc1NZVVRnX1ZhbWhWVHdURFV6S05lckNXOElTdVRCNF9HS0VOMkgyTW1qSzdtLW1MU294Q3I0Z1hPZ3JsYWc?oc=5",
+      "source": "OutNow",
+      "language": "fr",
+      "published": "2026-12-02",
+      "verified": false
+    },
+    {
       "id": "49f7c6fe09bdb93853",
       "name": "HCAP vs. HC Ajoie Sitzplatz-Tickets zu gewinnen - Luzerner Zeitung",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE42V0pVWENrcWdvTmhLclJQMU9ra2llX1ZXTlZ6OGNLTkQ4bzFqeWpjOEVRSDBSRUxmbDF5bC1pUHlwSnZHWkNiMXNfdVlpUEc5THZ0TENpMVR5NmtnSFY4LUUzZTV2UXBudVJZdWtRbzFfa05YdE5UQw?oc=5",
@@ -138,10 +138,10 @@
       "verified": false
     },
     {
-      "id": "261f7cabd42fba3524",
-      "name": "Le jeu concours - Maître Macaron",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBkajN5NmtYbjR5MDFQRUdMbnJJYWc4eVJnTkFTck4xNlZxemNkTWgxczRpdEIwb0JVTG9RNE1iNjBLQ2dDc3VhbA?oc=5",
-      "source": "Maître Macaron",
+      "id": "36f94ef7bb38be2f74",
+      "name": "Concours: «Pressure» - OutNow",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA2OG0yODZJdWFwOHY2YXVaSzlQN3AwMXlQOFBqTXc1N3NqT256Z1NmOS1oMnByVzloXzdSdmpSOW9oRHNpWFczUnM0aDJEZkt3RlZ6WHIxTmNHQ1BzRUxJ?oc=5",
+      "source": "OutNow",
       "language": "fr",
       "published": "2026-12-01",
       "verified": false
@@ -156,10 +156,10 @@
       "verified": false
     },
     {
-      "id": "4afa704685265ae708",
-      "name": "Calendrier de l’Avent Wiamedia 2026 : un concours par jour - Wiamedia",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBKMDF6eUhaN3o4cFpqbEY3NUtkdzRSTnFraFpDVzFkbWE5LUpXeFVvUEZlQW1RMWtfVnJIZnlna2h0VmJnUy02VWk2V2pLVTFVcVVpbkktZGk0bVRVRTBKSmR1TnZGVXhsVl9nVjRFREJsV05OVk5MOQ?oc=5",
-      "source": "Wiamedia",
+      "id": "8916af3a2c0be219d7",
+      "name": "Bientôt, 10’000 CHF à gagner sur One FM! - One FM Actualités",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9jeHR3MWs1RkJtcE00aHhhWThfeWpmTXhobUF1b3NFZ0NveFZmQkJJRG1vTFh3elFLUmFjYmtSUmp4WDFySmNiMXVhdFJUUVhxU3FIcWQyUU02Qnp1Sk9pYk9aY2h1a1FJcGYtTnlMOTlXWFppUGZKQQ?oc=5",
+      "source": "One FM Actualités",
       "language": "fr",
       "published": "2026-11-30",
       "verified": false
@@ -178,6 +178,15 @@
       "name": "Zürich: Junge Musiktalente gewinnen den MKZ Förderpreis Klassik - Nau",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNenRvYWpkREk0SzViS3B6NU1UcG9JRndzZ3hZamRjN1dhS3BWWHp1VDU1dk15YWlIUTV6dllaR25oTmxIcGQzYWZGQXFkSXdxRC1pRUx2TFVlVHpoOVlfaUxhV2RlYmRxeVVpYzF3MXl4X0FSaG5pMDdqTjU4WWZNMHZxWC1Ua0xuZ0thYlNneUFjdnNqbDVkU1ZwemxDSGVDbGZn?oc=5",
       "source": "Nau",
+      "language": "de",
+      "published": "2026-11-30",
+      "verified": false
+    },
+    {
+      "id": "0f2980642dae00a4c4",
+      "name": "2x2 Tickets für «Historia Nativitatis» im Kammermusiksaal des KKV Vitznau zu gewinnen! - www.bote.ch",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQWlNXMF9MV2ZNVUNGTUkwY1poQ2lpUmNWWmV5R24zOEdXUTJtOGsxYWFCQVVhU29zWklQaTRnT2x3RGJxaEVEdVE5STVULUkyU0J0RWxHVnRfQlRsMFlWdXdQR1RVX1phYmVrT2lqRU5CUjFtVTZXelhkX3d5d1ZtbGxXZDQxeHdISy1SZ0xYZlEtWjl5UEUzejhzQkVTX1RGSi1Gb3EwZG9mREpEd0lickdSRUxabHYyY0JzYVFtYTVsWnR5SW4yMHhJM1ZXVmdNS2lmUzgzREZUZzQwcHlnZzRHWDJEVkQ0SHpld2Vfc04yQQ?oc=5",
+      "source": "www.bote.ch",
       "language": "de",
       "published": "2026-11-30",
       "verified": false
@@ -210,6 +219,33 @@
       "verified": false
     },
     {
+      "id": "61ca16215d0ce7fac0",
+      "name": "Gagnez 2 places pour le match Lausanne-Sport VS Grasshopper ! - La Télé",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9uOVM5enI1NGUxQl9MSlh2eFV2NkZDVGtsbzJwekJfT1RlWEVCREJfRWUwT2lkeS1NWFlHOE5mT2RxRV9hWUx4QUpOLWR2Nml6aEQ1ME13Z19fUjZtMFlNTDFrNC1mMVlTZmt3d0dn?oc=5",
+      "source": "La Télé",
+      "language": "fr",
+      "published": "2026-11-27",
+      "verified": false
+    },
+    {
+      "id": "b63e618b6351fa5b46",
+      "name": "Concours: Dessine ton Noël de rêve - La Côte",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcDNKR0g1RTN2cG1qVEdEczFhSTRPWFFhZjZYZ0tub2xnTmt1YXR0aEsxcEk2YmZFQ2JJLTJhMUVTQWo4VVBuMFJ0MUxnSnBZWFMwQWRHQ25UYU9Hd1N6UHVxUVppbVRwVnlxTlMxelJiMkFFUFZLdnhEUzR2dmVrR0NFOVBHMUJfN1h1Vg?oc=5",
+      "source": "La Côte",
+      "language": "fr",
+      "published": "2026-11-26",
+      "verified": false
+    },
+    {
+      "id": "534e8079a90a9418f8",
+      "name": "Participer au concours - UCOM Martigny",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE51WWEtZFJmbGZsYlRjQkliNDFoR0tEMXhjNGVMZERHYzR6Tlg0SGlXQlFXaWZXYXRZVXlGeWJLTlpRV1ZXVUplQ2R5Ymh2OHExbEJFcDZYVWdMT0Fz?oc=5",
+      "source": "UCOM Martigny",
+      "language": "fr",
+      "published": "2026-11-26",
+      "verified": false
+    },
+    {
       "id": "92ecd53a323b9477cd",
       "name": "Jetzt Tickets für MUSIKTHEATER Wil gewinnen! - Thurgauer Zeitung",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMHVGM0NQaHA0SlQzblUwSXZpaDROcWQtVkdodWJrTDRsNG5QeFA0UVk0Zi05MnhHMFp3Vk5PdklXTWhnbkJlN2dHeUhVUjM2cm9LbExSTklRaXpBRnJCWDh1eERQc1hLeHVkRFZ5cTJ6Wl80S2JKdFU3S1JtR1ZIWERBUlJ2S1QtMHRVWm82RmdkUjU1bTJoR1pjOGp3Q24zNV91dHI2SFJGa0k?oc=5",
@@ -237,6 +273,15 @@
       "verified": false
     },
     {
+      "id": "7ba53f7e79289d58bf",
+      "name": "Coupe du monde de ski 2026/2027 : participez au concours RTS - rts.ch",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPa2RZVDQ1bGFJQ2JVZjZYd3V4bEh3SVdZU1RFVW9IREhaN0JqNnRBUzlILVVYMkI3OFhrQ2QyLWEyOEUzVFVZLUJNRFhCLVdyNlF1WjBBWnp6a1VQRlJLd0gzdUt5a2FKQks2WUp2T0ltRUNORHVya0ZCS284NS1LU0FYWGR1MGdRZzdFWXJ1OUZULVpJY3dYWkMtRHFNd29YTXpNVEpjMWZVMmZBTUFLU092NA?oc=5",
+      "source": "rts.ch",
+      "language": "fr",
+      "published": "2026-11-24",
+      "verified": false
+    },
+    {
       "id": "9cf4fc98830230d4cd",
       "name": "Vos places pour FOREVER - THE BEST SHOW ABOUT THE KING OF POP à gagner - TF1+",
       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxONVRUamlSSEx5aExtWGV4SkdPVXNZc1pNSUl5c0xTUHBpV3Z2WlB6SDIxbjFsRmRPOXE0R0pzOTZvTDUyNUlXckt4aUR3ZXBOeWRnMmR0ZG5pZ3RXekdtZWdlYUdJNVhPMzNyLWI4ei1MM3FZcVV1ejl5WWpKZW02S01pVnQ3cXBydHhNMGFOck1RU0dtbnQyVERPU3A0OFQwMjlhYWFranlSNV9aclFrVUdXamNrQTFWdUJaRTRPOHpDMDNDYUtnbUZRY1dBUU9zWFlfS0RPZkk2UzdybWVVazQxMXZLWHhN?oc=5",
@@ -246,19 +291,28 @@
       "verified": false
     },
     {
-      "id": "c428e444b5dbb6283a",
-      "name": "Wettbewerb: Preise für 3690 Franken zu gewinnen! | - aboutFLEET",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQnVsQzN6bkhrTDZWRl9LMGFsajVWcXdMS0VPRk1NODhJNkhYX0I0eF9EeTdJLTNKV1BuS3M5XzlEcUN5dFJFRF9iWjNWTUNCaXd5Z1F1eXhlUHVfcWwwQ2FFWWJMU05ZeVprSV9wSEEtSFNzZlBkZzk0azNEVkkyOA?oc=5",
-      "source": "aboutFLEET",
-      "language": "de",
+      "id": "a4a05625d17c408cd1",
+      "name": "Calendrier de l’Avent de l’Outlet Aubonne: 6 000 CHF de cadeaux à gagner! - Outlet Aubonne",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNWptV2xNMnFYN0Z5Z2hDa1RxYTFiVWwwcW9CeEZRNVhRdF90U3RjanBJMTVhRVREX2FFa1lKcnpqUE5BekFCUHBrc09BOFdnQURCaEE2MDh2MHExRXNHQ3dFTUdLaHNSUTNFZE8wR0hjMS1Wa0c2QlJwMUkxZjhKUzJHaGNPbmdmMXZBTEdzZw?oc=5",
+      "source": "Outlet Aubonne",
+      "language": "fr",
+      "published": "2026-11-24",
+      "verified": false
+    },
+    {
+      "id": "cc219a8ac8c6e3afce",
+      "name": "Un noël magique, avec à la clef, une voiture à gagner ! - Le Câro Bulle",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4zRUEtQUEtMHZmZWExYzdVbzdnRlpHcnV5Y2czLWFNRVJKd3JhUldBT1NBRUI0YmdZX2w2S094V2tfWlZfalJKYlc0c1pyRlFWZmpEV3ZyNUJfSzF2b2xIZ1BycURHQQ?oc=5",
+      "source": "Le Câro Bulle",
+      "language": "fr",
       "published": "2026-11-23",
       "verified": false
     },
     {
-      "id": "6be68f6af419b95636",
-      "name": "Gewinnen Sie Tickets für das Heimspiel des EHC Olten gegen den EHC Basel - St. Galler Tagblatt",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdGtrRmdjUkpVWndJZ21pdDkyR1FBemVsRFhaUWxIS1F2M08wUXB0cFlfWXhOWmF4TkFsUkZyM0YxVjQ1MHNEVTlRZ3MwcFBpajZCUTFXeXAxR1RxWmhNZVZrcDFBSHc0VnQxTzNUcWhOUGVJX2hSZ0hiSExEeWpPVklWenl3VFF3XzRHa1BlaS1PUjY4bUdCSmVNWTF4Y2hrM0ZpSUZ1YWJxak9mTk1QMnd3eFZsSWw2aWJ3VUF0TzBYeU9wRmR3?oc=5",
-      "source": "St. Galler Tagblatt",
+      "id": "c428e444b5dbb6283a",
+      "name": "Wettbewerb: Preise für 3690 Franken zu gewinnen! | - aboutFLEET",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQnVsQzN6bkhrTDZWRl9LMGFsajVWcXdMS0VPRk1NODhJNkhYX0I0eF9EeTdJLTNKV1BuS3M5XzlEcUN5dFJFRF9iWjNWTUNCaXd5Z1F1eXhlUHVfcWwwQ2FFWWJMU05ZeVprSV9wSEEtSFNzZlBkZzk0azNEVkkyOA?oc=5",
+      "source": "aboutFLEET",
       "language": "de",
       "published": "2026-11-23",
       "verified": false
@@ -286,6 +340,15 @@
       "name": "CONCOURS de l’avent - Avenches Tattoo",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9PbVJvVzA4RW5QTG5SNG1MaU9LZVB1WXBJcnlGaG96WDgtLUJzTmRjVllmSnVnX05fc2lXc05KUWw2eG1ncU1WVkYtYw?oc=5",
       "source": "Avenches Tattoo",
+      "language": "fr",
+      "published": "2026-11-20",
+      "verified": false
+    },
+    {
+      "id": "4322a888124c060cde",
+      "name": "Un calendrier de l’Avent 100% genevois à gagner sur Radio Lac! - Radio Lac",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPN3kwTnVTWW5POVE5TkRUZS1iRGZFQ0h0dk5uZHpTeTR4cndtLXNvSm9pSkwweWRpNWhFeTlTN0dlY1RKRWk3ZDNDaGJKN0c1VTZSM202SE95ZWk4cUlPRWFfRTlQa2hYVXhoWUwwS2tjZm1pRkdaOVRoOEdYekNuMFVuaV9QajgwS2dpNldTdUJYcF9xdUZUMg?oc=5",
+      "source": "Radio Lac",
       "language": "fr",
       "published": "2026-11-20",
       "verified": false
@@ -399,10 +462,10 @@
       "verified": false
     },
     {
-      "id": "e514d35c9cc0ace609",
-      "name": "Gewinnen Sie den offiziellen Schwingerkalender 2027 - BauernZeitung",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9lTTZvM1JqUllJSnVMWjdYb09heHZ0TThKdWJGWXQ1cDdockVOa1pvNnk1dUczWS1uOTdxb1ctaGlZVW4xR3BKNzNIRlFobW9pQmdRWWJJTng1cVg0OVQ0SG5lT3o4Um43ZG9TdmhwZ0Jrd3IxLV9qUg?oc=5",
-      "source": "BauernZeitung",
+      "id": "d1420da03787562270",
+      "name": "Zürich: KI-Lerncoach und MusikSpitex gewinnen Age Innovation Prize - Nau",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZjJGWVFDak9fOHB2SS1EUG1wVVctNmNya21odEtJTXBraHpQbGc2bHlaZ2hYUFYtRUsxWk50NWJLOVF0blBvQnViSmVMRXhJQTQwUVlXNTd2R0pzcUVKUXVCcWJSTWpwLXVIdTQ0MkE5dFZLR3Fjd0g3Y3NyemZ1b3M0Smd4LWt3YzFXaXFCOXpWLWtPRTlyWkRtbTFrZjlvV09iTHBsZw?oc=5",
+      "source": "Nau",
       "language": "de",
       "published": "2026-11-16",
       "verified": false
@@ -417,10 +480,10 @@
       "verified": false
     },
     {
-      "id": "d1420da03787562270",
-      "name": "Zürich: KI-Lerncoach und MusikSpitex gewinnen Age Innovation Prize - Nau",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZjJGWVFDak9fOHB2SS1EUG1wVVctNmNya21odEtJTXBraHpQbGc2bHlaZ2hYUFYtRUsxWk50NWJLOVF0blBvQnViSmVMRXhJQTQwUVlXNTd2R0pzcUVKUXVCcWJSTWpwLXVIdTQ0MkE5dFZLR3Fjd0g3Y3NyemZ1b3M0Smd4LWt3YzFXaXFCOXpWLWtPRTlyWkRtbTFrZjlvV09iTHBsZw?oc=5",
-      "source": "Nau",
+      "id": "e514d35c9cc0ace609",
+      "name": "Gewinnen Sie den offiziellen Schwingerkalender 2027 - BauernZeitung",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9lTTZvM1JqUllJSnVMWjdYb09heHZ0TThKdWJGWXQ1cDdockVOa1pvNnk1dUczWS1uOTdxb1ctaGlZVW4xR3BKNzNIRlFobW9pQmdRWWJJTng1cVg0OVQ0SG5lT3o4Um43ZG9TdmhwZ0Jrd3IxLV9qUg?oc=5",
+      "source": "BauernZeitung",
       "language": "de",
       "published": "2026-11-16",
       "verified": false
@@ -432,15 +495,6 @@
       "source": "www.bote.ch",
       "language": "de",
       "published": "2026-11-16",
-      "verified": false
-    },
-    {
-      "id": "65d689e4b9734cca81",
-      "name": "Concours : gagne un calendrier 2027 de l'Imprimerie ROS - Wiamedia",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQkcyY3VDLXR6R0FoamdkMkJhaUpNR3UxSmk2WGNSSjJ0TWpVX2t5dWhiT1V2Z3RkZGplOHRGUEJycHh2WkpKMTZqYnJDNTlRS2F3ZlZiSy1relBVRE1XWmFwS2VRRkZkcEx5LU0xYlZNbDItZ2dMSWtQYnc0clJTSTRR?oc=5",
-      "source": "Wiamedia",
-      "language": "fr",
-      "published": "2026-11-15",
       "verified": false
     },
     {
@@ -459,6 +513,15 @@
       "source": "Blick",
       "language": "de",
       "published": "2026-11-15",
+      "verified": false
+    },
+    {
+      "id": "dae10260506a4d8aec",
+      "name": "Concours et tirages au sort - welovesnow.ch",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBVZUgyOEFxS1N3ZXhtMnpCX1Z1eS0yeF9WWldrS3hZV3E1cGxNeG1lUVBUazhTaGVUZERRRmhGeFVMVlVCQl9vMzZvMDdNQjVRbHFTMnlnYUdIV2h2YUZiU0dLNA?oc=5",
+      "source": "welovesnow.ch",
+      "language": "fr",
+      "published": "2026-11-14",
       "verified": false
     },
     {
@@ -549,15 +612,6 @@
       "source": "Architektur Basel",
       "language": "de",
       "published": "2026-11-09",
-      "verified": false
-    },
-    {
-      "id": "0a3654959562780c4c",
-      "name": "Concours l’Agenda du Mois: Mai 2027 - www.loisirs.ch",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5DQXk1ODBiR0NzRnJnYmFYbG5IRlFNa0pHSXp1X09nOWtMWExhOVlIa1FkX3FyMDIzSkx2b1ZGSHlqTnJOUWJKQ3BTQXZpTFFSdE42R2lzTGFhVUFwazJMSC1pSGxKZ2dNcnJ5NmQ0Z0hqQXpLdDVvUWtaRXR6eG8?oc=5",
-      "source": "www.loisirs.ch",
-      "language": "fr",
-      "published": "2026-11-06",
       "verified": false
     },
     {
