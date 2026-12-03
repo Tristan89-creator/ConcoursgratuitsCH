@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T02:49:48+00:00",
+  "updated": "2026-12-03T05:32:20+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
     {
@@ -75,6 +75,15 @@
       "verified": false
     },
     {
+      "id": "06de3391ff173cc565",
+      "name": "Concours pour les familles - concordia.ch",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBlZkYwZU9OYnM2MU8xb0hjSUxxNUtCOXU5STl4cVdiZ2hyYmRGazRzYjhxVnFzd3lkc1d5MWZqdFZTMmNUbjVzYkN3R2pKUlgxcm9ZbHQ3OE82MzE0N1R5cTZTSnRldURh?oc=5",
+      "source": "concordia.ch",
+      "language": "fr",
+      "published": "2026-12-01",
+      "verified": false
+    },
+    {
       "id": "28610c3d15f4dd4a5f",
       "name": "Heute zu gewinnen: Restaurant-Gutschein - Zürioberland24: News vom Zürcher Oberland",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPd3BPRnVpemNkUkh5b0NzSlRueHRveEszaVlwRTEzUVJ3ZzFLWGhNRGtHWnZvaUlMaXBTLV95T0pqazlBWE1WeDRHMmxqaUFDeVA2dE11UDZrZHBRSm53ejFDTTVPMXlXOHgySS1FVFVJdGRkOFdMTFJZT3VVNUJWS3RhT1hXWU91?oc=5",
@@ -88,15 +97,6 @@
       "name": "Zürich: Junge Musiktalente gewinnen den MKZ Förderpreis Klassik - Nau",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNenRvYWpkREk0SzViS3B6NU1UcG9JRndzZ3hZamRjN1dhS3BWWHp1VDU1dk15YWlIUTV6dllaR25oTmxIcGQzYWZGQXFkSXdxRC1pRUx2TFVlVHpoOVlfaUxhV2RlYmRxeVVpYzF3MXl4X0FSaG5pMDdqTjU4WWZNMHZxWC1Ua0xuZ0thYlNneUFjdnNqbDVkU1ZwemxDSGVDbGZn?oc=5",
       "source": "Nau",
-      "language": "de",
-      "published": "2026-11-30",
-      "verified": false
-    },
-    {
-      "id": "0f2980642dae00a4c4",
-      "name": "2x2 Tickets für «Historia Nativitatis» im Kammermusiksaal des KKV Vitznau zu gewinnen! - www.bote.ch",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQWlNXMF9MV2ZNVUNGTUkwY1poQ2lpUmNWWmV5R24zOEdXUTJtOGsxYWFCQVVhU29zWklQaTRnT2x3RGJxaEVEdVE5STVULUkyU0J0RWxHVnRfQlRsMFlWdXdQR1RVX1phYmVrT2lqRU5CUjFtVTZXelhkX3d5d1ZtbGxXZDQxeHdISy1SZ0xYZlEtWjl5UEUzejhzQkVTX1RGSi1Gb3EwZG9mREpEd0lickdSRUxabHYyY0JzYVFtYTVsWnR5SW4yMHhJM1ZXVmdNS2lmUzgzREZUZzQwcHlnZzRHWDJEVkQ0SHpld2Vfc04yQQ?oc=5",
-      "source": "www.bote.ch",
       "language": "de",
       "published": "2026-11-30",
       "verified": false
@@ -142,6 +142,15 @@
       "name": "Concours: Dessine ton Noël de rêve - La Côte",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcDNKR0g1RTN2cG1qVEdEczFhSTRPWFFhZjZYZ0tub2xnTmt1YXR0aEsxcEk2YmZFQ2JJLTJhMUVTQWo4VVBuMFJ0MUxnSnBZWFMwQWRHQ25UYU9Hd1N6UHVxUVppbVRwVnlxTlMxelJiMkFFUFZLdnhEUzR2dmVrR0NFOVBHMUJfN1h1Vg?oc=5",
       "source": "La Côte",
+      "language": "fr",
+      "published": "2026-11-26",
+      "verified": false
+    },
+    {
+      "id": "534e8079a90a9418f8",
+      "name": "Participer au concours - UCOM Martigny",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE51WWEtZFJmbGZsYlRjQkliNDFoR0tEMXhjNGVMZERHYzR6Tlg0SGlXQlFXaWZXYXRZVXlGeWJLTlpRV1ZXVUplQ2R5Ymh2OHExbEJFcDZYVWdMT0Fz?oc=5",
+      "source": "UCOM Martigny",
       "language": "fr",
       "published": "2026-11-26",
       "verified": false
@@ -219,21 +228,21 @@
       "verified": false
     },
     {
-      "id": "6be68f6af419b95636",
-      "name": "Gewinnen Sie Tickets für das Heimspiel des EHC Olten gegen den EHC Basel - St. Galler Tagblatt",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdGtrRmdjUkpVWndJZ21pdDkyR1FBemVsRFhaUWxIS1F2M08wUXB0cFlfWXhOWmF4TkFsUkZyM0YxVjQ1MHNEVTlRZ3MwcFBpajZCUTFXeXAxR1RxWmhNZVZrcDFBSHc0VnQxTzNUcWhOUGVJX2hSZ0hiSExEeWpPVklWenl3VFF3XzRHa1BlaS1PUjY4bUdCSmVNWTF4Y2hrM0ZpSUZ1YWJxak9mTk1QMnd3eFZsSWw2aWJ3VUF0TzBYeU9wRmR3?oc=5",
-      "source": "St. Galler Tagblatt",
-      "language": "de",
-      "published": "2026-11-23",
-      "verified": false
-    },
-    {
       "id": "9ac700847a02ea76be",
       "name": "Vier junge Pianistinnen aus dem Kosovo gewinnen Preise bei einem internationalen Klavierwettbewerb in Wien - Albinfo",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOOVRYcTdzOWVBVXJxQnBjM1JfTVpCNVFqTGxyTTJiYzNzQldqS3lXeklsZTNKYl93bmUtU3pMTU9ZcU1FZUxoYWhtYThwcmdmTnlTOHlDcmtrVE1FZlJyVk1EWE92aXJUcnRySlJQQWdiN0RoRE5ZTHlxb292VVZvSXlPbGpxTWRfdDJBZjZIM2FWOExwUDBfZV9yZG1STjhUVGQ2MGVUUDYzd1h3X2MzTHdSQkFzRWM?oc=5",
       "source": "Albinfo",
       "language": "de",
       "published": "2026-11-21",
+      "verified": false
+    },
+    {
+      "id": "557574bb50eb2a6dec",
+      "name": "Gagnez votre descente Fantasticable - Loisirs.ch",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNb1F0NVNwdHI3RjRmS05zQUE5XzEwN3MxTHY5elNvdnZZS1hrQWducEQtS3Z2NVY3aGN6WWttVFRwSExUZlVVaHZDOTRMNEZHRHZiYmk0ZzVkdlZXd3VvcGEwTGRKMzhZMHV4RUxyNU9EMEhpNHBNWGFMLWVhMW1vYnp5SVM?oc=5",
+      "source": "Loisirs.ch",
+      "language": "fr",
+      "published": "2026-11-20",
       "verified": false
     },
     {
@@ -336,12 +345,21 @@
       "verified": false
     },
     {
-      "id": "be1a1627b489c1e3d8",
-      "name": "Concorso: vinci un pacchetto di premi per rinnovare la tua primavera - Gentleman's Journal",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQVlkbFhqQjFyUWNnSXJwWHVILVFoMExzcTJvaFRtcXcyOGpJeEx5bGtVTkJMQkJuaTJNR1FOTzhnc2FTQW5Cang1RVFoUVBsalZFNDlLNDB0U012cXpqWXFsOExmejMyalpYMlBYOXZtdjNKZW40V0Jpem1FUXJmWXBNU2x2Wkx0SFpXWWhyelExT2toaUNDVjlUUVpJcjczTWJ3cUtNNkxuNmgteXBrRWtTTTZlVmc?oc=5",
-      "source": "Gentleman's Journal",
-      "language": "it",
+      "id": "7d6afe32927f5d9822",
+      "name": "5x2 Tickets für die «HEIMWEH | Fründschaft - Die grosse Jubiläumstournee» im SAL zu gewinnen - vaterland.li",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5TMk1QN0t2VE5TZWlwYlctczN1YTd0eVNtTjVNLTVxcVhQRUtpeFpKQzRnekZYWjZSalZXT3ZWaThZQ2ZqZFlZY1RpSGVfaFJPS0oxRG55eDVjQzV1aXk5S2s5OEVzY3BZOFE?oc=5",
+      "source": "vaterland.li",
+      "language": "de",
       "published": "2026-11-17",
+      "verified": false
+    },
+    {
+      "id": "dd54a3b164c3ab08fe",
+      "name": "Concours annuel Fondation Pierre Gianadda - Loisirs.ch",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBleFFwTXFHX21CVTdtM1h6RTlzc3VwdHhMNDZiZS0tdVhKelpVTnV2cnhBZzNJcnBiaFJMRzRBcmdoV00yc3pxZlhvZkVPQ2VLMFJqSloxNGM0YmJtTVRJbk91N1ZiSmVHVVE?oc=5",
+      "source": "Loisirs.ch",
+      "language": "fr",
+      "published": "2026-11-16",
       "verified": false
     },
     {
@@ -367,15 +385,6 @@
       "name": "Jeu concours - metiersformation.ch",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ocGx4SmFpZ3pwSE1IcUQ4WmIxd2pDMVVvR1JKc1IxQThhdjRMYnY3OTRhczhDNzJhZzEwWmhPb2VwVFpaU0ZDTGVOeG9xR2JuWGJCM0JYSWVZWnp1OGc4V2Fhck5WQQ?oc=5",
       "source": "metiersformation.ch",
-      "language": "fr",
-      "published": "2026-11-16",
-      "verified": false
-    },
-    {
-      "id": "dd54a3b164c3ab08fe",
-      "name": "Concours annuel Fondation Pierre Gianadda - Loisirs.ch",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBleFFwTXFHX21CVTdtM1h6RTlzc3VwdHhMNDZiZS0tdVhKelpVTnV2cnhBZzNJcnBiaFJMRzRBcmdoV00yc3pxZlhvZkVPQ2VLMFJqSloxNGM0YmJtTVRJbk91N1ZiSmVHVVE?oc=5",
-      "source": "Loisirs.ch",
       "language": "fr",
       "published": "2026-11-16",
       "verified": false
@@ -543,6 +552,15 @@
       "verified": false
     },
     {
+      "id": "6699198d4bd1dbd9d7",
+      "name": "Tickets fürs Drummeli gewinnen: 5x 2 Tickets für den 30. Januar 2027 - St. Galler Tagblatt",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRGZUQXdfSUFvSFdFM1l6N2dNdy1Ga2o4N2N0Z1AwUjJBSENiWTV6c2ZsU1pHNldBVHNsT3RiTzhJd1ZieXFiZHpDQ21YbW9IcTNmdDQzUVkzS1BsNW9uMTBpSzF1SFdFRFBIcjJ0RldSeHFjc0s0U19XX1B6bFdOMkkzRXBvQVExeVp1ZUluNmJjQmpBN2NvOGF6eEJpelJC?oc=5",
+      "source": "St. Galler Tagblatt",
+      "language": "de",
+      "published": "2026-11-10",
+      "verified": false
+    },
+    {
       "id": "4f5a1942a60ecdd73c",
       "name": "Buchner Bründler gewinnen Wettbewerb für Riehens grösstes Entwicklungsgebiet - Architektur Basel",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdkhRZFRzbjNzR2VTaGo0QkdrT2RKOG04TEF6TDRobTR4YjctT1JHWm5wbFNYMFB1SzA2YjYyYlRSTU8zVVhucXZXZWxQeHRTbkI2YUE2bDA0WEZwdEdfSzdqeTJMVlAzY25CSGdJZ2s3TXpsNDhMbHFOMG9IYUlqTm5SV2UxcHU0Y3REZnJDc0FvQVRFY08zVWd0V2VNZnIxWWpFdjBzakhZa2R1V3pLdlBNdDV4dGRrazhZ?oc=5",
@@ -592,6 +610,15 @@
       "name": "Keller Fahnen Jeu-concours - win4win.ch",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1jWXJ5OWtzRlNsX3MyXzVqVTRRVlBOT3BHOVJCaHM1S1lQQXpQb2lWMXhxSEdkdlVtS3pwQ2xHQ3p1b3FvY0pEcTNTc0pKWE1YSDFiUUpxeTZuS3J2VTFGVk5rV2VIXzhaNmhCMw?oc=5",
       "source": "win4win.ch",
+      "language": "fr",
+      "published": "2026-11-03",
+      "verified": false
+    },
+    {
+      "id": "e329e2f4b441119fb8",
+      "name": "Conditions de participation du concours « App ». - Fressnapf",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQnU1M0pDQ0E4TXpBZlNlamRIV0dhMVdZQnB2U1k1N2FkS21BTDhrdFBjRjQ1NTg1SEFpc2kxMFp5MGxOU1NlUFNRa3NzNXA3Y1lUcmlPenBXSEZMWnNsa1NSM04wdWN3dWJzR0E3dDdwSE40VnhSQ2tIeDRoMFFVNzVGdw?oc=5",
+      "source": "Fressnapf",
       "language": "fr",
       "published": "2026-11-03",
       "verified": false
