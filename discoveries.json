@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T02:38:04+00:00",
+  "updated": "2026-12-04T04:35:11+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
     {
@@ -363,15 +363,6 @@
       "verified": false
     },
     {
-      "id": "557574bb50eb2a6dec",
-      "name": "Gagnez votre descente Fantasticable - Loisirs.ch",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNb1F0NVNwdHI3RjRmS05zQUE5XzEwN3MxTHY5elNvdnZZS1hrQWducEQtS3Z2NVY3aGN6WWttVFRwSExUZlVVaHZDOTRMNEZHRHZiYmk0ZzVkdlZXd3VvcGEwTGRKMzhZMHV4RUxyNU9EMEhpNHBNWGFMLWVhMW1vYnp5SVM?oc=5",
-      "source": "Loisirs.ch",
-      "language": "fr",
-      "published": "2026-11-20",
-      "verified": false
-    },
-    {
       "id": "ee7abcde861e0973a6",
       "name": "CONCOURS de l’avent - Avenches Tattoo",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9PbVJvVzA4RW5QTG5SNG1MaU9LZVB1WXBJcnlGaG96WDgtLUJzTmRjVllmSnVnX05fc2lXc05KUWw2eG1ncU1WVkYtYw?oc=5",
@@ -430,15 +421,6 @@
       "name": "Wettbewerb: Der Rätselspass des Landboten - Tages-Anzeiger",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPN01zTEE5azZqdTFWWERTaV92SURzSExNSHg4WHVNWl9nVXF0aXRfYnIzSDJGdktHdlUta1lrU1Eyd1h0R0ZZWFpFaGp2UGk2aHZ5SDFQQl9VOXJSa0V1UVQ0NktjUlA3MlpIRlh1d1JybUI0NTgzYkgzZXFnS0V6UlJKRmJzQQ?oc=5",
       "source": "Tages-Anzeiger",
-      "language": "de",
-      "published": "2026-11-18",
-      "verified": false
-    },
-    {
-      "id": "c266cd17803f39c9c8",
-      "name": "Gewinnen Sie zwei VIP-Tickets für das Heimspiel des FCL gegen den FC Lugano - Urner Zeitung",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB1TlhKUXRnM3dJdzE3UExNOTFCcDVsak91cjJQUGNqb09OUnFfTGtGeFBsZDlSckhpS0tFTXlNSDhKMlBiZ1JodzZRbm1aOW5QM3NvN0pBRWpjdjlJd19wM1BXZ0laNlk1UktGalRORWc0MDVq?oc=5",
-      "source": "Urner Zeitung",
       "language": "de",
       "published": "2026-11-18",
       "verified": false
@@ -570,6 +552,15 @@
       "verified": false
     },
     {
+      "id": "ee6597dd1b55e5f953",
+      "name": "Lufthansa: Eine Million PartnerPlusBenefit-Punkte zu gewinnen - reisetopia.ch",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSFBpa3hfUjNXNENDRzNOYTRtVUJ2blVwakRVeXIwemRXSEctQWI2c29MZEcxTDVraXdJMzQwalRzTG9BaUUxeWpJQ2lrS2pxcjI0MmlBLUNYdHNTQm5lMlh2QUZ4SnZ0TkQ0SjczZnl3YjBWb3hia0hPSm44bjByX25n?oc=5",
+      "source": "reisetopia.ch",
+      "language": "de",
+      "published": "2026-11-15",
+      "verified": false
+    },
+    {
       "id": "1e97fed11fba598114",
       "name": "Eurovision Asien: Die Philippinen gewinnen die erste Ausgabe - Blick",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaU1BV1VFdmlLc1R3UExsWHdsWnRZNE9CZmM1NEJ6M0R2SkxtZnJJeUZQQl8xUlZ5TVRxaDA0aVZfVkcxeUIyTVVRU081bTI3bXdtUVZIclJBcVp0djM5Z25TNm5VTF95NXI4bWdMN1RhY2U1azFjTFUtVHMteU9GZ1ZpTFVtYnE1aWNWWmk2ZXhWQkxfR0RYVDE5MVc?oc=5",
@@ -588,10 +579,10 @@
       "verified": false
     },
     {
-      "id": "2fcd9e9bb18552c93a",
-      "name": "EVZ vs. EHC Kloten: Stehplatz-Tickets zu gewinnen - St. Galler Tagblatt",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBGM2RLOC05b1A1TGMyajFsNFlVU3Q1UkNyZUtxYkVSZktmR1ZuaXRLM1hEbE0xaHRLSkVOUThLZm1nZ01tTlMzTDhYRDd5TjQzS1JFRUZjdHFMSWN2bXRjZ2MxU1I0cGw0ZGZrTFUyaw?oc=5",
-      "source": "St. Galler Tagblatt",
+      "id": "42274d9eac28a792a7",
+      "name": "EVZ vs. EHC Kloten: Stehplatz-Tickets zu gewinnen - Obwaldner Zeitung",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9HcEFCX3pqcGY0bkFDRm50emlIQVQ2VGNHbUhRRW5MQ2szdnMwUERkT193NzhJYThSa3hsSWl0YUhRTmZJU0xqelJwdEZPamlMNjRFMHdvQ3oyLXN6WGNMZm55azhpTWhNdnRRMHlTeUlVZ2xpbGc3VEFn?oc=5",
+      "source": "Obwaldner Zeitung",
       "language": "de",
       "published": "2026-11-13",
       "verified": false
@@ -601,15 +592,6 @@
       "name": "5'000 CHF à gagner avec LFM : et si vous terminiez l'année avec une belle surprise ? - Radio LFM",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdGRBUlVwTjRrV3dkLVBjY2JTdHZkZDduejBNbktjQmhjTkZITFo2bkpHNWFlNi1WaERVeUFma0pNbjFFXzRYdWo3eUt2VnpvdHFPV2p1Z3JpajJZN1I3VlZyNkhRZTdBYnlhbHJudURZLWFvRzFnZ1N2SF9FWnNLLTQwMDRhZjBUOVZuVzVWR09RcmZaZEd0Rkl1Q1JESE9zV3UxY1RURjBIVDQ?oc=5",
       "source": "Radio LFM",
-      "language": "fr",
-      "published": "2026-11-12",
-      "verified": false
-    },
-    {
-      "id": "c6e804755244bac725",
-      "name": "Gagnez un voyage au Japon en 2027 avec les livres Kanpai ! - Jeu concours en septembre-octobre 2026 - Kanpai",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE51LVJkR0xVdVNaUkdmcHo0NFV6N0t2TUt4aXRHXzFZc0NYUFJ3czRKbHl4c1ozN2hhOGNCUUJvZXZ3bkcwRDZwd2FvMFZMVHB1V3I0XzlkcVFlcTdFREVRWE0xR1FJaUt1U0lDa0tiY2xoNUxXUjVTZXVB?oc=5",
-      "source": "Kanpai",
       "language": "fr",
       "published": "2026-11-12",
       "verified": false
@@ -646,15 +628,6 @@
       "name": "Jeu-concours Black November - Swiss Bankers",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9QQXYyQXVKMGh2aU56S3c2Z1ZjaVU5bFJLLTU2MWZIVHhReE5BWUt2MkV2R2xNZDE0SmhFVngzQXQtTFU3alNTQWxZRjBZR3E4ZERmMGpINnY?oc=5",
       "source": "Swiss Bankers",
-      "language": "fr",
-      "published": "2026-11-10",
-      "verified": false
-    },
-    {
-      "id": "feff8831b189181937",
-      "name": "Concours : Gagnez des invitations pour le film « EBENEZER SCROOGE » - Daily Movies",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMjlKdUtmVDFZc2VHVEp5ZDhqdXNIN0dJS3dNQVZBaGFIbGM2RG9SSjVIN0JSWXhPbHF6dHQwNHpqaU85NjlYdWxfa1dLcEdGbGp2UzhxaFlUNWFuLURtUDR3VU0xclB3LXlET0UtZjEwNjExejE2WEtyN1dwTlA0X2JKMmE4OUZ00gGOAUFVX3lxTE01bEhveDZWR2NzVzhuMlhYNG1WTzdJTWkyeXc4SjY0MkUzMnFnbEliWGlEYnRMNHJQQ2lRLV9WR3ljR3NpT1RZNXEwbXcyM3pWVnBzRTBHVDhCUlg4aHRsZkplRkdUOFl2THUwNmVZM3J5SjdXamtCVnlLcDNDd1Rtc0hMaENaRnluU2t1Z2c?oc=5",
-      "source": "Daily Movies",
       "language": "fr",
       "published": "2026-11-10",
       "verified": false
