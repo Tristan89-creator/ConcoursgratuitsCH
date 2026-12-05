@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T00:09:02+00:00",
+  "updated": "2026-12-05T01:45:44+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
     {
@@ -116,15 +116,6 @@
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE52aXBMVzc2S1JKXzNvMWpKUmhfLUw0Q1ZPbEFlY0hGaG1JNWlYaDZadHpya2ZZNlp0bEJ1OUJKUy03R2R1T3VXMFlJZWpkbjBRaTQtMHFhYzI?oc=5",
       "source": "animalia.ch",
       "language": "fr",
-      "published": "2026-12-02",
-      "verified": false
-    },
-    {
-      "id": "0d6584b529ec3438c3",
-      "name": "Heute zu gewinnen: Frottiertuch-Set - Zürioberland24: News vom Zürcher Oberland",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZ3J5QUVPOXlobThWUTZCbUlRX0lQdDJpemdSTV80eU1XRUR5QklsbWtELUpqNXcwdTNXcmlLdndIRld4VGtOTEs1bXVLVWh0aFFWVEdsM0pZY2x6QUxJVmtSX2o5M0xHMDNJaFE5WnhlWW93OGpCZFZJc1Bscl83QXRZSQ?oc=5",
-      "source": "Zürioberland24: News vom Zürcher Oberland",
-      "language": "de",
       "published": "2026-12-02",
       "verified": false
     },
@@ -390,15 +381,6 @@
       "verified": false
     },
     {
-      "id": "4322a888124c060cde",
-      "name": "Un calendrier de l’Avent 100% genevois à gagner sur Radio Lac! - Radio Lac",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPN3kwTnVTWW5POVE5TkRUZS1iRGZFQ0h0dk5uZHpTeTR4cndtLXNvSm9pSkwweWRpNWhFeTlTN0dlY1RKRWk3ZDNDaGJKN0c1VTZSM202SE95ZWk4cUlPRWFfRTlQa2hYVXhoWUwwS2tjZm1pRkdaOVRoOEdYekNuMFVuaV9QajgwS2dpNldTdUJYcF9xdUZUMg?oc=5",
-      "source": "Radio Lac",
-      "language": "fr",
-      "published": "2026-11-20",
-      "verified": false
-    },
-    {
       "id": "48869358b495f673bd",
       "name": "Der grosse Wettbewerb aus dem Agrama-Special - BauernZeitung",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNS2x0Um1IazRQeXl5eC1rcXZwLUVYSVRrR2JGNGpEUlpvYXhic1ZaZnczUGItbGFKZ0UyOV9sNjVGSVNhRUJLQkc1cUZFbFVXaVl5aXNkaXlOR2JRUmhlNGJnUnhKdUp4WGRUV0tqREUzbVdBcUl0NjZ0QkEycXZvcks4b0lrbmpIbFVMNHJGQXVncG8wWjRsWmIyZmhSMHlFOVFBanBB?oc=5",
@@ -408,10 +390,10 @@
       "verified": false
     },
     {
-      "id": "b276a4e63b6bef0bac",
-      "name": "EVZ vs. HC Davos: Stehplatz-Tickets zu gewinnen - Obwaldner Zeitung",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdFdQejhOZ3B1WmJwWGdxdWlhcHJIRlBTVm5rYWItQjlseHdHbV8yWnV3OURIajNBUHM3eUNqUHd4SFdBT1NLVjM4YWlBMEdkRHM5MXU3X0htUmJGWlFxYnRTQmM4NzktV2hBN3RETUp6MGxDNjJaQkFwZmk0OW13ZlM4bktmR2djN2RlNGFBSGNiYXB3d0RRWk9GR1ZjcWxnLTdibUtzNVNyMUxGUFNucUJaTV9tOFE?oc=5",
-      "source": "Obwaldner Zeitung",
+      "id": "ab67bb36da53702d13",
+      "name": "EVZ vs. HC Davos: Stehplatz-Tickets zu gewinnen - Badener Tagblatt",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQb1cydTlUdGo1VEVsZnBRSVFRMmUxdDg0LWNkdjB3TmNOX09tN3dXN3hrM0Z5X01INDllY2VXMjdMSXBYZ2daN1RpaGlRdmxYeXEyNkpKdGhTczY4cUpuVmh2VDlsazZQTDJGTmU4Q1prVFRUZVloemJPZHE1cW5hQ3NsZ25nRlZXWFVLUlZoX216elhHRWhsSzRwQ0RrcXc5SnB1UE9mVnUzWVRQT1h6MFkxd2ZCQQ?oc=5",
+      "source": "Badener Tagblatt",
       "language": "de",
       "published": "2026-11-20",
       "verified": false
@@ -660,10 +642,10 @@
       "verified": false
     },
     {
-      "id": "50ffe3f488793d01d3",
-      "name": "EVZ vs. HC Ajoie: Stehplatz-Tickets zu gewinnen - St. Galler Tagblatt",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOU0hXNFJrVU9sLVBvOVF5enk5dVZaSnZQZUU4QjNkeHAzREp3VlVPSm9xQTFSWEU2ejhOM0hmTnQ5SGJFaGFfOG5fLUxYXzFKanY0eXpaMUgtQjhWN1F2c0QyazlaNnFqcC1TSUswM2pZWmw1S0NPYVVWN18wdzhvYVNzRUdyVkwtX2lYdVVtN0R3N0hwOENZbVpBNlhvT2lsVnk2aXB6bHVPcjZF?oc=5",
-      "source": "St. Galler Tagblatt",
+      "id": "3ada5382f80a6926a2",
+      "name": "EVZ vs. HC Ajoie: Stehplatz-Tickets zu gewinnen - Appenzeller Zeitung",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQc0s0anhCaUNEbUE5ZUx3Vlo4dmREVS1ZZkRNR0hLVlhxdS1FbUFiQ0hXbzVmQjFuOW1HaXZXemNwQ1hxUFNJdV9GTG1VU0dxOGZWcHdvLWZLemZpZ3BsVGliWlRWd2xOQ1I1dzFaRldRdU1RaW1rbnBjdU5kcWdheVZxWjFVcmhMVW1VQmN0ZFpadTUyaVlOQkpKZW1IN2ZlcnI2SjR1WDVzSEVWWnhsWWZUNm5jYkI1?oc=5",
+      "source": "Appenzeller Zeitung",
       "language": "de",
       "published": "2026-11-06",
       "verified": false
