@@ -1,7 +1,16 @@
 {
-  "updated": "2026-12-05T13:24:49+00:00",
+  "updated": "2026-12-05T14:59:12+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
+    {
+      "id": "eb2eca17c81268fbad",
+      "name": "Concours Escalade 2026 - HUG - Hôpitaux universitaires de Genève",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5OeG1oaFoxX2VnS0NQMmtPQ0dVTlY4bUljNUJNRWRKV0poM1BEeDExbjVqWG5DaTU1eXRFRUxlM182VU1aLUFRM0FMdGNmNm9pTl92WGNZd1ZYTHoxNXFoNmYwRUU?oc=5",
+      "source": "HUG - Hôpitaux universitaires de Genève",
+      "language": "fr",
+      "published": "2026-12-05",
+      "verified": false
+    },
     {
       "id": "5811299e0d0fef1ee9",
       "name": "Gewinnen! 500-Franken-Gutschein von LUMA Delikatessen - Gault Millau",
@@ -75,12 +84,30 @@
       "verified": false
     },
     {
+      "id": "0207d9873b53492616",
+      "name": "Concours Famigros : 3 cartes cadeaux Migros de CHF 1 000 - Avantages Familles",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPV3F4VTd0dFM1VFhZTW83M2puR29TSG9CcmtWdTJ1aFhiWWVvc2I0eDBmR0NaLURvRV9ZbUU0TnltNnJhYWo1aW1yWm15SXBySXhsVGxOaDhaa3BWSWZqMmc3TXZnbUlycTRzUjd4djRSbHFzVnJicS1QeWp2d0p4VXJ5dURPcnNwR1BJRDYwQUVnYUFSdzhB?oc=5",
+      "source": "Avantages Familles",
+      "language": "fr",
+      "published": "2026-12-03",
+      "verified": false
+    },
+    {
       "id": "ff4d914d408b1d0fbe",
       "name": "Gewinnen Sie zwei VIP-Tickets für das Heimspiel des FCL gegen den Servette FC - Zuger Zeitung",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1BWVB0T05UWVFqbE1JWk5tLWFYdWkxbS1YUElLN1B5bUc3U2FtS1p5WlB4TVhIQjNvZ1BJSXFFX3VHeEpRY2NlbkRtOHpCN3RiVTBaOWVmSWNNQ0FuajNYMVJOMHRXbnlBSnpaWXZSazZiOTJX?oc=5",
       "source": "Zuger Zeitung",
       "language": "de",
       "published": "2026-12-03",
+      "verified": false
+    },
+    {
+      "id": "165b83724f20d343fb",
+      "name": "Concours de Noël - animalia.ch",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE52aXBMVzc2S1JKXzNvMWpKUmhfLUw0Q1ZPbEFlY0hGaG1JNWlYaDZadHpya2ZZNlp0bEJ1OUJKUy03R2R1T3VXMFlJZWpkbjBRaTQtMHFhYzI?oc=5",
+      "source": "animalia.ch",
+      "language": "fr",
+      "published": "2026-12-02",
       "verified": false
     },
     {
@@ -108,6 +135,15 @@
       "source": "Zürioberland24: News vom Zürcher Oberland",
       "language": "de",
       "published": "2026-12-02",
+      "verified": false
+    },
+    {
+      "id": "8879420a742d43d037",
+      "name": "Concours l’Agenda du Mois : Décembre 2026 - www.loisirs.ch",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9QNWpXTG5RVkwzS0NmRVoyYk9vejVnaHZoRmYtMlU4a0I1MnJUQ1E2dWlUUXh4cWd3dW1LeVEtZkp3aTZIT1pnV3NqaXFucld4clBzeWZuYkU1LVctNmpXU1NtSFZTV2M?oc=5",
+      "source": "www.loisirs.ch",
+      "language": "fr",
+      "published": "2026-12-01",
       "verified": false
     },
     {
@@ -216,15 +252,6 @@
       "source": "SWR",
       "language": "de",
       "published": "2026-11-30",
-      "verified": false
-    },
-    {
-      "id": "7cbc3671ba10315ee0",
-      "name": "Sandro Hauswirth a obtenu son premier podium de Coupe du monde sur le grand tremplin de Ruka. Le Suisse a terminé 2e lors d'un concours remporté par l'Autrichien Stephan Embacher -",
-      "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxQR1Y1T0p5SFNvWktmSURhVV9kWHZULVZSZWtWQ2N1VHE0UlkyQko4SS02bnpkOEdMUWhkUHRSNlNoNi1oRU9EWWl1eXgtN29TSUZVSHlPZC1ESTJHQlBQckZWV3RZdTdiNWt4bnNBcDltN0hEdTRNOXFOY1ZnYXg3X3JKQndGRzBNbFVFR3ZOWk93dWpKU0FUbTNWbWJnZk5MS2JZT1Z4QmxQclRPNnQ2aVZSa1lLYzd0eTdKZWswaXMxLWd5RC1yVGpkWW9aQWNNNWtmUk9sQWM4STNLbnVPR3RDeW91OURJT3ZjN2U2NXlfQ2VReGd4TDVxQ1J0eF9HaFp6S3c0THczLTEtTE5jYlB6XzhOa05faTJzQ3Q0WEg0SC1xazBpeENXZUVyVlNkNkxUZS1SUnRxQVdGWExtbnMteUlRTk5JNzhPT2pMbC1HVDA?oc=5",
-      "source": "rts.ch",
-      "language": "fr",
-      "published": "2026-11-28",
       "verified": false
     },
     {
@@ -548,15 +575,6 @@
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOT0NrNmtxNXVwdndCQTN0bG50clNJeS1zVTFVZ3RxOEdSTDl2MDYtWFc0QWlvTWI4T0UzYlg2M3hSUHdqbnJGZTZCSWZtOFJTWVBaMVJwVUFXMzA5TjFUOEhob0JMVE5LSWxwVzJXYXJHc3hDRjlUYVBMQkdCbjRLWVE0X3pBLUxyVlE?oc=5",
       "source": "One FM Actualités",
       "language": "fr",
-      "published": "2026-11-06",
-      "verified": false
-    },
-    {
-      "id": "50ffe3f488793d01d3",
-      "name": "EVZ vs. HC Ajoie: Stehplatz-Tickets zu gewinnen - St. Galler Tagblatt",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOU0hXNFJrVU9sLVBvOVF5enk5dVZaSnZQZUU4QjNkeHAzREp3VlVPSm9xQTFSWEU2ejhOM0hmTnQ5SGJFaGFfOG5fLUxYXzFKanY0eXpaMUgtQjhWN1F2c0QyazlaNnFqcC1TSUswM2pZWmw1S0NPYVVWN18wdzhvYVNzRUdyVkwtX2lYdVVtN0R3N0hwOENZbVpBNlhvT2lsVnk2aXB6bHVPcjZF?oc=5",
-      "source": "St. Galler Tagblatt",
-      "language": "de",
       "published": "2026-11-06",
       "verified": false
     }
