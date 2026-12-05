@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T17:05:36+00:00",
+  "updated": "2026-12-05T17:59:08+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
     {
@@ -57,10 +57,10 @@
       "verified": false
     },
     {
-      "id": "ff4d914d408b1d0fbe",
-      "name": "Gewinnen Sie zwei VIP-Tickets für das Heimspiel des FCL gegen den Servette FC - Zuger Zeitung",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1BWVB0T05UWVFqbE1JWk5tLWFYdWkxbS1YUElLN1B5bUc3U2FtS1p5WlB4TVhIQjNvZ1BJSXFFX3VHeEpRY2NlbkRtOHpCN3RiVTBaOWVmSWNNQ0FuajNYMVJOMHRXbnlBSnpaWXZSazZiOTJX?oc=5",
-      "source": "Zuger Zeitung",
+      "id": "5bdae18cff3e3e85ed",
+      "name": "Gewinnen Sie zwei VIP-Tickets für das Heimspiel des FCL gegen den Servette FC - Luzerner Zeitung",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB0OWpTMy15UlloLTRPZzlEdzAxUnk4dHJ2ZWN0VjI4UTZTNmVOUTl1SG5pUGZIVTdBNnZ3ZHZ4ZTh6dFRPUFNBRklTMHpvZkU3Q2V4dGY2cHFoQVM2a2NoVkJUOUQzRHhYYmxQWlpDR1hxNE51b2szeA?oc=5",
+      "source": "Luzerner Zeitung",
       "language": "de",
       "published": "2026-12-03",
       "verified": false
@@ -228,6 +228,15 @@
       "verified": false
     },
     {
+      "id": "91830148d8f31ab098",
+      "name": "Jetzt Tickets für MUSIKTHEATER Wil gewinnen! - Aargauer Zeitung",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbWI4aFBTLXBOTGNVZ3ltN3RmMmNfNFRYRFFmUkpBNGFENHk0N1pxeTZGRG5ZX2pEQm9YUDlSSXRGTXZTMUNkUjZRNWtfVThOXzdZQ1QxdHRScjl0bE1mSWV3WTdsOWxnNjRtWDRNeXRXN1p6LWtiYS1vanp0aGJGa2lheklfN1VtSGlfSVFQc2JGWXBOQnRTeG9RZDNURGk0VlhDOFVlQ2Jfdw?oc=5",
+      "source": "Aargauer Zeitung",
+      "language": "de",
+      "published": "2026-11-26",
+      "verified": false
+    },
+    {
       "id": "e0f5f8fe38ecd06dc7",
       "name": "Gewinnen Sie ein Familienticket für die Eispaläste Schwarzsee! - freizeit.ch",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPN3lnalU0Qzc4NzFPd0J2Y1NSSGQyVXBJclBQbGZlaFZCTjRzUC03eHVkSmZRVHgxUUt6SlpFRDg0VWE4NjdwZlFYSXZGb0hzVHBjWWx2VG9OLUFGWDRNQ1FiUkRPdlMzVzc0SXgzRktPNDIwV1FoZlNTRXdtY0tyM1NhYzZNX1RGUmxyVGIyM0JYdEpHYUtGejl1c2M1Q1BS?oc=5",
@@ -243,6 +252,15 @@
       "source": "TierWelt – Das Tier- und Naturmagazin",
       "language": "de",
       "published": "2026-11-26",
+      "verified": false
+    },
+    {
+      "id": "f4c451aad74a1ecee2",
+      "name": "Mission 10.12 : une PS5 et GTA 6 à gagner avec Kito - Kito Publicité",
+      "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE80Nmk5V1d2VGI5TjNuRndLbzd2eXEzbzhKbWdJNEtXS1ZPdUV5cEJ4NFJMNUtLWUZzS3dzdVFn?oc=5",
+      "source": "Kito Publicité",
+      "language": "fr",
+      "published": "2026-11-25",
       "verified": false
     },
     {
@@ -273,10 +291,10 @@
       "verified": false
     },
     {
-      "id": "f1f224a77535a8bfdc",
-      "name": "5 x 2 Sitzplatztickets für FC St. Gallen 1879 vs. FC Vaduz zu gewinnen! - Aargauer Zeitung",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5VdTlhMkswQnNBdkNrS1FTVm83Q09xdENlZmRVNXd6by1melBlUXI0SVE0X0VRRzNnMGlNbTBPUjI0cm0yQ21SUmdhcUwyNXBDNDlLeHUzc3h5bWJBc09OZFcxRHkxSHpjQnZLbDVZOGlpeUNWaGtxMg?oc=5",
-      "source": "Aargauer Zeitung",
+      "id": "c428e444b5dbb6283a",
+      "name": "Wettbewerb: Preise für 3690 Franken zu gewinnen! | - aboutFLEET",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQnVsQzN6bkhrTDZWRl9LMGFsajVWcXdMS0VPRk1NODhJNkhYX0I0eF9EeTdJLTNKV1BuS3M5XzlEcUN5dFJFRF9iWjNWTUNCaXd5Z1F1eXhlUHVfcWwwQ2FFWWJMU05ZeVprSV9wSEEtSFNzZlBkZzk0azNEVkkyOA?oc=5",
+      "source": "aboutFLEET",
       "language": "de",
       "published": "2026-11-23",
       "verified": false
