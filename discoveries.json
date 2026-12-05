@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T20:09:25+00:00",
+  "updated": "2026-12-05T21:03:09+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
     {
@@ -9,6 +9,15 @@
       "source": "HUG - Hôpitaux universitaires de Genève",
       "language": "fr",
       "published": "2026-12-05",
+      "verified": false
+    },
+    {
+      "id": "80eb39172ffc9e7052",
+      "name": "Des cartes cadeaux Migros à gagner | Famigros - migros.ch",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9lM2gtQ1ZvWU5GMGx4UGJUTjl5ci12a1VmTUlpU2llS3ZxTTVnbDZvWmpGMUVSdmFWTGdfX29COHhPSHNmRmRuaGFhYXdBMVBmQ2xxR2JTU0dNck5iTjd5VXJ0cl9MX19OcWxWeEhoMFMzc1ZCUk5laGZ3?oc=5",
+      "source": "migros.ch",
+      "language": "fr",
+      "published": "2026-12-04",
       "verified": false
     },
     {
@@ -25,6 +34,15 @@
       "name": "EVZ vs. EHC Biel-Bienne: Stehplatz-Tickets zu gewinnen - Luzerner Zeitung",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQaVFhZE83NmhBay1iUzBWYmhPVkN4emR2MTBYTVBNVXdIUU5pbVljUThRNnRHd0hUVnNReXFyVHNxZWtwYXA1NUNHeHdLQ3dBTlZkanFyZ1hLeDMyNWxjbmtWb2Fwa2YxYWxJY0pUQ1MxeTRWaG92OF9IZi0xd196MTZ6T1V2N1M5elhwZnR5SGMyOHlERGp1SGhRWW5VOHl4OVJvWGZ5SjFGanNWand4S0h3SEdXQQ?oc=5",
       "source": "Luzerner Zeitung",
+      "language": "de",
+      "published": "2026-12-04",
+      "verified": false
+    },
+    {
+      "id": "17d3571101f142e13d",
+      "name": "Heute zu gewinnen: Wasch-Jeton im Wert von Fr. 100.–! - Zürioberland24: News vom Zürcher Oberland",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdFZULTZqVWhHVDRCbFM0V3ctbjVRSERqQUdtdlN3YjRzUnhFb2J5d0hLWDI1TjNHMUE1XzVnMVJRbS1CVjUtaTVvZnhYNWNrWEpFbDFyY3hqSFFhajN2djIwZDFZSEw2eTBmZ3hnSUxWUm0xNWc3aWMwUXY5dWZSbHZwSVRVUEwwQVM5RHZlVDdUYU84UXc?oc=5",
+      "source": "Zürioberland24: News vom Zürcher Oberland",
       "language": "de",
       "published": "2026-12-04",
       "verified": false
@@ -57,21 +75,21 @@
       "verified": false
     },
     {
+      "id": "46295b88b64c6c2555",
+      "name": "Concours Coop Pronto : 3 bons d’achat sluups de CHF 100.– - Avantages Familles",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbUhESmZYT1piU3FxVjd2Q2syeG1ic0hiLVpGbzJVZVlNVDRXTWpJNENtVXBvM0ctcmZwRlNSU0dnT2lUbFpvVG9Ddm5qSW9wTTNPT053TGdNR25HTTdwS2VQV1owY0VUTzZmR2dYeGo0N0x2dlpjWWdvQ2h0N2FjUFEzQkw5S0lDczBmNWM0VHdtZVpqb3RmVkRvR253ak80NXc?oc=5",
+      "source": "Avantages Familles",
+      "language": "fr",
+      "published": "2026-12-03",
+      "verified": false
+    },
+    {
       "id": "5bdae18cff3e3e85ed",
       "name": "Gewinnen Sie zwei VIP-Tickets für das Heimspiel des FCL gegen den Servette FC - Luzerner Zeitung",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB0OWpTMy15UlloLTRPZzlEdzAxUnk4dHJ2ZWN0VjI4UTZTNmVOUTl1SG5pUGZIVTdBNnZ3ZHZ4ZTh6dFRPUFNBRklTMHpvZkU3Q2V4dGY2cHFoQVM2a2NoVkJUOUQzRHhYYmxQWlpDR1hxNE51b2szeA?oc=5",
       "source": "Luzerner Zeitung",
       "language": "de",
       "published": "2026-12-03",
-      "verified": false
-    },
-    {
-      "id": "17d3571101f142e13d",
-      "name": "Heute zu gewinnen: Wasch-Jeton im Wert von Fr. 100.–! - Zürioberland24: News vom Zürcher Oberland",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYjFqRzB4V0c3b0dnS2JFWTFmTTI2dXB1RENTT0RUanN0YmhkWFIwXzZPLVdnWUM3Snh2ZC10eGp5dzdGUlBPNTVHTWQtTWRHUXl4dmY3OWhZUk9wSkdNTllMSnM3bXFPQkNrUTFnejNOa0swdDVKUTFVS1V4b3JKUzczTkhSdVVZVzJIX1RPV0NHbXZrSHczdTh2SQ?oc=5",
-      "source": "Zürioberland24: News vom Zürcher Oberland",
-      "language": "de",
-      "published": "2026-12-02",
       "verified": false
     },
     {
@@ -97,15 +115,6 @@
       "name": "Concours l’Agenda du Mois : Décembre 2026 - www.loisirs.ch",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9QNWpXTG5RVkwzS0NmRVoyYk9vejVnaHZoRmYtMlU4a0I1MnJUQ1E2dWlUUXh4cWd3dW1LeVEtZkp3aTZIT1pnV3NqaXFucld4clBzeWZuYkU1LVctNmpXU1NtSFZTV2M?oc=5",
       "source": "www.loisirs.ch",
-      "language": "fr",
-      "published": "2026-12-01",
-      "verified": false
-    },
-    {
-      "id": "80eb39172ffc9e7052",
-      "name": "Des cartes cadeaux Migros à gagner | Famigros - migros.ch",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9lM2gtQ1ZvWU5GMGx4UGJUTjl5ci12a1VmTUlpU2llS3ZxTTVnbDZvWmpGMUVSdmFWTGdfX29COHhPSHNmRmRuaGFhYXdBMVBmQ2xxR2JTU0dNck5iTjd5VXJ0cl9MX19OcWxWeEhoMFMzc1ZCUk5laGZ3?oc=5",
-      "source": "migros.ch",
       "language": "fr",
       "published": "2026-12-01",
       "verified": false
@@ -228,6 +237,15 @@
       "verified": false
     },
     {
+      "id": "91830148d8f31ab098",
+      "name": "Jetzt Tickets für MUSIKTHEATER Wil gewinnen! - Aargauer Zeitung",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbWI4aFBTLXBOTGNVZ3ltN3RmMmNfNFRYRFFmUkpBNGFENHk0N1pxeTZGRG5ZX2pEQm9YUDlSSXRGTXZTMUNkUjZRNWtfVThOXzdZQ1QxdHRScjl0bE1mSWV3WTdsOWxnNjRtWDRNeXRXN1p6LWtiYS1vanp0aGJGa2lheklfN1VtSGlfSVFQc2JGWXBOQnRTeG9RZDNURGk0VlhDOFVlQ2Jfdw?oc=5",
+      "source": "Aargauer Zeitung",
+      "language": "de",
+      "published": "2026-11-26",
+      "verified": false
+    },
+    {
       "id": "e0f5f8fe38ecd06dc7",
       "name": "Gewinnen Sie ein Familienticket für die Eispaläste Schwarzsee! - freizeit.ch",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPN3lnalU0Qzc4NzFPd0J2Y1NSSGQyVXBJclBQbGZlaFZCTjRzUC03eHVkSmZRVHgxUUt6SlpFRDg0VWE4NjdwZlFYSXZGb0hzVHBjWWx2VG9OLUFGWDRNQ1FiUkRPdlMzVzc0SXgzRktPNDIwV1FoZlNTRXdtY0tyM1NhYzZNX1RGUmxyVGIyM0JYdEpHYUtGejl1c2M1Q1BS?oc=5",
@@ -243,6 +261,15 @@
       "source": "TierWelt – Das Tier- und Naturmagazin",
       "language": "de",
       "published": "2026-11-26",
+      "verified": false
+    },
+    {
+      "id": "f4c451aad74a1ecee2",
+      "name": "Mission 10.12 : une PS5 et GTA 6 à gagner avec Kito - Kito Publicité",
+      "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE80Nmk5V1d2VGI5TjNuRndLbzd2eXEzbzhKbWdJNEtXS1ZPdUV5cEJ4NFJMNUtLWUZzS3dzdVFn?oc=5",
+      "source": "Kito Publicité",
+      "language": "fr",
+      "published": "2026-11-25",
       "verified": false
     },
     {
@@ -273,10 +300,10 @@
       "verified": false
     },
     {
-      "id": "f1f224a77535a8bfdc",
-      "name": "5 x 2 Sitzplatztickets für FC St. Gallen 1879 vs. FC Vaduz zu gewinnen! - Aargauer Zeitung",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5VdTlhMkswQnNBdkNrS1FTVm83Q09xdENlZmRVNXd6by1melBlUXI0SVE0X0VRRzNnMGlNbTBPUjI0cm0yQ21SUmdhcUwyNXBDNDlLeHUzc3h5bWJBc09OZFcxRHkxSHpjQnZLbDVZOGlpeUNWaGtxMg?oc=5",
-      "source": "Aargauer Zeitung",
+      "id": "c428e444b5dbb6283a",
+      "name": "Wettbewerb: Preise für 3690 Franken zu gewinnen! | - aboutFLEET",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQnVsQzN6bkhrTDZWRl9LMGFsajVWcXdMS0VPRk1NODhJNkhYX0I0eF9EeTdJLTNKV1BuS3M5XzlEcUN5dFJFRF9iWjNWTUNCaXd5Z1F1eXhlUHVfcWwwQ2FFWWJMU05ZeVprSV9wSEEtSFNzZlBkZzk0azNEVkkyOA?oc=5",
+      "source": "aboutFLEET",
       "language": "de",
       "published": "2026-11-23",
       "verified": false
@@ -450,6 +477,15 @@
       "source": "UCOM Martigny",
       "language": "fr",
       "published": "2026-11-11",
+      "verified": false
+    },
+    {
+      "id": "40171c4b0d93c1b212",
+      "name": "Jeu-concours Black November - Swiss Bankers",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9QQXYyQXVKMGh2aU56S3c2Z1ZjaVU5bFJLLTU2MWZIVHhReE5BWUt2MkV2R2xNZDE0SmhFVngzQXQtTFU3alNTQWxZRjBZR3E4ZERmMGpINnY?oc=5",
+      "source": "Swiss Bankers",
+      "language": "fr",
+      "published": "2026-11-10",
       "verified": false
     },
     {
