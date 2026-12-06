@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T19:12:48+00:00",
+  "updated": "2026-12-06T20:09:39+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
     {
@@ -9,15 +9,6 @@
       "source": "migros.ch",
       "language": "fr",
       "published": "2026-12-05",
-      "verified": false
-    },
-    {
-      "id": "36f86a85131fc4656e",
-      "name": "Concours & Shopping - carteb.ch",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE16Sk0xak5mdjcweWN2ZVEwMVlFbWpJeU5Kdkd5enVfODRlZ1NzaFUyWUFkRFo3RzFCVEZjOWZHZjdpWXhI?oc=5",
-      "source": "carteb.ch",
-      "language": "fr",
-      "published": "2026-12-04",
       "verified": false
     },
     {
@@ -174,30 +165,12 @@
       "verified": false
     },
     {
-      "id": "97f6b20c22ac5d9a8c",
-      "name": "J Gewinnspiel - Jetzt VIP-Party-Tickets für die Stadtgeflüster-Party im Kursaal gewinnen - Plattform J",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBoR1lxNm5sZmNGOGw4dUY4eDNhVVJJbGduZWFPbEFReEJiMXN4Z2o2SGw0aUc1ZkpmWFNnYVIya1NON3dKQVpGODRHaFM1UXhWeDJB?oc=5",
-      "source": "Plattform J",
-      "language": "de",
-      "published": "2026-11-30",
-      "verified": false
-    },
-    {
       "id": "4f0130832c9970e68b",
       "name": "«Mit diesem Erfolg haben wir nicht gerechnet»: Zürcher Geigenbauer gewinnen in Cleveland zweimal Doppelgold - 20 Minuten",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObTdiMUVkVlljMGJid0FBUi02UDRDVkVhOEo5NjBVNVZ5MEQ1UDFpYm5KZ2pBWGEyeVhqNFhqa1hMWlY0SUdMT0JNWHhhQlJBN1hnaVRmTXJ0Qjh1VFFKaGxnUS1GRi1TeXhLVUt3Tk1iQi11TEVIVmt6Tkc4dHNZRU1kdUhCSlJ4NzNiOGJ5dC1FRmU0WkdIak1DWmNGd2thTUhDUnhQT1lIUTQ?oc=5",
       "source": "20 Minuten",
       "language": "de",
       "published": "2026-11-30",
-      "verified": false
-    },
-    {
-      "id": "cda4df5ebe9b40454f",
-      "name": "Zuschauer-Wettbewerb «Super10Kampf 2026» - SRF",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUmF5MDFtdDByVFhMOGFkeVdPWVJjUU0wc2xKZTJzX0lpcW9iQ19wWDQxTUZFV3JOaDVTYmdDdElFYzhxbjlwTF8ta0RwZXJWNUpjaU00M182M2xPa1gtSW9SWF9HWDhreUZ0UlgtZjNpWmdvNVZ2LWp2d3VBX1RkaTBZUDdhbnNia3g5SnBZeF9yVXpsVWFfODdKQ041Zw?oc=5",
-      "source": "SRF",
-      "language": "de",
-      "published": "2026-11-28",
       "verified": false
     },
     {
