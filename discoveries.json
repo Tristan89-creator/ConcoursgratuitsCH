@@ -1,7 +1,25 @@
 {
-  "updated": "2026-12-06T12:01:38+00:00",
+  "updated": "2026-12-06T13:18:30+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
+    {
+      "id": "80eb39172ffc9e7052",
+      "name": "Des cartes cadeaux Migros à gagner | Famigros - migros.ch",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9lM2gtQ1ZvWU5GMGx4UGJUTjl5ci12a1VmTUlpU2llS3ZxTTVnbDZvWmpGMUVSdmFWTGdfX29COHhPSHNmRmRuaGFhYXdBMVBmQ2xxR2JTU0dNck5iTjd5VXJ0cl9MX19OcWxWeEhoMFMzc1ZCUk5laGZ3?oc=5",
+      "source": "migros.ch",
+      "language": "fr",
+      "published": "2026-12-04",
+      "verified": false
+    },
+    {
+      "id": "5811299e0d0fef1ee9",
+      "name": "Gewinnen! 500-Franken-Gutschein von LUMA Delikatessen - Gault Millau",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcGRTc1ZLR1lIQkc1TTl6UDY2S3U3UXVPdlRYMi1qVTFCUWtjUW10ZnZOV1FiZlVWNDNkR0JOLXhBcDZKb3Y3RVktQWdXZEFPVmh4WUhtZmktUWlXTEJFTXc0c2NjaEt0WW1fanExeWhnZDN1dTdaaWFUU0hwUl94ckktYlY?oc=5",
+      "source": "Gault Millau",
+      "language": "de",
+      "published": "2026-12-04",
+      "verified": false
+    },
     {
       "id": "b0efe64115fbe94fa1",
       "name": "EVZ vs. EHC Biel-Bienne: Stehplatz-Tickets zu gewinnen - Luzerner Zeitung",
@@ -27,6 +45,24 @@
       "source": "NeoTeo",
       "language": "de",
       "published": "2026-12-04",
+      "verified": false
+    },
+    {
+      "id": "17b3708666c7d9bb45",
+      "name": "Concours de Noël Lidl : un an de courses et des milliers de lots - Avantages Familles",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNkMzMlozQU12YUJkUjFaRXFYcDhMUHVURmFqcURmNXVNeVBMTDg0MWxpVG1pQ3paTG52akNiSUhmMFJCemVjMU5hU0pOV2RkNWVQcHJvWmtLU3J6YTBkWXdPNVhMT3JrdTFiVld6U1VzTk9WOXV2bUZpZ1h0eGZPbWxSNmdjd04wWUo4MDJR?oc=5",
+      "source": "Avantages Familles",
+      "language": "fr",
+      "published": "2026-12-03",
+      "verified": false
+    },
+    {
+      "id": "dfdf87db8872a7b337",
+      "name": "Concours Lindt : une Fiat 500e et des boules LINDOR - Avantages Familles",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQU13RDFHZ1FqdE1YWUs3ajJCTWhuNFozM0N2aFdCT1lHWVh0eHBTSkRoeElIU1hoRmpqNHI4MDhQam0wMDlsU042V3FNYm90VEFxNlUxVlp0TjFJY0JDcmI2M2MzNVZIR09mN0NmMms4OFVKbzVKejF1MzNlWTNob2F4ZEZJNTB4YkRNMlE5VQ?oc=5",
+      "source": "Avantages Familles",
+      "language": "fr",
+      "published": "2026-12-03",
       "verified": false
     },
     {
@@ -59,7 +95,7 @@
     {
       "id": "259337e1a475c1b4fd",
       "name": "Heute zu gewinnen: Buch und CD - Zürioberland24: News vom Zürcher Oberland",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5JbURaMTJzRVpZempHWlNQR19OMjlWSXNnaXdNcWJUdHVGSXVzdzg5eHV4azBKQzR3NW5EaUNmcmppR24wamhtUEViOEZkd2JoZFhzUlJlZWxjV1JqRkQxS0hLQkk2RHo2Um9BV2lkdXRBNVdxY3dxdUphaDU?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQOUZ0NE9MUEN0SzlmNFpqNksxYXkyZm9iejBqdGVXU2pVTG1zT01HeGtpeUFzeVZzdm5JdEZHQU8tUDR6NkF4N0JlS2d2MUVWNUlCSTMtajMtYnJqNEhBMUtxZkt5TGpndWhfU1JjSTY5V0lyRm9hcTRqTUZPcDY2a1J3?oc=5",
       "source": "Zürioberland24: News vom Zürcher Oberland",
       "language": "de",
       "published": "2026-12-02",
@@ -75,11 +111,20 @@
       "verified": false
     },
     {
-      "id": "b20060ebca272f0304",
-      "name": "Tickets für den Famigros-Tag im Europa-Park 2027 gewinnen! - www.migros.ch",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1mRENPdnYyNTZxQUNyUms2YXBoczdGZlJwaVVaaWQ0Sjh4bDNYYWJ3WDhudTA4cHMxcXdSNnBQTUc1dUNzLUZNQzdfUk1lOEw3NDZNd1c0TFZMVFhGV1BjS2V3dDFmcTI2?oc=5",
-      "source": "www.migros.ch",
-      "language": "de",
+      "id": "ba3968bbc30bfddbbe",
+      "name": "Concours: Six hockeyeurs romands dévoilent leur Cheat Meal - Le Matin",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNmgtNS1RLUpJV1p3V3o4S3B5c0JkNTBSODJRd2VCUERkRFhfbmhaWGxkU25kclJnd2d0YWJhYm1VRkhIeVh5NVZiXzlvb1pEcWF6SzV6cm9Fck4ySS1ONzlUaGk4RlE5NXJPT3daOUpjQVFCdzRLSDhqdWwzNWtsWGJURmQ1LXQtdldyVjlPczRWVm5Pa2xUTVZtTFE?oc=5",
+      "source": "Le Matin",
+      "language": "fr",
+      "published": "2026-12-01",
+      "verified": false
+    },
+    {
+      "id": "1ee0d8c54f4b28deaf",
+      "name": "Calendrier de l’Avent – Gagnez un billet à gratter « Calendrier de l’Avent » avec plus de 54 MILLIONS DE FRANCS de gains - Avantages Familles",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxORHJ0cVA0OFRxT1QtNjlhWlc1X1Y0MThYNmVtM2lGZzRKZ1VKbm9rdGlUeHYyRjRvRVBlWWY4QWxJeFFfMUpWYmF2QWNRSFNLb29VdWtlVE5PZXlnbWpIUTM3NVo1NTZaN29TNmVESkZheHM5VGRDcnRPV1RuejU3UDFfTWY2RGx5YkVfX095d0Z2NWxFWHI5UzdXVExPWVZZb3lVbWJNWUJqTHQzQzNRM05fYllvRHduRUpZdUhWX28yaWxzTGJsM01IZU9pSVF1Wk9NR2w4YlFyN3dpNVhvbTJDMkdlQmc?oc=5",
+      "source": "Avantages Familles",
+      "language": "fr",
       "published": "2026-12-01",
       "verified": false
     },
@@ -90,6 +135,24 @@
       "source": "Zürioberland24: News vom Zürcher Oberland",
       "language": "de",
       "published": "2026-12-01",
+      "verified": false
+    },
+    {
+      "id": "b20060ebca272f0304",
+      "name": "Tickets für den Famigros-Tag im Europa-Park 2027 gewinnen! - www.migros.ch",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1mRENPdnYyNTZxQUNyUms2YXBoczdGZlJwaVVaaWQ0Sjh4bDNYYWJ3WDhudTA4cHMxcXdSNnBQTUc1dUNzLUZNQzdfUk1lOEw3NDZNd1c0TFZMVFhGV1BjS2V3dDFmcTI2?oc=5",
+      "source": "www.migros.ch",
+      "language": "de",
+      "published": "2026-12-01",
+      "verified": false
+    },
+    {
+      "id": "4afa704685265ae708",
+      "name": "Calendrier de l’Avent Wiamedia 2026 : un concours par jour - Wiamedia",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBKMDF6eUhaN3o4cFpqbEY3NUtkdzRSTnFraFpDVzFkbWE5LUpXeFVvUEZlQW1RMWtfVnJIZnlna2h0VmJnUy02VWk2V2pLVTFVcVVpbkktZGk0bVRVRTBKSmR1TnZGVXhsVl9nVjRFREJsV05OVk5MOQ?oc=5",
+      "source": "Wiamedia",
+      "language": "fr",
+      "published": "2026-11-30",
       "verified": false
     },
     {
@@ -120,15 +183,6 @@
       "verified": false
     },
     {
-      "id": "f9a96458ed706ec6ce",
-      "name": "Zürich: Junge Musiktalente gewinnen den MKZ Förderpreis Klassik - Nau",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNenRvYWpkREk0SzViS3B6NU1UcG9JRndzZ3hZamRjN1dhS3BWWHp1VDU1dk15YWlIUTV6dllaR25oTmxIcGQzYWZGQXFkSXdxRC1pRUx2TFVlVHpoOVlfaUxhV2RlYmRxeVVpYzF3MXl4X0FSaG5pMDdqTjU4WWZNMHZxWC1Ua0xuZ0thYlNneUFjdnNqbDVkU1ZwemxDSGVDbGZn?oc=5",
-      "source": "Nau",
-      "language": "de",
-      "published": "2026-11-30",
-      "verified": false
-    },
-    {
       "id": "cda4df5ebe9b40454f",
       "name": "Zuschauer-Wettbewerb «Super10Kampf 2026» - SRF",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUmF5MDFtdDByVFhMOGFkeVdPWVJjUU0wc2xKZTJzX0lpcW9iQ19wWDQxTUZFV3JOaDVTYmdDdElFYzhxbjlwTF8ta0RwZXJWNUpjaU00M182M2xPa1gtSW9SWF9HWDhreUZ0UlgtZjNpWmdvNVZ2LWp2d3VBX1RkaTBZUDdhbnNia3g5SnBZeF9yVXpsVWFfODdKQ041Zw?oc=5",
@@ -153,6 +207,15 @@
       "source": "freizeit.ch",
       "language": "de",
       "published": "2026-11-26",
+      "verified": false
+    },
+    {
+      "id": "236fc41b899aabb9d5",
+      "name": "Calendrier de l'Avent 2026 : gagnez chaque jour - CHRIST Uhren & Schmuck",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9hV0tHRzJrNFRWaWgycnZRWmYzLWRQbmJhNGs2d1ZXYW13R0xXUTRQUGhaRS1UOF9hdEI0Q3Q2aWY4dkdSTVJvSlFyNFRmMTlSNER6dkp5ODk3REhQbFJDY0lvRDdIUEpTZnc?oc=5",
+      "source": "CHRIST Uhren & Schmuck",
+      "language": "fr",
+      "published": "2026-11-25",
       "verified": false
     },
     {
@@ -228,6 +291,15 @@
       "verified": false
     },
     {
+      "id": "bda6dd6adaf912f9c9",
+      "name": "Schweizer Genussmomente: Aufenthalt & RAUSCH-Verwöhnpakete gewinnen! - weekend.at",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1xU091dWhENkdhSmV0eTlrRXJDUU15c1BKcGVVWW10bXRXTW5Ycm1Zb28zUnpyUjc0dTBnYmNfVzdfbE1OQjc4dTAtUmNDbjVfOC1YVF9mRFN0VVJvZU9SUTB4NGtQZEZnMldVdnJraHVFeExfTFZ4U0hB?oc=5",
+      "source": "weekend.at",
+      "language": "de",
+      "published": "2026-11-18",
+      "verified": false
+    },
+    {
       "id": "aec56e46fda1cf5b4a",
       "name": "Wettbewerb: Der Rätselspass des Landboten - Tages-Anzeiger",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPN01zTEE5azZqdTFWWERTaV92SURzSExNSHg4WHVNWl9nVXF0aXRfYnIzSDJGdktHdlUta1lrU1Eyd1h0R0ZZWFpFaGp2UGk2aHZ5SDFQQl9VOXJSa0V1UVQ0NktjUlA3MlpIRlh1d1JybUI0NTgzYkgzZXFnS0V6UlJKRmJzQQ?oc=5",
@@ -291,6 +363,15 @@
       "verified": false
     },
     {
+      "id": "ee6597dd1b55e5f953",
+      "name": "Lufthansa: Eine Million PartnerPlusBenefit-Punkte zu gewinnen - reisetopia.ch",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSFBpa3hfUjNXNENDRzNOYTRtVUJ2blVwakRVeXIwemRXSEctQWI2c29MZEcxTDVraXdJMzQwalRzTG9BaUUxeWpJQ2lrS2pxcjI0MmlBLUNYdHNTQm5lMlh2QUZ4SnZ0TkQ0SjczZnl3YjBWb3hia0hPSm44bjByX25n?oc=5",
+      "source": "reisetopia.ch",
+      "language": "de",
+      "published": "2026-11-15",
+      "verified": false
+    },
+    {
       "id": "1e97fed11fba598114",
       "name": "Eurovision Asien: Die Philippinen gewinnen die erste Ausgabe - Blick",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaU1BV1VFdmlLc1R3UExsWHdsWnRZNE9CZmM1NEJ6M0R2SkxtZnJJeUZQQl8xUlZ5TVRxaDA0aVZfVkcxeUIyTVVRU081bTI3bXdtUVZIclJBcVp0djM5Z25TNm5VTF95NXI4bWdMN1RhY2U1azFjTFUtVHMteU9GZ1ZpTFVtYnE1aWNWWmk2ZXhWQkxfR0RYVDE5MVc?oc=5",
@@ -324,6 +405,24 @@
       "source": "Radio LFM",
       "language": "fr",
       "published": "2026-11-12",
+      "verified": false
+    },
+    {
+      "id": "e965b3a067cbdbcf01",
+      "name": "Concours: Gagner des invitations pour le film « COMMENT BRAQUER UNE BANQUE » - Daily Movies",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQy1zZE45ZUxWS19EaTVkOFBLVzYzQnFiWHFnYVo5YVg0QnYzUDZmbG5kUUVGYVpwS01WOGswa0xSSm1od1pnbjFSUXJ3NXpSRmIweHRsVVVsSWNjUmdDUEphMTd3N2dfc05nLUFHN3VnZ3JXajladlJYbUFQSFFwY3BuOXJ4Q1dST2k2SlA3MkFQV2xCaFJsSlhvMGtQZndf0gGmAUFVX3lxTE40U3VaVWhZOHdZTmlyUlBpWG9WTjdCcGd4Z09MMXNyWG1waDU0SnBhYUhQUjhkbWxLSWNRSmVsMXNKQXRQejVJWXdITThDMmo2cGoyVTdmNTk0S0JncFdZeUR5bFN2b0p5LWU2SW5ndHYzdG5EVWIxS2RmZE1xZ3A3TzJzSHFYa29aekVGZDU1RU93NVE5ODZ5Z2NlR1hmUzlBMzR2UGc?oc=5",
+      "source": "Daily Movies",
+      "language": "fr",
+      "published": "2026-11-11",
+      "verified": false
+    },
+    {
+      "id": "dcd59ffe967bd823c7",
+      "name": "Grand concours de décembre 2026 — CHF 2'000.- de bons à gagner - UCOM Martigny",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8yOFJ5aXYzN3NwLWNuWXFDbnhBUGlXODk1RmdrZEYxZEEtSjhLMFhBd2VMbmpiU0NLV2dZT25YMGdGY3pPTTNicDZiQVRSZw?oc=5",
+      "source": "UCOM Martigny",
+      "language": "fr",
+      "published": "2026-11-11",
       "verified": false
     },
     {
