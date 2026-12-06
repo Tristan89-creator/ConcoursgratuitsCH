@@ -1,7 +1,16 @@
 {
-  "updated": "2026-12-06T15:01:37+00:00",
+  "updated": "2026-12-06T16:01:29+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
+    {
+      "id": "80eb39172ffc9e7052",
+      "name": "Des cartes cadeaux Migros à gagner | Famigros - migros.ch",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9lM2gtQ1ZvWU5GMGx4UGJUTjl5ci12a1VmTUlpU2llS3ZxTTVnbDZvWmpGMUVSdmFWTGdfX29COHhPSHNmRmRuaGFhYXdBMVBmQ2xxR2JTU0dNck5iTjd5VXJ0cl9MX19OcWxWeEhoMFMzc1ZCUk5laGZ3?oc=5",
+      "source": "migros.ch",
+      "language": "fr",
+      "published": "2026-12-04",
+      "verified": false
+    },
     {
       "id": "5811299e0d0fef1ee9",
       "name": "Gewinnen! 500-Franken-Gutschein von LUMA Delikatessen - Gault Millau",
@@ -36,6 +45,24 @@
       "source": "NeoTeo",
       "language": "de",
       "published": "2026-12-04",
+      "verified": false
+    },
+    {
+      "id": "17b3708666c7d9bb45",
+      "name": "Concours de Noël Lidl : un an de courses et des milliers de lots - Avantages Familles",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNkMzMlozQU12YUJkUjFaRXFYcDhMUHVURmFqcURmNXVNeVBMTDg0MWxpVG1pQ3paTG52akNiSUhmMFJCemVjMU5hU0pOV2RkNWVQcHJvWmtLU3J6YTBkWXdPNVhMT3JrdTFiVld6U1VzTk9WOXV2bUZpZ1h0eGZPbWxSNmdjd04wWUo4MDJR?oc=5",
+      "source": "Avantages Familles",
+      "language": "fr",
+      "published": "2026-12-03",
+      "verified": false
+    },
+    {
+      "id": "dfdf87db8872a7b337",
+      "name": "Concours Lindt : une Fiat 500e et des boules LINDOR - Avantages Familles",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQU13RDFHZ1FqdE1YWUs3ajJCTWhuNFozM0N2aFdCT1lHWVh0eHBTSkRoeElIU1hoRmpqNHI4MDhQam0wMDlsU042V3FNYm90VEFxNlUxVlp0TjFJY0JDcmI2M2MzNVZIR09mN0NmMms4OFVKbzVKejF1MzNlWTNob2F4ZEZJNTB4YkRNMlE5VQ?oc=5",
+      "source": "Avantages Familles",
+      "language": "fr",
+      "published": "2026-12-03",
       "verified": false
     },
     {
@@ -84,6 +111,33 @@
       "verified": false
     },
     {
+      "id": "ba3968bbc30bfddbbe",
+      "name": "Concours: Six hockeyeurs romands dévoilent leur Cheat Meal - Le Matin",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNmgtNS1RLUpJV1p3V3o4S3B5c0JkNTBSODJRd2VCUERkRFhfbmhaWGxkU25kclJnd2d0YWJhYm1VRkhIeVh5NVZiXzlvb1pEcWF6SzV6cm9Fck4ySS1ONzlUaGk4RlE5NXJPT3daOUpjQVFCdzRLSDhqdWwzNWtsWGJURmQ1LXQtdldyVjlPczRWVm5Pa2xUTVZtTFE?oc=5",
+      "source": "Le Matin",
+      "language": "fr",
+      "published": "2026-12-01",
+      "verified": false
+    },
+    {
+      "id": "1ee0d8c54f4b28deaf",
+      "name": "Calendrier de l’Avent – Gagnez un billet à gratter « Calendrier de l’Avent » avec plus de 54 MILLIONS DE FRANCS de gains - Avantages Familles",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxORHJ0cVA0OFRxT1QtNjlhWlc1X1Y0MThYNmVtM2lGZzRKZ1VKbm9rdGlUeHYyRjRvRVBlWWY4QWxJeFFfMUpWYmF2QWNRSFNLb29VdWtlVE5PZXlnbWpIUTM3NVo1NTZaN29TNmVESkZheHM5VGRDcnRPV1RuejU3UDFfTWY2RGx5YkVfX095d0Z2NWxFWHI5UzdXVExPWVZZb3lVbWJNWUJqTHQzQzNRM05fYllvRHduRUpZdUhWX28yaWxzTGJsM01IZU9pSVF1Wk9NR2w4YlFyN3dpNVhvbTJDMkdlQmc?oc=5",
+      "source": "Avantages Familles",
+      "language": "fr",
+      "published": "2026-12-01",
+      "verified": false
+    },
+    {
+      "id": "0a47ab5c0958659266",
+      "name": "Concours Gottéron: gagne tes places! - Frapp",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE16Ny1WdDJuNUY4Mkx2cDdQTHBYWjBreHF6MGtNc1QtVW9WNVBLQlJlS1pfTEpBUm56OHNxQkRwWWROMkJGdDhraU00MjJ6Nk9jSmFUcXFqMTdtM1JCTG5RaGZ3N1RXTDh3b1ZJRDd3RlZ6c3YtM2k5ejNaYi0?oc=5",
+      "source": "Frapp",
+      "language": "fr",
+      "published": "2026-12-01",
+      "verified": false
+    },
+    {
       "id": "28610c3d15f4dd4a5f",
       "name": "Heute zu gewinnen: Restaurant-Gutschein - Zürioberland24: News vom Zürcher Oberland",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPd3BPRnVpemNkUkh5b0NzSlRueHRveEszaVlwRTEzUVJ3ZzFLWGhNRGtHWnZvaUlMaXBTLV95T0pqazlBWE1WeDRHMmxqaUFDeVA2dE11UDZrZHBRSm53ejFDTTVPMXlXOHgySS1FVFVJdGRkOFdMTFJZT3VVNUJWS3RhT1hXWU91?oc=5",
@@ -99,6 +153,24 @@
       "source": "www.migros.ch",
       "language": "de",
       "published": "2026-12-01",
+      "verified": false
+    },
+    {
+      "id": "4afa704685265ae708",
+      "name": "Calendrier de l’Avent Wiamedia 2026 : un concours par jour - Wiamedia",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBKMDF6eUhaN3o4cFpqbEY3NUtkdzRSTnFraFpDVzFkbWE5LUpXeFVvUEZlQW1RMWtfVnJIZnlna2h0VmJnUy02VWk2V2pLVTFVcVVpbkktZGk0bVRVRTBKSmR1TnZGVXhsVl9nVjRFREJsV05OVk5MOQ?oc=5",
+      "source": "Wiamedia",
+      "language": "fr",
+      "published": "2026-11-30",
+      "verified": false
+    },
+    {
+      "id": "8856b2ca957612d63b",
+      "name": "Beim PCtipp-Adventskalender 2026 mitmachen und viele coole Preise gewinnen - PCtipp",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUUs0X0RLOFVfd0N3bGV6NGtwQ0xGdkQ5QUxXUFRsMW9qenBTRWdqOXlROXhHYlR5Qy1CM29RMk9obG1jQ1cxVGlqSlJFcF9QdlVRd3RaTHl2cFA2SXpNZ0lzNVZtY00wQmRwQkRtZVRpcnBsT0hWdkQ4Skg2UW54YURCby1JVVhfR0VnWlZBclFYLUd1SWZWNw?oc=5",
+      "source": "PCtipp",
+      "language": "de",
+      "published": "2026-11-30",
       "verified": false
     },
     {
@@ -144,6 +216,24 @@
       "source": "freizeit.ch",
       "language": "de",
       "published": "2026-11-26",
+      "verified": false
+    },
+    {
+      "id": "236fc41b899aabb9d5",
+      "name": "Calendrier de l'Avent 2026 : gagnez chaque jour - CHRIST Uhren & Schmuck",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9hV0tHRzJrNFRWaWgycnZRWmYzLWRQbmJhNGs2d1ZXYW13R0xXUTRQUGhaRS1UOF9hdEI0Q3Q2aWY4dkdSTVJvSlFyNFRmMTlSNER6dkp5ODk3REhQbFJDY0lvRDdIUEpTZnc?oc=5",
+      "source": "CHRIST Uhren & Schmuck",
+      "language": "fr",
+      "published": "2026-11-25",
+      "verified": false
+    },
+    {
+      "id": "f4c451aad74a1ecee2",
+      "name": "Mission 10.12 : une PS5 et GTA 6 à gagner avec Kito - Kito Publicité",
+      "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE80Nmk5V1d2VGI5TjNuRndLbzd2eXEzbzhKbWdJNEtXS1ZPdUV5cEJ4NFJMNUtLWUZzS3dzdVFn?oc=5",
+      "source": "Kito Publicité",
+      "language": "fr",
+      "published": "2026-11-25",
       "verified": false
     },
     {
@@ -264,6 +354,15 @@
       "verified": false
     },
     {
+      "id": "cbd2109f20d7cde848",
+      "name": "CONCOURS GTA IV - Concours terminés - rouge.ch",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9mbWJ6RHVjQ3g3QkpxdlNPdWpfVlA3SndTNU1ENE0xX05kNDRVZnJOMFBPdTRibzNLV0l0SmZaSlkxVHlnUVlyM0F1Ymp1a0hlT241Rg?oc=5",
+      "source": "rouge.ch",
+      "language": "fr",
+      "published": "2026-11-16",
+      "verified": false
+    },
+    {
       "id": "15099b875950967552",
       "name": "KI bildet, Musik verbindet: «Vireo» und «MusikSpitex» gewinnen Age Innovation Prize - LEADER Digital",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOY0kySWdRSjVIc1NqOXRjeGgwVURaTWpJdWl0NGc1a09hZ0tBV2RlV0RpbTcxYjJLYjdmOVZuS19JWElXSU13OWU0OG96dkZXZmh0S0NBT3JoYk41Yzc1NWQ4SkpVei0xbllLM0RsbWowR1htd1lCXzNLTWg3d2w5bjV2cDR3M0dGalFKYXFFOUZpTVVWOWlhNWRIUmV1b0JXTDFVT1RoSHJyakZEcHZYbEEzUGRvZWl1XzdLVk5lRQ?oc=5",
@@ -288,15 +387,6 @@
       "source": "Nau",
       "language": "de",
       "published": "2026-11-16",
-      "verified": false
-    },
-    {
-      "id": "ee6597dd1b55e5f953",
-      "name": "Lufthansa: Eine Million PartnerPlusBenefit-Punkte zu gewinnen - reisetopia.ch",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSFBpa3hfUjNXNENDRzNOYTRtVUJ2blVwakRVeXIwemRXSEctQWI2c29MZEcxTDVraXdJMzQwalRzTG9BaUUxeWpJQ2lrS2pxcjI0MmlBLUNYdHNTQm5lMlh2QUZ4SnZ0TkQ0SjczZnl3YjBWb3hia0hPSm44bjByX25n?oc=5",
-      "source": "reisetopia.ch",
-      "language": "de",
-      "published": "2026-11-15",
       "verified": false
     },
     {
@@ -336,12 +426,39 @@
       "verified": false
     },
     {
+      "id": "e965b3a067cbdbcf01",
+      "name": "Concours: Gagner des invitations pour le film « COMMENT BRAQUER UNE BANQUE » - Daily Movies",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQy1zZE45ZUxWS19EaTVkOFBLVzYzQnFiWHFnYVo5YVg0QnYzUDZmbG5kUUVGYVpwS01WOGswa0xSSm1od1pnbjFSUXJ3NXpSRmIweHRsVVVsSWNjUmdDUEphMTd3N2dfc05nLUFHN3VnZ3JXajladlJYbUFQSFFwY3BuOXJ4Q1dST2k2SlA3MkFQV2xCaFJsSlhvMGtQZndf0gGmAUFVX3lxTE40U3VaVWhZOHdZTmlyUlBpWG9WTjdCcGd4Z09MMXNyWG1waDU0SnBhYUhQUjhkbWxLSWNRSmVsMXNKQXRQejVJWXdITThDMmo2cGoyVTdmNTk0S0JncFdZeUR5bFN2b0p5LWU2SW5ndHYzdG5EVWIxS2RmZE1xZ3A3TzJzSHFYa29aekVGZDU1RU93NVE5ODZ5Z2NlR1hmUzlBMzR2UGc?oc=5",
+      "source": "Daily Movies",
+      "language": "fr",
+      "published": "2026-11-11",
+      "verified": false
+    },
+    {
+      "id": "dcd59ffe967bd823c7",
+      "name": "Grand concours de décembre 2026 — CHF 2'000.- de bons à gagner - UCOM Martigny",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8yOFJ5aXYzN3NwLWNuWXFDbnhBUGlXODk1RmdrZEYxZEEtSjhLMFhBd2VMbmpiU0NLV2dZT25YMGdGY3pPTTNicDZiQVRSZw?oc=5",
+      "source": "UCOM Martigny",
+      "language": "fr",
+      "published": "2026-11-11",
+      "verified": false
+    },
+    {
       "id": "7c9244ec5a802d35ee",
       "name": "PayPal-Aktie dennoch etwas höher: Kartellamt sieht freien Wettbewerb gefährdet - finanzen.ch",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPdk4tRXotbzExU3NNdHA0aWQxbC1wR2J4TWZ3NkYzaW5jZ09DeWlHNDJfTWdJNmEwYlduckhBZEl4TUxBeWNCSk43UFFqUEFxeUlUemJoOE9nbFdNc0lsWjNYbFVEa2IzRmMwMUFaZ2UzOTFZVmxObmkySmtRRWFaZUprY0lrcFNDa3huSU1yRlFqcjJwMjczRDRPQUYwdzVCRXB5OU1uZURKblFFcEhqY3BXRnBoT2ZjYXhtRXdld2VDbDMxNmNVUEZwcmo?oc=5",
       "source": "finanzen.ch",
       "language": "de",
       "published": "2026-11-11",
+      "verified": false
+    },
+    {
+      "id": "40171c4b0d93c1b212",
+      "name": "Jeu-concours Black November - Swiss Bankers",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9QQXYyQXVKMGh2aU56S3c2Z1ZjaVU5bFJLLTU2MWZIVHhReE5BWUt2MkV2R2xNZDE0SmhFVngzQXQtTFU3alNTQWxZRjBZR3E4ZERmMGpINnY?oc=5",
+      "source": "Swiss Bankers",
+      "language": "fr",
+      "published": "2026-11-10",
       "verified": false
     },
     {
