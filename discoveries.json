@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T01:37:15+00:00",
+  "updated": "2026-12-07T03:17:35+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
     {
@@ -75,15 +75,6 @@
       "verified": false
     },
     {
-      "id": "fea00478e2a2d5d9f3",
-      "name": "Concours Calendrier de l'Avent Engeltraum - Gagnez des beaux cadeaux - Concours.ch",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPN0VmRTVOcmxicXU0ZHhoN3F2VGQwT3RaTVpHNHc5ZkdjM1hjNjJNUFNlaHhUX2pjeGtYb0VmTFpjOUw3Vi1XMm1hakZ6cXRTazljS2JDWkZrOThMcGNqbVpFWXhyOUhRV2NCcXhhN2piaFg4NHUxVGNNV3VUeWJfaEtIUXdkQWFKaFVKWDZ0ZkVfZw?oc=5",
-      "source": "Concours.ch",
-      "language": "fr",
-      "published": "2026-12-03",
-      "verified": false
-    },
-    {
       "id": "b16f81854333e5dc93",
       "name": "Concours Calendrier de l'Avent falstaff LIVING - Gagnez des beaux cadeaux - Concours.ch",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQXhYa0FPSUNtWGhDMlVDY2g2aFJPbXA3RW5oZmgtd0JWS2NoUkduRV9EM1o5TndsUzFDSjBSRHItM2JVMDNQTHREZ2tKRFRJQnI5ZlRNVVV1ZjdsaEUxZTVFaUo2aWc4YW8wUC01TkRobk9LNWVERXJCTl9wZUlhVGpnblV3alVSUmRMQW5iMk1jbGRVYnVEUA?oc=5",
@@ -106,6 +97,15 @@
       "name": "Concours de Noël Lidl : un an de courses et des milliers de lots - Avantages Familles",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNkMzMlozQU12YUJkUjFaRXFYcDhMUHVURmFqcURmNXVNeVBMTDg0MWxpVG1pQ3paTG52akNiSUhmMFJCemVjMU5hU0pOV2RkNWVQcHJvWmtLU3J6YTBkWXdPNVhMT3JrdTFiVld6U1VzTk9WOXV2bUZpZ1h0eGZPbWxSNmdjd04wWUo4MDJR?oc=5",
       "source": "Avantages Familles",
+      "language": "fr",
+      "published": "2026-12-03",
+      "verified": false
+    },
+    {
+      "id": "fea00478e2a2d5d9f3",
+      "name": "Concours Calendrier de l'Avent Engeltraum - Gagnez des beaux cadeaux - Concours.ch",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPN0VmRTVOcmxicXU0ZHhoN3F2VGQwT3RaTVpHNHc5ZkdjM1hjNjJNUFNlaHhUX2pjeGtYb0VmTFpjOUw3Vi1XMm1hakZ6cXRTazljS2JDWkZrOThMcGNqbVpFWXhyOUhRV2NCcXhhN2piaFg4NHUxVGNNV3VUeWJfaEtIUXdkQWFKaFVKWDZ0ZkVfZw?oc=5",
+      "source": "Concours.ch",
       "language": "fr",
       "published": "2026-12-03",
       "verified": false
@@ -174,15 +174,6 @@
       "verified": false
     },
     {
-      "id": "1ee0d8c54f4b28deaf",
-      "name": "Calendrier de l’Avent – Gagnez un billet à gratter « Calendrier de l’Avent » avec plus de 54 MILLIONS DE FRANCS de gains - Avantages Familles",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxORHJ0cVA0OFRxT1QtNjlhWlc1X1Y0MThYNmVtM2lGZzRKZ1VKbm9rdGlUeHYyRjRvRVBlWWY4QWxJeFFfMUpWYmF2QWNRSFNLb29VdWtlVE5PZXlnbWpIUTM3NVo1NTZaN29TNmVESkZheHM5VGRDcnRPV1RuejU3UDFfTWY2RGx5YkVfX095d0Z2NWxFWHI5UzdXVExPWVZZb3lVbWJNWUJqTHQzQzNRM05fYllvRHduRUpZdUhWX28yaWxzTGJsM01IZU9pSVF1Wk9NR2w4YlFyN3dpNVhvbTJDMkdlQmc?oc=5",
-      "source": "Avantages Familles",
-      "language": "fr",
-      "published": "2026-12-01",
-      "verified": false
-    },
-    {
       "id": "28610c3d15f4dd4a5f",
       "name": "Heute zu gewinnen: Restaurant-Gutschein - Zürioberland24: News vom Zürcher Oberland",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPd3BPRnVpemNkUkh5b0NzSlRueHRveEszaVlwRTEzUVJ3ZzFLWGhNRGtHWnZvaUlMaXBTLV95T0pqazlBWE1WeDRHMmxqaUFDeVA2dE11UDZrZHBRSm53ejFDTTVPMXlXOHgySS1FVFVJdGRkOFdMTFJZT3VVNUJWS3RhT1hXWU91?oc=5",
@@ -214,15 +205,6 @@
       "name": "Beim PCtipp-Adventskalender 2026 mitmachen und viele coole Preise gewinnen - PCtipp",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUUs0X0RLOFVfd0N3bGV6NGtwQ0xGdkQ5QUxXUFRsMW9qenBTRWdqOXlROXhHYlR5Qy1CM29RMk9obG1jQ1cxVGlqSlJFcF9QdlVRd3RaTHl2cFA2SXpNZ0lzNVZtY00wQmRwQkRtZVRpcnBsT0hWdkQ4Skg2UW54YURCby1JVVhfR0VnWlZBclFYLUd1SWZWNw?oc=5",
       "source": "PCtipp",
-      "language": "de",
-      "published": "2026-11-30",
-      "verified": false
-    },
-    {
-      "id": "97f6b20c22ac5d9a8c",
-      "name": "J Gewinnspiel - Jetzt VIP-Party-Tickets für die Stadtgeflüster-Party im Kursaal gewinnen - Plattform J",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBoR1lxNm5sZmNGOGw4dUY4eDNhVVJJbGduZWFPbEFReEJiMXN4Z2o2SGw0aUc1ZkpmWFNnYVIya1NON3dKQVpGODRHaFM1UXhWeDJB?oc=5",
-      "source": "Plattform J",
       "language": "de",
       "published": "2026-11-30",
       "verified": false
