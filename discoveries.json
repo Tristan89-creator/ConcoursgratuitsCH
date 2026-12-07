@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T23:58:48+00:00",
+  "updated": "2026-12-07T01:37:15+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
     {
@@ -57,18 +57,54 @@
       "verified": false
     },
     {
-      "id": "17b3708666c7d9bb45",
-      "name": "Concours de Noël Lidl : un an de courses et des milliers de lots - Avantages Familles",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNkMzMlozQU12YUJkUjFaRXFYcDhMUHVURmFqcURmNXVNeVBMTDg0MWxpVG1pQ3paTG52akNiSUhmMFJCemVjMU5hU0pOV2RkNWVQcHJvWmtLU3J6YTBkWXdPNVhMT3JrdTFiVld6U1VzTk9WOXV2bUZpZ1h0eGZPbWxSNmdjd04wWUo4MDJR?oc=5",
-      "source": "Avantages Familles",
+      "id": "362361e5b35ab27b89",
+      "name": "Concours Calendrier de l'Avent DemoSCOPE - Gagnez des beaux cadeaux - Concours.ch",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbjFzVXRsMEljVmpON3dRdVVqamRBYVdFUk5pVzh5anR2dUlnMHdoMU1aQUR4YldfOWxXNXpBcWU1eVE2MFM3ajdWUDl6Q3VxN0N4RzBhUEZKNUFOckg3bVUtSHJqNWdkcENScE5salVoaTFncDdWeGpLVnUxQnM4Ukk3UV9WcnVDNENZaFkxeWI?oc=5",
+      "source": "Concours.ch",
       "language": "fr",
       "published": "2026-12-03",
       "verified": false
     },
     {
-      "id": "dfdf87db8872a7b337",
-      "name": "Concours Lindt : une Fiat 500e et des boules LINDOR - Avantages Familles",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQU13RDFHZ1FqdE1YWUs3ajJCTWhuNFozM0N2aFdCT1lHWVh0eHBTSkRoeElIU1hoRmpqNHI4MDhQam0wMDlsU042V3FNYm90VEFxNlUxVlp0TjFJY0JDcmI2M2MzNVZIR09mN0NmMms4OFVKbzVKejF1MzNlWTNob2F4ZEZJNTB4YkRNMlE5VQ?oc=5",
+      "id": "4a8617bbe884ed8ba9",
+      "name": "Concours Calendrier de l'Avent Evolon - Gagnez des beaux cadeaux - Concours.ch",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSUZBcGtrcjhMNU1sXzVzMFQwSzZJU1VmZzd3VU5oXzV5Z3VDeG5WT3pwaVVQQ0cweWdHWVlTdWY2QzF5MnZnbTZydkJlcnlLZ0xzVUQwaXNUc0JkSXktdDllYlRZb1JOR1A4Rkg5WWh3RU4zV3ZwaS1SUUV4VHdCZFRfWVQ1ZW9xZk9wbg?oc=5",
+      "source": "Concours.ch",
+      "language": "fr",
+      "published": "2026-12-03",
+      "verified": false
+    },
+    {
+      "id": "fea00478e2a2d5d9f3",
+      "name": "Concours Calendrier de l'Avent Engeltraum - Gagnez des beaux cadeaux - Concours.ch",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPN0VmRTVOcmxicXU0ZHhoN3F2VGQwT3RaTVpHNHc5ZkdjM1hjNjJNUFNlaHhUX2pjeGtYb0VmTFpjOUw3Vi1XMm1hakZ6cXRTazljS2JDWkZrOThMcGNqbVpFWXhyOUhRV2NCcXhhN2piaFg4NHUxVGNNV3VUeWJfaEtIUXdkQWFKaFVKWDZ0ZkVfZw?oc=5",
+      "source": "Concours.ch",
+      "language": "fr",
+      "published": "2026-12-03",
+      "verified": false
+    },
+    {
+      "id": "b16f81854333e5dc93",
+      "name": "Concours Calendrier de l'Avent falstaff LIVING - Gagnez des beaux cadeaux - Concours.ch",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQXhYa0FPSUNtWGhDMlVDY2g2aFJPbXA3RW5oZmgtd0JWS2NoUkduRV9EM1o5TndsUzFDSjBSRHItM2JVMDNQTHREZ2tKRFRJQnI5ZlRNVVV1ZjdsaEUxZTVFaUo2aWc4YW8wUC01TkRobk9LNWVERXJCTl9wZUlhVGpnblV3alVSUmRMQW5iMk1jbGRVYnVEUA?oc=5",
+      "source": "Concours.ch",
+      "language": "fr",
+      "published": "2026-12-03",
+      "verified": false
+    },
+    {
+      "id": "44ebfbebd5b6ec44ac",
+      "name": "Gagnez des beaux cadeaux - Concours.ch",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQW5tWGdxQmJXbHpsV29GU2tDT3gwUXZxTmYwanowNktiZ2Uzczc3RW9oUnFaVHFwT1dvTWM2elFaWGxweFRZNTRueGJIbTU2TENkQW9EU25vUk1VNUdYdWtiWUo2UlZLM05wNFF1RXlsSXUwdDlxM3IydjBwQkdxV1U0YzUtTVdQeTRNd0d3cVdXRnM?oc=5",
+      "source": "Concours.ch",
+      "language": "fr",
+      "published": "2026-12-03",
+      "verified": false
+    },
+    {
+      "id": "17b3708666c7d9bb45",
+      "name": "Concours de Noël Lidl : un an de courses et des milliers de lots - Avantages Familles",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNkMzMlozQU12YUJkUjFaRXFYcDhMUHVURmFqcURmNXVNeVBMTDg0MWxpVG1pQ3paTG52akNiSUhmMFJCemVjMU5hU0pOV2RkNWVQcHJvWmtLU3J6YTBkWXdPNVhMT3JrdTFiVld6U1VzTk9WOXV2bUZpZ1h0eGZPbWxSNmdjd04wWUo4MDJR?oc=5",
       "source": "Avantages Familles",
       "language": "fr",
       "published": "2026-12-03",
@@ -84,10 +120,10 @@
       "verified": false
     },
     {
-      "id": "ff4d914d408b1d0fbe",
-      "name": "Gewinnen Sie zwei VIP-Tickets für das Heimspiel des FCL gegen den Servette FC - Zuger Zeitung",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1BWVB0T05UWVFqbE1JWk5tLWFYdWkxbS1YUElLN1B5bUc3U2FtS1p5WlB4TVhIQjNvZ1BJSXFFX3VHeEpRY2NlbkRtOHpCN3RiVTBaOWVmSWNNQ0FuajNYMVJOMHRXbnlBSnpaWXZSazZiOTJX?oc=5",
-      "source": "Zuger Zeitung",
+      "id": "9a24eda312d9e783ca",
+      "name": "Gewinnen Sie zwei VIP-Tickets für das Heimspiel des FCL gegen den Servette FC - Obwaldner Zeitung",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5UNjQyTDBEV09BUFZEdDczTmhPY2pRSkxCYTJkcDczUW01LXNXRkhVcWZzbHdHS2VLU3BBLVRuNHFxTkgwRlgyX1RQV2VZRkI2aGNqdXpIaTdmczJseFEwWGZ2X2xUQ25NakF5VFpmRl9idTdSNlJrZzRB?oc=5",
+      "source": "Obwaldner Zeitung",
       "language": "de",
       "published": "2026-12-03",
       "verified": false
@@ -124,6 +160,15 @@
       "name": "Concours: Six hockeyeurs romands dévoilent leur Cheat Meal - Le Matin",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNmgtNS1RLUpJV1p3V3o4S3B5c0JkNTBSODJRd2VCUERkRFhfbmhaWGxkU25kclJnd2d0YWJhYm1VRkhIeVh5NVZiXzlvb1pEcWF6SzV6cm9Fck4ySS1ONzlUaGk4RlE5NXJPT3daOUpjQVFCdzRLSDhqdWwzNWtsWGJURmQ1LXQtdldyVjlPczRWVm5Pa2xUTVZtTFE?oc=5",
       "source": "Le Matin",
+      "language": "fr",
+      "published": "2026-12-01",
+      "verified": false
+    },
+    {
+      "id": "48ccee9ed7f668564c",
+      "name": "Concours Concordia & Passeport Gourmand - 20 exemplaires Passeport Gourmand à gagner - Concours.ch",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZDNoRlVPWWZpc3d2N0twWTNhWjktdGhBOUdjbFA3Z1NEM2RteFpEZS02WXk4NDAtWUNuRWRLb1NRdzl5czFKWVRCRFBKZkVLXzYzMzZtWEg5Q1ZNS3lhRVVNTkdzLXFKV2RXQ2hXaUJBQjVkR3VhbzZuay1ieXE2WDBJZkE0U25xWGF5VUJCalZ2VDE3ZjQ0RjYxaEdUTW5fZ2lfTA?oc=5",
+      "source": "Concours.ch",
       "language": "fr",
       "published": "2026-12-01",
       "verified": false
@@ -174,10 +219,28 @@
       "verified": false
     },
     {
+      "id": "97f6b20c22ac5d9a8c",
+      "name": "J Gewinnspiel - Jetzt VIP-Party-Tickets für die Stadtgeflüster-Party im Kursaal gewinnen - Plattform J",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBoR1lxNm5sZmNGOGw4dUY4eDNhVVJJbGduZWFPbEFReEJiMXN4Z2o2SGw0aUc1ZkpmWFNnYVIya1NON3dKQVpGODRHaFM1UXhWeDJB?oc=5",
+      "source": "Plattform J",
+      "language": "de",
+      "published": "2026-11-30",
+      "verified": false
+    },
+    {
       "id": "4f0130832c9970e68b",
       "name": "«Mit diesem Erfolg haben wir nicht gerechnet»: Zürcher Geigenbauer gewinnen in Cleveland zweimal Doppelgold - 20 Minuten",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObTdiMUVkVlljMGJid0FBUi02UDRDVkVhOEo5NjBVNVZ5MEQ1UDFpYm5KZ2pBWGEyeVhqNFhqa1hMWlY0SUdMT0JNWHhhQlJBN1hnaVRmTXJ0Qjh1VFFKaGxnUS1GRi1TeXhLVUt3Tk1iQi11TEVIVmt6Tkc4dHNZRU1kdUhCSlJ4NzNiOGJ5dC1FRmU0WkdIak1DWmNGd2thTUhDUnhQT1lIUTQ?oc=5",
       "source": "20 Minuten",
+      "language": "de",
+      "published": "2026-11-30",
+      "verified": false
+    },
+    {
+      "id": "f9a96458ed706ec6ce",
+      "name": "Zürich: Junge Musiktalente gewinnen den MKZ Förderpreis Klassik - Nau",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNenRvYWpkREk0SzViS3B6NU1UcG9JRndzZ3hZamRjN1dhS3BWWHp1VDU1dk15YWlIUTV6dllaR25oTmxIcGQzYWZGQXFkSXdxRC1pRUx2TFVlVHpoOVlfaUxhV2RlYmRxeVVpYzF3MXl4X0FSaG5pMDdqTjU4WWZNMHZxWC1Ua0xuZ0thYlNneUFjdnNqbDVkU1ZwemxDSGVDbGZn?oc=5",
+      "source": "Nau",
       "language": "de",
       "published": "2026-11-30",
       "verified": false
