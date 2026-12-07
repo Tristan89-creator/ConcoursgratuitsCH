@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T09:43:00+00:00",
+  "updated": "2026-12-07T11:22:31+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
     {
@@ -18,6 +18,15 @@
       "source": "Zürioberland24: News vom Zürcher Oberland",
       "language": "de",
       "published": "2026-12-07",
+      "verified": false
+    },
+    {
+      "id": "3f00fee9bf17108a0a",
+      "name": "Concours : gagne le rosé Whispering Angel des 20 ans - Wiamedia",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZDhaWWY2eE9UdXo4d184ZFdZZzE1MEFIVi1TN2d2WTF0Tl9oN1MzU2NNX0ROSE92Wk5BbFpJMHZ6TVJnRFlGbU96ZERKcFZYd1ZKT2xRSHZKX2RmMzBIcTMwOXdTSHRka3BTWVlpV3RvbWJHZkNrbUpCbjZOX0N3MFpQXzRyQQ?oc=5",
+      "source": "Wiamedia",
+      "language": "fr",
+      "published": "2026-12-06",
       "verified": false
     },
     {
@@ -156,18 +165,18 @@
       "verified": false
     },
     {
-      "id": "165b83724f20d343fb",
-      "name": "Concours de Noël - animalia.ch",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE52aXBMVzc2S1JKXzNvMWpKUmhfLUw0Q1ZPbEFlY0hGaG1JNWlYaDZadHpya2ZZNlp0bEJ1OUJKUy03R2R1T3VXMFlJZWpkbjBRaTQtMHFhYzI?oc=5",
-      "source": "animalia.ch",
-      "language": "fr",
+      "id": "0d6584b529ec3438c3",
+      "name": "Heute zu gewinnen: Frottiertuch-Set - Zürioberland24: News vom Zürcher Oberland",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZ3J5QUVPOXlobThWUTZCbUlRX0lQdDJpemdSTV80eU1XRUR5QklsbWtELUpqNXcwdTNXcmlLdndIRld4VGtOTEs1bXVLVWh0aFFWVEdsM0pZY2x6QUxJVmtSX2o5M0xHMDNJaFE5WnhlWW93OGpCZFZJc1Bscl83QXRZSQ?oc=5",
+      "source": "Zürioberland24: News vom Zürcher Oberland",
+      "language": "de",
       "published": "2026-12-02",
       "verified": false
     },
     {
       "id": "259337e1a475c1b4fd",
       "name": "Heute zu gewinnen: Buch und CD - Zürioberland24: News vom Zürcher Oberland",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQOUZ0NE9MUEN0SzlmNFpqNksxYXkyZm9iejBqdGVXU2pVTG1zT01HeGtpeUFzeVZzdm5JdEZHQU8tUDR6NkF4N0JlS2d2MUVWNUlCSTMtajMtYnJqNEhBMUtxZkt5TGpndWhfU1JjSTY5V0lyRm9hcTRqTUZPcDY2a1J3?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5JbURaMTJzRVpZempHWlNQR19OMjlWSXNnaXdNcWJUdHVGSXVzdzg5eHV4azBKQzR3NW5EaUNmcmppR24wamhtUEViOEZkd2JoZFhzUlJlZWxjV1JqRkQxS0hLQkk2RHo2Um9BV2lkdXRBNVdxY3dxdUphaDU?oc=5",
       "source": "Zürioberland24: News vom Zürcher Oberland",
       "language": "de",
       "published": "2026-12-02",
@@ -205,15 +214,6 @@
       "name": "Concours Gottéron: gagne tes places! - Frapp",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE16Ny1WdDJuNUY4Mkx2cDdQTHBYWjBreHF6MGtNc1QtVW9WNVBLQlJlS1pfTEpBUm56OHNxQkRwWWROMkJGdDhraU00MjJ6Nk9jSmFUcXFqMTdtM1JCTG5RaGZ3N1RXTDh3b1ZJRDd3RlZ6c3YtM2k5ejNaYi0?oc=5",
       "source": "Frapp",
-      "language": "fr",
-      "published": "2026-12-01",
-      "verified": false
-    },
-    {
-      "id": "261f7cabd42fba3524",
-      "name": "Le jeu concours - Maître Macaron",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBkajN5NmtYbjR5MDFQRUdMbnJJYWc4eVJnTkFTck4xNlZxemNkTWgxczRpdEIwb0JVTG9RNE1iNjBLQ2dDc3VhbA?oc=5",
-      "source": "Maître Macaron",
       "language": "fr",
       "published": "2026-12-01",
       "verified": false
@@ -270,15 +270,6 @@
       "source": "Nau",
       "language": "de",
       "published": "2026-11-30",
-      "verified": false
-    },
-    {
-      "id": "671c133207b02d3a91",
-      "name": "Adventswettbewerb 2026 - TierWelt – Das Tier- und Naturmagazin",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBJM0pZc0E4YTN0aFdIVElxMUVvSFlsS01jeWRja1hGTGhfaTdRdnNEUTFmTDdiVnE3NkMyckVaam41Vi1COExIenE2QkdDVHlyRzlncjRtQlBfdw?oc=5",
-      "source": "TierWelt – Das Tier- und Naturmagazin",
-      "language": "de",
-      "published": "2026-11-26",
       "verified": false
     },
     {
@@ -435,15 +426,6 @@
       "verified": false
     },
     {
-      "id": "3a26765d9c2c6df553",
-      "name": "On t’invite au Montreux Comedy. 10 × 2 billets à gagner. - Socialize Magazine",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9KQ1BDT3otdnpCd0ppX2ctNGY0TndIR1E1cExnUWhIQUdtOERCcFBSYmxNeW5LVC0xbF9oSjNVU1FzV1M3ZDFBNGsyc1VYT3YtSzNyQVlLRUpGT25IRm9fSS1fdkg5ZEtZVzFhcw?oc=5",
-      "source": "Socialize Magazine",
-      "language": "fr",
-      "published": "2026-11-17",
-      "verified": false
-    },
-    {
       "id": "6aa56b072f64724778",
       "name": "Die Gewinner des Folklorenachwuchs-Wettbewerbs 2026 stehen fest - SRF",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPLTJVVHphSWp1bEFxN1M0dlo2M2RFWkJCQ0xjb1NhUkFTbmd1STBlWE1kY3pDbF9JNTRWaDFYa0M5VHhpQmtTdXp4ak8wRWlGeVlkVFRmRVpzZEhPOS1RcmRHT2RJZmlvNU84S2hIMGFxdWpKaEZEY2k0bkUtOTFoMWY1bVZrZXBWUkFRaExqdDk4TmNISWl6ZVFEYm0zUjZPQW1SZ0pTdnh2ODBoN1ZBSTg5cnEwVV9qMDFnRWJObkRUVjJ5?oc=5",
@@ -457,15 +439,6 @@
       "name": "CONCOURS GTA IV - Concours terminés - rouge.ch",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9mbWJ6RHVjQ3g3QkpxdlNPdWpfVlA3SndTNU1ENE0xX05kNDRVZnJOMFBPdTRibzNLV0l0SmZaSlkxVHlnUVlyM0F1Ymp1a0hlT241Rg?oc=5",
       "source": "rouge.ch",
-      "language": "fr",
-      "published": "2026-11-16",
-      "verified": false
-    },
-    {
-      "id": "e4db9a903fd02e856f",
-      "name": "Un pack famille pour Bô Noël Lausanne à gagner - Terre&Nature",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdnFxZDdqMUN0Ry1ZOUZiaDhlMFBjWE8wRHcxOXQyU3k4eFExcE9Idnc4VURkMTVTSlpQWVhpQTMycVlrS2FQejMyYnY0LWNYQ3U0cnVzV09JREJfOF9zTDZSeUtWRlNFMHBkMUhkb2g1NnFjRjhqVjk4dzh0a1pmOVY5RlktMkVydE04?oc=5",
-      "source": "Terre&Nature",
       "language": "fr",
       "published": "2026-11-16",
       "verified": false
