@@ -1,7 +1,25 @@
 {
-  "updated": "2026-12-07T05:32:21+00:00",
+  "updated": "2026-12-07T07:54:38+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
+    {
+      "id": "7af923ab365de958d9",
+      "name": "Calendrier de l’Avent One FM, des cadeaux à gagner jusqu’à Noël - www.onefm.ch",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMmJacHY3U1NodWZmdVZYMG9lRjdHanFkUmNhaTRiZThaZlBQOW9UdGJ2Q3RoU1NTWUpqQ2RkMnVoazFMSFFVRS1xeVZUQnJ3RXI3Y0tCdXlOSXYyT2Q0QmxyU2YtbmdHRVhHUVU2dHBneW53c2loQ2tyenRZVU1zSXdaSE12Sl9tSmtEeTAtR1huZnB4SUE?oc=5",
+      "source": "www.onefm.ch",
+      "language": "fr",
+      "published": "2026-12-07",
+      "verified": false
+    },
+    {
+      "id": "26dde0375cb71f0330",
+      "name": "Heute zu gewinnen: Buch «Berufsalltag eines erfolgreichen Hauswarts» - Zürioberland24: News vom Zürcher Oberland",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaTViVUl1SldPRXVRWXZpN0EzcTRkWEIxc1Z5a1J3Y0xZMm1vOUxHNktNQkluYlYyMGhncmJIaEZUTlRPODU2M2MyNndXQWY2SUdfcjRlTFkwNUhTWFhOLXQ4N0tGRTZ5emNSZlhyU3dVVXFwSXZDUUR3V3JObVJFVDhZOXYwcHVjbWc2UFllbGhGT0VqREdwU2hpMzdZTEtuSGdIQi15MFJqV2NWNXptdzF3?oc=5",
+      "source": "Zürioberland24: News vom Zürcher Oberland",
+      "language": "de",
+      "published": "2026-12-07",
+      "verified": false
+    },
     {
       "id": "80eb39172ffc9e7052",
       "name": "Des cartes cadeaux Migros à gagner | Famigros - migros.ch",
@@ -57,10 +75,37 @@
       "verified": false
     },
     {
+      "id": "b16f81854333e5dc93",
+      "name": "Concours Calendrier de l'Avent falstaff LIVING - Gagnez des beaux cadeaux - Concours.ch",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQXhYa0FPSUNtWGhDMlVDY2g2aFJPbXA3RW5oZmgtd0JWS2NoUkduRV9EM1o5TndsUzFDSjBSRHItM2JVMDNQTHREZ2tKRFRJQnI5ZlRNVVV1ZjdsaEUxZTVFaUo2aWc4YW8wUC01TkRobk9LNWVERXJCTl9wZUlhVGpnblV3alVSUmRMQW5iMk1jbGRVYnVEUA?oc=5",
+      "source": "Concours.ch",
+      "language": "fr",
+      "published": "2026-12-03",
+      "verified": false
+    },
+    {
+      "id": "4a8617bbe884ed8ba9",
+      "name": "Concours Calendrier de l'Avent Evolon - Gagnez des beaux cadeaux - Concours.ch",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSUZBcGtrcjhMNU1sXzVzMFQwSzZJU1VmZzd3VU5oXzV5Z3VDeG5WT3pwaVVQQ0cweWdHWVlTdWY2QzF5MnZnbTZydkJlcnlLZ0xzVUQwaXNUc0JkSXktdDllYlRZb1JOR1A4Rkg5WWh3RU4zV3ZwaS1SUUV4VHdCZFRfWVQ1ZW9xZk9wbg?oc=5",
+      "source": "Concours.ch",
+      "language": "fr",
+      "published": "2026-12-03",
+      "verified": false
+    },
+    {
       "id": "17b3708666c7d9bb45",
       "name": "Concours de Noël Lidl : un an de courses et des milliers de lots - Avantages Familles",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNkMzMlozQU12YUJkUjFaRXFYcDhMUHVURmFqcURmNXVNeVBMTDg0MWxpVG1pQ3paTG52akNiSUhmMFJCemVjMU5hU0pOV2RkNWVQcHJvWmtLU3J6YTBkWXdPNVhMT3JrdTFiVld6U1VzTk9WOXV2bUZpZ1h0eGZPbWxSNmdjd04wWUo4MDJR?oc=5",
       "source": "Avantages Familles",
+      "language": "fr",
+      "published": "2026-12-03",
+      "verified": false
+    },
+    {
+      "id": "85cb4792a30a488538",
+      "name": "Concours Calendrier de l'Avent Frapp - Gagnez des beaux cadeaux - Concours.ch",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMXViS3paNUhyY0V4R0dqSGlFS2IzaEI5SWlUQVNmREVtaDA5V19pYkpuT0hNRzV1d1BZTm9jYmZnS1dKRXFWMllPU0dFUEdlQUZBekp1bXozUFhkYnBaZXNTZDBqdF9lNkpqRUpYT09OZmVXb29fRGtNa1B4TFVzdGg5Vmt6b3NiaHZz?oc=5",
+      "source": "Concours.ch",
       "language": "fr",
       "published": "2026-12-03",
       "verified": false
@@ -102,15 +147,6 @@
       "verified": false
     },
     {
-      "id": "0d6584b529ec3438c3",
-      "name": "Heute zu gewinnen: Frottiertuch-Set - Zürioberland24: News vom Zürcher Oberland",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZ3J5QUVPOXlobThWUTZCbUlRX0lQdDJpemdSTV80eU1XRUR5QklsbWtELUpqNXcwdTNXcmlLdndIRld4VGtOTEs1bXVLVWh0aFFWVEdsM0pZY2x6QUxJVmtSX2o5M0xHMDNJaFE5WnhlWW93OGpCZFZJc1Bscl83QXRZSQ?oc=5",
-      "source": "Zürioberland24: News vom Zürcher Oberland",
-      "language": "de",
-      "published": "2026-12-02",
-      "verified": false
-    },
-    {
       "id": "259337e1a475c1b4fd",
       "name": "Heute zu gewinnen: Buch und CD - Zürioberland24: News vom Zürcher Oberland",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5JbURaMTJzRVpZempHWlNQR19OMjlWSXNnaXdNcWJUdHVGSXVzdzg5eHV4azBKQzR3NW5EaUNmcmppR24wamhtUEViOEZkd2JoZFhzUlJlZWxjV1JqRkQxS0hLQkk2RHo2Um9BV2lkdXRBNVdxY3dxdUphaDU?oc=5",
@@ -138,6 +174,15 @@
       "verified": false
     },
     {
+      "id": "48ccee9ed7f668564c",
+      "name": "Concours Concordia & Passeport Gourmand - 20 exemplaires Passeport Gourmand à gagner - Concours.ch",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZDNoRlVPWWZpc3d2N0twWTNhWjktdGhBOUdjbFA3Z1NEM2RteFpEZS02WXk4NDAtWUNuRWRLb1NRdzl5czFKWVRCRFBKZkVLXzYzMzZtWEg5Q1ZNS3lhRVVNTkdzLXFKV2RXQ2hXaUJBQjVkR3VhbzZuay1ieXE2WDBJZkE0U25xWGF5VUJCalZ2VDE3ZjQ0RjYxaEdUTW5fZ2lfTA?oc=5",
+      "source": "Concours.ch",
+      "language": "fr",
+      "published": "2026-12-01",
+      "verified": false
+    },
+    {
       "id": "1ee0d8c54f4b28deaf",
       "name": "Calendrier de l’Avent – Gagnez un billet à gratter « Calendrier de l’Avent » avec plus de 54 MILLIONS DE FRANCS de gains - Avantages Familles",
       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxORHJ0cVA0OFRxT1QtNjlhWlc1X1Y0MThYNmVtM2lGZzRKZ1VKbm9rdGlUeHYyRjRvRVBlWWY4QWxJeFFfMUpWYmF2QWNRSFNLb29VdWtlVE5PZXlnbWpIUTM3NVo1NTZaN29TNmVESkZheHM5VGRDcnRPV1RuejU3UDFfTWY2RGx5YkVfX095d0Z2NWxFWHI5UzdXVExPWVZZb3lVbWJNWUJqTHQzQzNRM05fYllvRHduRUpZdUhWX28yaWxzTGJsM01IZU9pSVF1Wk9NR2w4YlFyN3dpNVhvbTJDMkdlQmc?oc=5",
@@ -151,6 +196,15 @@
       "name": "Concours Gottéron: gagne tes places! - Frapp",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE16Ny1WdDJuNUY4Mkx2cDdQTHBYWjBreHF6MGtNc1QtVW9WNVBLQlJlS1pfTEpBUm56OHNxQkRwWWROMkJGdDhraU00MjJ6Nk9jSmFUcXFqMTdtM1JCTG5RaGZ3N1RXTDh3b1ZJRDd3RlZ6c3YtM2k5ejNaYi0?oc=5",
       "source": "Frapp",
+      "language": "fr",
+      "published": "2026-12-01",
+      "verified": false
+    },
+    {
+      "id": "00f64068bc4bcfa4a4",
+      "name": "Concours Calendrier de l'Avent Ascona Locarno - Gagnez des beaux cadeaux - Concours.ch",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdDhvbFJwMTJOcXk3bkk3VTRlbzdwMktMb1dheExEM0ZhdjEwUm5fNE0zQ1JtaUZNVW85VS0yR3RJUXpVenRvN2tRdTdRREtvSVpwcW03UEFXWmhwWGU3SGgzMXM0aFh1YWgwM0VHZFVlcEJ6UFVGNE9MODl2RktLMk1VVFJ2MzB5c0lpYi1md0RwZXlJcW13?oc=5",
+      "source": "Concours.ch",
       "language": "fr",
       "published": "2026-12-01",
       "verified": false
@@ -201,12 +255,30 @@
       "verified": false
     },
     {
+      "id": "97f6b20c22ac5d9a8c",
+      "name": "J Gewinnspiel - Jetzt VIP-Party-Tickets für die Stadtgeflüster-Party im Kursaal gewinnen - Plattform J",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBoR1lxNm5sZmNGOGw4dUY4eDNhVVJJbGduZWFPbEFReEJiMXN4Z2o2SGw0aUc1ZkpmWFNnYVIya1NON3dKQVpGODRHaFM1UXhWeDJB?oc=5",
+      "source": "Plattform J",
+      "language": "de",
+      "published": "2026-11-30",
+      "verified": false
+    },
+    {
       "id": "f9a96458ed706ec6ce",
       "name": "Zürich: Junge Musiktalente gewinnen den MKZ Förderpreis Klassik - Nau",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNenRvYWpkREk0SzViS3B6NU1UcG9JRndzZ3hZamRjN1dhS3BWWHp1VDU1dk15YWlIUTV6dllaR25oTmxIcGQzYWZGQXFkSXdxRC1pRUx2TFVlVHpoOVlfaUxhV2RlYmRxeVVpYzF3MXl4X0FSaG5pMDdqTjU4WWZNMHZxWC1Ua0xuZ0thYlNneUFjdnNqbDVkU1ZwemxDSGVDbGZn?oc=5",
       "source": "Nau",
       "language": "de",
       "published": "2026-11-30",
+      "verified": false
+    },
+    {
+      "id": "671c133207b02d3a91",
+      "name": "Adventswettbewerb 2026 - TierWelt – Das Tier- und Naturmagazin",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBJM0pZc0E4YTN0aFdIVElxMUVvSFlsS01jeWRja1hGTGhfaTdRdnNEUTFmTDdiVnE3NkMyckVaam41Vi1COExIenE2QkdDVHlyRzlncjRtQlBfdw?oc=5",
+      "source": "TierWelt – Das Tier- und Naturmagazin",
+      "language": "de",
+      "published": "2026-11-26",
       "verified": false
     },
     {
