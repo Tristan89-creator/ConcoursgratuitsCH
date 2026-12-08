@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T22:23:25+00:00",
+  "updated": "2026-12-08T00:10:27+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
     {
@@ -8,6 +8,15 @@
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMmJacHY3U1NodWZmdVZYMG9lRjdHanFkUmNhaTRiZThaZlBQOW9UdGJ2Q3RoU1NTWUpqQ2RkMnVoazFMSFFVRS1xeVZUQnJ3RXI3Y0tCdXlOSXYyT2Q0QmxyU2YtbmdHRVhHUVU2dHBneW53c2loQ2tyenRZVU1zSXdaSE12Sl9tSmtEeTAtR1huZnB4SUE?oc=5",
       "source": "www.onefm.ch",
       "language": "fr",
+      "published": "2026-12-07",
+      "verified": false
+    },
+    {
+      "id": "06a496c879df9bfb47",
+      "name": "FC Aarau vs. FC Winterthur : Gewinnen Sie Tickets für die Assaman-Lounge - Luzerner Zeitung",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOS2VxLThvcU4yU3VrNkY4dnZqUnJjVmFvazhGQ0NFMXhsWllqSVRDN2hmZWdUaFdPZkw4cFZ3WVpvYmI1amtMQ3dhM0cyaEdobGtzT0FJMU45Rzk4dUVhVGpuNEdLOGJmcjNCVkxteFNqT096SVQ4a09qc0Z2WnQ5OEJGeXpJWlp2Y3NwcHFvbDVsSk8tS1RvTVM0T1NzdGcxY2xqNm4xeEhNR1RGbHZiZngzN0JPOV90T3I4?oc=5",
+      "source": "Luzerner Zeitung",
+      "language": "de",
       "published": "2026-12-07",
       "verified": false
     },
@@ -45,15 +54,6 @@
       "source": "SRF",
       "language": "de",
       "published": "2026-12-05",
-      "verified": false
-    },
-    {
-      "id": "36f86a85131fc4656e",
-      "name": "Concours & Shopping - carteb.ch",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE16Sk0xak5mdjcweWN2ZVEwMVlFbWpJeU5Kdkd5enVfODRlZ1NzaFUyWUFkRFo3RzFCVEZjOWZHZjdpWXhI?oc=5",
-      "source": "carteb.ch",
-      "language": "fr",
-      "published": "2026-12-04",
       "verified": false
     },
     {
@@ -372,15 +372,6 @@
       "verified": false
     },
     {
-      "id": "4322a888124c060cde",
-      "name": "Un calendrier de l’Avent 100% genevois à gagner sur Radio Lac! - Radio Lac",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPN3kwTnVTWW5POVE5TkRUZS1iRGZFQ0h0dk5uZHpTeTR4cndtLXNvSm9pSkwweWRpNWhFeTlTN0dlY1RKRWk3ZDNDaGJKN0c1VTZSM202SE95ZWk4cUlPRWFfRTlQa2hYVXhoWUwwS2tjZm1pRkdaOVRoOEdYekNuMFVuaV9QajgwS2dpNldTdUJYcF9xdUZUMg?oc=5",
-      "source": "Radio Lac",
-      "language": "fr",
-      "published": "2026-11-20",
-      "verified": false
-    },
-    {
       "id": "ab67bb36da53702d13",
       "name": "EVZ vs. HC Davos: Stehplatz-Tickets zu gewinnen - Badener Tagblatt",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQb1cydTlUdGo1VEVsZnBRSVFRMmUxdDg0LWNkdjB3TmNOX09tN3dXN3hrM0Z5X01INDllY2VXMjdMSXBYZ2daN1RpaGlRdmxYeXEyNkpKdGhTczY4cUpuVmh2VDlsazZQTDJGTmU4Q1prVFRUZVloemJPZHE1cW5hQ3NsZ25nRlZXWFVLUlZoX216elhHRWhsSzRwQ0RrcXc5SnB1UE9mVnUzWVRQT1h6MFkxd2ZCQQ?oc=5",
@@ -589,9 +580,9 @@
     },
     {
       "id": "7c9244ec5a802d35ee",
-      "name": "PayPal-Aktie dennoch etwas höher: Kartellamt sieht freien Wettbewerb gefährdet - finanzen.ch",
+      "name": "PayPal-Aktie dennoch etwas höher: Kartellamt sieht freien Wettbewerb gefährdet - Finanzen.ch",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPdk4tRXotbzExU3NNdHA0aWQxbC1wR2J4TWZ3NkYzaW5jZ09DeWlHNDJfTWdJNmEwYlduckhBZEl4TUxBeWNCSk43UFFqUEFxeUlUemJoOE9nbFdNc0lsWjNYbFVEa2IzRmMwMUFaZ2UzOTFZVmxObmkySmtRRWFaZUprY0lrcFNDa3huSU1yRlFqcjJwMjczRDRPQUYwdzVCRXB5OU1uZURKblFFcEhqY3BXRnBoT2ZjYXhtRXdld2VDbDMxNmNVUEZwcmo?oc=5",
-      "source": "finanzen.ch",
+      "source": "Finanzen.ch",
       "language": "de",
       "published": "2026-11-11",
       "verified": false
