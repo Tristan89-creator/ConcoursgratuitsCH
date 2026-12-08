@@ -1,7 +1,16 @@
 {
-  "updated": "2026-12-08T01:37:19+00:00",
+  "updated": "2026-12-08T03:17:27+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
+    {
+      "id": "d796aace569a3a1b97",
+      "name": "Gewinnen Sie Tickets für das Heimspiel des EHC Olten gegen die GDT Bellinzona - Badener Tagblatt",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQU0VFdXgtdEpZalVnRzRvc0ZmR0xza2R3U09BRkdIN19wR1BZdmphYzdXbFFEbFZvcGQwa183NFh2MlItQ2wxNGVmaE5oV0ZHWGphQmJzYjZCVGZsSlRaVW81ektRYkdrN19JcXBFcGs4U3l5ZlJUTGp0cUlicGhTSkFiLUVKM3ptLXJGZTRZMkk0bV96SHBHTTYtelZLSllNa2cyNDVQbUJVV0k4TFZ6YzRDOGNrbGlNdGpkYmlyWVVnSUtRLUg5Z1AwU3lKVU1USzhXZHdNbw?oc=5",
+      "source": "Badener Tagblatt",
+      "language": "de",
+      "published": "2026-12-08",
+      "verified": false
+    },
     {
       "id": "7af923ab365de958d9",
       "name": "Calendrier de l’Avent One FM, des cadeaux à gagner jusqu’à Noël - www.onefm.ch",
@@ -27,6 +36,15 @@
       "source": "Zürioberland24: News vom Zürcher Oberland",
       "language": "de",
       "published": "2026-12-07",
+      "verified": false
+    },
+    {
+      "id": "5fb8f7983e258d8558",
+      "name": "Concours de l’Avent du 1er au 7 décembre 2026 - Loisirs.ch",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbVBJMjJNUXM1aUlwMTh3cF81LUFsZV9DSENWdGZSZi1BOE16MUlpMnRzMVc1TWJlOFRiaFNuWXVTOXljTXVMXzZzV0xMMVBseDM5Q0VSV2g0SmpLNzNQNk5sU180S0ZHV0d3ZFktVnZoaFQwVTQ2MlFYeVBvUUtybWF6ck56MXhpcXByQ0xB?oc=5",
+      "source": "Loisirs.ch",
+      "language": "fr",
+      "published": "2026-12-06",
       "verified": false
     },
     {
@@ -185,7 +203,7 @@
     {
       "id": "259337e1a475c1b4fd",
       "name": "Heute zu gewinnen: Buch und CD - Zürioberland24: News vom Zürcher Oberland",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5JbURaMTJzRVpZempHWlNQR19OMjlWSXNnaXdNcWJUdHVGSXVzdzg5eHV4azBKQzR3NW5EaUNmcmppR24wamhtUEViOEZkd2JoZFhzUlJlZWxjV1JqRkQxS0hLQkk2RHo2Um9BV2lkdXRBNVdxY3dxdUphaDU?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQOUZ0NE9MUEN0SzlmNFpqNksxYXkyZm9iejBqdGVXU2pVTG1zT01HeGtpeUFzeVZzdm5JdEZHQU8tUDR6NkF4N0JlS2d2MUVWNUlCSTMtajMtYnJqNEhBMUtxZkt5TGpndWhfU1JjSTY5V0lyRm9hcTRqTUZPcDY2a1J3?oc=5",
       "source": "Zürioberland24: News vom Zürcher Oberland",
       "language": "de",
       "published": "2026-12-02",
