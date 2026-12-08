@@ -1,21 +1,21 @@
 {
-  "updated": "2026-12-08T14:32:39+00:00",
+  "updated": "2026-12-08T16:24:13+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
-    {
-      "id": "5fb8f7983e258d8558",
-      "name": "Concours de l’Avent du 1er au 7 décembre 2026 - Loisirs.ch",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbVBJMjJNUXM1aUlwMTh3cF81LUFsZV9DSENWdGZSZi1BOE16MUlpMnRzMVc1TWJlOFRiaFNuWXVTOXljTXVMXzZzV0xMMVBseDM5Q0VSV2g0SmpLNzNQNk5sU180S0ZHV0d3ZFktVnZoaFQwVTQ2MlFYeVBvUUtybWF6ck56MXhpcXByQ0xB?oc=5",
-      "source": "Loisirs.ch",
-      "language": "fr",
-      "published": "2026-12-08",
-      "verified": false
-    },
     {
       "id": "02a4230e21503c68a4",
       "name": "«La force du Concours hippique de Genève, c’est de réunir les Romands» - Tribune de Genève",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOREFaUXRnckt1dU1VSV9ORl9tRUwwZXRFbFM0VjZlaF9mVUxSWE1GZ0lhSmZ1UGFuTWxtbEVGVmQxMlJ6ekdzaUgybGI5MjdocWlOa3JpSmlJb2luTE50Mm8wX1F3VlhnM0FXeWpVY1c4YTlUVi1oc1k0RzJKNHhuR2VNcE54X2d2QlQ2Vw?oc=5",
       "source": "Tribune de Genève",
+      "language": "fr",
+      "published": "2026-12-08",
+      "verified": false
+    },
+    {
+      "id": "5fb8f7983e258d8558",
+      "name": "Concours de l’Avent du 1er au 7 décembre 2026 - Loisirs.ch",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbVBJMjJNUXM1aUlwMTh3cF81LUFsZV9DSENWdGZSZi1BOE16MUlpMnRzMVc1TWJlOFRiaFNuWXVTOXljTXVMXzZzV0xMMVBseDM5Q0VSV2g0SmpLNzNQNk5sU180S0ZHV0d3ZFktVnZoaFQwVTQ2MlFYeVBvUUtybWF6ck56MXhpcXByQ0xB?oc=5",
+      "source": "Loisirs.ch",
       "language": "fr",
       "published": "2026-12-08",
       "verified": false
@@ -84,11 +84,11 @@
       "verified": false
     },
     {
-      "id": "55695a043ea589200d",
-      "name": "Calendrier de l’Avent – 7 décembre : Gagnez 2 entrées aux Bains de Lavey ! - Avantages Familles",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbERJOVRudnNOZlBUbVV6R3ZOdEl1bWpwdEo3WGRUT3NkZkppWnl1aXE3bU81Q180N29xMl9acGU3aXJZalBMN1RHYVZjZDlZS2hmVjd4YTA3UmxLTFF2R0podkdBdUtRc0M2NUFJMlVXZTBBLVpHMkFXdEpwa2hGVE9ZUS1hMVk1Y2NPR0pBcVRBOWpmRUZ0SzM5RDlqVWFIT2V3MTFmTkNMeUE?oc=5",
-      "source": "Avantages Familles",
-      "language": "fr",
+      "id": "c0420919d53f31c0f5",
+      "name": "Gewinnen Sie Family-Tickets für den Weltcup in Adelboden - Plattform J",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9tdjRZakZoeXdVZ1pQWlpTTlpCLVY3S29WSmhDbmRwZXk0QzdxSm5vUmxHZ0dWZF9iMHN0M2phZ2dPQzZieDhhangtaWU1Z3NYTkow?oc=5",
+      "source": "Plattform J",
+      "language": "de",
       "published": "2026-12-07",
       "verified": false
     },
@@ -129,15 +129,6 @@
       "verified": false
     },
     {
-      "id": "59716f071060713e85",
-      "name": "Le Servette Chênois Féminin face au Paris FC deux places à gagner! - Radio Lac",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYm80RndPN2VoVDRma0NuNWExd2Fja3BxQVd2Vmo1dDhuQ3lVUDZFSDBQY19LejFsYWFpN2JuOV9SSjNVaG9IRXktdEpIZF9YWE5QQ2N5RF9YZS1yXzhOQlZpUWRCNk5VRFdrOC1mWTBpWU5hdG5qbS1LQ2pEbEJHQUx5cGNNRFFzdG9EdmtWUjIwSnJmbS14UENzblYyTTZM?oc=5",
-      "source": "Radio Lac",
-      "language": "fr",
-      "published": "2026-12-05",
-      "verified": false
-    },
-    {
       "id": "0d47bfd351863c23bb",
       "name": "Zuschauer-Wettbewerb «Ski Alpin Weltcup» Saison 2026/2027 - SRF",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNnItNnB4SGRXaHN1blBpMjlEY3U2QWRlQVhybm8yZWdsY1B3amhLRWlFVllwamtVcjRwTEJKWkpxSk5jZ1o0cGNnZnhwZFJlVDktOWNaMGNIdWtvMnFSRWtXSUtMMF9YcC05ektQV3NKUUdEQmItdklqeG13UzNUQnBybGIwNUktUmJURkx1YWhFYzFKV3V3REs1bHFwVVRGTWZHeWxFSG1PLUlJ?oc=5",
@@ -153,15 +144,6 @@
       "source": "Zürioberland24: News vom Zürcher Oberland",
       "language": "de",
       "published": "2026-12-05",
-      "verified": false
-    },
-    {
-      "id": "40c76ef4a2fdafbbf7",
-      "name": "Concours : gagne la souris Logitech G502 HERO - Wiamedia",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBKa01qUnlwQmdSN0ljalU4YVVEUkVMMjFOYjJSOWY2Nkk5RVdBeWFObzhneFl0aGRVSjZxdkdCTlJUdE00NnpwMDhSWjhEODZVSS1TVjkySFpSX3EtTFpjWW9qWHhndWlDbXFHY1QwLUxGbzZIRWh5NXFR?oc=5",
-      "source": "Wiamedia",
-      "language": "fr",
-      "published": "2026-12-04",
       "verified": false
     },
     {
@@ -309,15 +291,6 @@
       "verified": false
     },
     {
-      "id": "076c887c480ffadd05",
-      "name": "Concours: «Ray Gunn» - OutNow",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1jNHVmaC1uVDlGTV9sbzc4eVlhR3dfcHBsc1NZVVRnX1ZhbWhWVHdURFV6S05lckNXOElTdVRCNF9HS0VOMkgyTW1qSzdtLW1MU294Q3I0Z1hPZ3JsYWc?oc=5",
-      "source": "OutNow",
-      "language": "fr",
-      "published": "2026-12-02",
-      "verified": false
-    },
-    {
       "id": "259337e1a475c1b4fd",
       "name": "Heute zu gewinnen: Buch und CD - Zürioberland24: News vom Zürcher Oberland",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQOUZ0NE9MUEN0SzlmNFpqNksxYXkyZm9iejBqdGVXU2pVTG1zT01HeGtpeUFzeVZzdm5JdEZHQU8tUDR6NkF4N0JlS2d2MUVWNUlCSTMtajMtYnJqNEhBMUtxZkt5TGpndWhfU1JjSTY5V0lyRm9hcTRqTUZPcDY2a1J3?oc=5",
@@ -367,6 +340,15 @@
       "name": "Calendrier de l’Avent Wiamedia 2026 : un concours par jour - Wiamedia",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBKMDF6eUhaN3o4cFpqbEY3NUtkdzRSTnFraFpDVzFkbWE5LUpXeFVvUEZlQW1RMWtfVnJIZnlna2h0VmJnUy02VWk2V2pLVTFVcVVpbkktZGk0bVRVRTBKSmR1TnZGVXhsVl9nVjRFREJsV05OVk5MOQ?oc=5",
       "source": "Wiamedia",
+      "language": "fr",
+      "published": "2026-11-30",
+      "verified": false
+    },
+    {
+      "id": "6d083e6a438edd0899",
+      "name": "Concours Gottéron - Charmey.ch",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBHS0QwMWpUSjhyRmpXZmRKUE5rMkEweFRLMndwTkstYXptUF90MWo4MVNqSnZYTWdfNVAtU3NLb2FWZld6dWhzV2Z0US1HbDU1cGJJ?oc=5",
+      "source": "Charmey.ch",
       "language": "fr",
       "published": "2026-11-30",
       "verified": false
