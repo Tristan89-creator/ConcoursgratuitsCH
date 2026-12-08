@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T16:24:13+00:00",
+  "updated": "2026-12-08T18:05:56+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
     {
@@ -79,6 +79,15 @@
       "name": "125 ans des CFF: concours «Voyages découvertes historiques. - SBB",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBObUdHc0FGc01oS25mZ2JaMXNuQk1ZenRfbmtIXzJ3a3ZIVTk5SkJWM0phUHlqWWM4dWdqU0s1aEg5YnowdmdTYl9QaWxXYVpJWTFITVpka3ZSUXVaV0VhMjVmMktqQmhhZDFHWjZoanE2NU1UY2hmWGE0X2dxZw?oc=5",
       "source": "SBB",
+      "language": "fr",
+      "published": "2026-12-07",
+      "verified": false
+    },
+    {
+      "id": "55695a043ea589200d",
+      "name": "Calendrier de l’Avent – 7 décembre : Gagnez 2 entrées aux Bains de Lavey ! - Avantages Familles",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbERJOVRudnNOZlBUbVV6R3ZOdEl1bWpwdEo3WGRUT3NkZkppWnl1aXE3bU81Q180N29xMl9acGU3aXJZalBMN1RHYVZjZDlZS2hmVjd4YTA3UmxLTFF2R0podkdBdUtRc0M2NUFJMlVXZTBBLVpHMkFXdEpwa2hGVE9ZUS1hMVk1Y2NPR0pBcVRBOWpmRUZ0SzM5RDlqVWFIT2V3MTFmTkNMeUE?oc=5",
+      "source": "Avantages Familles",
       "language": "fr",
       "published": "2026-12-07",
       "verified": false
@@ -336,19 +345,19 @@
       "verified": false
     },
     {
+      "id": "d2b0290398adb714f0",
+      "name": "Concours: «LEGO Batman: Legacy of the Dark Knight» - OutNow",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBJMlNHay1KSGY1eUllS0lyUHFZRHJRaFhfdHV4QldSeGdHZHJpY0ZDNElSYzREbGNXU3g5aE44Vk1RRGhMYmlGeldUSUQzT045UHBaZHRVaEJIRmtsYXhGUTVFVFZ6by1aUUk5YkpETGdKcVZSdnQ5WmhhbmR5UQ?oc=5",
+      "source": "OutNow",
+      "language": "fr",
+      "published": "2026-12-01",
+      "verified": false
+    },
+    {
       "id": "4afa704685265ae708",
       "name": "Calendrier de l’Avent Wiamedia 2026 : un concours par jour - Wiamedia",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBKMDF6eUhaN3o4cFpqbEY3NUtkdzRSTnFraFpDVzFkbWE5LUpXeFVvUEZlQW1RMWtfVnJIZnlna2h0VmJnUy02VWk2V2pLVTFVcVVpbkktZGk0bVRVRTBKSmR1TnZGVXhsVl9nVjRFREJsV05OVk5MOQ?oc=5",
       "source": "Wiamedia",
-      "language": "fr",
-      "published": "2026-11-30",
-      "verified": false
-    },
-    {
-      "id": "6d083e6a438edd0899",
-      "name": "Concours Gottéron - Charmey.ch",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBHS0QwMWpUSjhyRmpXZmRKUE5rMkEweFRLMndwTkstYXptUF90MWo4MVNqSnZYTWdfNVAtU3NLb2FWZld6dWhzV2Z0US1HbDU1cGJJ?oc=5",
-      "source": "Charmey.ch",
       "language": "fr",
       "published": "2026-11-30",
       "verified": false
@@ -637,15 +646,6 @@
       "name": "Gewinnen Sie den offiziellen Schwingerkalender 2027 - BauernZeitung",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9lTTZvM1JqUllJSnVMWjdYb09heHZ0TThKdWJGWXQ1cDdockVOa1pvNnk1dUczWS1uOTdxb1ctaGlZVW4xR3BKNzNIRlFobW9pQmdRWWJJTng1cVg0OVQ0SG5lT3o4Um43ZG9TdmhwZ0Jrd3IxLV9qUg?oc=5",
       "source": "BauernZeitung",
-      "language": "de",
-      "published": "2026-11-16",
-      "verified": false
-    },
-    {
-      "id": "d1420da03787562270",
-      "name": "Zürich: KI-Lerncoach und MusikSpitex gewinnen Age Innovation Prize - Nau",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZjJGWVFDak9fOHB2SS1EUG1wVVctNmNya21odEtJTXBraHpQbGc2bHlaZ2hYUFYtRUsxWk50NWJLOVF0blBvQnViSmVMRXhJQTQwUVlXNTd2R0pzcUVKUXVCcWJSTWpwLXVIdTQ0MkE5dFZLR3Fjd0g3Y3NyemZ1b3M0Smd4LWt3YzFXaXFCOXpWLWtPRTlyWkRtbTFrZjlvV09iTHBsZw?oc=5",
-      "source": "Nau",
       "language": "de",
       "published": "2026-11-16",
       "verified": false
