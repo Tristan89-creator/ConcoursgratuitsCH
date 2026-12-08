@@ -1,7 +1,16 @@
 {
-  "updated": "2026-12-08T21:07:43+00:00",
+  "updated": "2026-12-08T22:11:40+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
+    {
+      "id": "02a4230e21503c68a4",
+      "name": "«La force du Concours hippique de Genève, c’est de réunir les Romands» - Tribune de Genève",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOREFaUXRnckt1dU1VSV9ORl9tRUwwZXRFbFM0VjZlaF9mVUxSWE1GZ0lhSmZ1UGFuTWxtbEVGVmQxMlJ6ekdzaUgybGI5MjdocWlOa3JpSmlJb2luTE50Mm8wX1F3VlhnM0FXeWpVY1c4YTlUVi1oc1k0RzJKNHhuR2VNcE54X2d2QlQ2Vw?oc=5",
+      "source": "Tribune de Genève",
+      "language": "fr",
+      "published": "2026-12-08",
+      "verified": false
+    },
     {
       "id": "5fb8f7983e258d8558",
       "name": "Concours de l’Avent du 1er au 7 décembre 2026 - Loisirs.ch",
@@ -48,6 +57,15 @@
       "verified": false
     },
     {
+      "id": "80eb39172ffc9e7052",
+      "name": "Des cartes cadeaux Migros à gagner | Famigros - migros.ch",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9lM2gtQ1ZvWU5GMGx4UGJUTjl5ci12a1VmTUlpU2llS3ZxTTVnbDZvWmpGMUVSdmFWTGdfX29COHhPSHNmRmRuaGFhYXdBMVBmQ2xxR2JTU0dNck5iTjd5VXJ0cl9MX19OcWxWeEhoMFMzc1ZCUk5laGZ3?oc=5",
+      "source": "migros.ch",
+      "language": "fr",
+      "published": "2026-12-07",
+      "verified": false
+    },
+    {
       "id": "7af923ab365de958d9",
       "name": "Calendrier de l’Avent One FM, des cadeaux à gagner jusqu’à Noël - www.onefm.ch",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMmJacHY3U1NodWZmdVZYMG9lRjdHanFkUmNhaTRiZThaZlBQOW9UdGJ2Q3RoU1NTWUpqQ2RkMnVoazFMSFFVRS1xeVZUQnJ3RXI3Y0tCdXlOSXYyT2Q0QmxyU2YtbmdHRVhHUVU2dHBneW53c2loQ2tyenRZVU1zSXdaSE12Sl9tSmtEeTAtR1huZnB4SUE?oc=5",
@@ -66,20 +84,11 @@
       "verified": false
     },
     {
-      "id": "6f5caa896b8416e639",
-      "name": "125 ans des CFF: concours «Voyages découvertes historiques. - SBB",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBObUdHc0FGc01oS25mZ2JaMXNuQk1ZenRfbmtIXzJ3a3ZIVTk5SkJWM0phUHlqWWM4dWdqU0s1aEg5YnowdmdTYl9QaWxXYVpJWTFITVpka3ZSUXVaV0VhMjVmMktqQmhhZDFHWjZoanE2NU1UY2hmWGE0X2dxZw?oc=5",
-      "source": "SBB",
-      "language": "fr",
-      "published": "2026-12-07",
-      "verified": false
-    },
-    {
-      "id": "55695a043ea589200d",
-      "name": "Calendrier de l’Avent – 7 décembre : Gagnez 2 entrées aux Bains de Lavey ! - Avantages Familles",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbERJOVRudnNOZlBUbVV6R3ZOdEl1bWpwdEo3WGRUT3NkZkppWnl1aXE3bU81Q180N29xMl9acGU3aXJZalBMN1RHYVZjZDlZS2hmVjd4YTA3UmxLTFF2R0podkdBdUtRc0M2NUFJMlVXZTBBLVpHMkFXdEpwa2hGVE9ZUS1hMVk1Y2NPR0pBcVRBOWpmRUZ0SzM5RDlqVWFIT2V3MTFmTkNMeUE?oc=5",
-      "source": "Avantages Familles",
-      "language": "fr",
+      "id": "c0420919d53f31c0f5",
+      "name": "Gewinnen Sie Family-Tickets für den Weltcup in Adelboden - Plattform J",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9tdjRZakZoeXdVZ1pQWlpTTlpCLVY3S29WSmhDbmRwZXk0QzdxSm5vUmxHZ0dWZF9iMHN0M2phZ2dPQzZieDhhangtaWU1Z3NYTkow?oc=5",
+      "source": "Plattform J",
+      "language": "de",
       "published": "2026-12-07",
       "verified": false
     },
@@ -90,15 +99,6 @@
       "source": "Zürioberland24: News vom Zürcher Oberland",
       "language": "de",
       "published": "2026-12-07",
-      "verified": false
-    },
-    {
-      "id": "80eb39172ffc9e7052",
-      "name": "Des cartes cadeaux Migros à gagner | Famigros - migros.ch",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9lM2gtQ1ZvWU5GMGx4UGJUTjl5ci12a1VmTUlpU2llS3ZxTTVnbDZvWmpGMUVSdmFWTGdfX29COHhPSHNmRmRuaGFhYXdBMVBmQ2xxR2JTU0dNck5iTjd5VXJ0cl9MX19OcWxWeEhoMFMzc1ZCUk5laGZ3?oc=5",
-      "source": "migros.ch",
-      "language": "fr",
-      "published": "2026-12-06",
       "verified": false
     },
     {
@@ -237,15 +237,6 @@
       "verified": false
     },
     {
-      "id": "529125acb047d35f02",
-      "name": "Concours: «Practical Magic 2» - OutNow",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBac1VLRUJGYjhXOVpHbklFdkNXRXhBOW9QQU1OVGpUM1ZnNGNDMGpGMVJab2EtU3Y5YkU5REVISW5Pd3pYUWMwcTlnRXB6Zk1QbUthNGxuLXl0VmtMYnRFUzFraE1zWHlo?oc=5",
-      "source": "OutNow",
-      "language": "fr",
-      "published": "2026-12-03",
-      "verified": false
-    },
-    {
       "id": "496fd8dacb4f08a26b",
       "name": "Heute zu gewinnen: 2 Gutscheine von Nuggis&more - Zürioberland24: News vom Zürcher Oberland",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTDB1eVNJOEZkSzg2TzhQYjFGbS15aDFnQ0NSSVJMSFZUb1BwTEQzTW96WUZDUUhYTFhkaFhkc0Y1VGtEbU9kNE51NjZCMjBza19JTjExUElwNDZLV0dKOWNiX1VXLWFyQ0RHdzhyNm5JWDR2QUpVbXVZRHFhdi0tQ1VaMkpIRklPMmFoTnE1VTljODg?oc=5",
@@ -318,15 +309,6 @@
       "verified": false
     },
     {
-      "id": "261f7cabd42fba3524",
-      "name": "Le jeu concours - Maître Macaron",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBkajN5NmtYbjR5MDFQRUdMbnJJYWc4eVJnTkFTck4xNlZxemNkTWgxczRpdEIwb0JVTG9RNE1iNjBLQ2dDc3VhbA?oc=5",
-      "source": "Maître Macaron",
-      "language": "fr",
-      "published": "2026-12-01",
-      "verified": false
-    },
-    {
       "id": "7e0e25c1e53b716150",
       "name": "Concours : Gagnez des invitations pour le film » ASTERIX – LE ROYAUME DE NUBIE » - Daily Movies",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSUs5bi05bDQ1VURNVW0yWFRRX0w4dkpVODdSVHU3S2JtWHByNGF5dXFzcHpZZjJQcWhJNW94WHJtcVlEQk5PQ3BFaGxWWmhwa3cxY2FUZkgyaXZkWHlyNVFzZ1BkMzZGY2swVl9IaERUUnhKVEVNQ2UwQVFfcEIwbzJXNmpnTjVMYXhFYWZPMErSAZYBQVVfeXFMT2Vrcl9NdS1vUFN0R2xuRGZpcjVvclI0ZmNxdk5FVDFJUlRiSFg4ODUtYk80R2JvWlYzQUEzenpub1M5VjRDQWtzRVA1ZjRZSVpJaFZlZ3lRaWVnTXAxUUhNUzRuZDVpZGthQjlNUDZEd21vTjVPZHphSHNFc3BuZlZFTHJUdklrdmRCZWZQSE1jLWU1MzRB?oc=5",
@@ -336,10 +318,10 @@
       "verified": false
     },
     {
-      "id": "d2b0290398adb714f0",
-      "name": "Concours: «LEGO Batman: Legacy of the Dark Knight» - OutNow",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBJMlNHay1KSGY1eUllS0lyUHFZRHJRaFhfdHV4QldSeGdHZHJpY0ZDNElSYzREbGNXU3g5aE44Vk1RRGhMYmlGeldUSUQzT045UHBaZHRVaEJIRmtsYXhGUTVFVFZ6by1aUUk5YkpETGdKcVZSdnQ5WmhhbmR5UQ?oc=5",
-      "source": "OutNow",
+      "id": "261f7cabd42fba3524",
+      "name": "Le jeu concours - Maître Macaron",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBkajN5NmtYbjR5MDFQRUdMbnJJYWc4eVJnTkFTck4xNlZxemNkTWgxczRpdEIwb0JVTG9RNE1iNjBLQ2dDc3VhbA?oc=5",
+      "source": "Maître Macaron",
       "language": "fr",
       "published": "2026-12-01",
       "verified": false
@@ -349,6 +331,15 @@
       "name": "Calendrier de l’Avent Wiamedia 2026 : un concours par jour - Wiamedia",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBKMDF6eUhaN3o4cFpqbEY3NUtkdzRSTnFraFpDVzFkbWE5LUpXeFVvUEZlQW1RMWtfVnJIZnlna2h0VmJnUy02VWk2V2pLVTFVcVVpbkktZGk0bVRVRTBKSmR1TnZGVXhsVl9nVjRFREJsV05OVk5MOQ?oc=5",
       "source": "Wiamedia",
+      "language": "fr",
+      "published": "2026-11-30",
+      "verified": false
+    },
+    {
+      "id": "6d083e6a438edd0899",
+      "name": "Concours Gottéron - Charmey.ch",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBHS0QwMWpUSjhyRmpXZmRKUE5rMkEweFRLMndwTkstYXptUF90MWo4MVNqSnZYTWdfNVAtU3NLb2FWZld6dWhzV2Z0US1HbDU1cGJJ?oc=5",
+      "source": "Charmey.ch",
       "language": "fr",
       "published": "2026-11-30",
       "verified": false
@@ -385,15 +376,6 @@
       "name": "Concours: Dessine ton Noël de rêve - La Côte",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcDNKR0g1RTN2cG1qVEdEczFhSTRPWFFhZjZYZ0tub2xnTmt1YXR0aEsxcEk2YmZFQ2JJLTJhMUVTQWo4VVBuMFJ0MUxnSnBZWFMwQWRHQ25UYU9Hd1N6UHVxUVppbVRwVnlxTlMxelJiMkFFUFZLdnhEUzR2dmVrR0NFOVBHMUJfN1h1Vg?oc=5",
       "source": "La Côte",
-      "language": "fr",
-      "published": "2026-11-26",
-      "verified": false
-    },
-    {
-      "id": "534e8079a90a9418f8",
-      "name": "Participer au concours - UCOM Martigny",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE51WWEtZFJmbGZsYlRjQkliNDFoR0tEMXhjNGVMZERHYzR6Tlg0SGlXQlFXaWZXYXRZVXlGeWJLTlpRV1ZXVUplQ2R5Ymh2OHExbEJFcDZYVWdMT0Fz?oc=5",
-      "source": "UCOM Martigny",
       "language": "fr",
       "published": "2026-11-26",
       "verified": false
@@ -471,15 +453,6 @@
       "verified": false
     },
     {
-      "id": "beeaecc38df4179993",
-      "name": "Calendrier de l’Avent 2026, 25 jours de cadeaux à gagner - Socialize Magazine",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOaWRkSjBZSTVRR1RXOU02SElpalRaVWFsZmU0RFRRR3V6Q2pXVkh3aGwzNUNoTTlXYWRGbkViaUZaNjlRajNWOGJmSjIzOFFBZ3BnRm9XaFlRckZ0dXFhd1E3ckxoY3Qwc1R3QkYya1Q0TFQzQm9wdm1RWmloeDlHYXhZemtKMXpuYmd4dVRpNA?oc=5",
-      "source": "Socialize Magazine",
-      "language": "fr",
-      "published": "2026-11-23",
-      "verified": false
-    },
-    {
       "id": "f1f224a77535a8bfdc",
       "name": "5 x 2 Sitzplatztickets für FC St. Gallen 1879 vs. FC Vaduz zu gewinnen! - Aargauer Zeitung",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5VdTlhMkswQnNBdkNrS1FTVm83Q09xdENlZmRVNXd6by1melBlUXI0SVE0X0VRRzNnMGlNbTBPUjI0cm0yQ21SUmdhcUwyNXBDNDlLeHUzc3h5bWJBc09OZFcxRHkxSHpjQnZLbDVZOGlpeUNWaGtxMg?oc=5",
@@ -540,15 +513,6 @@
       "source": "TF1+",
       "language": "fr",
       "published": "2026-11-19",
-      "verified": false
-    },
-    {
-      "id": "28aa50d55acf06f5a6",
-      "name": "Concours: «I Play Rocky» - OutNow",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4teVBtNkI3b2EyckV4S3VpeFRheEFuYzB2eWFqeG15N3gybDdjei12S2tqakZMRlZnRmdsVjlPd0wtbmJidkQxQzBVVk9ZM2xGQi1aNElramRVN1p2ZzVJeEJ3?oc=5",
-      "source": "OutNow",
-      "language": "fr",
-      "published": "2026-11-18",
       "verified": false
     },
     {
@@ -651,6 +615,15 @@
       "verified": false
     },
     {
+      "id": "d1420da03787562270",
+      "name": "Zürich: KI-Lerncoach und MusikSpitex gewinnen Age Innovation Prize - Nau",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZjJGWVFDak9fOHB2SS1EUG1wVVctNmNya21odEtJTXBraHpQbGc2bHlaZ2hYUFYtRUsxWk50NWJLOVF0blBvQnViSmVMRXhJQTQwUVlXNTd2R0pzcUVKUXVCcWJSTWpwLXVIdTQ0MkE5dFZLR3Fjd0g3Y3NyemZ1b3M0Smd4LWt3YzFXaXFCOXpWLWtPRTlyWkRtbTFrZjlvV09iTHBsZw?oc=5",
+      "source": "Nau",
+      "language": "de",
+      "published": "2026-11-16",
+      "verified": false
+    },
+    {
       "id": "cb17d31e9f0c540f60",
       "name": "2 Tickets für die Silvesterparty im Gaswerk Seewen zu gewinnen! - www.bote.ch",
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPRXUxd2JaRzFDcXRnRTc2Qzlsb2FXVm8wZUdrQUlqTjRoUEhJUFJlOXY0V29sZnRmdTd5SWVQSU05aktjaTVnVWxlWS1IRXRnSWtqMWIwbmd1NXE1UVJ0TkdOVWQ3dUFDc3RLZzlWeldmVG05WkVCMk1CamYzVE5BQVpJRlFOX1BCdkRJcVZMUS1oSldiMm12Uk1mYmJBU3h4UW85MkRYRXZfaUVCUHVoUGVIeTE5c01rMTVyNWpmQ1pFQVBsekRwMzlJbDdFQ0FpUmFNY1JhRkw?oc=5",
@@ -719,6 +692,15 @@
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8yOFJ5aXYzN3NwLWNuWXFDbnhBUGlXODk1RmdrZEYxZEEtSjhLMFhBd2VMbmpiU0NLV2dZT25YMGdGY3pPTTNicDZiQVRSZw?oc=5",
       "source": "UCOM Martigny",
       "language": "fr",
+      "published": "2026-11-11",
+      "verified": false
+    },
+    {
+      "id": "7c9244ec5a802d35ee",
+      "name": "PayPal-Aktie dennoch etwas höher: Kartellamt sieht freien Wettbewerb gefährdet - Finanzen.ch",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPdk4tRXotbzExU3NNdHA0aWQxbC1wR2J4TWZ3NkYzaW5jZ09DeWlHNDJfTWdJNmEwYlduckhBZEl4TUxBeWNCSk43UFFqUEFxeUlUemJoOE9nbFdNc0lsWjNYbFVEa2IzRmMwMUFaZ2UzOTFZVmxObmkySmtRRWFaZUprY0lrcFNDa3huSU1yRlFqcjJwMjczRDRPQUYwdzVCRXB5OU1uZURKblFFcEhqY3BXRnBoT2ZjYXhtRXdld2VDbDMxNmNVUEZwcmo?oc=5",
+      "source": "Finanzen.ch",
+      "language": "de",
       "published": "2026-11-11",
       "verified": false
     },
