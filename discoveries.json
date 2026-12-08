@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T18:05:56+00:00",
+  "updated": "2026-12-08T19:20:50+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
     {
@@ -300,6 +300,15 @@
       "verified": false
     },
     {
+      "id": "076c887c480ffadd05",
+      "name": "Concours: «Ray Gunn» - OutNow",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1jNHVmaC1uVDlGTV9sbzc4eVlhR3dfcHBsc1NZVVRnX1ZhbWhWVHdURFV6S05lckNXOElTdVRCNF9HS0VOMkgyTW1qSzdtLW1MU294Q3I0Z1hPZ3JsYWc?oc=5",
+      "source": "OutNow",
+      "language": "fr",
+      "published": "2026-12-02",
+      "verified": false
+    },
+    {
       "id": "259337e1a475c1b4fd",
       "name": "Heute zu gewinnen: Buch und CD - Zürioberland24: News vom Zürcher Oberland",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQOUZ0NE9MUEN0SzlmNFpqNksxYXkyZm9iejBqdGVXU2pVTG1zT01HeGtpeUFzeVZzdm5JdEZHQU8tUDR6NkF4N0JlS2d2MUVWNUlCSTMtajMtYnJqNEhBMUtxZkt5TGpndWhfU1JjSTY5V0lyRm9hcTRqTUZPcDY2a1J3?oc=5",
@@ -475,6 +484,15 @@
       "name": "Un noël magique, avec à la clef, une voiture à gagner ! - Le Câro Bulle",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4zRUEtQUEtMHZmZWExYzdVbzdnRlpHcnV5Y2czLWFNRVJKd3JhUldBT1NBRUI0YmdZX2w2S094V2tfWlZfalJKYlc0c1pyRlFWZmpEV3ZyNUJfSzF2b2xIZ1BycURHQQ?oc=5",
       "source": "Le Câro Bulle",
+      "language": "fr",
+      "published": "2026-11-23",
+      "verified": false
+    },
+    {
+      "id": "beeaecc38df4179993",
+      "name": "Calendrier de l’Avent 2026, 25 jours de cadeaux à gagner - Socialize Magazine",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOaWRkSjBZSTVRR1RXOU02SElpalRaVWFsZmU0RFRRR3V6Q2pXVkh3aGwzNUNoTTlXYWRGbkViaUZaNjlRajNWOGJmSjIzOFFBZ3BnRm9XaFlRckZ0dXFhd1E3ckxoY3Qwc1R3QkYya1Q0TFQzQm9wdm1RWmloeDlHYXhZemtKMXpuYmd4dVRpNA?oc=5",
+      "source": "Socialize Magazine",
       "language": "fr",
       "published": "2026-11-23",
       "verified": false
@@ -719,6 +737,15 @@
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8yOFJ5aXYzN3NwLWNuWXFDbnhBUGlXODk1RmdrZEYxZEEtSjhLMFhBd2VMbmpiU0NLV2dZT25YMGdGY3pPTTNicDZiQVRSZw?oc=5",
       "source": "UCOM Martigny",
       "language": "fr",
+      "published": "2026-11-11",
+      "verified": false
+    },
+    {
+      "id": "7c9244ec5a802d35ee",
+      "name": "PayPal-Aktie dennoch etwas höher: Kartellamt sieht freien Wettbewerb gefährdet - Finanzen.ch",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPdk4tRXotbzExU3NNdHA0aWQxbC1wR2J4TWZ3NkYzaW5jZ09DeWlHNDJfTWdJNmEwYlduckhBZEl4TUxBeWNCSk43UFFqUEFxeUlUemJoOE9nbFdNc0lsWjNYbFVEa2IzRmMwMUFaZ2UzOTFZVmxObmkySmtRRWFaZUprY0lrcFNDa3huSU1yRlFqcjJwMjczRDRPQUYwdzVCRXB5OU1uZURKblFFcEhqY3BXRnBoT2ZjYXhtRXdld2VDbDMxNmNVUEZwcmo?oc=5",
+      "source": "Finanzen.ch",
+      "language": "de",
       "published": "2026-11-11",
       "verified": false
     },
