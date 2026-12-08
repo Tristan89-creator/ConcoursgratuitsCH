@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T09:29:05+00:00",
+  "updated": "2026-12-08T11:15:11+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
     {
@@ -17,6 +17,24 @@
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOREFaUXRnckt1dU1VSV9ORl9tRUwwZXRFbFM0VjZlaF9mVUxSWE1GZ0lhSmZ1UGFuTWxtbEVGVmQxMlJ6ekdzaUgybGI5MjdocWlOa3JpSmlJb2luTE50Mm8wX1F3VlhnM0FXeWpVY1c4YTlUVi1oc1k0RzJKNHhuR2VNcE54X2d2QlQ2Vw?oc=5",
       "source": "Tribune de Genève",
       "language": "fr",
+      "published": "2026-12-08",
+      "verified": false
+    },
+    {
+      "id": "463677e37d9f7273c3",
+      "name": "Concours : Gagnez des invitations pour le film « WILDWOOD, LA PROPHETIE DE LA FORET » : - Daily Movies",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPLUVKZ1FoMGdpMUs2OUpnSFNEdU95bkwwUEtaSklEXzBmZ1FBajZuT0dIMW1PSjRFdXBic29wYjNLOUt1bXdnVFdvc09aNmhFaGVwQl9XdXFRTEZrTERCd1g0UVpYUldJMmtjelV3dWNiSS1pOUFBUzZ4MmVzeDBMTkFjTU9KdVpDd2kyQjVGazFfRHNtWGNMaGR5MVB2NGI3ajB2LUNuSm95Z9IBrwFBVV95cUxNa0g1dUVHeXEwYWJMNDcxVmhsSWF3T0xlalFoY0gtUzRnZEhSMG9EbVZRdG9jU0t5cTJjSjBDQkNDRUhxZ2dxeWk1WVdSektmQU1ySnVjV0VXaGZhNy0ySUdCSVJDQkNncnVKQjhLV1N6UGQxMnJONjBqd29sS1NwbW1oUGQ4SGNMVDVBYjliaHhPRndtcWlJTVFaRkFCSktRRjRZOWJfR2hpRzZveXlV?oc=5",
+      "source": "Daily Movies",
+      "language": "fr",
+      "published": "2026-12-08",
+      "verified": false
+    },
+    {
+      "id": "8f21514f95b484fd3e",
+      "name": "Gewinnen Sie Tickets für das Heimspiel des EHC Olten gegen die GDT Bellinzona - St. Galler Tagblatt",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNLUI2eVFRM1ZXcVpDT3JMRmpyNnlYRzhrdkhtdDhQLVBEbExWT1hBYm5MX1FiQ3hENno0MC1oVGJabkw1eUw1RHVXcHdySHUxakwzVVc1bjB0LXJOdDR5bDZmaERHX1ZkR0JXSWZQSmVfeVZZUUhGS1diREdiRVJBOFRNbGN2T0k5SlpDaFZtNnA1QUFTdTZmSmVjb0lmamg5LVluXy1RRnF1VUhWNm9FM19VWEdiUDVVNWZEMWg5SFByOG1KV0lwa2Jwa3hsdw?oc=5",
+      "source": "St. Galler Tagblatt",
+      "language": "de",
       "published": "2026-12-08",
       "verified": false
     },
@@ -61,6 +79,15 @@
       "name": "Calendrier de l’Avent One FM, des cadeaux à gagner jusqu’à Noël - www.onefm.ch",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMmJacHY3U1NodWZmdVZYMG9lRjdHanFkUmNhaTRiZThaZlBQOW9UdGJ2Q3RoU1NTWUpqQ2RkMnVoazFMSFFVRS1xeVZUQnJ3RXI3Y0tCdXlOSXYyT2Q0QmxyU2YtbmdHRVhHUVU2dHBneW53c2loQ2tyenRZVU1zSXdaSE12Sl9tSmtEeTAtR1huZnB4SUE?oc=5",
       "source": "www.onefm.ch",
+      "language": "fr",
+      "published": "2026-12-07",
+      "verified": false
+    },
+    {
+      "id": "f1b1e1f58b4af69da3",
+      "name": "Concours : gagne un panettone Olivieri et un Franciacorta - Wiamedia",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUk8xS1p6dEdrOHBzNDR6M2lpbWhPUWJmak8zVEdzbDYwdllJRXpnSF9GM19jbFpqaWVOYlhYcXE2TV9ucU5PWWtfMzZxNWdVdDhpT0p2Zk9ORDJKVGNaYmNpVnBQZFh6dWpkdzVSMk4xZUFhc3dZSlZaN0pmNGVYaG1IaWhObHNpcEh5bjhOMHV5X0gxZ3Zia0VR?oc=5",
+      "source": "Wiamedia",
       "language": "fr",
       "published": "2026-12-07",
       "verified": false
@@ -115,6 +142,15 @@
       "name": "Zuschauer-Wettbewerb «Ski Alpin Weltcup» Saison 2026/2027 - SRF",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNnItNnB4SGRXaHN1blBpMjlEY3U2QWRlQVhybm8yZWdsY1B3amhLRWlFVllwamtVcjRwTEJKWkpxSk5jZ1o0cGNnZnhwZFJlVDktOWNaMGNIdWtvMnFSRWtXSUtMMF9YcC05ektQV3NKUUdEQmItdklqeG13UzNUQnBybGIwNUktUmJURkx1YWhFYzFKV3V3REs1bHFwVVRGTWZHeWxFSG1PLUlJ?oc=5",
       "source": "SRF",
+      "language": "de",
+      "published": "2026-12-05",
+      "verified": false
+    },
+    {
+      "id": "28610c3d15f4dd4a5f",
+      "name": "Heute zu gewinnen: Restaurant-Gutschein - Zürioberland24: News vom Zürcher Oberland",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPd3BPRnVpemNkUkh5b0NzSlRueHRveEszaVlwRTEzUVJ3ZzFLWGhNRGtHWnZvaUlMaXBTLV95T0pqazlBWE1WeDRHMmxqaUFDeVA2dE11UDZrZHBRSm53ejFDTTVPMXlXOHgySS1FVFVJdGRkOFdMTFJZT3VVNUJWS3RhT1hXWU91?oc=5",
+      "source": "Zürioberland24: News vom Zürcher Oberland",
       "language": "de",
       "published": "2026-12-05",
       "verified": false
@@ -300,15 +336,6 @@
       "verified": false
     },
     {
-      "id": "ba3968bbc30bfddbbe",
-      "name": "Concours: Six hockeyeurs romands dévoilent leur Cheat Meal - Le Matin",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNmgtNS1RLUpJV1p3V3o4S3B5c0JkNTBSODJRd2VCUERkRFhfbmhaWGxkU25kclJnd2d0YWJhYm1VRkhIeVh5NVZiXzlvb1pEcWF6SzV6cm9Fck4ySS1ONzlUaGk4RlE5NXJPT3daOUpjQVFCdzRLSDhqdWwzNWtsWGJURmQ1LXQtdldyVjlPczRWVm5Pa2xUTVZtTFE?oc=5",
-      "source": "Le Matin",
-      "language": "fr",
-      "published": "2026-12-01",
-      "verified": false
-    },
-    {
       "id": "1ee0d8c54f4b28deaf",
       "name": "Calendrier de l’Avent – Gagnez un billet à gratter « Calendrier de l’Avent » avec plus de 54 MILLIONS DE FRANCS de gains - Avantages Familles",
       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxORHJ0cVA0OFRxT1QtNjlhWlc1X1Y0MThYNmVtM2lGZzRKZ1VKbm9rdGlUeHYyRjRvRVBlWWY4QWxJeFFfMUpWYmF2QWNRSFNLb29VdWtlVE5PZXlnbWpIUTM3NVo1NTZaN29TNmVESkZheHM5VGRDcnRPV1RuejU3UDFfTWY2RGx5YkVfX095d0Z2NWxFWHI5UzdXVExPWVZZb3lVbWJNWUJqTHQzQzNRM05fYllvRHduRUpZdUhWX28yaWxzTGJsM01IZU9pSVF1Wk9NR2w4YlFyN3dpNVhvbTJDMkdlQmc?oc=5",
@@ -336,15 +363,6 @@
       "verified": false
     },
     {
-      "id": "28610c3d15f4dd4a5f",
-      "name": "Heute zu gewinnen: Restaurant-Gutschein - Zürioberland24: News vom Zürcher Oberland",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPd3BPRnVpemNkUkh5b0NzSlRueHRveEszaVlwRTEzUVJ3ZzFLWGhNRGtHWnZvaUlMaXBTLV95T0pqazlBWE1WeDRHMmxqaUFDeVA2dE11UDZrZHBRSm53ejFDTTVPMXlXOHgySS1FVFVJdGRkOFdMTFJZT3VVNUJWS3RhT1hXWU91?oc=5",
-      "source": "Zürioberland24: News vom Zürcher Oberland",
-      "language": "de",
-      "published": "2026-12-01",
-      "verified": false
-    },
-    {
       "id": "4afa704685265ae708",
       "name": "Calendrier de l’Avent Wiamedia 2026 : un concours par jour - Wiamedia",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBKMDF6eUhaN3o4cFpqbEY3NUtkdzRSTnFraFpDVzFkbWE5LUpXeFVvUEZlQW1RMWtfVnJIZnlna2h0VmJnUy02VWk2V2pLVTFVcVVpbkktZGk0bVRVRTBKSmR1TnZGVXhsVl9nVjRFREJsV05OVk5MOQ?oc=5",
@@ -363,19 +381,19 @@
       "verified": false
     },
     {
+      "id": "08b77db48d181a35f4",
+      "name": "Leichte Sprache | Lehrer aus Baden-Württemberg und Rheinland-Pfalz gewinnen den Lehr·kräfte·preis - SWR",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNVQ5OWpJYVFlTDRlcDhHdjJjc0JQY1pQWS1kaHJKbDlxaUU5UzF2TEllbEFvdWFUWWoycUNuRG9nZ3Y4U2NpTWJpS2VjVjBmNm5TbUtsVzV0aG5WQ0tPMWdibjU4WlZDSUp2U2tCbWJ0aVJmd3ExSHpCMHBJZXktMUkzSDlPaUpxcXlsdWhPMzV5VWhfbWd6WlBvSk56dm1VdHhCTHhlc2dqeUg4OEMtTE9meDhSei1sRGlUVg?oc=5",
+      "source": "SWR",
+      "language": "de",
+      "published": "2026-11-30",
+      "verified": false
+    },
+    {
       "id": "b63e618b6351fa5b46",
       "name": "Concours: Dessine ton Noël de rêve - La Côte",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcDNKR0g1RTN2cG1qVEdEczFhSTRPWFFhZjZYZ0tub2xnTmt1YXR0aEsxcEk2YmZFQ2JJLTJhMUVTQWo4VVBuMFJ0MUxnSnBZWFMwQWRHQ25UYU9Hd1N6UHVxUVppbVRwVnlxTlMxelJiMkFFUFZLdnhEUzR2dmVrR0NFOVBHMUJfN1h1Vg?oc=5",
       "source": "La Côte",
-      "language": "fr",
-      "published": "2026-11-26",
-      "verified": false
-    },
-    {
-      "id": "534e8079a90a9418f8",
-      "name": "Participer au concours - UCOM Martigny",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE51WWEtZFJmbGZsYlRjQkliNDFoR0tEMXhjNGVMZERHYzR6Tlg0SGlXQlFXaWZXYXRZVXlGeWJLTlpRV1ZXVUplQ2R5Ymh2OHExbEJFcDZYVWdMT0Fz?oc=5",
-      "source": "UCOM Martigny",
       "language": "fr",
       "published": "2026-11-26",
       "verified": false
@@ -450,6 +468,15 @@
       "source": "TF1+",
       "language": "fr",
       "published": "2026-11-24",
+      "verified": false
+    },
+    {
+      "id": "0f306fe75415d665e9",
+      "name": "Jeu concours Calendrier Avent en ligne - bonnemaman.ch",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA2MDVpM1dpcGhMc29Pcy0yLW0wckJMd3FRQ3g0bndEdkhxb200VlRRald5UzIyRWNRZ1ZKeFhuY3dHaVBLQ1BjY01HUDhtTm1DS2UxNldyOFJkRFZSN05sazBCTzdMV1cxMXVPMVRRZEhkQQ?oc=5",
+      "source": "bonnemaman.ch",
+      "language": "fr",
+      "published": "2026-11-23",
       "verified": false
     },
     {
@@ -701,6 +728,15 @@
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8yOFJ5aXYzN3NwLWNuWXFDbnhBUGlXODk1RmdrZEYxZEEtSjhLMFhBd2VMbmpiU0NLV2dZT25YMGdGY3pPTTNicDZiQVRSZw?oc=5",
       "source": "UCOM Martigny",
       "language": "fr",
+      "published": "2026-11-11",
+      "verified": false
+    },
+    {
+      "id": "7c9244ec5a802d35ee",
+      "name": "PayPal-Aktie dennoch etwas höher: Kartellamt sieht freien Wettbewerb gefährdet - Finanzen.ch",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPdk4tRXotbzExU3NNdHA0aWQxbC1wR2J4TWZ3NkYzaW5jZ09DeWlHNDJfTWdJNmEwYlduckhBZEl4TUxBeWNCSk43UFFqUEFxeUlUemJoOE9nbFdNc0lsWjNYbFVEa2IzRmMwMUFaZ2UzOTFZVmxObmkySmtRRWFaZUprY0lrcFNDa3huSU1yRlFqcjJwMjczRDRPQUYwdzVCRXB5OU1uZURKblFFcEhqY3BXRnBoT2ZjYXhtRXdld2VDbDMxNmNVUEZwcmo?oc=5",
+      "source": "Finanzen.ch",
+      "language": "de",
       "published": "2026-11-11",
       "verified": false
     },
