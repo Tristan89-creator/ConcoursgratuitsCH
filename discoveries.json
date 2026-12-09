@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T04:50:12+00:00",
+  "updated": "2026-12-09T06:57:03+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
     {
@@ -89,15 +89,6 @@
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMmJacHY3U1NodWZmdVZYMG9lRjdHanFkUmNhaTRiZThaZlBQOW9UdGJ2Q3RoU1NTWUpqQ2RkMnVoazFMSFFVRS1xeVZUQnJ3RXI3Y0tCdXlOSXYyT2Q0QmxyU2YtbmdHRVhHUVU2dHBneW53c2loQ2tyenRZVU1zSXdaSE12Sl9tSmtEeTAtR1huZnB4SUE?oc=5",
       "source": "www.onefm.ch",
       "language": "fr",
-      "published": "2026-12-07",
-      "verified": false
-    },
-    {
-      "id": "c0420919d53f31c0f5",
-      "name": "Gewinnen Sie Family-Tickets für den Weltcup in Adelboden - Plattform J",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9tdjRZakZoeXdVZ1pQWlpTTlpCLVY3S29WSmhDbmRwZXk0QzdxSm5vUmxHZ0dWZF9iMHN0M2phZ2dPQzZieDhhangtaWU1Z3NYTkow?oc=5",
-      "source": "Plattform J",
-      "language": "de",
       "published": "2026-12-07",
       "verified": false
     },
@@ -336,6 +327,15 @@
       "verified": false
     },
     {
+      "id": "6d083e6a438edd0899",
+      "name": "Concours Gottéron - Charmey.ch",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBHS0QwMWpUSjhyRmpXZmRKUE5rMkEweFRLMndwTkstYXptUF90MWo4MVNqSnZYTWdfNVAtU3NLb2FWZld6dWhzV2Z0US1HbDU1cGJJ?oc=5",
+      "source": "Charmey.ch",
+      "language": "fr",
+      "published": "2026-11-30",
+      "verified": false
+    },
+    {
       "id": "8856b2ca957612d63b",
       "name": "Beim PCtipp-Adventskalender 2026 mitmachen und viele coole Preise gewinnen - PCtipp",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUUs0X0RLOFVfd0N3bGV6NGtwQ0xGdkQ5QUxXUFRsMW9qenBTRWdqOXlROXhHYlR5Qy1CM29RMk9obG1jQ1cxVGlqSlJFcF9QdlVRd3RaTHl2cFA2SXpNZ0lzNVZtY00wQmRwQkRtZVRpcnBsT0hWdkQ4Skg2UW54YURCby1JVVhfR0VnWlZBclFYLUd1SWZWNw?oc=5",
@@ -351,6 +351,15 @@
       "source": "20 Minuten",
       "language": "de",
       "published": "2026-11-30",
+      "verified": false
+    },
+    {
+      "id": "b63e618b6351fa5b46",
+      "name": "Concours: Dessine ton Noël de rêve - La Côte",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcDNKR0g1RTN2cG1qVEdEczFhSTRPWFFhZjZYZ0tub2xnTmt1YXR0aEsxcEk2YmZFQ2JJLTJhMUVTQWo4VVBuMFJ0MUxnSnBZWFMwQWRHQ25UYU9Hd1N6UHVxUVppbVRwVnlxTlMxelJiMkFFUFZLdnhEUzR2dmVrR0NFOVBHMUJfN1h1Vg?oc=5",
+      "source": "La Côte",
+      "language": "fr",
+      "published": "2026-11-26",
       "verified": false
     },
     {
@@ -403,6 +412,15 @@
       "name": "Vos places pour FOREVER - THE BEST SHOW ABOUT THE KING OF POP à gagner - TF1+",
       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxONVRUamlSSEx5aExtWGV4SkdPVXNZc1pNSUl5c0xTUHBpV3Z2WlB6SDIxbjFsRmRPOXE0R0pzOTZvTDUyNUlXckt4aUR3ZXBOeWRnMmR0ZG5pZ3RXekdtZWdlYUdJNVhPMzNyLWI4ei1MM3FZcVV1ejl5WWpKZW02S01pVnQ3cXBydHhNMGFOck1RU0dtbnQyVERPU3A0OFQwMjlhYWFranlSNV9aclFrVUdXamNrQTFWdUJaRTRPOHpDMDNDYUtnbUZRY1dBUU9zWFlfS0RPZkk2UzdybWVVazQxMXZLWHhN?oc=5",
       "source": "TF1+",
+      "language": "fr",
+      "published": "2026-11-24",
+      "verified": false
+    },
+    {
+      "id": "8dc457807fabe80efd",
+      "name": "Tirage au sort pour gagner un aspirateur - Landi",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdHQ0by1SS1UtcTFfWjIxUTByMVI0ZzFienliRENhb0xpY2w4bGpPOTlWLXBoc3dua2dkajBiVDR2b0FPX0RFQmlrTElHSXlZMHoyb3hFVWE0bkI4Q2ctaUZnbE5kWjc2VUdHX0xnQUt2WUNUVUpJcWU5Ympuel83S0ZsTUU3Zw?oc=5",
+      "source": "Landi",
       "language": "fr",
       "published": "2026-11-24",
       "verified": false
