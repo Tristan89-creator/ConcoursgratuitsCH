@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T15:56:16+00:00",
+  "updated": "2026-12-09T17:47:20+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
     {
@@ -12,19 +12,19 @@
       "verified": false
     },
     {
-      "id": "0d8bbe9468e91a147a",
-      "name": "HC Kriens-Luzern: Tickets für Heimspiel zu gewinnen - Luzerner Zeitung",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcXBGNGNvbVJoM2hYZzY1Q3hhZ0ZqTmlaQVdoU2tBbDg2UHd1aEJMc0FqVU5MNUZyU0Q5OVVzYWZvYmg5cVpEX3A1QmZsT1NIcExuU0U2UXFUa1F5UmwzU3IzeDhiNVZpdXZ5VktiM3k1Wkd3Y1l5blJmaTBsNzhXeUx1a3J2TkthbDI3dkktN2llaUFTem1FMFg0QQ?oc=5",
+      "id": "f922e37ef429692456",
+      "name": "HCAP vs. ZSC Lions: Sitzplatz-Tickets zu gewinnen - Luzerner Zeitung",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAzVVp0UVBCYjlWWFRkWTJ6SVcyc2xMWnNrck44ZUZiQ0FoMnVDc0tNZ1M4SFBwT2F4cDcxWUVPNDNMdy11ODZSbWRISF9UVml5VmdUenZTWkZPWFRYTDlYYmV3ajR0N2pBaHpHOVIxVjhpaGpOa1dNeg?oc=5",
       "source": "Luzerner Zeitung",
       "language": "de",
       "published": "2026-12-09",
       "verified": false
     },
     {
-      "id": "f922e37ef429692456",
-      "name": "HCAP vs. ZSC Lions: Sitzplatz-Tickets zu gewinnen - Luzerner Zeitung",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAzVVp0UVBCYjlWWFRkWTJ6SVcyc2xMWnNrck44ZUZiQ0FoMnVDc0tNZ1M4SFBwT2F4cDcxWUVPNDNMdy11ODZSbWRISF9UVml5VmdUenZTWkZPWFRYTDlYYmV3ajR0N2pBaHpHOVIxVjhpaGpOa1dNeg?oc=5",
-      "source": "Luzerner Zeitung",
+      "id": "b1ad0dedbe488118b9",
+      "name": "HC Kriens-Luzern: Tickets für Heimspiel zu gewinnen - Zuger Zeitung",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQblFsXzhFMlVjUnhHS3RwUjFoMDBGdlhNcmVJdmJWbWlNaHVKWWZlNjIzTngwRjFMdXYxa0xUaFpiM3RkNGUzUUNLa3BlTTBsTUJZVjVxOGlRQzRJSUxUazJCR2pMRUkycjM2ZzBXQUJKZmRMVTZRODNoVU0zVmFQci1jVGdmR3pHLXFiVGlGT28xR0Z2Q01n?oc=5",
+      "source": "Zuger Zeitung",
       "language": "de",
       "published": "2026-12-09",
       "verified": false
@@ -143,6 +143,15 @@
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNazFSRURFVUZ5T01kQzVZZkQta0lXTndHdk1qdHdqOEVUaEhmSFJuc19fTWhwRV9CSGZkVHlxdUgteGVOYlBFTkRqaHE4STV4amxVLS1nRGYtWFBrTmFTUEVYVDlxU2wzTHF6UUIzNzZLX0JFU3hFYVVod2RkN1k3REItbEVnWE5IYVZhZ1BBU0h0NzYtUVFpVTFUT0k?oc=5",
       "source": "Wiamedia",
       "language": "fr",
+      "published": "2026-12-05",
+      "verified": false
+    },
+    {
+      "id": "0d47bfd351863c23bb",
+      "name": "Zuschauer-Wettbewerb «Ski Alpin Weltcup» Saison 2026/2027 - SRF",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNnItNnB4SGRXaHN1blBpMjlEY3U2QWRlQVhybm8yZWdsY1B3amhLRWlFVllwamtVcjRwTEJKWkpxSk5jZ1o0cGNnZnhwZFJlVDktOWNaMGNIdWtvMnFSRWtXSUtMMF9YcC05ektQV3NKUUdEQmItdklqeG13UzNUQnBybGIwNUktUmJURkx1YWhFYzFKV3V3REs1bHFwVVRGTWZHeWxFSG1PLUlJ?oc=5",
+      "source": "SRF",
+      "language": "de",
       "published": "2026-12-05",
       "verified": false
     },
