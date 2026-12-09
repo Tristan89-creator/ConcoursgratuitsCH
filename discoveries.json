@@ -1,7 +1,16 @@
 {
-  "updated": "2026-12-09T09:20:09+00:00",
+  "updated": "2026-12-09T11:54:10+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
+    {
+      "id": "80eb39172ffc9e7052",
+      "name": "Des cartes cadeaux Migros à gagner | Famigros - migros.ch",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9lM2gtQ1ZvWU5GMGx4UGJUTjl5ci12a1VmTUlpU2llS3ZxTTVnbDZvWmpGMUVSdmFWTGdfX29COHhPSHNmRmRuaGFhYXdBMVBmQ2xxR2JTU0dNck5iTjd5VXJ0cl9MX19OcWxWeEhoMFMzc1ZCUk5laGZ3?oc=5",
+      "source": "migros.ch",
+      "language": "fr",
+      "published": "2026-12-09",
+      "verified": false
+    },
     {
       "id": "ff9f734921de1601a5",
       "name": "Concours : gagne une poêle Swiss Diamond XD avec couvercle - Wiamedia",
@@ -57,10 +66,10 @@
       "verified": false
     },
     {
-      "id": "463677e37d9f7273c3",
-      "name": "Concours : Gagnez des invitations pour le film « WILDWOOD, LA PROPHETIE DE LA FORET » : - Daily Movies",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPLUVKZ1FoMGdpMUs2OUpnSFNEdU95bkwwUEtaSklEXzBmZ1FBajZuT0dIMW1PSjRFdXBic29wYjNLOUt1bXdnVFdvc09aNmhFaGVwQl9XdXFRTEZrTERCd1g0UVpYUldJMmtjelV3dWNiSS1pOUFBUzZ4MmVzeDBMTkFjTU9KdVpDd2kyQjVGazFfRHNtWGNMaGR5MVB2NGI3ajB2LUNuSm95Z9IBrwFBVV95cUxNa0g1dUVHeXEwYWJMNDcxVmhsSWF3T0xlalFoY0gtUzRnZEhSMG9EbVZRdG9jU0t5cTJjSjBDQkNDRUhxZ2dxeWk1WVdSektmQU1ySnVjV0VXaGZhNy0ySUdCSVJDQkNncnVKQjhLV1N6UGQxMnJONjBqd29sS1NwbW1oUGQ4SGNMVDVBYjliaHhPRndtcWlJTVFaRkFCSktRRjRZOWJfR2hpRzZveXlV?oc=5",
-      "source": "Daily Movies",
+      "id": "61f53aea2f308ad23d",
+      "name": "Gagnez l’une des 5 Cartes cadeaux Reka d’une valeur de CHF 50.- - Concours.ch",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcmVDSEJ0UFlBcGpvemlEemxmUVpEbTNjYWFuNWFXWnZ1RXRudFBoZjdHSVIwT0lxUWxjR3RWMzY0TThnUXNnMHlvZXhGRm5TYjZDUVpFWldiT2J0YVlQNFpyX2E3RG1peGtXbmlUb0lEVnRISzVQY09sMkJyM1pmdDVLaFpldC1kaEV0bUw1RTQzOEEyMG5ScFJUeHhOUQ?oc=5",
+      "source": "Concours.ch",
       "language": "fr",
       "published": "2026-12-08",
       "verified": false
@@ -102,10 +111,10 @@
       "verified": false
     },
     {
-      "id": "80eb39172ffc9e7052",
-      "name": "Des cartes cadeaux Migros à gagner | Famigros - migros.ch",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9lM2gtQ1ZvWU5GMGx4UGJUTjl5ci12a1VmTUlpU2llS3ZxTTVnbDZvWmpGMUVSdmFWTGdfX29COHhPSHNmRmRuaGFhYXdBMVBmQ2xxR2JTU0dNck5iTjd5VXJ0cl9MX19OcWxWeEhoMFMzc1ZCUk5laGZ3?oc=5",
-      "source": "migros.ch",
+      "id": "ebc0461ff9dc38cd4f",
+      "name": "Concours Calendrier de l'Avent Tour de Suisse - Gagnez des beaux cadeaux - Concours.ch",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcTZ4MW43OHAxZzYtUXlCZUVlR0VETzY4cVdTUmpWck1HVHQ3UkhOcFpYNkx5Z1ZfeWhMN1I2OHlmWmlyMldBRHc1NlJOdnlLT19uR0hyQVFmaFBpSDJwWHROVlZuclU5M0lGOG0yZHR1U3ZFWXYyV1pQd2JTRWxPSXlNZDBsT3dGRklTQ1R3LXhDd08tUFJF?oc=5",
+      "source": "Concours.ch",
       "language": "fr",
       "published": "2026-12-07",
       "verified": false
@@ -129,21 +138,39 @@
       "verified": false
     },
     {
-      "id": "259337e1a475c1b4fd",
-      "name": "Heute zu gewinnen: Buch und CD - Zürioberland24: News vom Zürcher Oberland",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5JbURaMTJzRVpZempHWlNQR19OMjlWSXNnaXdNcWJUdHVGSXVzdzg5eHV4azBKQzR3NW5EaUNmcmppR24wamhtUEViOEZkd2JoZFhzUlJlZWxjV1JqRkQxS0hLQkk2RHo2Um9BV2lkdXRBNVdxY3dxdUphaDU?oc=5",
-      "source": "Zürioberland24: News vom Zürcher Oberland",
-      "language": "de",
-      "published": "2026-12-07",
-      "verified": false
-    },
-    {
       "id": "26dde0375cb71f0330",
       "name": "Heute zu gewinnen: Buch «Berufsalltag eines erfolgreichen Hauswarts» - Zürioberland24: News vom Zürcher Oberland",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcUtncWh4OFp5aEtubl9IWW9lMDkxb00tZDdmV3BtanlqM0lsQ211VjZTZEFPZTRKOHF5Qnd3VVhWOW53TGh4djFPeTBqMjZRdm5fU3YzX0lWMjFvVGlITmpPYkVZaGgwZ3FaSGluZ0xFcEpRVVNXSWFTYTRrSGRCSTZ6Qm1TTlFxZkV0dndGc0M5cG84eGRkYnowM1pmcGZod1E2X1hXN24tRWcy?oc=5",
       "source": "Zürioberland24: News vom Zürcher Oberland",
       "language": "de",
       "published": "2026-12-07",
+      "verified": false
+    },
+    {
+      "id": "e5913a9092f6910e6b",
+      "name": "Concours Calendrier de l'Avent Twerenbold - Gagnez des beaux cadeaux - Concours.ch",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRHZGekxyNHFzeFdmN3VJUUZXWEhaT2VoMi02dnVEYkpOSS1nbTJiX1IxbGFOY2lKQmZPcDVWNmQxempVY3pZck9IV1lRdWtCbldVZmJ0Wlo4WGtVOVZXQkpLVVR1VFRrTjFWTWs0T3g2TUhGMVZaR0RiWi1PNy0tazFmZDB0YmhBWUQ2SXJMNEo2dw?oc=5",
+      "source": "Concours.ch",
+      "language": "fr",
+      "published": "2026-12-06",
+      "verified": false
+    },
+    {
+      "id": "0a47ab5c0958659266",
+      "name": "Concours Gottéron: gagne tes places! - Frapp",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE16Ny1WdDJuNUY4Mkx2cDdQTHBYWjBreHF6MGtNc1QtVW9WNVBLQlJlS1pfTEpBUm56OHNxQkRwWWROMkJGdDhraU00MjJ6Nk9jSmFUcXFqMTdtM1JCTG5RaGZ3N1RXTDh3b1ZJRDd3RlZ6c3YtM2k5ejNaYi0?oc=5",
+      "source": "Frapp",
+      "language": "fr",
+      "published": "2026-12-06",
+      "verified": false
+    },
+    {
+      "id": "44ebfbebd5b6ec44ac",
+      "name": "Gagnez des beaux cadeaux - Concours.ch",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTEQtWjNHUUJVdkhRRW9mZS1oVzZaSDVvQWM2Zno5VkNBMjBBaFQ4XzRrOGJLWGdvcDFmcUFPWDBLVzc0X3lTN0pTUDE1TjN4cDRjU05PZUVnRVZjMFJJODFteFBTcXctU1pPS3VYY3NCODRIWFRDa3BUQ3V4VzhfVEozNTBNQXFZMmVQZkJ1RWdZZ2dlM2JqVmRR?oc=5",
+      "source": "Concours.ch",
+      "language": "fr",
+      "published": "2026-12-06",
       "verified": false
     },
     {
@@ -156,12 +183,30 @@
       "verified": false
     },
     {
-      "id": "7e945c46860aa49acc",
-      "name": "Concours : gagne un cours de premiers secours Coeur Sûr - Wiamedia",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNazFSRURFVUZ5T01kQzVZZkQta0lXTndHdk1qdHdqOEVUaEhmSFJuc19fTWhwRV9CSGZkVHlxdUgteGVOYlBFTkRqaHE4STV4amxVLS1nRGYtWFBrTmFTUEVYVDlxU2wzTHF6UUIzNzZLX0JFU3hFYVVod2RkN1k3REItbEVnWE5IYVZhZ1BBU0h0NzYtUVFpVTFUT0k?oc=5",
-      "source": "Wiamedia",
+      "id": "e1abe7c86f137614b0",
+      "name": "Concours Calendrier de l'Avent EKSV - Gagnez des beaux cadeaux - Concours.ch",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQX180bVBrZzNIa01GM2tYT0FQeTRwdUNNZS1nLXR1QkFoTmJXdEZjZS1BQVQ1c3RBMVF1T0JtWmgtbEZNendwR1FXd2Z2cEFaY2ZZRVhXcnBXR1NkV0NWYUkwSHVod1NVT2tlbTVHWkZ5YTJlSEd2SzJoYzhScWJOTDV3a3BXUzVOT0E?oc=5",
+      "source": "Concours.ch",
       "language": "fr",
-      "published": "2026-12-05",
+      "published": "2026-12-06",
+      "verified": false
+    },
+    {
+      "id": "90e96c1b646af9df2d",
+      "name": "Concours Calendrier de l'Avent Meine Gesundheit - Gagnez des beaux cadeaux - Concours.ch",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPR3g4alBQNkxySnN5RTVvajkxZnNEbktmUWt1UTJhanJNbFNDM0lNYWtneUVSaDNKYWp3WWhCTUZDSVBSZzBhTm1NeVlrLS0tenVDWEtxSlZQZjQzaEExWl92M2J5NngxR0I4ZzJIWGNlcTdTcjRaSDA5eGF2QVdWbWFpZnlGUVd3Y1I2TElQVzdXeFpxVC1rLTVB?oc=5",
+      "source": "Concours.ch",
+      "language": "fr",
+      "published": "2026-12-06",
+      "verified": false
+    },
+    {
+      "id": "4872be7cd1586ce117",
+      "name": "Concours Calendrier de l'Avent PlayStation - Gagnez des beaux cadeaux - Concours.ch",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVTRoSnlmTy1IbU1EeEtwOWtBeWdVX0VZZ202OURaclNQQ05qY3pFQlVhd3FYT2FWNmI5N2plNGh2ZFQwOWw5R1JGRmhjQnpJTGJ2dFZZclZ0QVJmZmdKeFpYRklFbFhpcDlfSmdPSXFWX2xDQXRmcG9yTUxsb0VMNTdtMlltZHRsaDNsYkUta0tvTlU?oc=5",
+      "source": "Concours.ch",
+      "language": "fr",
+      "published": "2026-12-06",
       "verified": false
     },
     {
@@ -210,15 +255,6 @@
       "verified": false
     },
     {
-      "id": "6cf5084e1eafbbfa0f",
-      "name": "«C’est un rêve»: qui est ce cavalier valaisan qui retourne au prestigieux concours international de Genève? - Le Nouvelliste",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOT2hUSjZHenY5STQ2QmNMZDUtX1JuaFVfYmVLbG1UM3dOUWVZRDZUZDl0RGtwQkQ0ZEVKOHJuOGJEUUFLTGduSVNYNnN4d3hnbzdTcmVYUXFJcWF4NkpvMHAwNGZKTlVDdDBVSGNqSlFoMGhxc1VsdWhISTB1RVVrSXdSRUlVSEFNZjdkNExnZm9RWXJEak5WWVJwU0VTNlpFS0VFaE53aEp3aHZfR0NQNzdmS0pJdU9tOW1XX0xuc214alA5RFkyT0J1cndRVHY1czllcVRzTFBiV1hIa3dJ?oc=5",
-      "source": "Le Nouvelliste",
-      "language": "fr",
-      "published": "2026-12-03",
-      "verified": false
-    },
-    {
       "id": "17b3708666c7d9bb45",
       "name": "Concours de Noël Lidl : un an de courses et des milliers de lots - Avantages Familles",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNkMzMlozQU12YUJkUjFaRXFYcDhMUHVURmFqcURmNXVNeVBMTDg0MWxpVG1pQ3paTG52akNiSUhmMFJCemVjMU5hU0pOV2RkNWVQcHJvWmtLU3J6YTBkWXdPNVhMT3JrdTFiVld6U1VzTk9WOXV2bUZpZ1h0eGZPbWxSNmdjd04wWUo4MDJR?oc=5",
@@ -232,6 +268,15 @@
       "name": "Concours Lindt : une Fiat 500e et des boules LINDOR - Avantages Familles",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQU13RDFHZ1FqdE1YWUs3ajJCTWhuNFozM0N2aFdCT1lHWVh0eHBTSkRoeElIU1hoRmpqNHI4MDhQam0wMDlsU042V3FNYm90VEFxNlUxVlp0TjFJY0JDcmI2M2MzNVZIR09mN0NmMms4OFVKbzVKejF1MzNlWTNob2F4ZEZJNTB4YkRNMlE5VQ?oc=5",
       "source": "Avantages Familles",
+      "language": "fr",
+      "published": "2026-12-03",
+      "verified": false
+    },
+    {
+      "id": "76bfc3a1bbd4ee46cb",
+      "name": "Concours Calendrier de l'Avent AGROLA - Gagnez des beaux cadeaux - Concours.ch",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQb1dNMk5hT1lUV0VrTFRZbk5mY2ZMemhlaXB6T3lSalI0aVQxTnZ4RlRkV04zY0R6UmVlME10SEFNU0ZKQVpScU4yalN5RkFzR1FiUTR4aDlEMFNXS0ZOMDhoNzZFLUpyRXRjeFRfdF9yRzV0Qm9telpKWGkxQkxaQmotekJfVVJUTUlRNw?oc=5",
+      "source": "Concours.ch",
       "language": "fr",
       "published": "2026-12-03",
       "verified": false
@@ -273,19 +318,10 @@
       "verified": false
     },
     {
-      "id": "ea4f9aa5a3f71ef4b6",
-      "name": "Concours TUI : un bon de voyage de CHF 200.– - Avantages Familles",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdUpnM09YRlJVSUcxM3JDZUNITHhuSDRfMmY2NnVnWXBrT21ERkU3ZlNGejBwRU5qNGh0bVB4aXFhSXUxNFI1SzBQR2N2ZTZjY1BYUFRIVTlwcWhEV1dRLUpMQVpRUUJNdFBvWkN5dFN0WmtheVJuQXFMTkFhWlRZaXZ1b2FPaUNidWJEUVVqcC1WZw?oc=5",
-      "source": "Avantages Familles",
-      "language": "fr",
-      "published": "2026-12-03",
-      "verified": false
-    },
-    {
-      "id": "2709b0dacbe068972f",
-      "name": "Concours Suisse Tourisme : une escapade hivernale pour deux - Avantages Familles",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdmkwWW5uRjdMNzBMckNDcFdpanFVQVQyTWNrdWlDLVhXQzJpVGJ3em1IWXJyTUJiemdLM2tabDhBV3ctTFVrX3JLWnRQalp0TzE2VTB6WTF2Ull2Q3JTQnN1TW9reVZzbW5LbGJzcWIwYWpiYklYTTZjUWVxMHo0X1BVSmJzQUMtdkt3dUFSSnQxYjcwMm5WVExXNFQ?oc=5",
-      "source": "Avantages Familles",
+      "id": "d4d4bf8443c7e9c3bf",
+      "name": "Concours Calendrier de l'Avent Meier Tobler - Gagnez des beaux cadeaux - Concours.ch",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZDU5TW82YkM3dHlyZkNkcnMyckFYY1dUUXRfUUJZQkx2cjRYeTlwNjNYcnYtVVNBaDVDQ2JidEhUQS0xR0hsUVd4R2x6UFRBUVlYU3dudExzX2tBM0dKcFBpN3g0X0hRZmRzOUFGVWJqNzNjcm5vTlpwdWh0YndFamotaTFsdVE4NS1uRHNRRWRSS1hl?oc=5",
+      "source": "Concours.ch",
       "language": "fr",
       "published": "2026-12-03",
       "verified": false
@@ -309,19 +345,19 @@
       "verified": false
     },
     {
-      "id": "dd54a3b164c3ab08fe",
-      "name": "Concours annuel Fondation Pierre Gianadda - Loisirs.ch",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBleFFwTXFHX21CVTdtM1h6RTlzc3VwdHhMNDZiZS0tdVhKelpVTnV2cnhBZzNJcnBiaFJMRzRBcmdoV00yc3pxZlhvZkVPQ2VLMFJqSloxNGM0YmJtTVRJbk91N1ZiSmVHVVE?oc=5",
-      "source": "Loisirs.ch",
-      "language": "fr",
-      "published": "2026-12-02",
-      "verified": false
-    },
-    {
       "id": "8879420a742d43d037",
       "name": "Concours l’Agenda du Mois : Décembre 2026 - www.loisirs.ch",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9QNWpXTG5RVkwzS0NmRVoyYk9vejVnaHZoRmYtMlU4a0I1MnJUQ1E2dWlUUXh4cWd3dW1LeVEtZkp3aTZIT1pnV3NqaXFucld4clBzeWZuYkU1LVctNmpXU1NtSFZTV2M?oc=5",
       "source": "www.loisirs.ch",
+      "language": "fr",
+      "published": "2026-12-01",
+      "verified": false
+    },
+    {
+      "id": "4afa704685265ae708",
+      "name": "Calendrier de l’Avent Wiamedia 2026 : un concours par jour - Wiamedia",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBKMDF6eUhaN3o4cFpqbEY3NUtkdzRSTnFraFpDVzFkbWE5LUpXeFVvUEZlQW1RMWtfVnJIZnlna2h0VmJnUy02VWk2V2pLVTFVcVVpbkktZGk0bVRVRTBKSmR1TnZGVXhsVl9nVjRFREJsV05OVk5MOQ?oc=5",
+      "source": "Wiamedia",
       "language": "fr",
       "published": "2026-12-01",
       "verified": false
@@ -336,30 +372,12 @@
       "verified": false
     },
     {
-      "id": "7e0e25c1e53b716150",
-      "name": "Concours : Gagnez des invitations pour le film » ASTERIX – LE ROYAUME DE NUBIE » - Daily Movies",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSUs5bi05bDQ1VURNVW0yWFRRX0w4dkpVODdSVHU3S2JtWHByNGF5dXFzcHpZZjJQcWhJNW94WHJtcVlEQk5PQ3BFaGxWWmhwa3cxY2FUZkgyaXZkWHlyNVFzZ1BkMzZGY2swVl9IaERUUnhKVEVNQ2UwQVFfcEIwbzJXNmpnTjVMYXhFYWZPMErSAZYBQVVfeXFMT2Vrcl9NdS1vUFN0R2xuRGZpcjVvclI0ZmNxdk5FVDFJUlRiSFg4ODUtYk80R2JvWlYzQUEzenpub1M5VjRDQWtzRVA1ZjRZSVpJaFZlZ3lRaWVnTXAxUUhNUzRuZDVpZGthQjlNUDZEd21vTjVPZHphSHNFc3BuZlZFTHJUdklrdmRCZWZQSE1jLWU1MzRB?oc=5",
-      "source": "Daily Movies",
+      "id": "48ccee9ed7f668564c",
+      "name": "Concours Concordia & Passeport Gourmand - 20 exemplaires Passeport Gourmand à gagner - Concours.ch",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZDNoRlVPWWZpc3d2N0twWTNhWjktdGhBOUdjbFA3Z1NEM2RteFpEZS02WXk4NDAtWUNuRWRLb1NRdzl5czFKWVRCRFBKZkVLXzYzMzZtWEg5Q1ZNS3lhRVVNTkdzLXFKV2RXQ2hXaUJBQjVkR3VhbzZuay1ieXE2WDBJZkE0U25xWGF5VUJCalZ2VDE3ZjQ0RjYxaEdUTW5fZ2lfTA?oc=5",
+      "source": "Concours.ch",
       "language": "fr",
       "published": "2026-12-01",
-      "verified": false
-    },
-    {
-      "id": "261f7cabd42fba3524",
-      "name": "Le jeu concours - Maître Macaron",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBkajN5NmtYbjR5MDFQRUdMbnJJYWc4eVJnTkFTck4xNlZxemNkTWgxczRpdEIwb0JVTG9RNE1iNjBLQ2dDc3VhbA?oc=5",
-      "source": "Maître Macaron",
-      "language": "fr",
-      "published": "2026-12-01",
-      "verified": false
-    },
-    {
-      "id": "4afa704685265ae708",
-      "name": "Calendrier de l’Avent Wiamedia 2026 : un concours par jour - Wiamedia",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBKMDF6eUhaN3o4cFpqbEY3NUtkdzRSTnFraFpDVzFkbWE5LUpXeFVvUEZlQW1RMWtfVnJIZnlna2h0VmJnUy02VWk2V2pLVTFVcVVpbkktZGk0bVRVRTBKSmR1TnZGVXhsVl9nVjRFREJsV05OVk5MOQ?oc=5",
-      "source": "Wiamedia",
-      "language": "fr",
-      "published": "2026-11-30",
       "verified": false
     },
     {
@@ -426,30 +444,12 @@
       "verified": false
     },
     {
-      "id": "7ba53f7e79289d58bf",
-      "name": "Coupe du monde de ski 2026/2027 : participez au concours RTS - rts.ch",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPa2RZVDQ1bGFJQ2JVZjZYd3V4bEh3SVdZU1RFVW9IREhaN0JqNnRBUzlILVVYMkI3OFhrQ2QyLWEyOEUzVFVZLUJNRFhCLVdyNlF1WjBBWnp6a1VQRlJLd0gzdUt5a2FKQks2WUp2T0ltRUNORHVya0ZCS284NS1LU0FYWGR1MGdRZzdFWXJ1OUZULVpJY3dYWkMtRHFNd29YTXpNVEpjMWZVMmZBTUFLU092NA?oc=5",
-      "source": "rts.ch",
-      "language": "fr",
-      "published": "2026-11-24",
-      "verified": false
-    },
-    {
       "id": "9cf4fc98830230d4cd",
       "name": "Vos places pour FOREVER - THE BEST SHOW ABOUT THE KING OF POP à gagner - TF1+",
       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxONVRUamlSSEx5aExtWGV4SkdPVXNZc1pNSUl5c0xTUHBpV3Z2WlB6SDIxbjFsRmRPOXE0R0pzOTZvTDUyNUlXckt4aUR3ZXBOeWRnMmR0ZG5pZ3RXekdtZWdlYUdJNVhPMzNyLWI4ei1MM3FZcVV1ejl5WWpKZW02S01pVnQ3cXBydHhNMGFOck1RU0dtbnQyVERPU3A0OFQwMjlhYWFranlSNV9aclFrVUdXamNrQTFWdUJaRTRPOHpDMDNDYUtnbUZRY1dBUU9zWFlfS0RPZkk2UzdybWVVazQxMXZLWHhN?oc=5",
       "source": "TF1+",
       "language": "fr",
       "published": "2026-11-24",
-      "verified": false
-    },
-    {
-      "id": "0f306fe75415d665e9",
-      "name": "Jeu concours Calendrier Avent en ligne - bonnemaman.ch",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA2MDVpM1dpcGhMc29Pcy0yLW0wckJMd3FRQ3g0bndEdkhxb200VlRRald5UzIyRWNRZ1ZKeFhuY3dHaVBLQ1BjY01HUDhtTm1DS2UxNldyOFJkRFZSN05sazBCTzdMV1cxMXVPMVRRZEhkQQ?oc=5",
-      "source": "bonnemaman.ch",
-      "language": "fr",
-      "published": "2026-11-23",
       "verified": false
     },
     {
@@ -483,15 +483,6 @@
       "id": "4322a888124c060cde",
       "name": "Un calendrier de l’Avent 100% genevois à gagner sur Radio Lac! - Radio Lac",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPN3kwTnVTWW5POVE5TkRUZS1iRGZFQ0h0dk5uZHpTeTR4cndtLXNvSm9pSkwweWRpNWhFeTlTN0dlY1RKRWk3ZDNDaGJKN0c1VTZSM202SE95ZWk4cUlPRWFfRTlQa2hYVXhoWUwwS2tjZm1pRkdaOVRoOEdYekNuMFVuaV9QajgwS2dpNldTdUJYcF9xdUZUMg?oc=5",
-      "source": "Radio Lac",
-      "language": "fr",
-      "published": "2026-11-20",
-      "verified": false
-    },
-    {
-      "id": "12b5413d7a288bd652",
-      "name": "*TERMINÉ*Un calendrier de l’Avent 100% genevois à gagner sur Radio Lac! - Radio Lac",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTnZYMlNmYzRKSHYteV91eDhvRllXYnR1ZUVlYmRWREdUTkFpN1NVRm9ZTkVZd1ZNMkxERy1nelFXdnZtTWh0a3FpUkdrZGxMU3QtVGV0RXZnSzZKMW52a0prSnpadUZTRHlSYkNvY0owM2dENFAtbEdzQ3pLSVRoWmMxUFhmRU1KeHQyQlU5VW81emhtcVE3YmtEeEdrV3dyWUFnMg?oc=5",
       "source": "Radio Lac",
       "language": "fr",
       "published": "2026-11-20",
@@ -700,15 +691,6 @@
       "name": "Jeu-concours Black November - Swiss Bankers",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9QQXYyQXVKMGh2aU56S3c2Z1ZjaVU5bFJLLTU2MWZIVHhReE5BWUt2MkV2R2xNZDE0SmhFVngzQXQtTFU3alNTQWxZRjBZR3E4ZERmMGpINnY?oc=5",
       "source": "Swiss Bankers",
-      "language": "fr",
-      "published": "2026-11-10",
-      "verified": false
-    },
-    {
-      "id": "feff8831b189181937",
-      "name": "Concours : Gagnez des invitations pour le film « EBENEZER SCROOGE » - Daily Movies",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMjlKdUtmVDFZc2VHVEp5ZDhqdXNIN0dJS3dNQVZBaGFIbGM2RG9SSjVIN0JSWXhPbHF6dHQwNHpqaU85NjlYdWxfa1dLcEdGbGp2UzhxaFlUNWFuLURtUDR3VU0xclB3LXlET0UtZjEwNjExejE2WEtyN1dwTlA0X2JKMmE4OUZ00gGOAUFVX3lxTE01bEhveDZWR2NzVzhuMlhYNG1WTzdJTWkyeXc4SjY0MkUzMnFnbEliWGlEYnRMNHJQQ2lRLV9WR3ljR3NpT1RZNXEwbXcyM3pWVnBzRTBHVDhCUlg4aHRsZkplRkdUOFl2THUwNmVZM3J5SjdXamtCVnlLcDNDd1Rtc0hMaENaRnluU2t1Z2c?oc=5",
-      "source": "Daily Movies",
       "language": "fr",
       "published": "2026-11-10",
       "verified": false
