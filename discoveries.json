@@ -1,7 +1,16 @@
 {
-  "updated": "2026-12-09T00:20:44+00:00",
+  "updated": "2026-12-09T02:29:57+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
+    {
+      "id": "b1ad0dedbe488118b9",
+      "name": "HC Kriens-Luzern: Tickets für Heimspiel zu gewinnen - Zuger Zeitung",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQblFsXzhFMlVjUnhHS3RwUjFoMDBGdlhNcmVJdmJWbWlNaHVKWWZlNjIzTngwRjFMdXYxa0xUaFpiM3RkNGUzUUNLa3BlTTBsTUJZVjVxOGlRQzRJSUxUazJCR2pMRUkycjM2ZzBXQUJKZmRMVTZRODNoVU0zVmFQci1jVGdmR3pHLXFiVGlGT28xR0Z2Q01n?oc=5",
+      "source": "Zuger Zeitung",
+      "language": "de",
+      "published": "2026-12-09",
+      "verified": false
+    },
     {
       "id": "02a4230e21503c68a4",
       "name": "«La force du Concours hippique de Genève, c’est de réunir les Romands» - Tribune de Genève",
@@ -75,15 +84,6 @@
       "verified": false
     },
     {
-      "id": "f1b1e1f58b4af69da3",
-      "name": "Concours : gagne un panettone Olivieri et un Franciacorta - Wiamedia",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUk8xS1p6dEdrOHBzNDR6M2lpbWhPUWJmak8zVEdzbDYwdllJRXpnSF9GM19jbFpqaWVOYlhYcXE2TV9ucU5PWWtfMzZxNWdVdDhpT0p2Zk9ORDJKVGNaYmNpVnBQZFh6dWpkdzVSMk4xZUFhc3dZSlZaN0pmNGVYaG1IaWhObHNpcEh5bjhOMHV5X0gxZ3Zia0VR?oc=5",
-      "source": "Wiamedia",
-      "language": "fr",
-      "published": "2026-12-07",
-      "verified": false
-    },
-    {
       "id": "c0420919d53f31c0f5",
       "name": "Gewinnen Sie Family-Tickets für den Weltcup in Adelboden - Plattform J",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9tdjRZakZoeXdVZ1pQWlpTTlpCLVY3S29WSmhDbmRwZXk0QzdxSm5vUmxHZ0dWZF9iMHN0M2phZ2dPQzZieDhhangtaWU1Z3NYTkow?oc=5",
@@ -147,19 +147,19 @@
       "verified": false
     },
     {
-      "id": "edcc852030eed37dea",
-      "name": "Heute zu gewinnen: Wasch-Jeton im Wert von Fr. 250.–! - Zürioberland24: News vom Zürcher Oberland",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdFZULTZqVWhHVDRCbFM0V3ctbjVRSERqQUdtdlN3YjRzUnhFb2J5d0hLWDI1TjNHMUE1XzVnMVJRbS1CVjUtaTVvZnhYNWNrWEpFbDFyY3hqSFFhajN2djIwZDFZSEw2eTBmZ3hnSUxWUm0xNWc3aWMwUXY5dWZSbHZwSVRVUEwwQVM5RHZlVDdUYU84UXc?oc=5",
-      "source": "Zürioberland24: News vom Zürcher Oberland",
+      "id": "1e45fd163b2b14af9d",
+      "name": "EVZ vs. EHC Biel-Bienne: Stehplatz-Tickets zu gewinnen - St. Galler Tagblatt",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTkNNRHM1NUN1LTI1YzV5Z2FxNHVTalhQenY2YVZNUlkxbEhmcUxsci1HZ0pzb25Oc1ptbS1tdDN1empVdFRUc0Q5dllXa0pyM1lfQ25zOGNCbDU5WW9zZTZzLVQyZUxuenJoQUNhTDQzcnQtUEFKSHhkcHNQX0N1S052bVpkTXprbnFLZW5CYzV4V1QwMDRaak5Rak1pQlhrclNLeW5zRldzR051?oc=5",
+      "source": "St. Galler Tagblatt",
       "language": "de",
       "published": "2026-12-04",
       "verified": false
     },
     {
-      "id": "b0efe64115fbe94fa1",
-      "name": "EVZ vs. EHC Biel-Bienne: Stehplatz-Tickets zu gewinnen - Luzerner Zeitung",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQaVFhZE83NmhBay1iUzBWYmhPVkN4emR2MTBYTVBNVXdIUU5pbVljUThRNnRHd0hUVnNReXFyVHNxZWtwYXA1NUNHeHdLQ3dBTlZkanFyZ1hLeDMyNWxjbmtWb2Fwa2YxYWxJY0pUQ1MxeTRWaG92OF9IZi0xd196MTZ6T1V2N1M5elhwZnR5SGMyOHlERGp1SGhRWW5VOHl4OVJvWGZ5SjFGanNWand4S0h3SEdXQQ?oc=5",
-      "source": "Luzerner Zeitung",
+      "id": "edcc852030eed37dea",
+      "name": "Heute zu gewinnen: Wasch-Jeton im Wert von Fr. 250.–! - Zürioberland24: News vom Zürcher Oberland",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdFZULTZqVWhHVDRCbFM0V3ctbjVRSERqQUdtdlN3YjRzUnhFb2J5d0hLWDI1TjNHMUE1XzVnMVJRbS1CVjUtaTVvZnhYNWNrWEpFbDFyY3hqSFFhajN2djIwZDFZSEw2eTBmZ3hnSUxWUm0xNWc3aWMwUXY5dWZSbHZwSVRVUEwwQVM5RHZlVDdUYU84UXc?oc=5",
+      "source": "Zürioberland24: News vom Zürcher Oberland",
       "language": "de",
       "published": "2026-12-04",
       "verified": false
@@ -309,19 +309,19 @@
       "verified": false
     },
     {
-      "id": "7e0e25c1e53b716150",
-      "name": "Concours : Gagnez des invitations pour le film » ASTERIX – LE ROYAUME DE NUBIE » - Daily Movies",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSUs5bi05bDQ1VURNVW0yWFRRX0w4dkpVODdSVHU3S2JtWHByNGF5dXFzcHpZZjJQcWhJNW94WHJtcVlEQk5PQ3BFaGxWWmhwa3cxY2FUZkgyaXZkWHlyNVFzZ1BkMzZGY2swVl9IaERUUnhKVEVNQ2UwQVFfcEIwbzJXNmpnTjVMYXhFYWZPMErSAZYBQVVfeXFMT2Vrcl9NdS1vUFN0R2xuRGZpcjVvclI0ZmNxdk5FVDFJUlRiSFg4ODUtYk80R2JvWlYzQUEzenpub1M5VjRDQWtzRVA1ZjRZSVpJaFZlZ3lRaWVnTXAxUUhNUzRuZDVpZGthQjlNUDZEd21vTjVPZHphSHNFc3BuZlZFTHJUdklrdmRCZWZQSE1jLWU1MzRB?oc=5",
-      "source": "Daily Movies",
+      "id": "261f7cabd42fba3524",
+      "name": "Le jeu concours - Maître Macaron",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBkajN5NmtYbjR5MDFQRUdMbnJJYWc4eVJnTkFTck4xNlZxemNkTWgxczRpdEIwb0JVTG9RNE1iNjBLQ2dDc3VhbA?oc=5",
+      "source": "Maître Macaron",
       "language": "fr",
       "published": "2026-12-01",
       "verified": false
     },
     {
-      "id": "261f7cabd42fba3524",
-      "name": "Le jeu concours - Maître Macaron",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBkajN5NmtYbjR5MDFQRUdMbnJJYWc4eVJnTkFTck4xNlZxemNkTWgxczRpdEIwb0JVTG9RNE1iNjBLQ2dDc3VhbA?oc=5",
-      "source": "Maître Macaron",
+      "id": "7e0e25c1e53b716150",
+      "name": "Concours : Gagnez des invitations pour le film » ASTERIX – LE ROYAUME DE NUBIE » - Daily Movies",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSUs5bi05bDQ1VURNVW0yWFRRX0w4dkpVODdSVHU3S2JtWHByNGF5dXFzcHpZZjJQcWhJNW94WHJtcVlEQk5PQ3BFaGxWWmhwa3cxY2FUZkgyaXZkWHlyNVFzZ1BkMzZGY2swVl9IaERUUnhKVEVNQ2UwQVFfcEIwbzJXNmpnTjVMYXhFYWZPMErSAZYBQVVfeXFMT2Vrcl9NdS1vUFN0R2xuRGZpcjVvclI0ZmNxdk5FVDFJUlRiSFg4ODUtYk80R2JvWlYzQUEzenpub1M5VjRDQWtzRVA1ZjRZSVpJaFZlZ3lRaWVnTXAxUUhNUzRuZDVpZGthQjlNUDZEd21vTjVPZHphSHNFc3BuZlZFTHJUdklrdmRCZWZQSE1jLWU1MzRB?oc=5",
+      "source": "Daily Movies",
       "language": "fr",
       "published": "2026-12-01",
       "verified": false
@@ -358,15 +358,6 @@
       "name": "«Mit diesem Erfolg haben wir nicht gerechnet»: Zürcher Geigenbauer gewinnen in Cleveland zweimal Doppelgold - 20 Minuten",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObTdiMUVkVlljMGJid0FBUi02UDRDVkVhOEo5NjBVNVZ5MEQ1UDFpYm5KZ2pBWGEyeVhqNFhqa1hMWlY0SUdMT0JNWHhhQlJBN1hnaVRmTXJ0Qjh1VFFKaGxnUS1GRi1TeXhLVUt3Tk1iQi11TEVIVmt6Tkc4dHNZRU1kdUhCSlJ4NzNiOGJ5dC1FRmU0WkdIak1DWmNGd2thTUhDUnhQT1lIUTQ?oc=5",
       "source": "20 Minuten",
-      "language": "de",
-      "published": "2026-11-30",
-      "verified": false
-    },
-    {
-      "id": "08b77db48d181a35f4",
-      "name": "Leichte Sprache | Lehrer aus Baden-Württemberg und Rheinland-Pfalz gewinnen den Lehr·kräfte·preis - SWR",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNVQ5OWpJYVFlTDRlcDhHdjJjc0JQY1pQWS1kaHJKbDlxaUU5UzF2TEllbEFvdWFUWWoycUNuRG9nZ3Y4U2NpTWJpS2VjVjBmNm5TbUtsVzV0aG5WQ0tPMWdibjU4WlZDSUp2U2tCbWJ0aVJmd3ExSHpCMHBJZXktMUkzSDlPaUpxcXlsdWhPMzV5VWhfbWd6WlBvSk56dm1VdHhCTHhlc2dqeUg4OEMtTE9meDhSei1sRGlUVg?oc=5",
-      "source": "SWR",
       "language": "de",
       "published": "2026-11-30",
       "verified": false
@@ -448,15 +439,6 @@
       "name": "Jeu concours Calendrier Avent en ligne - bonnemaman.ch",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA2MDVpM1dpcGhMc29Pcy0yLW0wckJMd3FRQ3g0bndEdkhxb200VlRRald5UzIyRWNRZ1ZKeFhuY3dHaVBLQ1BjY01HUDhtTm1DS2UxNldyOFJkRFZSN05sazBCTzdMV1cxMXVPMVRRZEhkQQ?oc=5",
       "source": "bonnemaman.ch",
-      "language": "fr",
-      "published": "2026-11-23",
-      "verified": false
-    },
-    {
-      "id": "cc219a8ac8c6e3afce",
-      "name": "Un noël magique, avec à la clef, une voiture à gagner ! - Le Câro Bulle",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4zRUEtQUEtMHZmZWExYzdVbzdnRlpHcnV5Y2czLWFNRVJKd3JhUldBT1NBRUI0YmdZX2w2S094V2tfWlZfalJKYlc0c1pyRlFWZmpEV3ZyNUJfSzF2b2xIZ1BycURHQQ?oc=5",
-      "source": "Le Câro Bulle",
       "language": "fr",
       "published": "2026-11-23",
       "verified": false
@@ -633,15 +615,6 @@
       "verified": false
     },
     {
-      "id": "d1420da03787562270",
-      "name": "Zürich: KI-Lerncoach und MusikSpitex gewinnen Age Innovation Prize - Nau",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZjJGWVFDak9fOHB2SS1EUG1wVVctNmNya21odEtJTXBraHpQbGc2bHlaZ2hYUFYtRUsxWk50NWJLOVF0blBvQnViSmVMRXhJQTQwUVlXNTd2R0pzcUVKUXVCcWJSTWpwLXVIdTQ0MkE5dFZLR3Fjd0g3Y3NyemZ1b3M0Smd4LWt3YzFXaXFCOXpWLWtPRTlyWkRtbTFrZjlvV09iTHBsZw?oc=5",
-      "source": "Nau",
-      "language": "de",
-      "published": "2026-11-16",
-      "verified": false
-    },
-    {
       "id": "ee6597dd1b55e5f953",
       "name": "Lufthansa: Eine Million PartnerPlusBenefit-Punkte zu gewinnen - reisetopia.ch",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSFBpa3hfUjNXNENDRzNOYTRtVUJ2blVwakRVeXIwemRXSEctQWI2c29MZEcxTDVraXdJMzQwalRzTG9BaUUxeWpJQ2lrS2pxcjI0MmlBLUNYdHNTQm5lMlh2QUZ4SnZ0TkQ0SjczZnl3YjBWb3hia0hPSm44bjByX25n?oc=5",
@@ -701,15 +674,6 @@
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8yOFJ5aXYzN3NwLWNuWXFDbnhBUGlXODk1RmdrZEYxZEEtSjhLMFhBd2VMbmpiU0NLV2dZT25YMGdGY3pPTTNicDZiQVRSZw?oc=5",
       "source": "UCOM Martigny",
       "language": "fr",
-      "published": "2026-11-11",
-      "verified": false
-    },
-    {
-      "id": "7c9244ec5a802d35ee",
-      "name": "PayPal-Aktie dennoch etwas höher: Kartellamt sieht freien Wettbewerb gefährdet - Finanzen.ch",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPdk4tRXotbzExU3NNdHA0aWQxbC1wR2J4TWZ3NkYzaW5jZ09DeWlHNDJfTWdJNmEwYlduckhBZEl4TUxBeWNCSk43UFFqUEFxeUlUemJoOE9nbFdNc0lsWjNYbFVEa2IzRmMwMUFaZ2UzOTFZVmxObmkySmtRRWFaZUprY0lrcFNDa3huSU1yRlFqcjJwMjczRDRPQUYwdzVCRXB5OU1uZURKblFFcEhqY3BXRnBoT2ZjYXhtRXdld2VDbDMxNmNVUEZwcmo?oc=5",
-      "source": "Finanzen.ch",
-      "language": "de",
       "published": "2026-11-11",
       "verified": false
     },
