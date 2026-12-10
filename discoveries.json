@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T08:21:17+00:00",
+  "updated": "2026-12-10T10:56:46+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
     {
@@ -16,6 +16,15 @@
       "name": "Des cartes cadeaux Migros à gagner | Famigros - migros.ch",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9lM2gtQ1ZvWU5GMGx4UGJUTjl5ci12a1VmTUlpU2llS3ZxTTVnbDZvWmpGMUVSdmFWTGdfX29COHhPSHNmRmRuaGFhYXdBMVBmQ2xxR2JTU0dNck5iTjd5VXJ0cl9MX19OcWxWeEhoMFMzc1ZCUk5laGZ3?oc=5",
       "source": "migros.ch",
+      "language": "fr",
+      "published": "2026-12-09",
+      "verified": false
+    },
+    {
+      "id": "6a3f75be82e9bbdf11",
+      "name": "Gagnez un séjour en Suisse, une expérience shopping et un pack de produits dérivés exclusif - Concours.ch",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTU1sOHJfVXVqbWtEakJteFM1SXBUQlR1Z3BUenJ2U1pydEZmY0x6YnpNb0UzYWtOSFV2cUgzWS03emFjWW1jTUYyMlk5aEw5UHpIMDlBS1duMVFpNUpUSlBjdFQ1SUZ4d05vRnBoNWF6RGUxNU9YOVlYaTBET1pKNFAtVUJ5RGt5NTMwT0VOaHp4WTVNX2p2OWpXdFlDVDFuV1ZzOWRhVjNPMGlYQVRQZmt6RDRKMW1xamVpRVMzZHhyenQzTUd3cGpILWkzQ1RE?oc=5",
+      "source": "Concours.ch",
       "language": "fr",
       "published": "2026-12-09",
       "verified": false
@@ -93,15 +102,6 @@
       "verified": false
     },
     {
-      "id": "ebc0461ff9dc38cd4f",
-      "name": "Concours Calendrier de l'Avent Tour de Suisse - Gagnez des beaux cadeaux - Concours.ch",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcTZ4MW43OHAxZzYtUXlCZUVlR0VETzY4cVdTUmpWck1HVHQ3UkhOcFpYNkx5Z1ZfeWhMN1I2OHlmWmlyMldBRHc1NlJOdnlLT19uR0hyQVFmaFBpSDJwWHROVlZuclU5M0lGOG0yZHR1U3ZFWXYyV1pQd2JTRWxPSXlNZDBsT3dGRklTQ1R3LXhDd08tUFJF?oc=5",
-      "source": "Concours.ch",
-      "language": "fr",
-      "published": "2026-12-07",
-      "verified": false
-    },
-    {
       "id": "ac5249bf9eee3cada4",
       "name": "Concours Calendrier de l'Avent MOLINO - Gagnez des beaux cadeaux - Concours.ch",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQT0RBYVpUd3V0bVVPeDI1algxbEJVSllvczJObUFiTWltZlc4Y2UwYWkzbFRlOXIzaENzdFIySnFKT2dvRTFnZVpQV2dGTUd5TTBJSWh2bkRENHBpd05Jb01TVkxGRTJ6UU1PWldTWTJiX2E2bl9iVGdSbkRlU2lEaTdXSDhjUjR4WUg2Qw?oc=5",
@@ -116,15 +116,6 @@
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMmJacHY3U1NodWZmdVZYMG9lRjdHanFkUmNhaTRiZThaZlBQOW9UdGJ2Q3RoU1NTWUpqQ2RkMnVoazFMSFFVRS1xeVZUQnJ3RXI3Y0tCdXlOSXYyT2Q0QmxyU2YtbmdHRVhHUVU2dHBneW53c2loQ2tyenRZVU1zSXdaSE12Sl9tSmtEeTAtR1huZnB4SUE?oc=5",
       "source": "www.onefm.ch",
       "language": "fr",
-      "published": "2026-12-07",
-      "verified": false
-    },
-    {
-      "id": "496fd8dacb4f08a26b",
-      "name": "Heute zu gewinnen: 2 Gutscheine von Nuggis&more - Zürioberland24: News vom Zürcher Oberland",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTDB1eVNJOEZkSzg2TzhQYjFGbS15aDFnQ0NSSVJMSFZUb1BwTEQzTW96WUZDUUhYTFhkaFhkc0Y1VGtEbU9kNE51NjZCMjBza19JTjExUElwNDZLV0dKOWNiX1VXLWFyQ0RHdzhyNm5JWDR2QUpVbXVZRHFhdi0tQ1VaMkpIRklPMmFoTnE1VTljODg?oc=5",
-      "source": "Zürioberland24: News vom Zürcher Oberland",
-      "language": "de",
       "published": "2026-12-07",
       "verified": false
     },
@@ -147,18 +138,18 @@
       "verified": false
     },
     {
-      "id": "90e96c1b646af9df2d",
-      "name": "Concours Calendrier de l'Avent Meine Gesundheit - Gagnez des beaux cadeaux - Concours.ch",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPR3g4alBQNkxySnN5RTVvajkxZnNEbktmUWt1UTJhanJNbFNDM0lNYWtneUVSaDNKYWp3WWhCTUZDSVBSZzBhTm1NeVlrLS0tenVDWEtxSlZQZjQzaEExWl92M2J5NngxR0I4ZzJIWGNlcTdTcjRaSDA5eGF2QVdWbWFpZnlGUVd3Y1I2TElQVzdXeFpxVC1rLTVB?oc=5",
-      "source": "Concours.ch",
+      "id": "0a47ab5c0958659266",
+      "name": "Concours Gottéron: gagne tes places! - Frapp",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE16Ny1WdDJuNUY4Mkx2cDdQTHBYWjBreHF6MGtNc1QtVW9WNVBLQlJlS1pfTEpBUm56OHNxQkRwWWROMkJGdDhraU00MjJ6Nk9jSmFUcXFqMTdtM1JCTG5RaGZ3N1RXTDh3b1ZJRDd3RlZ6c3YtM2k5ejNaYi0?oc=5",
+      "source": "Frapp",
       "language": "fr",
       "published": "2026-12-06",
       "verified": false
     },
     {
-      "id": "77d9a5fd8e2d2d0bee",
-      "name": "Concours Calendrier de l'Avent Rominger - Gagnez des beaux cadeaux - Concours.ch",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZXA2azlSQlFGcVFiZVhzQk1oamZDNVloenhJaGV5TmNOQ2Jsc3Y0Y1VCOXJabnNqS1RPZnlmZVk2bERfWnN2cTdYSWY0Q09sMXJMRlkyZmk0OURWRWJtN3JTdTZtd3hta0tSWVpHazNpeENrWUcwZFI0bGozbTkxNXpGTngtVlluMVF3VmNTUQ?oc=5",
+      "id": "90e96c1b646af9df2d",
+      "name": "Concours Calendrier de l'Avent Meine Gesundheit - Gagnez des beaux cadeaux - Concours.ch",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPR3g4alBQNkxySnN5RTVvajkxZnNEbktmUWt1UTJhanJNbFNDM0lNYWtneUVSaDNKYWp3WWhCTUZDSVBSZzBhTm1NeVlrLS0tenVDWEtxSlZQZjQzaEExWl92M2J5NngxR0I4ZzJIWGNlcTdTcjRaSDA5eGF2QVdWbWFpZnlGUVd3Y1I2TElQVzdXeFpxVC1rLTVB?oc=5",
       "source": "Concours.ch",
       "language": "fr",
       "published": "2026-12-06",
@@ -174,18 +165,9 @@
       "verified": false
     },
     {
-      "id": "0a47ab5c0958659266",
-      "name": "Concours Gottéron: gagne tes places! - Frapp",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE16Ny1WdDJuNUY4Mkx2cDdQTHBYWjBreHF6MGtNc1QtVW9WNVBLQlJlS1pfTEpBUm56OHNxQkRwWWROMkJGdDhraU00MjJ6Nk9jSmFUcXFqMTdtM1JCTG5RaGZ3N1RXTDh3b1ZJRDd3RlZ6c3YtM2k5ejNaYi0?oc=5",
-      "source": "Frapp",
-      "language": "fr",
-      "published": "2026-12-06",
-      "verified": false
-    },
-    {
-      "id": "44ebfbebd5b6ec44ac",
-      "name": "Gagnez des beaux cadeaux - Concours.ch",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcDRhOXBlS0k1Z19yLVptNTYzS3VhWWlUYWFOdGhsQ0RBTkUtQm9pdnVoc1BGekdqLW1zTkRiQ1dTRHJiQ09RMEJQVkROSk81dkFjWS1OR21LYTF2V2pSbG8yTTJVMGFoMHlwQjFkZHZfRU9qS2Z2QkM2NTFsVEFNbXFTbmVZcXlQNW1QRFZQVWdVa01qN0xOQkRKYw?oc=5",
+      "id": "77d9a5fd8e2d2d0bee",
+      "name": "Concours Calendrier de l'Avent Rominger - Gagnez des beaux cadeaux - Concours.ch",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZXA2azlSQlFGcVFiZVhzQk1oamZDNVloenhJaGV5TmNOQ2Jsc3Y0Y1VCOXJabnNqS1RPZnlmZVk2bERfWnN2cTdYSWY0Q09sMXJMRlkyZmk0OURWRWJtN3JTdTZtd3hta0tSWVpHazNpeENrWUcwZFI0bGozbTkxNXpGTngtVlluMVF3VmNTUQ?oc=5",
       "source": "Concours.ch",
       "language": "fr",
       "published": "2026-12-06",
@@ -237,15 +219,6 @@
       "verified": false
     },
     {
-      "id": "76bfc3a1bbd4ee46cb",
-      "name": "Concours Calendrier de l'Avent AGROLA - Gagnez des beaux cadeaux - Concours.ch",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQb1dNMk5hT1lUV0VrTFRZbk5mY2ZMemhlaXB6T3lSalI0aVQxTnZ4RlRkV04zY0R6UmVlME10SEFNU0ZKQVpScU4yalN5RkFzR1FiUTR4aDlEMFNXS0ZOMDhoNzZFLUpyRXRjeFRfdF9yRzV0Qm9telpKWGkxQkxaQmotekJfVVJUTUlRNw?oc=5",
-      "source": "Concours.ch",
-      "language": "fr",
-      "published": "2026-12-03",
-      "verified": false
-    },
-    {
       "id": "17b3708666c7d9bb45",
       "name": "Concours de Noël Lidl : un an de courses et des milliers de lots - Avantages Familles",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNkMzMlozQU12YUJkUjFaRXFYcDhMUHVURmFqcURmNXVNeVBMTDg0MWxpVG1pQ3paTG52akNiSUhmMFJCemVjMU5hU0pOV2RkNWVQcHJvWmtLU3J6YTBkWXdPNVhMT3JrdTFiVld6U1VzTk9WOXV2bUZpZ1h0eGZPbWxSNmdjd04wWUo4MDJR?oc=5",
@@ -259,6 +232,15 @@
       "name": "Concours Lindt : une Fiat 500e et des boules LINDOR - Avantages Familles",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQU13RDFHZ1FqdE1YWUs3ajJCTWhuNFozM0N2aFdCT1lHWVh0eHBTSkRoeElIU1hoRmpqNHI4MDhQam0wMDlsU042V3FNYm90VEFxNlUxVlp0TjFJY0JDcmI2M2MzNVZIR09mN0NmMms4OFVKbzVKejF1MzNlWTNob2F4ZEZJNTB4YkRNMlE5VQ?oc=5",
       "source": "Avantages Familles",
+      "language": "fr",
+      "published": "2026-12-03",
+      "verified": false
+    },
+    {
+      "id": "76bfc3a1bbd4ee46cb",
+      "name": "Concours Calendrier de l'Avent AGROLA - Gagnez des beaux cadeaux - Concours.ch",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQb1dNMk5hT1lUV0VrTFRZbk5mY2ZMemhlaXB6T3lSalI0aVQxTnZ4RlRkV04zY0R6UmVlME10SEFNU0ZKQVpScU4yalN5RkFzR1FiUTR4aDlEMFNXS0ZOMDhoNzZFLUpyRXRjeFRfdF9yRzV0Qm9telpKWGkxQkxaQmotekJfVVJUTUlRNw?oc=5",
+      "source": "Concours.ch",
       "language": "fr",
       "published": "2026-12-03",
       "verified": false
@@ -331,24 +313,6 @@
       "name": "Calendrier de l’Avent – Gagnez un billet à gratter « Calendrier de l’Avent » avec plus de 54 MILLIONS DE FRANCS de gains - Avantages Familles",
       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxORHJ0cVA0OFRxT1QtNjlhWlc1X1Y0MThYNmVtM2lGZzRKZ1VKbm9rdGlUeHYyRjRvRVBlWWY4QWxJeFFfMUpWYmF2QWNRSFNLb29VdWtlVE5PZXlnbWpIUTM3NVo1NTZaN29TNmVESkZheHM5VGRDcnRPV1RuejU3UDFfTWY2RGx5YkVfX095d0Z2NWxFWHI5UzdXVExPWVZZb3lVbWJNWUJqTHQzQzNRM05fYllvRHduRUpZdUhWX28yaWxzTGJsM01IZU9pSVF1Wk9NR2w4YlFyN3dpNVhvbTJDMkdlQmc?oc=5",
       "source": "Avantages Familles",
-      "language": "fr",
-      "published": "2026-12-01",
-      "verified": false
-    },
-    {
-      "id": "261f7cabd42fba3524",
-      "name": "Le jeu concours - Maître Macaron",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBkajN5NmtYbjR5MDFQRUdMbnJJYWc4eVJnTkFTck4xNlZxemNkTWgxczRpdEIwb0JVTG9RNE1iNjBLQ2dDc3VhbA?oc=5",
-      "source": "Maître Macaron",
-      "language": "fr",
-      "published": "2026-12-01",
-      "verified": false
-    },
-    {
-      "id": "48ccee9ed7f668564c",
-      "name": "Concours Concordia & Passeport Gourmand - 20 exemplaires Passeport Gourmand à gagner - Concours.ch",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZDNoRlVPWWZpc3d2N0twWTNhWjktdGhBOUdjbFA3Z1NEM2RteFpEZS02WXk4NDAtWUNuRWRLb1NRdzl5czFKWVRCRFBKZkVLXzYzMzZtWEg5Q1ZNS3lhRVVNTkdzLXFKV2RXQ2hXaUJBQjVkR3VhbzZuay1ieXE2WDBJZkE0U25xWGF5VUJCalZ2VDE3ZjQ0RjYxaEdUTW5fZ2lfTA?oc=5",
-      "source": "Concours.ch",
       "language": "fr",
       "published": "2026-12-01",
       "verified": false
@@ -435,15 +399,6 @@
       "verified": false
     },
     {
-      "id": "9cf4fc98830230d4cd",
-      "name": "Vos places pour FOREVER - THE BEST SHOW ABOUT THE KING OF POP à gagner - TF1+",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxONVRUamlSSEx5aExtWGV4SkdPVXNZc1pNSUl5c0xTUHBpV3Z2WlB6SDIxbjFsRmRPOXE0R0pzOTZvTDUyNUlXckt4aUR3ZXBOeWRnMmR0ZG5pZ3RXekdtZWdlYUdJNVhPMzNyLWI4ei1MM3FZcVV1ejl5WWpKZW02S01pVnQ3cXBydHhNMGFOck1RU0dtbnQyVERPU3A0OFQwMjlhYWFranlSNV9aclFrVUdXamNrQTFWdUJaRTRPOHpDMDNDYUtnbUZRY1dBUU9zWFlfS0RPZkk2UzdybWVVazQxMXZLWHhN?oc=5",
-      "source": "TF1+",
-      "language": "fr",
-      "published": "2026-11-24",
-      "verified": false
-    },
-    {
       "id": "f1f224a77535a8bfdc",
       "name": "5 x 2 Sitzplatztickets für FC St. Gallen 1879 vs. FC Vaduz zu gewinnen! - Aargauer Zeitung",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5VdTlhMkswQnNBdkNrS1FTVm83Q09xdENlZmRVNXd6by1melBlUXI0SVE0X0VRRzNnMGlNbTBPUjI0cm0yQ21SUmdhcUwyNXBDNDlLeHUzc3h5bWJBc09OZFcxRHkxSHpjQnZLbDVZOGlpeUNWaGtxMg?oc=5",
@@ -466,6 +421,15 @@
       "name": "CONCOURS de l’avent - Avenches Tattoo",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9PbVJvVzA4RW5QTG5SNG1MaU9LZVB1WXBJcnlGaG96WDgtLUJzTmRjVllmSnVnX05fc2lXc05KUWw2eG1ncU1WVkYtYw?oc=5",
       "source": "Avenches Tattoo",
+      "language": "fr",
+      "published": "2026-11-20",
+      "verified": false
+    },
+    {
+      "id": "4322a888124c060cde",
+      "name": "Un calendrier de l’Avent 100% genevois à gagner sur Radio Lac! - Radio Lac",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPN3kwTnVTWW5POVE5TkRUZS1iRGZFQ0h0dk5uZHpTeTR4cndtLXNvSm9pSkwweWRpNWhFeTlTN0dlY1RKRWk3ZDNDaGJKN0c1VTZSM202SE95ZWk4cUlPRWFfRTlQa2hYVXhoWUwwS2tjZm1pRkdaOVRoOEdYekNuMFVuaV9QajgwS2dpNldTdUJYcF9xdUZUMg?oc=5",
+      "source": "Radio Lac",
       "language": "fr",
       "published": "2026-11-20",
       "verified": false
