@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T23:24:34+00:00",
+  "updated": "2026-12-10T02:00:43+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
     {
@@ -8,6 +8,15 @@
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9lM2gtQ1ZvWU5GMGx4UGJUTjl5ci12a1VmTUlpU2llS3ZxTTVnbDZvWmpGMUVSdmFWTGdfX29COHhPSHNmRmRuaGFhYXdBMVBmQ2xxR2JTU0dNck5iTjd5VXJ0cl9MX19OcWxWeEhoMFMzc1ZCUk5laGZ3?oc=5",
       "source": "migros.ch",
       "language": "fr",
+      "published": "2026-12-09",
+      "verified": false
+    },
+    {
+      "id": "f922e37ef429692456",
+      "name": "HCAP vs. ZSC Lions: Sitzplatz-Tickets zu gewinnen - Luzerner Zeitung",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAzVVp0UVBCYjlWWFRkWTJ6SVcyc2xMWnNrck44ZUZiQ0FoMnVDc0tNZ1M4SFBwT2F4cDcxWUVPNDNMdy11ODZSbWRISF9UVml5VmdUenZTWkZPWFRYTDlYYmV3ajR0N2pBaHpHOVIxVjhpaGpOa1dNeg?oc=5",
+      "source": "Luzerner Zeitung",
+      "language": "de",
       "published": "2026-12-09",
       "verified": false
     },
@@ -43,15 +52,6 @@
       "name": "Gewinnen Sie Tickets für das Heimspiel des EHC Olten gegen die GDT Bellinzona - St. Galler Tagblatt",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNLUI2eVFRM1ZXcVpDT3JMRmpyNnlYRzhrdkhtdDhQLVBEbExWT1hBYm5MX1FiQ3hENno0MC1oVGJabkw1eUw1RHVXcHdySHUxakwzVVc1bjB0LXJOdDR5bDZmaERHX1ZkR0JXSWZQSmVfeVZZUUhGS1diREdiRVJBOFRNbGN2T0k5SlpDaFZtNnA1QUFTdTZmSmVjb0lmamg5LVluXy1RRnF1VUhWNm9FM19VWEdiUDVVNWZEMWg5SFByOG1KV0lwa2Jwa3hsdw?oc=5",
       "source": "St. Galler Tagblatt",
-      "language": "de",
-      "published": "2026-12-08",
-      "verified": false
-    },
-    {
-      "id": "fb0c6908c707e8ec57",
-      "name": "Heute zu gewinnen: Gutschein von Koniaris Stones - Zürioberland24: News vom Zürcher Oberland",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNzZteDBVdE9XUWlVcEpjeVRRTXhma1RYamNhcUlGMnhGTEdtLTFRTWx1V1REQ3JCaVB5a0gxWm9aOGZIYnVseGo2Vm9oZGVPUXVlRFd5cXZvSWhERktjN05mWHNNTjdSbDhqUFM1U3hVMUhRVlZKLVJNSTJIbzZORF9DOUdUSEZQWTZmcEM0cHBlOThW?oc=5",
-      "source": "Zürioberland24: News vom Zürcher Oberland",
       "language": "de",
       "published": "2026-12-08",
       "verified": false
@@ -126,24 +126,6 @@
       "source": "Wiamedia",
       "language": "fr",
       "published": "2026-12-06",
-      "verified": false
-    },
-    {
-      "id": "59716f071060713e85",
-      "name": "Le Servette Chênois Féminin face au Paris FC deux places à gagner! - Radio Lac",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYm80RndPN2VoVDRma0NuNWExd2Fja3BxQVd2Vmo1dDhuQ3lVUDZFSDBQY19LejFsYWFpN2JuOV9SSjNVaG9IRXktdEpIZF9YWE5QQ2N5RF9YZS1yXzhOQlZpUWRCNk5VRFdrOC1mWTBpWU5hdG5qbS1LQ2pEbEJHQUx5cGNNRFFzdG9EdmtWUjIwSnJmbS14UENzblYyTTZM?oc=5",
-      "source": "Radio Lac",
-      "language": "fr",
-      "published": "2026-12-05",
-      "verified": false
-    },
-    {
-      "id": "0d47bfd351863c23bb",
-      "name": "Zuschauer-Wettbewerb «Ski Alpin Weltcup» Saison 2026/2027 - SRF",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNnItNnB4SGRXaHN1blBpMjlEY3U2QWRlQVhybm8yZWdsY1B3amhLRWlFVllwamtVcjRwTEJKWkpxSk5jZ1o0cGNnZnhwZFJlVDktOWNaMGNIdWtvMnFSRWtXSUtMMF9YcC05ektQV3NKUUdEQmItdklqeG13UzNUQnBybGIwNUktUmJURkx1YWhFYzFKV3V3REs1bHFwVVRGTWZHeWxFSG1PLUlJ?oc=5",
-      "source": "SRF",
-      "language": "de",
-      "published": "2026-12-05",
       "verified": false
     },
     {
@@ -259,15 +241,6 @@
       "name": "Concours de Noël - animalia.ch",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE52aXBMVzc2S1JKXzNvMWpKUmhfLUw0Q1ZPbEFlY0hGaG1JNWlYaDZadHpya2ZZNlp0bEJ1OUJKUy03R2R1T3VXMFlJZWpkbjBRaTQtMHFhYzI?oc=5",
       "source": "animalia.ch",
-      "language": "fr",
-      "published": "2026-12-02",
-      "verified": false
-    },
-    {
-      "id": "dd54a3b164c3ab08fe",
-      "name": "Concours annuel Fondation Pierre Gianadda - Loisirs.ch",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBleFFwTXFHX21CVTdtM1h6RTlzc3VwdHhMNDZiZS0tdVhKelpVTnV2cnhBZzNJcnBiaFJMRzRBcmdoV00yc3pxZlhvZkVPQ2VLMFJqSloxNGM0YmJtTVRJbk91N1ZiSmVHVVE?oc=5",
-      "source": "Loisirs.ch",
       "language": "fr",
       "published": "2026-12-02",
       "verified": false
