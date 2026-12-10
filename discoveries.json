@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T18:41:24+00:00",
+  "updated": "2026-12-10T20:40:34+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
     {
@@ -7,6 +7,15 @@
       "name": "Tickets für den Zentralschweizer Basketballtag zu gewinnen - Aargauer Zeitung",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5lSWNnVkU2UVRTenRaSExxdXZqMF9rbXVUdXVxaGVvS01PdEh1bl9maGZmdkZObkVBdnhBLS01Zjc5UVN5Xzc5d3hEVFFwcXhXWERobkl4dmprMUFINVN4bEdqVG4tcWhQYW54dEMyT0oxcmZNTnEtcg?oc=5",
       "source": "Aargauer Zeitung",
+      "language": "de",
+      "published": "2026-12-10",
+      "verified": false
+    },
+    {
+      "id": "36bc6cc1ae90c5a403",
+      "name": "Tickets für den Zentralschweizer Basketballtag zu gewinnen - Urner Zeitung",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBWRHZ2cmRDUkFyTkVVYVBxRWQ5dTg3MkdXR0NlY292ZDNwdHNXbTNXclVlbHAtSThWMXVYb2tHcGRmOW1DQjZKQTRzcWFDZnRyWGF2NUlvRlpjUjhsVzVyQlAtcGVfb2NPZTFpd0M2OUU4am8?oc=5",
+      "source": "Urner Zeitung",
       "language": "de",
       "published": "2026-12-10",
       "verified": false
@@ -57,6 +66,15 @@
       "verified": false
     },
     {
+      "id": "02a4230e21503c68a4",
+      "name": "«La force du Concours hippique de Genève, c’est de réunir les Romands» - Tribune de Genève",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOREFaUXRnckt1dU1VSV9ORl9tRUwwZXRFbFM0VjZlaF9mVUxSWE1GZ0lhSmZ1UGFuTWxtbEVGVmQxMlJ6ekdzaUgybGI5MjdocWlOa3JpSmlJb2luTE50Mm8wX1F3VlhnM0FXeWpVY1c4YTlUVi1oc1k0RzJKNHhuR2VNcE54X2d2QlQ2Vw?oc=5",
+      "source": "Tribune de Genève",
+      "language": "fr",
+      "published": "2026-12-08",
+      "verified": false
+    },
+    {
       "id": "8f21514f95b484fd3e",
       "name": "Gewinnen Sie Tickets für das Heimspiel des EHC Olten gegen die GDT Bellinzona - St. Galler Tagblatt",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNLUI2eVFRM1ZXcVpDT3JMRmpyNnlYRzhrdkhtdDhQLVBEbExWT1hBYm5MX1FiQ3hENno0MC1oVGJabkw1eUw1RHVXcHdySHUxakwzVVc1bjB0LXJOdDR5bDZmaERHX1ZkR0JXSWZQSmVfeVZZUUhGS1diREdiRVJBOFRNbGN2T0k5SlpDaFZtNnA1QUFTdTZmSmVjb0lmamg5LVluXy1RRnF1VUhWNm9FM19VWEdiUDVVNWZEMWg5SFByOG1KV0lwa2Jwa3hsdw?oc=5",
@@ -72,6 +90,15 @@
       "source": "Zürioberland24: News vom Zürcher Oberland",
       "language": "de",
       "published": "2026-12-08",
+      "verified": false
+    },
+    {
+      "id": "5fb8f7983e258d8558",
+      "name": "Concours de l’Avent du 1er au 7 décembre 2026 - Loisirs.ch",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbVBJMjJNUXM1aUlwMTh3cF81LUFsZV9DSENWdGZSZi1BOE16MUlpMnRzMVc1TWJlOFRiaFNuWXVTOXljTXVMXzZzV0xMMVBseDM5Q0VSV2g0SmpLNzNQNk5sU180S0ZHV0d3ZFktVnZoaFQwVTQ2MlFYeVBvUUtybWF6ck56MXhpcXByQ0xB?oc=5",
+      "source": "Loisirs.ch",
+      "language": "fr",
+      "published": "2026-12-07",
       "verified": false
     },
     {
@@ -237,6 +264,15 @@
       "verified": false
     },
     {
+      "id": "8879420a742d43d037",
+      "name": "Concours l’Agenda du Mois : Décembre 2026 - www.loisirs.ch",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9QNWpXTG5RVkwzS0NmRVoyYk9vejVnaHZoRmYtMlU4a0I1MnJUQ1E2dWlUUXh4cWd3dW1LeVEtZkp3aTZIT1pnV3NqaXFucld4clBzeWZuYkU1LVctNmpXU1NtSFZTV2M?oc=5",
+      "source": "www.loisirs.ch",
+      "language": "fr",
+      "published": "2026-12-01",
+      "verified": false
+    },
+    {
       "id": "4afa704685265ae708",
       "name": "Calendrier de l’Avent Wiamedia 2026 : un concours par jour - Wiamedia",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBKMDF6eUhaN3o4cFpqbEY3NUtkdzRSTnFraFpDVzFkbWE5LUpXeFVvUEZlQW1RMWtfVnJIZnlna2h0VmJnUy02VWk2V2pLVTFVcVVpbkktZGk0bVRVRTBKSmR1TnZGVXhsVl9nVjRFREJsV05OVk5MOQ?oc=5",
@@ -268,15 +304,6 @@
       "name": "«Mit diesem Erfolg haben wir nicht gerechnet»: Zürcher Geigenbauer gewinnen in Cleveland zweimal Doppelgold - 20 Minuten",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObTdiMUVkVlljMGJid0FBUi02UDRDVkVhOEo5NjBVNVZ5MEQ1UDFpYm5KZ2pBWGEyeVhqNFhqa1hMWlY0SUdMT0JNWHhhQlJBN1hnaVRmTXJ0Qjh1VFFKaGxnUS1GRi1TeXhLVUt3Tk1iQi11TEVIVmt6Tkc4dHNZRU1kdUhCSlJ4NzNiOGJ5dC1FRmU0WkdIak1DWmNGd2thTUhDUnhQT1lIUTQ?oc=5",
       "source": "20 Minuten",
-      "language": "de",
-      "published": "2026-11-30",
-      "verified": false
-    },
-    {
-      "id": "f9a96458ed706ec6ce",
-      "name": "Zürich: Junge Musiktalente gewinnen den MKZ Förderpreis Klassik - Nau",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNenRvYWpkREk0SzViS3B6NU1UcG9JRndzZ3hZamRjN1dhS3BWWHp1VDU1dk15YWlIUTV6dllaR25oTmxIcGQzYWZGQXFkSXdxRC1pRUx2TFVlVHpoOVlfaUxhV2RlYmRxeVVpYzF3MXl4X0FSaG5pMDdqTjU4WWZNMHZxWC1Ua0xuZ0thYlNneUFjdnNqbDVkU1ZwemxDSGVDbGZn?oc=5",
-      "source": "Nau",
       "language": "de",
       "published": "2026-11-30",
       "verified": false
@@ -435,15 +462,6 @@
       "verified": false
     },
     {
-      "id": "3a26765d9c2c6df553",
-      "name": "On t’invite au Montreux Comedy. 10 × 2 billets à gagner. - Socialize Magazine",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9KQ1BDT3otdnpCd0ppX2ctNGY0TndIR1E1cExnUWhIQUdtOERCcFBSYmxNeW5LVC0xbF9oSjNVU1FzV1M3ZDFBNGsyc1VYT3YtSzNyQVlLRUpGT25IRm9fSS1fdkg5ZEtZVzFhcw?oc=5",
-      "source": "Socialize Magazine",
-      "language": "fr",
-      "published": "2026-11-17",
-      "verified": false
-    },
-    {
       "id": "6aa56b072f64724778",
       "name": "Die Gewinner des Folklorenachwuchs-Wettbewerbs 2026 stehen fest - SRF",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPLTJVVHphSWp1bEFxN1M0dlo2M2RFWkJCQ0xjb1NhUkFTbmd1STBlWE1kY3pDbF9JNTRWaDFYa0M5VHhpQmtTdXp4ak8wRWlGeVlkVFRmRVpzZEhPOS1RcmRHT2RJZmlvNU84S2hIMGFxdWpKaEZEY2k0bkUtOTFoMWY1bVZrZXBWUkFRaExqdDk4TmNISWl6ZVFEYm0zUjZPQW1SZ0pTdnh2ODBoN1ZBSTg5cnEwVV9qMDFnRWJObkRUVjJ5?oc=5",
@@ -504,6 +522,15 @@
       "source": "Blick",
       "language": "de",
       "published": "2026-11-15",
+      "verified": false
+    },
+    {
+      "id": "d67494e9ad06d2bdb0",
+      "name": "L'Allemand Mats Thiersch remporte le prix de direction d'orchestre du 80e Concours de Genève - rts.ch",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPYnRxeDMzWG51bmp3M2JPM0t5VU9jRzhGdzhVa1ZyaWZXYzNlak42dkRRSFZoWVQtWjFkUjI1ME52X2NhRXFubnd6elFyYk1BalRZUDZ5SDdHcWJGNjM2VHlERjhlX3poYUc3V2lmUGQ5djRhX1dWRmpTR2dYSVVLNFBCZW1IV3l4Q1ZqN3BiYktxNHUtZDY3RFlyREZEZTZndDF6SWQ1UmhTaDNFQlB5QTJidXhmcEU5bGdnNkNGNWkzOE05Y2NreERPTDNzVFk?oc=5",
+      "source": "rts.ch",
+      "language": "fr",
+      "published": "2026-11-13",
       "verified": false
     },
     {
