@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T04:55:34+00:00",
+  "updated": "2026-12-11T06:53:24+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
     {
@@ -30,10 +30,10 @@
       "verified": false
     },
     {
-      "id": "17eb43a132788ba3b4",
-      "name": "Tickets für den Zentralschweizer Basketballtag zu gewinnen - Aargauer Zeitung",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5lSWNnVkU2UVRTenRaSExxdXZqMF9rbXVUdXVxaGVvS01PdEh1bl9maGZmdkZObkVBdnhBLS01Zjc5UVN5Xzc5d3hEVFFwcXhXWERobkl4dmprMUFINVN4bEdqVG4tcWhQYW54dEMyT0oxcmZNTnEtcg?oc=5",
-      "source": "Aargauer Zeitung",
+      "id": "0922aea15356341c0e",
+      "name": "Tickets für den Zentralschweizer Basketballtag zu gewinnen - Obwaldner Zeitung",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBZa2h2OFVYWW9CbHJwSkxSeWJhREVKUlVWT1N6UDN3YVdXZkk0VDZSLXNSRzhNQ25LOFNCVm9nTFNPeWNydml5RGNaY1FZQVBmRlE2NGRydmxESllfY1JxWU05cHZvLUstMFJnVF8yWmR5WWJmakxrRWlR?oc=5",
+      "source": "Obwaldner Zeitung",
       "language": "de",
       "published": "2026-12-10",
       "verified": false
@@ -147,6 +147,15 @@
       "verified": false
     },
     {
+      "id": "c0420919d53f31c0f5",
+      "name": "Gewinnen Sie Family-Tickets für den Weltcup in Adelboden - Plattform J",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9tdjRZakZoeXdVZ1pQWlpTTlpCLVY3S29WSmhDbmRwZXk0QzdxSm5vUmxHZ0dWZF9iMHN0M2phZ2dPQzZieDhhangtaWU1Z3NYTkow?oc=5",
+      "source": "Plattform J",
+      "language": "de",
+      "published": "2026-12-07",
+      "verified": false
+    },
+    {
       "id": "cb17d31e9f0c540f60",
       "name": "2 Tickets für die Silvesterparty im Gaswerk Seewen zu gewinnen! - www.bote.ch",
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPRXUxd2JaRzFDcXRnRTc2Qzlsb2FXVm8wZUdrQUlqTjRoUEhJUFJlOXY0V29sZnRmdTd5SWVQSU05aktjaTVnVWxlWS1IRXRnSWtqMWIwbmd1NXE1UVJ0TkdOVWQ3dUFDc3RLZzlWeldmVG05WkVCMk1CamYzVE5BQVpJRlFOX1BCdkRJcVZMUS1oSldiMm12Uk1mYmJBU3h4UW85MkRYRXZfaUVCUHVoUGVIeTE5c01rMTVyNWpmQ1pFQVBsekRwMzlJbDdFQ0FpUmFNY1JhRkw?oc=5",
@@ -156,12 +165,12 @@
       "verified": false
     },
     {
-      "id": "c0420919d53f31c0f5",
-      "name": "Gewinnen Sie Family-Tickets für den Weltcup in Adelboden - Plattform J",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9tdjRZakZoeXdVZ1pQWlpTTlpCLVY3S29WSmhDbmRwZXk0QzdxSm5vUmxHZ0dWZF9iMHN0M2phZ2dPQzZieDhhangtaWU1Z3NYTkow?oc=5",
-      "source": "Plattform J",
-      "language": "de",
-      "published": "2026-12-07",
+      "id": "59716f071060713e85",
+      "name": "Le Servette Chênois Féminin face au Paris FC deux places à gagner! - Radio Lac",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYm80RndPN2VoVDRma0NuNWExd2Fja3BxQVd2Vmo1dDhuQ3lVUDZFSDBQY19LejFsYWFpN2JuOV9SSjNVaG9IRXktdEpIZF9YWE5QQ2N5RF9YZS1yXzhOQlZpUWRCNk5VRFdrOC1mWTBpWU5hdG5qbS1LQ2pEbEJHQUx5cGNNRFFzdG9EdmtWUjIwSnJmbS14UENzblYyTTZM?oc=5",
+      "source": "Radio Lac",
+      "language": "fr",
+      "published": "2026-12-05",
       "verified": false
     },
     {
@@ -228,18 +237,18 @@
       "verified": false
     },
     {
-      "id": "46295b88b64c6c2555",
-      "name": "Concours Coop Pronto : 3 bons d’achat sluups de CHF 100.– - Avantages Familles",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbUhESmZYT1piU3FxVjd2Q2syeG1ic0hiLVpGbzJVZVlNVDRXTWpJNENtVXBvM0ctcmZwRlNSU0dnT2lUbFpvVG9Ddm5qSW9wTTNPT053TGdNR25HTTdwS2VQV1owY0VUTzZmR2dYeGo0N0x2dlpjWWdvQ2h0N2FjUFEzQkw5S0lDczBmNWM0VHdtZVpqb3RmVkRvR253ak80NXc?oc=5",
+      "id": "3028b11f71d9fda9f5",
+      "name": "Grand concours de Noël Migros Neuchâtel-Fribourg - Avantages Familles",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQldtTVFKelFDcXFrRExqZGFSc0hxMGtSWjB2enBZTEdKSmdsZGdyWjNOMlE1a1RSTjIyLUk4cVI0RmxySTNvSGVZMl9nZGlxczhfdTFXZG43Wlg5MEh6UndrVHhKTDY2YTBoYUpNYkNaV2psVGRNbk9uNjkxc0QyRjBNQ2JvaktsZVZJOUhHYV9yYkNVNW5NXw?oc=5",
       "source": "Avantages Familles",
       "language": "fr",
       "published": "2026-12-03",
       "verified": false
     },
     {
-      "id": "3028b11f71d9fda9f5",
-      "name": "Grand concours de Noël Migros Neuchâtel-Fribourg - Avantages Familles",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQldtTVFKelFDcXFrRExqZGFSc0hxMGtSWjB2enBZTEdKSmdsZGdyWjNOMlE1a1RSTjIyLUk4cVI0RmxySTNvSGVZMl9nZGlxczhfdTFXZG43Wlg5MEh6UndrVHhKTDY2YTBoYUpNYkNaV2psVGRNbk9uNjkxc0QyRjBNQ2JvaktsZVZJOUhHYV9yYkNVNW5NXw?oc=5",
+      "id": "46295b88b64c6c2555",
+      "name": "Concours Coop Pronto : 3 bons d’achat sluups de CHF 100.– - Avantages Familles",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbUhESmZYT1piU3FxVjd2Q2syeG1ic0hiLVpGbzJVZVlNVDRXTWpJNENtVXBvM0ctcmZwRlNSU0dnT2lUbFpvVG9Ddm5qSW9wTTNPT053TGdNR25HTTdwS2VQV1owY0VUTzZmR2dYeGo0N0x2dlpjWWdvQ2h0N2FjUFEzQkw5S0lDczBmNWM0VHdtZVpqb3RmVkRvR253ak80NXc?oc=5",
       "source": "Avantages Familles",
       "language": "fr",
       "published": "2026-12-03",
@@ -267,6 +276,15 @@
       "id": "ea4f9aa5a3f71ef4b6",
       "name": "Concours TUI : un bon de voyage de CHF 200.– - Avantages Familles",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdUpnM09YRlJVSUcxM3JDZUNITHhuSDRfMmY2NnVnWXBrT21ERkU3ZlNGejBwRU5qNGh0bVB4aXFhSXUxNFI1SzBQR2N2ZTZjY1BYUFRIVTlwcWhEV1dRLUpMQVpRUUJNdFBvWkN5dFN0WmtheVJuQXFMTkFhWlRZaXZ1b2FPaUNidWJEUVVqcC1WZw?oc=5",
+      "source": "Avantages Familles",
+      "language": "fr",
+      "published": "2026-12-03",
+      "verified": false
+    },
+    {
+      "id": "2709b0dacbe068972f",
+      "name": "Concours Suisse Tourisme : une escapade hivernale pour deux - Avantages Familles",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdmkwWW5uRjdMNzBMckNDcFdpanFVQVQyTWNrdWlDLVhXQzJpVGJ3em1IWXJyTUJiemdLM2tabDhBV3ctTFVrX3JLWnRQalp0TzE2VTB6WTF2Ull2Q3JTQnN1TW9reVZzbW5LbGJzcWIwYWpiYklYTTZjUWVxMHo0X1BVSmJzQUMtdkt3dUFSSnQxYjcwMm5WVExXNFQ?oc=5",
       "source": "Avantages Familles",
       "language": "fr",
       "published": "2026-12-03",
@@ -351,6 +369,15 @@
       "source": "20 Minuten",
       "language": "de",
       "published": "2026-11-30",
+      "verified": false
+    },
+    {
+      "id": "0065a32f0964907f70",
+      "name": "Gewinnspiel: 2x Sechs-Tages-Skipass für Les Trois Vallées gewinnen - Falstaff",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNYWhWOWhVb2cwaUVJVHNYX01jbDJfNzl3TERxeWVtRkJDTExqRlpSZ3dIWE5yWWVMRFp4emk3cmlSMDJQaGdsSXMzM2gwRzF6WlcteW9uaUZEeXUtRjRSVGtKWGtZRnA0NzZ2Q0VlenZlRWtMYi11M0JrSVZkc2h2Y1poYjg1Y3Q2UllvX3NlbFRYRDA4Sk9RV0FTYXVDTUtl?oc=5",
+      "source": "Falstaff",
+      "language": "de",
+      "published": "2026-11-27",
       "verified": false
     },
     {
