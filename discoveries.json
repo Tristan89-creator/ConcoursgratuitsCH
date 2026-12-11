@@ -1,21 +1,12 @@
 {
-  "updated": "2026-12-11T06:53:24+00:00",
+  "updated": "2026-12-11T09:10:12+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
     {
-      "id": "83dc51939d9ca239ff",
-      "name": "HCAP vs. HC Davos Sitzplatz-Tickets zu gewinnen - Luzerner Zeitung",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE93dUN0blYxS1F6UWxtX0k0bGxDaExQN0JBVl9UOEhJZVVkUnJxc3hrVW9KR0FOVGhXQTBVRHBxdTh1eTVqZWNIcTY5XzZmV0RRdHItTzhhT1dfYU4yY2pQcGZpVDhFQ3pSZ21iTjU5ZUx4RFpwcnBJMQ?oc=5",
+      "id": "19caae3438aa93a388",
+      "name": "EVZ vs. SCL Tigers: Stehplatz-Tickets zu gewinnen - Luzerner Zeitung",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPS2pNTGFMa2VMbUE3eHE0TUFZbnN3d1BFY3RfRzlDREtEVGVzcjRIMFV0NllMWUIwZjNOMGR5eHhoVzFWSktqM3dsd1V4RUNnZlIyOS14S0x0dG9VSjRrN3JEc1ljMk05Q3J3ZzFNREpxa0dLZGQ3NTFjblJxLUV4NEVMV3pQdHVnRGJVd3ozY0k5dVNnSXlUQ0VfMnJSNl9KRnhad3loN0hDbGVVU0lBWkdfS1h3dw?oc=5",
       "source": "Luzerner Zeitung",
-      "language": "de",
-      "published": "2026-12-11",
-      "verified": false
-    },
-    {
-      "id": "525fd2cf75785f6e69",
-      "name": "EVZ vs. SCL Tigers: Stehplatz-Tickets zu gewinnen - Nidwaldner Zeitung",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTXRiemo1SEctdWtTd0t0VGR0WUFwYUFnNWhIVUpzWU5sYVl2U2hpZndxYmNBYkdtWjRKcDRtNnNGN2RFbm1tczhsR2twMk9xQ0NBcXNUaDNfNHEzYUtqRDNXdDRPZkJqRm9Cdm5ydHVMeDhQc3FKbDFpUDlaYXN1TGRCcDlYNnA2R18zME83bG1yaHRoQkd3cFYySVFTQjZpdFZJUGVHcXFKQXlfY2EtT2FQNGlwLUdT?oc=5",
-      "source": "Nidwaldner Zeitung",
       "language": "de",
       "published": "2026-12-11",
       "verified": false
@@ -27,6 +18,24 @@
       "source": "Urner Zeitung",
       "language": "de",
       "published": "2026-12-11",
+      "verified": false
+    },
+    {
+      "id": "83dc51939d9ca239ff",
+      "name": "HCAP vs. HC Davos Sitzplatz-Tickets zu gewinnen - Luzerner Zeitung",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE93dUN0blYxS1F6UWxtX0k0bGxDaExQN0JBVl9UOEhJZVVkUnJxc3hrVW9KR0FOVGhXQTBVRHBxdTh1eTVqZWNIcTY5XzZmV0RRdHItTzhhT1dfYU4yY2pQcGZpVDhFQ3pSZ21iTjU5ZUx4RFpwcnBJMQ?oc=5",
+      "source": "Luzerner Zeitung",
+      "language": "de",
+      "published": "2026-12-11",
+      "verified": false
+    },
+    {
+      "id": "80eb39172ffc9e7052",
+      "name": "Des cartes cadeaux Migros à gagner | Famigros - migros.ch",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9lM2gtQ1ZvWU5GMGx4UGJUTjl5ci12a1VmTUlpU2llS3ZxTTVnbDZvWmpGMUVSdmFWTGdfX29COHhPSHNmRmRuaGFhYXdBMVBmQ2xxR2JTU0dNck5iTjd5VXJ0cl9MX19OcWxWeEhoMFMzc1ZCUk5laGZ3?oc=5",
+      "source": "migros.ch",
+      "language": "fr",
+      "published": "2026-12-10",
       "verified": false
     },
     {
@@ -54,15 +63,6 @@
       "source": "Zürioberland24: News vom Zürcher Oberland",
       "language": "de",
       "published": "2026-12-10",
-      "verified": false
-    },
-    {
-      "id": "80eb39172ffc9e7052",
-      "name": "Des cartes cadeaux Migros à gagner | Famigros - migros.ch",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9lM2gtQ1ZvWU5GMGx4UGJUTjl5ci12a1VmTUlpU2llS3ZxTTVnbDZvWmpGMUVSdmFWTGdfX29COHhPSHNmRmRuaGFhYXdBMVBmQ2xxR2JTU0dNck5iTjd5VXJ0cl9MX19OcWxWeEhoMFMzc1ZCUk5laGZ3?oc=5",
-      "source": "migros.ch",
-      "language": "fr",
-      "published": "2026-12-09",
       "verified": false
     },
     {
@@ -111,10 +111,28 @@
       "verified": false
     },
     {
+      "id": "0576c21f68784977ad",
+      "name": "Concours de Noël Famigros - migros.ch",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE05QkFpay13X0lEMDU5YTZ3RWw5aWpKTmd0RllneUlYZ1JycG52SExYalh5T1k4WUxWUzRXNEViWFAtVW1kalAwdklPQkRtUWJWaENYbXE4SGpWdktaY0FLME84Q3F4SGRKRzVtbHFlRWFZRHBJX1duaWtB?oc=5",
+      "source": "migros.ch",
+      "language": "fr",
+      "published": "2026-12-08",
+      "verified": false
+    },
+    {
       "id": "8f21514f95b484fd3e",
       "name": "Gewinnen Sie Tickets für das Heimspiel des EHC Olten gegen die GDT Bellinzona - St. Galler Tagblatt",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNLUI2eVFRM1ZXcVpDT3JMRmpyNnlYRzhrdkhtdDhQLVBEbExWT1hBYm5MX1FiQ3hENno0MC1oVGJabkw1eUw1RHVXcHdySHUxakwzVVc1bjB0LXJOdDR5bDZmaERHX1ZkR0JXSWZQSmVfeVZZUUhGS1diREdiRVJBOFRNbGN2T0k5SlpDaFZtNnA1QUFTdTZmSmVjb0lmamg5LVluXy1RRnF1VUhWNm9FM19VWEdiUDVVNWZEMWg5SFByOG1KV0lwa2Jwa3hsdw?oc=5",
       "source": "St. Galler Tagblatt",
+      "language": "de",
+      "published": "2026-12-08",
+      "verified": false
+    },
+    {
+      "id": "b3aa0af95198eb1aca",
+      "name": "Heute zu gewinnen: Gutschein vom Landgasthof Hasenstrick - Zürioberland24: News vom Zürcher Oberland",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWUtwNENwZWFUX21XcGFOdlVqa0NkeHNBbFdKdHlpbnRSeWtLdFdQUnc2Y0czQ1RsVmx5blMyOTFtOHhEQmhULXV3SGttUW1HeWt1b1h3ekVINUV1YktPY0x2WnlMX0hTaXJKY1JkV3NlVFJTQjlqbndpaTRkdTJqWWw0UWZPSWtFOEFHMjRIOXE5bGZPVThRaDV5ZlNWNDg?oc=5",
+      "source": "Zürioberland24: News vom Zürcher Oberland",
       "language": "de",
       "published": "2026-12-08",
       "verified": false
@@ -126,15 +144,6 @@
       "source": "Zürioberland24: News vom Zürcher Oberland",
       "language": "de",
       "published": "2026-12-08",
-      "verified": false
-    },
-    {
-      "id": "5fb8f7983e258d8558",
-      "name": "Concours de l’Avent du 1er au 7 décembre 2026 - Loisirs.ch",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbVBJMjJNUXM1aUlwMTh3cF81LUFsZV9DSENWdGZSZi1BOE16MUlpMnRzMVc1TWJlOFRiaFNuWXVTOXljTXVMXzZzV0xMMVBseDM5Q0VSV2g0SmpLNzNQNk5sU180S0ZHV0d3ZFktVnZoaFQwVTQ2MlFYeVBvUUtybWF6ck56MXhpcXByQ0xB?oc=5",
-      "source": "Loisirs.ch",
-      "language": "fr",
-      "published": "2026-12-07",
       "verified": false
     },
     {
@@ -237,18 +246,18 @@
       "verified": false
     },
     {
-      "id": "3028b11f71d9fda9f5",
-      "name": "Grand concours de Noël Migros Neuchâtel-Fribourg - Avantages Familles",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQldtTVFKelFDcXFrRExqZGFSc0hxMGtSWjB2enBZTEdKSmdsZGdyWjNOMlE1a1RSTjIyLUk4cVI0RmxySTNvSGVZMl9nZGlxczhfdTFXZG43Wlg5MEh6UndrVHhKTDY2YTBoYUpNYkNaV2psVGRNbk9uNjkxc0QyRjBNQ2JvaktsZVZJOUhHYV9yYkNVNW5NXw?oc=5",
+      "id": "46295b88b64c6c2555",
+      "name": "Concours Coop Pronto : 3 bons d’achat sluups de CHF 100.– - Avantages Familles",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbUhESmZYT1piU3FxVjd2Q2syeG1ic0hiLVpGbzJVZVlNVDRXTWpJNENtVXBvM0ctcmZwRlNSU0dnT2lUbFpvVG9Ddm5qSW9wTTNPT053TGdNR25HTTdwS2VQV1owY0VUTzZmR2dYeGo0N0x2dlpjWWdvQ2h0N2FjUFEzQkw5S0lDczBmNWM0VHdtZVpqb3RmVkRvR253ak80NXc?oc=5",
       "source": "Avantages Familles",
       "language": "fr",
       "published": "2026-12-03",
       "verified": false
     },
     {
-      "id": "46295b88b64c6c2555",
-      "name": "Concours Coop Pronto : 3 bons d’achat sluups de CHF 100.– - Avantages Familles",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbUhESmZYT1piU3FxVjd2Q2syeG1ic0hiLVpGbzJVZVlNVDRXTWpJNENtVXBvM0ctcmZwRlNSU0dnT2lUbFpvVG9Ddm5qSW9wTTNPT053TGdNR25HTTdwS2VQV1owY0VUTzZmR2dYeGo0N0x2dlpjWWdvQ2h0N2FjUFEzQkw5S0lDczBmNWM0VHdtZVpqb3RmVkRvR253ak80NXc?oc=5",
+      "id": "3028b11f71d9fda9f5",
+      "name": "Grand concours de Noël Migros Neuchâtel-Fribourg - Avantages Familles",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQldtTVFKelFDcXFrRExqZGFSc0hxMGtSWjB2enBZTEdKSmdsZGdyWjNOMlE1a1RSTjIyLUk4cVI0RmxySTNvSGVZMl9nZGlxczhfdTFXZG43Wlg5MEh6UndrVHhKTDY2YTBoYUpNYkNaV2psVGRNbk9uNjkxc0QyRjBNQ2JvaktsZVZJOUhHYV9yYkNVNW5NXw?oc=5",
       "source": "Avantages Familles",
       "language": "fr",
       "published": "2026-12-03",
@@ -276,15 +285,6 @@
       "id": "ea4f9aa5a3f71ef4b6",
       "name": "Concours TUI : un bon de voyage de CHF 200.– - Avantages Familles",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdUpnM09YRlJVSUcxM3JDZUNITHhuSDRfMmY2NnVnWXBrT21ERkU3ZlNGejBwRU5qNGh0bVB4aXFhSXUxNFI1SzBQR2N2ZTZjY1BYUFRIVTlwcWhEV1dRLUpMQVpRUUJNdFBvWkN5dFN0WmtheVJuQXFMTkFhWlRZaXZ1b2FPaUNidWJEUVVqcC1WZw?oc=5",
-      "source": "Avantages Familles",
-      "language": "fr",
-      "published": "2026-12-03",
-      "verified": false
-    },
-    {
-      "id": "2709b0dacbe068972f",
-      "name": "Concours Suisse Tourisme : une escapade hivernale pour deux - Avantages Familles",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdmkwWW5uRjdMNzBMckNDcFdpanFVQVQyTWNrdWlDLVhXQzJpVGJ3em1IWXJyTUJiemdLM2tabDhBV3ctTFVrX3JLWnRQalp0TzE2VTB6WTF2Ull2Q3JTQnN1TW9reVZzbW5LbGJzcWIwYWpiYklYTTZjUWVxMHo0X1BVSmJzQUMtdkt3dUFSSnQxYjcwMm5WVExXNFQ?oc=5",
       "source": "Avantages Familles",
       "language": "fr",
       "published": "2026-12-03",
@@ -621,15 +621,6 @@
       "source": "Radio LFM",
       "language": "fr",
       "published": "2026-11-12",
-      "verified": false
-    },
-    {
-      "id": "e965b3a067cbdbcf01",
-      "name": "Concours: Gagner des invitations pour le film « COMMENT BRAQUER UNE BANQUE » - Daily Movies",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQy1zZE45ZUxWS19EaTVkOFBLVzYzQnFiWHFnYVo5YVg0QnYzUDZmbG5kUUVGYVpwS01WOGswa0xSSm1od1pnbjFSUXJ3NXpSRmIweHRsVVVsSWNjUmdDUEphMTd3N2dfc05nLUFHN3VnZ3JXajladlJYbUFQSFFwY3BuOXJ4Q1dST2k2SlA3MkFQV2xCaFJsSlhvMGtQZndf0gGmAUFVX3lxTE40U3VaVWhZOHdZTmlyUlBpWG9WTjdCcGd4Z09MMXNyWG1waDU0SnBhYUhQUjhkbWxLSWNRSmVsMXNKQXRQejVJWXdITThDMmo2cGoyVTdmNTk0S0JncFdZeUR5bFN2b0p5LWU2SW5ndHYzdG5EVWIxS2RmZE1xZ3A3TzJzSHFYa29aekVGZDU1RU93NVE5ODZ5Z2NlR1hmUzlBMzR2UGc?oc=5",
-      "source": "Daily Movies",
-      "language": "fr",
-      "published": "2026-11-11",
       "verified": false
     },
     {
