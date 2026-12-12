@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T13:39:45+00:00",
+  "updated": "2026-12-12T15:22:29+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
     {
@@ -16,6 +16,15 @@
       "name": "EVZ vs. SCL Tigers: Stehplatz-Tickets zu gewinnen - Nidwaldner Zeitung",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTXRiemo1SEctdWtTd0t0VGR0WUFwYUFnNWhIVUpzWU5sYVl2U2hpZndxYmNBYkdtWjRKcDRtNnNGN2RFbm1tczhsR2twMk9xQ0NBcXNUaDNfNHEzYUtqRDNXdDRPZkJqRm9Cdm5ydHVMeDhQc3FKbDFpUDlaYXN1TGRCcDlYNnA2R18zME83bG1yaHRoQkd3cFYySVFTQjZpdFZJUGVHcXFKQXlfY2EtT2FQNGlwLUdT?oc=5",
       "source": "Nidwaldner Zeitung",
+      "language": "de",
+      "published": "2026-12-11",
+      "verified": false
+    },
+    {
+      "id": "83dc51939d9ca239ff",
+      "name": "HCAP vs. HC Davos Sitzplatz-Tickets zu gewinnen - Luzerner Zeitung",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE93dUN0blYxS1F6UWxtX0k0bGxDaExQN0JBVl9UOEhJZVVkUnJxc3hrVW9KR0FOVGhXQTBVRHBxdTh1eTVqZWNIcTY5XzZmV0RRdHItTzhhT1dfYU4yY2pQcGZpVDhFQ3pSZ21iTjU5ZUx4RFpwcnBJMQ?oc=5",
+      "source": "Luzerner Zeitung",
       "language": "de",
       "published": "2026-12-11",
       "verified": false
@@ -201,12 +210,12 @@
       "verified": false
     },
     {
-      "id": "d9fac092d002bfb78c",
-      "name": "Wettbewerb: Preise für 3690 Franken zu gewinnen! - AUTO&Wirtschaft",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNHNsMkR2cHZ0ZHRfM0hBZnh2bHdDX2tGbmxOb3hkV3VsZHV0Q1ZYekF6aF9FN1liS0tSdUJsLUZUSTNlRDAzTmFPTXlOVnFERDAtM2QyeFk5WnM2UkVfRmxLc2FZMC1PSG14QnBnNWc3N0Z3UnRPTWVaTW5ObXFmNmpRRVMtT00?oc=5",
-      "source": "AUTO&Wirtschaft",
-      "language": "de",
-      "published": "2026-11-30",
+      "id": "261f7cabd42fba3524",
+      "name": "Le jeu concours - Maître Macaron",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBkajN5NmtYbjR5MDFQRUdMbnJJYWc4eVJnTkFTck4xNlZxemNkTWgxczRpdEIwb0JVTG9RNE1iNjBLQ2dDc3VhbA?oc=5",
+      "source": "Maître Macaron",
+      "language": "fr",
+      "published": "2026-12-01",
       "verified": false
     },
     {
@@ -223,15 +232,6 @@
       "name": "«Mit diesem Erfolg haben wir nicht gerechnet»: Zürcher Geigenbauer gewinnen in Cleveland zweimal Doppelgold - 20 Minuten",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObTdiMUVkVlljMGJid0FBUi02UDRDVkVhOEo5NjBVNVZ5MEQ1UDFpYm5KZ2pBWGEyeVhqNFhqa1hMWlY0SUdMT0JNWHhhQlJBN1hnaVRmTXJ0Qjh1VFFKaGxnUS1GRi1TeXhLVUt3Tk1iQi11TEVIVmt6Tkc4dHNZRU1kdUhCSlJ4NzNiOGJ5dC1FRmU0WkdIak1DWmNGd2thTUhDUnhQT1lIUTQ?oc=5",
       "source": "20 Minuten",
-      "language": "de",
-      "published": "2026-11-30",
-      "verified": false
-    },
-    {
-      "id": "f9a96458ed706ec6ce",
-      "name": "Zürich: Junge Musiktalente gewinnen den MKZ Förderpreis Klassik - Nau",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNenRvYWpkREk0SzViS3B6NU1UcG9JRndzZ3hZamRjN1dhS3BWWHp1VDU1dk15YWlIUTV6dllaR25oTmxIcGQzYWZGQXFkSXdxRC1pRUx2TFVlVHpoOVlfaUxhV2RlYmRxeVVpYzF3MXl4X0FSaG5pMDdqTjU4WWZNMHZxWC1Ua0xuZ0thYlNneUFjdnNqbDVkU1ZwemxDSGVDbGZn?oc=5",
-      "source": "Nau",
       "language": "de",
       "published": "2026-11-30",
       "verified": false
@@ -322,6 +322,15 @@
       "name": "CONCOURS de l’avent - Avenches Tattoo",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9PbVJvVzA4RW5QTG5SNG1MaU9LZVB1WXBJcnlGaG96WDgtLUJzTmRjVllmSnVnX05fc2lXc05KUWw2eG1ncU1WVkYtYw?oc=5",
       "source": "Avenches Tattoo",
+      "language": "fr",
+      "published": "2026-11-20",
+      "verified": false
+    },
+    {
+      "id": "12b5413d7a288bd652",
+      "name": "*TERMINÉ*Un calendrier de l’Avent 100% genevois à gagner sur Radio Lac! - Radio Lac",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTnZYMlNmYzRKSHYteV91eDhvRllXYnR1ZUVlYmRWREdUTkFpN1NVRm9ZTkVZd1ZNMkxERy1nelFXdnZtTWh0a3FpUkdrZGxMU3QtVGV0RXZnSzZKMW52a0prSnpadUZTRHlSYkNvY0owM2dENFAtbEdzQ3pLSVRoWmMxUFhmRU1KeHQyQlU5VW81emhtcVE3YmtEeEdrV3dyWUFnMg?oc=5",
+      "source": "Radio Lac",
       "language": "fr",
       "published": "2026-11-20",
       "verified": false
