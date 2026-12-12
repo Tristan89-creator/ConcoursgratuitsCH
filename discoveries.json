@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T00:15:58+00:00",
+  "updated": "2026-12-12T02:02:59+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
     {
@@ -72,15 +72,6 @@
       "source": "Urner Zeitung",
       "language": "de",
       "published": "2026-12-10",
-      "verified": false
-    },
-    {
-      "id": "96e1dda06f27b5e86d",
-      "name": "Concours gratuits : une question et un tirage au sort - Wiamedia",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5HNUpmR1Fwcm9MdzEzTXFqMW9uYlpPdzJSUHpwR244TDVhNlNESTFJNmJQYTQ1ZmVxYjliZWlOcWdoUFZRZDRWRFp2WQ?oc=5",
-      "source": "Wiamedia",
-      "language": "fr",
-      "published": "2026-12-09",
       "verified": false
     },
     {
@@ -165,6 +156,15 @@
       "verified": false
     },
     {
+      "id": "5811299e0d0fef1ee9",
+      "name": "Gewinnen! 500-Franken-Gutschein von LUMA Delikatessen - Gault Millau",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcGRTc1ZLR1lIQkc1TTl6UDY2S3U3UXVPdlRYMi1qVTFCUWtjUW10ZnZOV1FiZlVWNDNkR0JOLXhBcDZKb3Y3RVktQWdXZEFPVmh4WUhtZmktUWlXTEJFTXc0c2NjaEt0WW1fanExeWhnZDN1dTdaaWFUU0hwUl94ckktYlY?oc=5",
+      "source": "Gault Millau",
+      "language": "de",
+      "published": "2026-12-04",
+      "verified": false
+    },
+    {
       "id": "edcc852030eed37dea",
       "name": "Heute zu gewinnen: Wasch-Jeton im Wert von Fr. 250.–! - Zürioberland24: News vom Zürcher Oberland",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdFZULTZqVWhHVDRCbFM0V3ctbjVRSERqQUdtdlN3YjRzUnhFb2J5d0hLWDI1TjNHMUE1XzVnMVJRbS1CVjUtaTVvZnhYNWNrWEpFbDFyY3hqSFFhajN2djIwZDFZSEw2eTBmZ3hnSUxWUm0xNWc3aWMwUXY5dWZSbHZwSVRVUEwwQVM5RHZlVDdUYU84UXc?oc=5",
@@ -201,18 +201,18 @@
       "verified": false
     },
     {
-      "id": "3028b11f71d9fda9f5",
-      "name": "Grand concours de Noël Migros Neuchâtel-Fribourg - Avantages Familles",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQldtTVFKelFDcXFrRExqZGFSc0hxMGtSWjB2enBZTEdKSmdsZGdyWjNOMlE1a1RSTjIyLUk4cVI0RmxySTNvSGVZMl9nZGlxczhfdTFXZG43Wlg5MEh6UndrVHhKTDY2YTBoYUpNYkNaV2psVGRNbk9uNjkxc0QyRjBNQ2JvaktsZVZJOUhHYV9yYkNVNW5NXw?oc=5",
+      "id": "46295b88b64c6c2555",
+      "name": "Concours Coop Pronto : 3 bons d’achat sluups de CHF 100.– - Avantages Familles",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbUhESmZYT1piU3FxVjd2Q2syeG1ic0hiLVpGbzJVZVlNVDRXTWpJNENtVXBvM0ctcmZwRlNSU0dnT2lUbFpvVG9Ddm5qSW9wTTNPT053TGdNR25HTTdwS2VQV1owY0VUTzZmR2dYeGo0N0x2dlpjWWdvQ2h0N2FjUFEzQkw5S0lDczBmNWM0VHdtZVpqb3RmVkRvR253ak80NXc?oc=5",
       "source": "Avantages Familles",
       "language": "fr",
       "published": "2026-12-03",
       "verified": false
     },
     {
-      "id": "46295b88b64c6c2555",
-      "name": "Concours Coop Pronto : 3 bons d’achat sluups de CHF 100.– - Avantages Familles",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbUhESmZYT1piU3FxVjd2Q2syeG1ic0hiLVpGbzJVZVlNVDRXTWpJNENtVXBvM0ctcmZwRlNSU0dnT2lUbFpvVG9Ddm5qSW9wTTNPT053TGdNR25HTTdwS2VQV1owY0VUTzZmR2dYeGo0N0x2dlpjWWdvQ2h0N2FjUFEzQkw5S0lDczBmNWM0VHdtZVpqb3RmVkRvR253ak80NXc?oc=5",
+      "id": "3028b11f71d9fda9f5",
+      "name": "Grand concours de Noël Migros Neuchâtel-Fribourg - Avantages Familles",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQldtTVFKelFDcXFrRExqZGFSc0hxMGtSWjB2enBZTEdKSmdsZGdyWjNOMlE1a1RSTjIyLUk4cVI0RmxySTNvSGVZMl9nZGlxczhfdTFXZG43Wlg5MEh6UndrVHhKTDY2YTBoYUpNYkNaV2psVGRNbk9uNjkxc0QyRjBNQ2JvaktsZVZJOUhHYV9yYkNVNW5NXw?oc=5",
       "source": "Avantages Familles",
       "language": "fr",
       "published": "2026-12-03",
@@ -231,6 +231,15 @@
       "id": "0207d9873b53492616",
       "name": "Concours Famigros : 3 cartes cadeaux Migros de CHF 1 000 - Avantages Familles",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPV3F4VTd0dFM1VFhZTW83M2puR29TSG9CcmtWdTJ1aFhiWWVvc2I0eDBmR0NaLURvRV9ZbUU0TnltNnJhYWo1aW1yWm15SXBySXhsVGxOaDhaa3BWSWZqMmc3TXZnbUlycTRzUjd4djRSbHFzVnJicS1QeWp2d0p4VXJ5dURPcnNwR1BJRDYwQUVnYUFSdzhB?oc=5",
+      "source": "Avantages Familles",
+      "language": "fr",
+      "published": "2026-12-03",
+      "verified": false
+    },
+    {
+      "id": "ea4f9aa5a3f71ef4b6",
+      "name": "Concours TUI : un bon de voyage de CHF 200.– - Avantages Familles",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdUpnM09YRlJVSUcxM3JDZUNITHhuSDRfMmY2NnVnWXBrT21ERkU3ZlNGejBwRU5qNGh0bVB4aXFhSXUxNFI1SzBQR2N2ZTZjY1BYUFRIVTlwcWhEV1dRLUpMQVpRUUJNdFBvWkN5dFN0WmtheVJuQXFMTkFhWlRZaXZ1b2FPaUNidWJEUVVqcC1WZw?oc=5",
       "source": "Avantages Familles",
       "language": "fr",
       "published": "2026-12-03",
@@ -273,15 +282,6 @@
       "verified": false
     },
     {
-      "id": "261f7cabd42fba3524",
-      "name": "Le jeu concours - Maître Macaron",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBkajN5NmtYbjR5MDFQRUdMbnJJYWc4eVJnTkFTck4xNlZxemNkTWgxczRpdEIwb0JVTG9RNE1iNjBLQ2dDc3VhbA?oc=5",
-      "source": "Maître Macaron",
-      "language": "fr",
-      "published": "2026-12-01",
-      "verified": false
-    },
-    {
       "id": "8856b2ca957612d63b",
       "name": "Beim PCtipp-Adventskalender 2026 mitmachen und viele coole Preise gewinnen - PCtipp",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUUs0X0RLOFVfd0N3bGV6NGtwQ0xGdkQ5QUxXUFRsMW9qenBTRWdqOXlROXhHYlR5Qy1CM29RMk9obG1jQ1cxVGlqSlJFcF9QdlVRd3RaTHl2cFA2SXpNZ0lzNVZtY00wQmRwQkRtZVRpcnBsT0hWdkQ4Skg2UW54YURCby1JVVhfR0VnWlZBclFYLUd1SWZWNw?oc=5",
@@ -300,19 +300,19 @@
       "verified": false
     },
     {
+      "id": "f9a96458ed706ec6ce",
+      "name": "Zürich: Junge Musiktalente gewinnen den MKZ Förderpreis Klassik - Nau",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNenRvYWpkREk0SzViS3B6NU1UcG9JRndzZ3hZamRjN1dhS3BWWHp1VDU1dk15YWlIUTV6dllaR25oTmxIcGQzYWZGQXFkSXdxRC1pRUx2TFVlVHpoOVlfaUxhV2RlYmRxeVVpYzF3MXl4X0FSaG5pMDdqTjU4WWZNMHZxWC1Ua0xuZ0thYlNneUFjdnNqbDVkU1ZwemxDSGVDbGZn?oc=5",
+      "source": "Nau",
+      "language": "de",
+      "published": "2026-11-30",
+      "verified": false
+    },
+    {
       "id": "0065a32f0964907f70",
       "name": "Gewinnspiel: 2x Sechs-Tages-Skipass für Les Trois Vallées gewinnen - Falstaff",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNYWhWOWhVb2cwaUVJVHNYX01jbDJfNzl3TERxeWVtRkJDTExqRlpSZ3dIWE5yWWVMRFp4emk3cmlSMDJQaGdsSXMzM2gwRzF6WlcteW9uaUZEeXUtRjRSVGtKWGtZRnA0NzZ2Q0VlenZlRWtMYi11M0JrSVZkc2h2Y1poYjg1Y3Q2UllvX3NlbFRYRDA4Sk9RV0FTYXVDTUtl?oc=5",
       "source": "Falstaff",
-      "language": "de",
-      "published": "2026-11-27",
-      "verified": false
-    },
-    {
-      "id": "632024fbc41137776a",
-      "name": "\"The Voice\"-Voting im Finale 2026: So stimmst du ab, wer gewinnen soll - Joyn",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNckVTX2s5cHJzWUktY1hKYTZMeXFjcE5GZEVySDEyYmRRMGg3dG14WHk2RGlKNkhtRFZXb2FiLUdKOVFOaG5qeEd6V0VVVzZhQ05pdXFIRmI2dV96eXZPOWdxdERWdW9RdnJLUm1aR1ItTGJjSGFGOGlOYVJHSDdhNUNkdTFTM18tWEJ3OFNXQnkwQ1RMMUhv?oc=5",
-      "source": "Joyn",
       "language": "de",
       "published": "2026-11-27",
       "verified": false
@@ -426,6 +426,15 @@
       "verified": false
     },
     {
+      "id": "bda6dd6adaf912f9c9",
+      "name": "Schweizer Genussmomente: Aufenthalt & RAUSCH-Verwöhnpakete gewinnen! - weekend.at",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1xU091dWhENkdhSmV0eTlrRXJDUU15c1BKcGVVWW10bXRXTW5Ycm1Zb28zUnpyUjc0dTBnYmNfVzdfbE1OQjc4dTAtUmNDbjVfOC1YVF9mRFN0VVJvZU9SUTB4NGtQZEZnMldVdnJraHVFeExfTFZ4U0hB?oc=5",
+      "source": "weekend.at",
+      "language": "de",
+      "published": "2026-11-18",
+      "verified": false
+    },
+    {
       "id": "aec56e46fda1cf5b4a",
       "name": "Wettbewerb: Der Rätselspass des Landboten - Tages-Anzeiger",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPN01zTEE5azZqdTFWWERTaV92SURzSExNSHg4WHVNWl9nVXF0aXRfYnIzSDJGdktHdlUta1lrU1Eyd1h0R0ZZWFpFaGp2UGk2aHZ5SDFQQl9VOXJSa0V1UVQ0NktjUlA3MlpIRlh1d1JybUI0NTgzYkgzZXFnS0V6UlJKRmJzQQ?oc=5",
@@ -480,10 +489,28 @@
       "verified": false
     },
     {
+      "id": "eafab0946602db9901",
+      "name": "Jeu concours - metiersformation.ch",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ocGx4SmFpZ3pwSE1IcUQ4WmIxd2pDMVVvR1JKc1IxQThhdjRMYnY3OTRhczhDNzJhZzEwWmhPb2VwVFpaU0ZDTGVOeG9xR2JuWGJCM0JYSWVZWnp1OGc4V2Fhck5WQQ?oc=5",
+      "source": "metiersformation.ch",
+      "language": "fr",
+      "published": "2026-11-16",
+      "verified": false
+    },
+    {
       "id": "15099b875950967552",
       "name": "KI bildet, Musik verbindet: «Vireo» und «MusikSpitex» gewinnen Age Innovation Prize - LEADER Digital",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOY0kySWdRSjVIc1NqOXRjeGgwVURaTWpJdWl0NGc1a09hZ0tBV2RlV0RpbTcxYjJLYjdmOVZuS19JWElXSU13OWU0OG96dkZXZmh0S0NBT3JoYk41Yzc1NWQ4SkpVei0xbllLM0RsbWowR1htd1lCXzNLTWg3d2w5bjV2cDR3M0dGalFKYXFFOUZpTVVWOWlhNWRIUmV1b0JXTDFVT1RoSHJyakZEcHZYbEEzUGRvZWl1XzdLVk5lRQ?oc=5",
       "source": "LEADER Digital",
+      "language": "de",
+      "published": "2026-11-16",
+      "verified": false
+    },
+    {
+      "id": "7ba9ba55805c87fa26",
+      "name": "Age Innovation Prize 2026: «Vireo» und «MusikSpitex» gewinnen Schweizer Altersinnovationspreis - www.wirtschaftszeit.ch",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNmRqX09tb2o5X0xpUjhaaU9leTI1UWxteUJzWlpsb1NUVUpJaTJFQ2h2WHdxQ3BuODlOUHR6aXEzR01qcnNRdjRCa1dRSk1zUXJaNmFMQzFUTzlCODAxMjBCdzVDaGxXbzhBZ2w5UUkzMlA4LWpERE9lYWplWE9CVU1lUGNDQnV6OHVpaUV6R3NJRVlBT3ZRWWFiWERrd1RKMnN5SS1qZ0lhRVVKVWozU2FUcDkxUFdDMVlIR3lvMmMwMmdj?oc=5",
+      "source": "www.wirtschaftszeit.ch",
       "language": "de",
       "published": "2026-11-16",
       "verified": false
