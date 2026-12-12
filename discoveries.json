@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T15:22:29+00:00",
+  "updated": "2026-12-12T17:24:19+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
     {
@@ -79,6 +79,15 @@
       "name": "Tickets für den Zentralschweizer Basketballtag zu gewinnen - Urner Zeitung",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBWRHZ2cmRDUkFyTkVVYVBxRWQ5dTg3MkdXR0NlY292ZDNwdHNXbTNXclVlbHAtSThWMXVYb2tHcGRmOW1DQjZKQTRzcWFDZnRyWGF2NUlvRlpjUjhsVzVyQlAtcGVfb2NPZTFpd0M2OUU4am8?oc=5",
       "source": "Urner Zeitung",
+      "language": "de",
+      "published": "2026-12-10",
+      "verified": false
+    },
+    {
+      "id": "a655605f6adcf912a6",
+      "name": "Heute zu gewinnen: Seifenspender - Zürioberland24: News vom Zürcher Oberland",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5yNUd3ZkJuQ0NFUVFvZ0Fmb3N0MExvUVlnbUhOdmZZVUFPdGxBbWpHVGYxeUFZUF9rWEZNaHR4ZHdDYVNuR1pTb0FxSktReWQ2Tl94d3NDaXJQSDYwYzNBOWNoMy1kMkFFUXpJRnBWcG04dkZwc0VxaFRWNk1rYzQ?oc=5",
+      "source": "Zürioberland24: News vom Zürcher Oberland",
       "language": "de",
       "published": "2026-12-10",
       "verified": false
@@ -210,12 +219,12 @@
       "verified": false
     },
     {
-      "id": "261f7cabd42fba3524",
-      "name": "Le jeu concours - Maître Macaron",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBkajN5NmtYbjR5MDFQRUdMbnJJYWc4eVJnTkFTck4xNlZxemNkTWgxczRpdEIwb0JVTG9RNE1iNjBLQ2dDc3VhbA?oc=5",
-      "source": "Maître Macaron",
-      "language": "fr",
-      "published": "2026-12-01",
+      "id": "d9fac092d002bfb78c",
+      "name": "Wettbewerb: Preise für 3690 Franken zu gewinnen! - AUTO&Wirtschaft",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNHNsMkR2cHZ0ZHRfM0hBZnh2bHdDX2tGbmxOb3hkV3VsZHV0Q1ZYekF6aF9FN1liS0tSdUJsLUZUSTNlRDAzTmFPTXlOVnFERDAtM2QyeFk5WnM2UkVfRmxLc2FZMC1PSG14QnBnNWc3N0Z3UnRPTWVaTW5ObXFmNmpRRVMtT00?oc=5",
+      "source": "AUTO&Wirtschaft",
+      "language": "de",
+      "published": "2026-11-30",
       "verified": false
     },
     {
@@ -232,6 +241,15 @@
       "name": "«Mit diesem Erfolg haben wir nicht gerechnet»: Zürcher Geigenbauer gewinnen in Cleveland zweimal Doppelgold - 20 Minuten",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObTdiMUVkVlljMGJid0FBUi02UDRDVkVhOEo5NjBVNVZ5MEQ1UDFpYm5KZ2pBWGEyeVhqNFhqa1hMWlY0SUdMT0JNWHhhQlJBN1hnaVRmTXJ0Qjh1VFFKaGxnUS1GRi1TeXhLVUt3Tk1iQi11TEVIVmt6Tkc4dHNZRU1kdUhCSlJ4NzNiOGJ5dC1FRmU0WkdIak1DWmNGd2thTUhDUnhQT1lIUTQ?oc=5",
       "source": "20 Minuten",
+      "language": "de",
+      "published": "2026-11-30",
+      "verified": false
+    },
+    {
+      "id": "f9a96458ed706ec6ce",
+      "name": "Zürich: Junge Musiktalente gewinnen den MKZ Förderpreis Klassik - Nau",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNenRvYWpkREk0SzViS3B6NU1UcG9JRndzZ3hZamRjN1dhS3BWWHp1VDU1dk15YWlIUTV6dllaR25oTmxIcGQzYWZGQXFkSXdxRC1pRUx2TFVlVHpoOVlfaUxhV2RlYmRxeVVpYzF3MXl4X0FSaG5pMDdqTjU4WWZNMHZxWC1Ua0xuZ0thYlNneUFjdnNqbDVkU1ZwemxDSGVDbGZn?oc=5",
+      "source": "Nau",
       "language": "de",
       "published": "2026-11-30",
       "verified": false
@@ -322,15 +340,6 @@
       "name": "CONCOURS de l’avent - Avenches Tattoo",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9PbVJvVzA4RW5QTG5SNG1MaU9LZVB1WXBJcnlGaG96WDgtLUJzTmRjVllmSnVnX05fc2lXc05KUWw2eG1ncU1WVkYtYw?oc=5",
       "source": "Avenches Tattoo",
-      "language": "fr",
-      "published": "2026-11-20",
-      "verified": false
-    },
-    {
-      "id": "12b5413d7a288bd652",
-      "name": "*TERMINÉ*Un calendrier de l’Avent 100% genevois à gagner sur Radio Lac! - Radio Lac",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTnZYMlNmYzRKSHYteV91eDhvRllXYnR1ZUVlYmRWREdUTkFpN1NVRm9ZTkVZd1ZNMkxERy1nelFXdnZtTWh0a3FpUkdrZGxMU3QtVGV0RXZnSzZKMW52a0prSnpadUZTRHlSYkNvY0owM2dENFAtbEdzQ3pLSVRoWmMxUFhmRU1KeHQyQlU5VW81emhtcVE3YmtEeEdrV3dyWUFnMg?oc=5",
-      "source": "Radio Lac",
       "language": "fr",
       "published": "2026-11-20",
       "verified": false
