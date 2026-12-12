@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T02:02:59+00:00",
+  "updated": "2026-12-12T03:45:47+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
     {
@@ -57,6 +57,24 @@
       "verified": false
     },
     {
+      "id": "44ebfbebd5b6ec44ac",
+      "name": "Gagnez des beaux cadeaux - Concours.ch",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQV2wwTU5VbUVlMlZHbERJRTVyNlV6c2hteHZ6MkdVcHNYUVluSVFNMDBnVm4zNEdWWUZFSEpMUHFwWnRsMDlUY2dTbzZMSFo2b01WODUzU2htNVVuaUFMVGZfa0FVYnNna1FKUXlLcGR6bElwTkNJaWQ5aWpaNW0yQ3hUWHNUS3YtbkpQU19sZHhkLXNrUXRIOVdKSFZVM3c?oc=5",
+      "source": "Concours.ch",
+      "language": "fr",
+      "published": "2026-12-10",
+      "verified": false
+    },
+    {
+      "id": "ca0c6c93035d533d1b",
+      "name": "Concours Wingo - Gagnez l'un des 5 vélos exclusifs SCOTT (RAPPEL de ce concours déjà proposé le 17 novembre) - Concours.ch",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVUxGQTVEc0Zza0x1UEtpVTlZU3lXcEd2VnZsU3dEb3BzSlJjeWRzQkUtcnMzSmpxZDE1eTZFT0pKR2lCX2dyRlFCX1l0UjRycEdvRkRpYjF1a1A2Y1N0SmdpM0QzaFZDX09qTTZYNW5vS1FXNXl6MVp5ZDlfY1lJUUpfTDN1WnRXZU9zRFdwdWcyZ3RRNl8yZFE4Q0dIQXNJSGMxVVZOcU5ZNVZOdmhoOFZlMEVlMU41YzlPNDZseHp5SEMz?oc=5",
+      "source": "Concours.ch",
+      "language": "fr",
+      "published": "2026-12-10",
+      "verified": false
+    },
+    {
       "id": "0922aea15356341c0e",
       "name": "Tickets für den Zentralschweizer Basketballtag zu gewinnen - Obwaldner Zeitung",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBZa2h2OFVYWW9CbHJwSkxSeWJhREVKUlVWT1N6UDN3YVdXZkk0VDZSLXNSRzhNQ25LOFNCVm9nTFNPeWNydml5RGNaY1FZQVBmRlE2NGRydmxESllfY1JxWU05cHZvLUstMFJnVF8yWmR5WWJmakxrRWlR?oc=5",
@@ -72,6 +90,33 @@
       "source": "Urner Zeitung",
       "language": "de",
       "published": "2026-12-10",
+      "verified": false
+    },
+    {
+      "id": "afa61534c7be325dd8",
+      "name": "Concours Coopération - \"des Juniors\" - Gagnez 5x 1 cadeau surprise - Concours.ch",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVXpzUDJaejJzV2lXb3V1VE4wNUR3TVp4UURaNC00SWZpM0VvVzdUTG9XV3Vrd2JscmFZYzd2YmRKREl2VXhtVW11dVpNQ1I2WGZ4OW5Wdm5LTXBOWmpLcVcwZWxMWlpFQTIxUlBIV1Bocm9qUkFpNDRJeVFkOEV6RUctdDV5VlJ4Y0E?oc=5",
+      "source": "Concours.ch",
+      "language": "fr",
+      "published": "2026-12-09",
+      "verified": false
+    },
+    {
+      "id": "791b5c34b1a6946f6e",
+      "name": "Gagnez 2 cartes cadeaux Migros de CHF 100.- chacune - Concours.ch",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTFY4RzRMZ0lPQXBSVUZNS3lfYkZvNGdjbkVLR2xRbnYzMG1mSjh0Tk5wWVlvaWpjWTZTdXJfZEpXWGRzMXZxRHo5WVpkZGwxRzVfSHVtaUM0Nl9nNmFZQ1UzaTRGZktLX1RSekd6WDFxaWlWdk10NVZnWnBKTGZ5OHI4eThTR1FYVUp6ZDB0SXFDcTcxNEtSbEN4Qk5Oc1IwVzZzM2tsQzM3S3cxYmc?oc=5",
+      "source": "Concours.ch",
+      "language": "fr",
+      "published": "2026-12-09",
+      "verified": false
+    },
+    {
+      "id": "96e1dda06f27b5e86d",
+      "name": "Concours gratuits : une question et un tirage au sort - Wiamedia",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5HNUpmR1Fwcm9MdzEzTXFqMW9uYlpPdzJSUHpwR244TDVhNlNESTFJNmJQYTQ1ZmVxYjliZWlOcWdoUFZRZDRWRFp2WQ?oc=5",
+      "source": "Wiamedia",
+      "language": "fr",
+      "published": "2026-12-09",
       "verified": false
     },
     {
@@ -125,15 +170,6 @@
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMmJacHY3U1NodWZmdVZYMG9lRjdHanFkUmNhaTRiZThaZlBQOW9UdGJ2Q3RoU1NTWUpqQ2RkMnVoazFMSFFVRS1xeVZUQnJ3RXI3Y0tCdXlOSXYyT2Q0QmxyU2YtbmdHRVhHUVU2dHBneW53c2loQ2tyenRZVU1zSXdaSE12Sl9tSmtEeTAtR1huZnB4SUE?oc=5",
       "source": "www.onefm.ch",
       "language": "fr",
-      "published": "2026-12-07",
-      "verified": false
-    },
-    {
-      "id": "496fd8dacb4f08a26b",
-      "name": "Heute zu gewinnen: 2 Gutscheine von Nuggis&more - Zürioberland24: News vom Zürcher Oberland",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTDB1eVNJOEZkSzg2TzhQYjFGbS15aDFnQ0NSSVJMSFZUb1BwTEQzTW96WUZDUUhYTFhkaFhkc0Y1VGtEbU9kNE51NjZCMjBza19JTjExUElwNDZLV0dKOWNiX1VXLWFyQ0RHdzhyNm5JWDR2QUpVbXVZRHFhdi0tQ1VaMkpIRklPMmFoTnE1VTljODg?oc=5",
-      "source": "Zürioberland24: News vom Zürcher Oberland",
-      "language": "de",
       "published": "2026-12-07",
       "verified": false
     },
@@ -201,18 +237,18 @@
       "verified": false
     },
     {
-      "id": "46295b88b64c6c2555",
-      "name": "Concours Coop Pronto : 3 bons d’achat sluups de CHF 100.– - Avantages Familles",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbUhESmZYT1piU3FxVjd2Q2syeG1ic0hiLVpGbzJVZVlNVDRXTWpJNENtVXBvM0ctcmZwRlNSU0dnT2lUbFpvVG9Ddm5qSW9wTTNPT053TGdNR25HTTdwS2VQV1owY0VUTzZmR2dYeGo0N0x2dlpjWWdvQ2h0N2FjUFEzQkw5S0lDczBmNWM0VHdtZVpqb3RmVkRvR253ak80NXc?oc=5",
+      "id": "3028b11f71d9fda9f5",
+      "name": "Grand concours de Noël Migros Neuchâtel-Fribourg - Avantages Familles",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQldtTVFKelFDcXFrRExqZGFSc0hxMGtSWjB2enBZTEdKSmdsZGdyWjNOMlE1a1RSTjIyLUk4cVI0RmxySTNvSGVZMl9nZGlxczhfdTFXZG43Wlg5MEh6UndrVHhKTDY2YTBoYUpNYkNaV2psVGRNbk9uNjkxc0QyRjBNQ2JvaktsZVZJOUhHYV9yYkNVNW5NXw?oc=5",
       "source": "Avantages Familles",
       "language": "fr",
       "published": "2026-12-03",
       "verified": false
     },
     {
-      "id": "3028b11f71d9fda9f5",
-      "name": "Grand concours de Noël Migros Neuchâtel-Fribourg - Avantages Familles",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQldtTVFKelFDcXFrRExqZGFSc0hxMGtSWjB2enBZTEdKSmdsZGdyWjNOMlE1a1RSTjIyLUk4cVI0RmxySTNvSGVZMl9nZGlxczhfdTFXZG43Wlg5MEh6UndrVHhKTDY2YTBoYUpNYkNaV2psVGRNbk9uNjkxc0QyRjBNQ2JvaktsZVZJOUhHYV9yYkNVNW5NXw?oc=5",
+      "id": "46295b88b64c6c2555",
+      "name": "Concours Coop Pronto : 3 bons d’achat sluups de CHF 100.– - Avantages Familles",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbUhESmZYT1piU3FxVjd2Q2syeG1ic0hiLVpGbzJVZVlNVDRXTWpJNENtVXBvM0ctcmZwRlNSU0dnT2lUbFpvVG9Ddm5qSW9wTTNPT053TGdNR25HTTdwS2VQV1owY0VUTzZmR2dYeGo0N0x2dlpjWWdvQ2h0N2FjUFEzQkw5S0lDczBmNWM0VHdtZVpqb3RmVkRvR253ak80NXc?oc=5",
       "source": "Avantages Familles",
       "language": "fr",
       "published": "2026-12-03",
@@ -237,30 +273,12 @@
       "verified": false
     },
     {
-      "id": "ea4f9aa5a3f71ef4b6",
-      "name": "Concours TUI : un bon de voyage de CHF 200.– - Avantages Familles",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdUpnM09YRlJVSUcxM3JDZUNITHhuSDRfMmY2NnVnWXBrT21ERkU3ZlNGejBwRU5qNGh0bVB4aXFhSXUxNFI1SzBQR2N2ZTZjY1BYUFRIVTlwcWhEV1dRLUpMQVpRUUJNdFBvWkN5dFN0WmtheVJuQXFMTkFhWlRZaXZ1b2FPaUNidWJEUVVqcC1WZw?oc=5",
-      "source": "Avantages Familles",
-      "language": "fr",
-      "published": "2026-12-03",
-      "verified": false
-    },
-    {
       "id": "9a24eda312d9e783ca",
       "name": "Gewinnen Sie zwei VIP-Tickets für das Heimspiel des FCL gegen den Servette FC - Obwaldner Zeitung",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5UNjQyTDBEV09BUFZEdDczTmhPY2pRSkxCYTJkcDczUW01LXNXRkhVcWZzbHdHS2VLU3BBLVRuNHFxTkgwRlgyX1RQV2VZRkI2aGNqdXpIaTdmczJseFEwWGZ2X2xUQ25NakF5VFpmRl9idTdSNlJrZzRB?oc=5",
       "source": "Obwaldner Zeitung",
       "language": "de",
       "published": "2026-12-03",
-      "verified": false
-    },
-    {
-      "id": "165b83724f20d343fb",
-      "name": "Concours de Noël - animalia.ch",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE52aXBMVzc2S1JKXzNvMWpKUmhfLUw0Q1ZPbEFlY0hGaG1JNWlYaDZadHpya2ZZNlp0bEJ1OUJKUy03R2R1T3VXMFlJZWpkbjBRaTQtMHFhYzI?oc=5",
-      "source": "animalia.ch",
-      "language": "fr",
-      "published": "2026-12-02",
       "verified": false
     },
     {
@@ -282,6 +300,15 @@
       "verified": false
     },
     {
+      "id": "261f7cabd42fba3524",
+      "name": "Le jeu concours - Maître Macaron",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBkajN5NmtYbjR5MDFQRUdMbnJJYWc4eVJnTkFTck4xNlZxemNkTWgxczRpdEIwb0JVTG9RNE1iNjBLQ2dDc3VhbA?oc=5",
+      "source": "Maître Macaron",
+      "language": "fr",
+      "published": "2026-12-01",
+      "verified": false
+    },
+    {
       "id": "8856b2ca957612d63b",
       "name": "Beim PCtipp-Adventskalender 2026 mitmachen und viele coole Preise gewinnen - PCtipp",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUUs0X0RLOFVfd0N3bGV6NGtwQ0xGdkQ5QUxXUFRsMW9qenBTRWdqOXlROXhHYlR5Qy1CM29RMk9obG1jQ1cxVGlqSlJFcF9QdlVRd3RaTHl2cFA2SXpNZ0lzNVZtY00wQmRwQkRtZVRpcnBsT0hWdkQ4Skg2UW54YURCby1JVVhfR0VnWlZBclFYLUd1SWZWNw?oc=5",
@@ -295,15 +322,6 @@
       "name": "«Mit diesem Erfolg haben wir nicht gerechnet»: Zürcher Geigenbauer gewinnen in Cleveland zweimal Doppelgold - 20 Minuten",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObTdiMUVkVlljMGJid0FBUi02UDRDVkVhOEo5NjBVNVZ5MEQ1UDFpYm5KZ2pBWGEyeVhqNFhqa1hMWlY0SUdMT0JNWHhhQlJBN1hnaVRmTXJ0Qjh1VFFKaGxnUS1GRi1TeXhLVUt3Tk1iQi11TEVIVmt6Tkc4dHNZRU1kdUhCSlJ4NzNiOGJ5dC1FRmU0WkdIak1DWmNGd2thTUhDUnhQT1lIUTQ?oc=5",
       "source": "20 Minuten",
-      "language": "de",
-      "published": "2026-11-30",
-      "verified": false
-    },
-    {
-      "id": "f9a96458ed706ec6ce",
-      "name": "Zürich: Junge Musiktalente gewinnen den MKZ Förderpreis Klassik - Nau",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNenRvYWpkREk0SzViS3B6NU1UcG9JRndzZ3hZamRjN1dhS3BWWHp1VDU1dk15YWlIUTV6dllaR25oTmxIcGQzYWZGQXFkSXdxRC1pRUx2TFVlVHpoOVlfaUxhV2RlYmRxeVVpYzF3MXl4X0FSaG5pMDdqTjU4WWZNMHZxWC1Ua0xuZ0thYlNneUFjdnNqbDVkU1ZwemxDSGVDbGZn?oc=5",
-      "source": "Nau",
       "language": "de",
       "published": "2026-11-30",
       "verified": false
@@ -390,19 +408,19 @@
       "verified": false
     },
     {
-      "id": "ee7abcde861e0973a6",
-      "name": "CONCOURS de l’avent - Avenches Tattoo",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9PbVJvVzA4RW5QTG5SNG1MaU9LZVB1WXBJcnlGaG96WDgtLUJzTmRjVllmSnVnX05fc2lXc05KUWw2eG1ncU1WVkYtYw?oc=5",
-      "source": "Avenches Tattoo",
+      "id": "6b7bbfdd87caae8bc3",
+      "name": "Au Concours de Genève, Unsuk Chin porte un regard sur les nouvelles générations - Classicagenda",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNS3ZlUi1tOW9vMldxb3loaDVpY29SZ3JKUVFMLUwyb04td05RY00wMEFiakdlaEZScG42bVNYRjQ1aVpfYS1VMHNadnBZNHdIbi1HNDdJSm45V2o5eVdnY2I4ZlFtaDdSSGY4bDJGcEpKd2RHMmk3bDlGTFF0YXk0SnlpSzdnZDR1c0ZhZS1OdkpWMXltOGNzU3dnTXUycVFhX1FTUGhCYw?oc=5",
+      "source": "Classicagenda",
       "language": "fr",
       "published": "2026-11-20",
       "verified": false
     },
     {
-      "id": "4322a888124c060cde",
-      "name": "Un calendrier de l’Avent 100% genevois à gagner sur Radio Lac! - Radio Lac",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPN3kwTnVTWW5POVE5TkRUZS1iRGZFQ0h0dk5uZHpTeTR4cndtLXNvSm9pSkwweWRpNWhFeTlTN0dlY1RKRWk3ZDNDaGJKN0c1VTZSM202SE95ZWk4cUlPRWFfRTlQa2hYVXhoWUwwS2tjZm1pRkdaOVRoOEdYekNuMFVuaV9QajgwS2dpNldTdUJYcF9xdUZUMg?oc=5",
-      "source": "Radio Lac",
+      "id": "ee7abcde861e0973a6",
+      "name": "CONCOURS de l’avent - Avenches Tattoo",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9PbVJvVzA4RW5QTG5SNG1MaU9LZVB1WXBJcnlGaG96WDgtLUJzTmRjVllmSnVnX05fc2lXc05KUWw2eG1ncU1WVkYtYw?oc=5",
+      "source": "Avenches Tattoo",
       "language": "fr",
       "published": "2026-11-20",
       "verified": false
@@ -489,28 +507,10 @@
       "verified": false
     },
     {
-      "id": "eafab0946602db9901",
-      "name": "Jeu concours - metiersformation.ch",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ocGx4SmFpZ3pwSE1IcUQ4WmIxd2pDMVVvR1JKc1IxQThhdjRMYnY3OTRhczhDNzJhZzEwWmhPb2VwVFpaU0ZDTGVOeG9xR2JuWGJCM0JYSWVZWnp1OGc4V2Fhck5WQQ?oc=5",
-      "source": "metiersformation.ch",
-      "language": "fr",
-      "published": "2026-11-16",
-      "verified": false
-    },
-    {
       "id": "15099b875950967552",
       "name": "KI bildet, Musik verbindet: «Vireo» und «MusikSpitex» gewinnen Age Innovation Prize - LEADER Digital",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOY0kySWdRSjVIc1NqOXRjeGgwVURaTWpJdWl0NGc1a09hZ0tBV2RlV0RpbTcxYjJLYjdmOVZuS19JWElXSU13OWU0OG96dkZXZmh0S0NBT3JoYk41Yzc1NWQ4SkpVei0xbllLM0RsbWowR1htd1lCXzNLTWg3d2w5bjV2cDR3M0dGalFKYXFFOUZpTVVWOWlhNWRIUmV1b0JXTDFVT1RoSHJyakZEcHZYbEEzUGRvZWl1XzdLVk5lRQ?oc=5",
       "source": "LEADER Digital",
-      "language": "de",
-      "published": "2026-11-16",
-      "verified": false
-    },
-    {
-      "id": "7ba9ba55805c87fa26",
-      "name": "Age Innovation Prize 2026: «Vireo» und «MusikSpitex» gewinnen Schweizer Altersinnovationspreis - www.wirtschaftszeit.ch",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNmRqX09tb2o5X0xpUjhaaU9leTI1UWxteUJzWlpsb1NUVUpJaTJFQ2h2WHdxQ3BuODlOUHR6aXEzR01qcnNRdjRCa1dRSk1zUXJaNmFMQzFUTzlCODAxMjBCdzVDaGxXbzhBZ2w5UUkzMlA4LWpERE9lYWplWE9CVU1lUGNDQnV6OHVpaUV6R3NJRVlBT3ZRWWFiWERrd1RKMnN5SS1qZ0lhRVVKVWozU2FUcDkxUFdDMVlIR3lvMmMwMmdj?oc=5",
-      "source": "www.wirtschaftszeit.ch",
       "language": "de",
       "published": "2026-11-16",
       "verified": false
