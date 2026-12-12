@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T09:41:17+00:00",
+  "updated": "2026-12-12T11:24:06+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
     {
@@ -75,10 +75,19 @@
       "verified": false
     },
     {
-      "id": "96e1dda06f27b5e86d",
-      "name": "Concours gratuits : une question et un tirage au sort - Wiamedia",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5HNUpmR1Fwcm9MdzEzTXFqMW9uYlpPdzJSUHpwR244TDVhNlNESTFJNmJQYTQ1ZmVxYjliZWlOcWdoUFZRZDRWRFp2WQ?oc=5",
-      "source": "Wiamedia",
+      "id": "afa61534c7be325dd8",
+      "name": "Concours Coopération - \"des Juniors\" - Gagnez 5x 1 cadeau surprise - Concours.ch",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVXpzUDJaejJzV2lXb3V1VE4wNUR3TVp4UURaNC00SWZpM0VvVzdUTG9XV3Vrd2JscmFZYzd2YmRKREl2VXhtVW11dVpNQ1I2WGZ4OW5Wdm5LTXBOWmpLcVcwZWxMWlpFQTIxUlBIV1Bocm9qUkFpNDRJeVFkOEV6RUctdDV5VlJ4Y0E?oc=5",
+      "source": "Concours.ch",
+      "language": "fr",
+      "published": "2026-12-09",
+      "verified": false
+    },
+    {
+      "id": "791b5c34b1a6946f6e",
+      "name": "Gagnez 2 cartes cadeaux Migros de CHF 100.- chacune - Concours.ch",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTFY4RzRMZ0lPQXBSVUZNS3lfYkZvNGdjbkVLR2xRbnYzMG1mSjh0Tk5wWVlvaWpjWTZTdXJfZEpXWGRzMXZxRHo5WVpkZGwxRzVfSHVtaUM0Nl9nNmFZQ1UzaTRGZktLX1RSekd6WDFxaWlWdk10NVZnWnBKTGZ5OHI4eThTR1FYVUp6ZDB0SXFDcTcxNEtSbEN4Qk5Oc1IwVzZzM2tsQzM3S3cxYmc?oc=5",
+      "source": "Concours.ch",
       "language": "fr",
       "published": "2026-12-09",
       "verified": false
@@ -117,15 +126,6 @@
       "source": "Zürioberland24: News vom Zürcher Oberland",
       "language": "de",
       "published": "2026-12-08",
-      "verified": false
-    },
-    {
-      "id": "7af923ab365de958d9",
-      "name": "Calendrier de l’Avent One FM, des cadeaux à gagner jusqu’à Noël - www.onefm.ch",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMmJacHY3U1NodWZmdVZYMG9lRjdHanFkUmNhaTRiZThaZlBQOW9UdGJ2Q3RoU1NTWUpqQ2RkMnVoazFMSFFVRS1xeVZUQnJ3RXI3Y0tCdXlOSXYyT2Q0QmxyU2YtbmdHRVhHUVU2dHBneW53c2loQ2tyenRZVU1zSXdaSE12Sl9tSmtEeTAtR1huZnB4SUE?oc=5",
-      "source": "www.onefm.ch",
-      "language": "fr",
-      "published": "2026-12-07",
       "verified": false
     },
     {
@@ -228,15 +228,6 @@
       "verified": false
     },
     {
-      "id": "261f7cabd42fba3524",
-      "name": "Le jeu concours - Maître Macaron",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBkajN5NmtYbjR5MDFQRUdMbnJJYWc4eVJnTkFTck4xNlZxemNkTWgxczRpdEIwb0JVTG9RNE1iNjBLQ2dDc3VhbA?oc=5",
-      "source": "Maître Macaron",
-      "language": "fr",
-      "published": "2026-12-01",
-      "verified": false
-    },
-    {
       "id": "8856b2ca957612d63b",
       "name": "Beim PCtipp-Adventskalender 2026 mitmachen und viele coole Preise gewinnen - PCtipp",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUUs0X0RLOFVfd0N3bGV6NGtwQ0xGdkQ5QUxXUFRsMW9qenBTRWdqOXlROXhHYlR5Qy1CM29RMk9obG1jQ1cxVGlqSlJFcF9QdlVRd3RaTHl2cFA2SXpNZ0lzNVZtY00wQmRwQkRtZVRpcnBsT0hWdkQ4Skg2UW54YURCby1JVVhfR0VnWlZBclFYLUd1SWZWNw?oc=5",
@@ -250,6 +241,15 @@
       "name": "«Mit diesem Erfolg haben wir nicht gerechnet»: Zürcher Geigenbauer gewinnen in Cleveland zweimal Doppelgold - 20 Minuten",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObTdiMUVkVlljMGJid0FBUi02UDRDVkVhOEo5NjBVNVZ5MEQ1UDFpYm5KZ2pBWGEyeVhqNFhqa1hMWlY0SUdMT0JNWHhhQlJBN1hnaVRmTXJ0Qjh1VFFKaGxnUS1GRi1TeXhLVUt3Tk1iQi11TEVIVmt6Tkc4dHNZRU1kdUhCSlJ4NzNiOGJ5dC1FRmU0WkdIak1DWmNGd2thTUhDUnhQT1lIUTQ?oc=5",
       "source": "20 Minuten",
+      "language": "de",
+      "published": "2026-11-30",
+      "verified": false
+    },
+    {
+      "id": "f9a96458ed706ec6ce",
+      "name": "Zürich: Junge Musiktalente gewinnen den MKZ Förderpreis Klassik - Nau",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNenRvYWpkREk0SzViS3B6NU1UcG9JRndzZ3hZamRjN1dhS3BWWHp1VDU1dk15YWlIUTV6dllaR25oTmxIcGQzYWZGQXFkSXdxRC1pRUx2TFVlVHpoOVlfaUxhV2RlYmRxeVVpYzF3MXl4X0FSaG5pMDdqTjU4WWZNMHZxWC1Ua0xuZ0thYlNneUFjdnNqbDVkU1ZwemxDSGVDbGZn?oc=5",
+      "source": "Nau",
       "language": "de",
       "published": "2026-11-30",
       "verified": false
@@ -286,15 +286,6 @@
       "name": "Calendrier de l'Avent 2026 : gagnez chaque jour - CHRIST Uhren & Schmuck",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9hV0tHRzJrNFRWaWgycnZRWmYzLWRQbmJhNGs2d1ZXYW13R0xXUTRQUGhaRS1UOF9hdEI0Q3Q2aWY4dkdSTVJvSlFyNFRmMTlSNER6dkp5ODk3REhQbFJDY0lvRDdIUEpTZnc?oc=5",
       "source": "CHRIST Uhren & Schmuck",
-      "language": "fr",
-      "published": "2026-11-25",
-      "verified": false
-    },
-    {
-      "id": "f4c451aad74a1ecee2",
-      "name": "Mission 10.12 : une PS5 et GTA 6 à gagner avec Kito - Kito Publicité",
-      "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE80Nmk5V1d2VGI5TjNuRndLbzd2eXEzbzhKbWdJNEtXS1ZPdUV5cEJ4NFJMNUtLWUZzS3dzdVFn?oc=5",
-      "source": "Kito Publicité",
       "language": "fr",
       "published": "2026-11-25",
       "verified": false
@@ -349,15 +340,6 @@
       "name": "CONCOURS de l’avent - Avenches Tattoo",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9PbVJvVzA4RW5QTG5SNG1MaU9LZVB1WXBJcnlGaG96WDgtLUJzTmRjVllmSnVnX05fc2lXc05KUWw2eG1ncU1WVkYtYw?oc=5",
       "source": "Avenches Tattoo",
-      "language": "fr",
-      "published": "2026-11-20",
-      "verified": false
-    },
-    {
-      "id": "12b5413d7a288bd652",
-      "name": "*TERMINÉ*Un calendrier de l’Avent 100% genevois à gagner sur Radio Lac! - Radio Lac",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTnZYMlNmYzRKSHYteV91eDhvRllXYnR1ZUVlYmRWREdUTkFpN1NVRm9ZTkVZd1ZNMkxERy1nelFXdnZtTWh0a3FpUkdrZGxMU3QtVGV0RXZnSzZKMW52a0prSnpadUZTRHlSYkNvY0owM2dENFAtbEdzQ3pLSVRoWmMxUFhmRU1KeHQyQlU5VW81emhtcVE3YmtEeEdrV3dyWUFnMg?oc=5",
-      "source": "Radio Lac",
       "language": "fr",
       "published": "2026-11-20",
       "verified": false
