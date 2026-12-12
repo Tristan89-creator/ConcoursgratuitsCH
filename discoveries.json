@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T22:23:44+00:00",
+  "updated": "2026-12-12T00:15:58+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
     {
@@ -36,6 +36,15 @@
       "source": "ProXCskiing",
       "language": "de",
       "published": "2026-12-11",
+      "verified": false
+    },
+    {
+      "id": "65de100f5e325c71a9",
+      "name": "Concours : gagne un bon cadeau Molino et le panier Panorama - Wiamedia",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQ2ZxdlFtRVVoNUt0NURWeHBHajgwTGUtS0s1OXl3U2xIVVlPZ0pnWjh2bTRLVk5uZXZRNzVZUng2UEtpQjBSRXpHT0JNUDk3M0daelh0SFBCUERWOUU1dUQ0NTU3WFd3WXlpN1g5TW80VlVvVWY4V1hYOTdZdWhmQjBYeXpDR0hUbndiR0l0Wm1BRW1kVXRJN1N3?oc=5",
+      "source": "Wiamedia",
+      "language": "fr",
+      "published": "2026-12-10",
       "verified": false
     },
     {
@@ -156,15 +165,6 @@
       "verified": false
     },
     {
-      "id": "5811299e0d0fef1ee9",
-      "name": "Gewinnen! 500-Franken-Gutschein von LUMA Delikatessen - Gault Millau",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcGRTc1ZLR1lIQkc1TTl6UDY2S3U3UXVPdlRYMi1qVTFCUWtjUW10ZnZOV1FiZlVWNDNkR0JOLXhBcDZKb3Y3RVktQWdXZEFPVmh4WUhtZmktUWlXTEJFTXc0c2NjaEt0WW1fanExeWhnZDN1dTdaaWFUU0hwUl94ckktYlY?oc=5",
-      "source": "Gault Millau",
-      "language": "de",
-      "published": "2026-12-04",
-      "verified": false
-    },
-    {
       "id": "edcc852030eed37dea",
       "name": "Heute zu gewinnen: Wasch-Jeton im Wert von Fr. 250.–! - Zürioberland24: News vom Zürcher Oberland",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdFZULTZqVWhHVDRCbFM0V3ctbjVRSERqQUdtdlN3YjRzUnhFb2J5d0hLWDI1TjNHMUE1XzVnMVJRbS1CVjUtaTVvZnhYNWNrWEpFbDFyY3hqSFFhajN2djIwZDFZSEw2eTBmZ3hnSUxWUm0xNWc3aWMwUXY5dWZSbHZwSVRVUEwwQVM5RHZlVDdUYU84UXc?oc=5",
@@ -255,10 +255,28 @@
       "verified": false
     },
     {
+      "id": "8879420a742d43d037",
+      "name": "Concours l’Agenda du Mois : Décembre 2026 - www.loisirs.ch",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9QNWpXTG5RVkwzS0NmRVoyYk9vejVnaHZoRmYtMlU4a0I1MnJUQ1E2dWlUUXh4cWd3dW1LeVEtZkp3aTZIT1pnV3NqaXFucld4clBzeWZuYkU1LVctNmpXU1NtSFZTV2M?oc=5",
+      "source": "www.loisirs.ch",
+      "language": "fr",
+      "published": "2026-12-01",
+      "verified": false
+    },
+    {
       "id": "4afa704685265ae708",
       "name": "Calendrier de l’Avent Wiamedia 2026 : un concours par jour - Wiamedia",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBKMDF6eUhaN3o4cFpqbEY3NUtkdzRSTnFraFpDVzFkbWE5LUpXeFVvUEZlQW1RMWtfVnJIZnlna2h0VmJnUy02VWk2V2pLVTFVcVVpbkktZGk0bVRVRTBKSmR1TnZGVXhsVl9nVjRFREJsV05OVk5MOQ?oc=5",
       "source": "Wiamedia",
+      "language": "fr",
+      "published": "2026-12-01",
+      "verified": false
+    },
+    {
+      "id": "261f7cabd42fba3524",
+      "name": "Le jeu concours - Maître Macaron",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBkajN5NmtYbjR5MDFQRUdMbnJJYWc4eVJnTkFTck4xNlZxemNkTWgxczRpdEIwb0JVTG9RNE1iNjBLQ2dDc3VhbA?oc=5",
+      "source": "Maître Macaron",
       "language": "fr",
       "published": "2026-12-01",
       "verified": false
@@ -286,6 +304,15 @@
       "name": "Gewinnspiel: 2x Sechs-Tages-Skipass für Les Trois Vallées gewinnen - Falstaff",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNYWhWOWhVb2cwaUVJVHNYX01jbDJfNzl3TERxeWVtRkJDTExqRlpSZ3dIWE5yWWVMRFp4emk3cmlSMDJQaGdsSXMzM2gwRzF6WlcteW9uaUZEeXUtRjRSVGtKWGtZRnA0NzZ2Q0VlenZlRWtMYi11M0JrSVZkc2h2Y1poYjg1Y3Q2UllvX3NlbFRYRDA4Sk9RV0FTYXVDTUtl?oc=5",
       "source": "Falstaff",
+      "language": "de",
+      "published": "2026-11-27",
+      "verified": false
+    },
+    {
+      "id": "632024fbc41137776a",
+      "name": "\"The Voice\"-Voting im Finale 2026: So stimmst du ab, wer gewinnen soll - Joyn",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNckVTX2s5cHJzWUktY1hKYTZMeXFjcE5GZEVySDEyYmRRMGg3dG14WHk2RGlKNkhtRFZXb2FiLUdKOVFOaG5qeEd6V0VVVzZhQ05pdXFIRmI2dV96eXZPOWdxdERWdW9RdnJLUm1aR1ItTGJjSGFGOGlOYVJHSDdhNUNkdTFTM18tWEJ3OFNXQnkwQ1RMMUhv?oc=5",
+      "source": "Joyn",
       "language": "de",
       "published": "2026-11-27",
       "verified": false
@@ -363,15 +390,6 @@
       "verified": false
     },
     {
-      "id": "6b7bbfdd87caae8bc3",
-      "name": "Au Concours de Genève, Unsuk Chin porte un regard sur les nouvelles générations - Classicagenda",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNS3ZlUi1tOW9vMldxb3loaDVpY29SZ3JKUVFMLUwyb04td05RY00wMEFiakdlaEZScG42bVNYRjQ1aVpfYS1VMHNadnBZNHdIbi1HNDdJSm45V2o5eVdnY2I4ZlFtaDdSSGY4bDJGcEpKd2RHMmk3bDlGTFF0YXk0SnlpSzdnZDR1c0ZhZS1OdkpWMXltOGNzU3dnTXUycVFhX1FTUGhCYw?oc=5",
-      "source": "Classicagenda",
-      "language": "fr",
-      "published": "2026-11-20",
-      "verified": false
-    },
-    {
       "id": "ee7abcde861e0973a6",
       "name": "CONCOURS de l’avent - Avenches Tattoo",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9PbVJvVzA4RW5QTG5SNG1MaU9LZVB1WXBJcnlGaG96WDgtLUJzTmRjVllmSnVnX05fc2lXc05KUWw2eG1ncU1WVkYtYw?oc=5",
@@ -408,15 +426,6 @@
       "verified": false
     },
     {
-      "id": "bda6dd6adaf912f9c9",
-      "name": "Schweizer Genussmomente: Aufenthalt & RAUSCH-Verwöhnpakete gewinnen! - weekend.at",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1xU091dWhENkdhSmV0eTlrRXJDUU15c1BKcGVVWW10bXRXTW5Ycm1Zb28zUnpyUjc0dTBnYmNfVzdfbE1OQjc4dTAtUmNDbjVfOC1YVF9mRFN0VVJvZU9SUTB4NGtQZEZnMldVdnJraHVFeExfTFZ4U0hB?oc=5",
-      "source": "weekend.at",
-      "language": "de",
-      "published": "2026-11-18",
-      "verified": false
-    },
-    {
       "id": "aec56e46fda1cf5b4a",
       "name": "Wettbewerb: Der Rätselspass des Landboten - Tages-Anzeiger",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPN01zTEE5azZqdTFWWERTaV92SURzSExNSHg4WHVNWl9nVXF0aXRfYnIzSDJGdktHdlUta1lrU1Eyd1h0R0ZZWFpFaGp2UGk2aHZ5SDFQQl9VOXJSa0V1UVQ0NktjUlA3MlpIRlh1d1JybUI0NTgzYkgzZXFnS0V6UlJKRmJzQQ?oc=5",
@@ -439,15 +448,6 @@
       "name": "Jeu King Jouet KPop Demon Hunters : 11 box de cadeaux à gagner - EchantillonsClub.com",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPd0pKVlJ0TTVQWEZTNW1TUnBTSktsaG9RMDFDZW1Xa3dnSTE2YUQ3dTRYTzFmLWNPc0VNVERtanVabTlCR243WmR3N25LbHpSdkVEYXhseV8zVGpEek9NNllLcGI0Zzc3ZFhNc3pSZFFpcXV4SnBBLXltdHExLVhEeUx5UzJUdjhzWUVaUGplWWFralRzMXN4WWU3LTlNcVpldzlHQW1fTG4?oc=5",
       "source": "EchantillonsClub.com",
-      "language": "fr",
-      "published": "2026-11-17",
-      "verified": false
-    },
-    {
-      "id": "3a26765d9c2c6df553",
-      "name": "On t’invite au Montreux Comedy. 10 × 2 billets à gagner. - Socialize Magazine",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9KQ1BDT3otdnpCd0ppX2ctNGY0TndIR1E1cExnUWhIQUdtOERCcFBSYmxNeW5LVC0xbF9oSjNVU1FzV1M3ZDFBNGsyc1VYT3YtSzNyQVlLRUpGT25IRm9fSS1fdkg5ZEtZVzFhcw?oc=5",
-      "source": "Socialize Magazine",
       "language": "fr",
       "published": "2026-11-17",
       "verified": false
