@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T21:26:00+00:00",
+  "updated": "2026-12-12T23:15:34+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
     {
@@ -34,15 +34,6 @@
       "name": "Heute zu gewinnen: Gutschein vom Landgasthof Hasenstrick - Zürioberland24: News vom Zürcher Oberland",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWUtwNENwZWFUX21XcGFOdlVqa0NkeHNBbFdKdHlpbnRSeWtLdFdQUnc2Y0czQ1RsVmx5blMyOTFtOHhEQmhULXV3SGttUW1HeWt1b1h3ekVINUV1YktPY0x2WnlMX0hTaXJKY1JkV3NlVFJTQjlqbndpaTRkdTJqWWw0UWZPSWtFOEFHMjRIOXE5bGZPVThRaDV5ZlNWNDg?oc=5",
       "source": "Zürioberland24: News vom Zürcher Oberland",
-      "language": "de",
-      "published": "2026-12-11",
-      "verified": false
-    },
-    {
-      "id": "83dc51939d9ca239ff",
-      "name": "HCAP vs. HC Davos Sitzplatz-Tickets zu gewinnen - Luzerner Zeitung",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE93dUN0blYxS1F6UWxtX0k0bGxDaExQN0JBVl9UOEhJZVVkUnJxc3hrVW9KR0FOVGhXQTBVRHBxdTh1eTVqZWNIcTY5XzZmV0RRdHItTzhhT1dfYU4yY2pQcGZpVDhFQ3pSZ21iTjU5ZUx4RFpwcnBJMQ?oc=5",
-      "source": "Luzerner Zeitung",
       "language": "de",
       "published": "2026-12-11",
       "verified": false
@@ -129,6 +120,15 @@
       "verified": false
     },
     {
+      "id": "5811299e0d0fef1ee9",
+      "name": "Gewinnen! 500-Franken-Gutschein von LUMA Delikatessen - Gault Millau",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcGRTc1ZLR1lIQkc1TTl6UDY2S3U3UXVPdlRYMi1qVTFCUWtjUW10ZnZOV1FiZlVWNDNkR0JOLXhBcDZKb3Y3RVktQWdXZEFPVmh4WUhtZmktUWlXTEJFTXc0c2NjaEt0WW1fanExeWhnZDN1dTdaaWFUU0hwUl94ckktYlY?oc=5",
+      "source": "Gault Millau",
+      "language": "de",
+      "published": "2026-12-04",
+      "verified": false
+    },
+    {
       "id": "1e45fd163b2b14af9d",
       "name": "EVZ vs. EHC Biel-Bienne: Stehplatz-Tickets zu gewinnen - St. Galler Tagblatt",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTkNNRHM1NUN1LTI1YzV5Z2FxNHVTalhQenY2YVZNUlkxbEhmcUxsci1HZ0pzb25Oc1ptbS1tdDN1empVdFRUc0Q5dllXa0pyM1lfQ25zOGNCbDU5WW9zZTZzLVQyZUxuenJoQUNhTDQzcnQtUEFKSHhkcHNQX0N1S052bVpkTXprbnFLZW5CYzV4V1QwMDRaak5Rak1pQlhrclNLeW5zRldzR051?oc=5",
@@ -141,6 +141,15 @@
       "id": "17b3708666c7d9bb45",
       "name": "Concours de Noël Lidl : un an de courses et des milliers de lots - Avantages Familles",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNkMzMlozQU12YUJkUjFaRXFYcDhMUHVURmFqcURmNXVNeVBMTDg0MWxpVG1pQ3paTG52akNiSUhmMFJCemVjMU5hU0pOV2RkNWVQcHJvWmtLU3J6YTBkWXdPNVhMT3JrdTFiVld6U1VzTk9WOXV2bUZpZ1h0eGZPbWxSNmdjd04wWUo4MDJR?oc=5",
+      "source": "Avantages Familles",
+      "language": "fr",
+      "published": "2026-12-03",
+      "verified": false
+    },
+    {
+      "id": "dfdf87db8872a7b337",
+      "name": "Concours Lindt : une Fiat 500e et des boules LINDOR - Avantages Familles",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQU13RDFHZ1FqdE1YWUs3ajJCTWhuNFozM0N2aFdCT1lHWVh0eHBTSkRoeElIU1hoRmpqNHI4MDhQam0wMDlsU042V3FNYm90VEFxNlUxVlp0TjFJY0JDcmI2M2MzNVZIR09mN0NmMms4OFVKbzVKejF1MzNlWTNob2F4ZEZJNTB4YkRNMlE5VQ?oc=5",
       "source": "Avantages Familles",
       "language": "fr",
       "published": "2026-12-03",
@@ -171,6 +180,15 @@
       "source": "Wiamedia",
       "language": "fr",
       "published": "2026-12-01",
+      "verified": false
+    },
+    {
+      "id": "d9fac092d002bfb78c",
+      "name": "Wettbewerb: Preise für 3690 Franken zu gewinnen! - AUTO&Wirtschaft",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNHNsMkR2cHZ0ZHRfM0hBZnh2bHdDX2tGbmxOb3hkV3VsZHV0Q1ZYekF6aF9FN1liS0tSdUJsLUZUSTNlRDAzTmFPTXlOVnFERDAtM2QyeFk5WnM2UkVfRmxLc2FZMC1PSG14QnBnNWc3N0Z3UnRPTWVaTW5ObXFmNmpRRVMtT00?oc=5",
+      "source": "AUTO&Wirtschaft",
+      "language": "de",
+      "published": "2026-11-30",
       "verified": false
     },
     {
@@ -297,6 +315,15 @@
       "source": "TF1+",
       "language": "fr",
       "published": "2026-11-19",
+      "verified": false
+    },
+    {
+      "id": "bda6dd6adaf912f9c9",
+      "name": "Schweizer Genussmomente: Aufenthalt & RAUSCH-Verwöhnpakete gewinnen! - weekend.at",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1xU091dWhENkdhSmV0eTlrRXJDUU15c1BKcGVVWW10bXRXTW5Ycm1Zb28zUnpyUjc0dTBnYmNfVzdfbE1OQjc4dTAtUmNDbjVfOC1YVF9mRFN0VVJvZU9SUTB4NGtQZEZnMldVdnJraHVFeExfTFZ4U0hB?oc=5",
+      "source": "weekend.at",
+      "language": "de",
+      "published": "2026-11-18",
       "verified": false
     },
     {
