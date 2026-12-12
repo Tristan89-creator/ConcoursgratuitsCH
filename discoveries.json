@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T03:45:47+00:00",
+  "updated": "2026-12-12T05:49:03+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
     {
@@ -43,15 +43,6 @@
       "name": "Concours : gagne un bon cadeau Molino et le panier Panorama - Wiamedia",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQ2ZxdlFtRVVoNUt0NURWeHBHajgwTGUtS0s1OXl3U2xIVVlPZ0pnWjh2bTRLVk5uZXZRNzVZUng2UEtpQjBSRXpHT0JNUDk3M0daelh0SFBCUERWOUU1dUQ0NTU3WFd3WXlpN1g5TW80VlVvVWY4V1hYOTdZdWhmQjBYeXpDR0hUbndiR0l0Wm1BRW1kVXRJN1N3?oc=5",
       "source": "Wiamedia",
-      "language": "fr",
-      "published": "2026-12-10",
-      "verified": false
-    },
-    {
-      "id": "80eb39172ffc9e7052",
-      "name": "Des cartes cadeaux Migros à gagner | Famigros - migros.ch",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9lM2gtQ1ZvWU5GMGx4UGJUTjl5ci12a1VmTUlpU2llS3ZxTTVnbDZvWmpGMUVSdmFWTGdfX29COHhPSHNmRmRuaGFhYXdBMVBmQ2xxR2JTU0dNck5iTjd5VXJ0cl9MX19OcWxWeEhoMFMzc1ZCUk5laGZ3?oc=5",
-      "source": "migros.ch",
       "language": "fr",
       "published": "2026-12-10",
       "verified": false
@@ -105,6 +96,15 @@
       "id": "791b5c34b1a6946f6e",
       "name": "Gagnez 2 cartes cadeaux Migros de CHF 100.- chacune - Concours.ch",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTFY4RzRMZ0lPQXBSVUZNS3lfYkZvNGdjbkVLR2xRbnYzMG1mSjh0Tk5wWVlvaWpjWTZTdXJfZEpXWGRzMXZxRHo5WVpkZGwxRzVfSHVtaUM0Nl9nNmFZQ1UzaTRGZktLX1RSekd6WDFxaWlWdk10NVZnWnBKTGZ5OHI4eThTR1FYVUp6ZDB0SXFDcTcxNEtSbEN4Qk5Oc1IwVzZzM2tsQzM3S3cxYmc?oc=5",
+      "source": "Concours.ch",
+      "language": "fr",
+      "published": "2026-12-09",
+      "verified": false
+    },
+    {
+      "id": "012c5c32c7f4a8c707",
+      "name": "Gagnez 2 cartes cadeaux Migros d'une valeur de CHF 100.- chacune - Concours.ch",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdW1BcXpYOTNsd1J2eGpHX1RsZmlZbkFLT1FmX3NmUGNkWkwzai0tSGNia3VIYzZMTmE0XzZqbl9oSGNpQ1pZb05RVzFWUmRQc2JPUnJ0YjhuTHJqejVfN1J6SHhmSXp1Z2dvV21uQklWUm9xZnduaVA1bDFkVk9OeXlpZzliUTdsMFBHSlpLSV9Rako2S0RBdE5pSkxYLVkwYmJwdEdieDJabl9RdXkxWFB0UDU1bTVYNmRVekFaZUl2UjlFR2xV?oc=5",
       "source": "Concours.ch",
       "language": "fr",
       "published": "2026-12-09",
@@ -279,15 +279,6 @@
       "source": "Obwaldner Zeitung",
       "language": "de",
       "published": "2026-12-03",
-      "verified": false
-    },
-    {
-      "id": "8879420a742d43d037",
-      "name": "Concours l’Agenda du Mois : Décembre 2026 - www.loisirs.ch",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9QNWpXTG5RVkwzS0NmRVoyYk9vejVnaHZoRmYtMlU4a0I1MnJUQ1E2dWlUUXh4cWd3dW1LeVEtZkp3aTZIT1pnV3NqaXFucld4clBzeWZuYkU1LVctNmpXU1NtSFZTV2M?oc=5",
-      "source": "www.loisirs.ch",
-      "language": "fr",
-      "published": "2026-12-01",
       "verified": false
     },
     {
