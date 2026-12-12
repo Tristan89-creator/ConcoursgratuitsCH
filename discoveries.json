@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T11:24:06+00:00",
+  "updated": "2026-12-12T13:39:45+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
     {
@@ -75,29 +75,11 @@
       "verified": false
     },
     {
-      "id": "afa61534c7be325dd8",
-      "name": "Concours Coopération - \"des Juniors\" - Gagnez 5x 1 cadeau surprise - Concours.ch",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVXpzUDJaejJzV2lXb3V1VE4wNUR3TVp4UURaNC00SWZpM0VvVzdUTG9XV3Vrd2JscmFZYzd2YmRKREl2VXhtVW11dVpNQ1I2WGZ4OW5Wdm5LTXBOWmpLcVcwZWxMWlpFQTIxUlBIV1Bocm9qUkFpNDRJeVFkOEV6RUctdDV5VlJ4Y0E?oc=5",
-      "source": "Concours.ch",
+      "id": "96e1dda06f27b5e86d",
+      "name": "Concours gratuits : une question et un tirage au sort - Wiamedia",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5HNUpmR1Fwcm9MdzEzTXFqMW9uYlpPdzJSUHpwR244TDVhNlNESTFJNmJQYTQ1ZmVxYjliZWlOcWdoUFZRZDRWRFp2WQ?oc=5",
+      "source": "Wiamedia",
       "language": "fr",
-      "published": "2026-12-09",
-      "verified": false
-    },
-    {
-      "id": "791b5c34b1a6946f6e",
-      "name": "Gagnez 2 cartes cadeaux Migros de CHF 100.- chacune - Concours.ch",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTFY4RzRMZ0lPQXBSVUZNS3lfYkZvNGdjbkVLR2xRbnYzMG1mSjh0Tk5wWVlvaWpjWTZTdXJfZEpXWGRzMXZxRHo5WVpkZGwxRzVfSHVtaUM0Nl9nNmFZQ1UzaTRGZktLX1RSekd6WDFxaWlWdk10NVZnWnBKTGZ5OHI4eThTR1FYVUp6ZDB0SXFDcTcxNEtSbEN4Qk5Oc1IwVzZzM2tsQzM3S3cxYmc?oc=5",
-      "source": "Concours.ch",
-      "language": "fr",
-      "published": "2026-12-09",
-      "verified": false
-    },
-    {
-      "id": "f922e37ef429692456",
-      "name": "HCAP vs. ZSC Lions: Sitzplatz-Tickets zu gewinnen - Luzerner Zeitung",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAzVVp0UVBCYjlWWFRkWTJ6SVcyc2xMWnNrck44ZUZiQ0FoMnVDc0tNZ1M4SFBwT2F4cDcxWUVPNDNMdy11ODZSbWRISF9UVml5VmdUenZTWkZPWFRYTDlYYmV3ajR0N2pBaHpHOVIxVjhpaGpOa1dNeg?oc=5",
-      "source": "Luzerner Zeitung",
-      "language": "de",
       "published": "2026-12-09",
       "verified": false
     },
@@ -111,10 +93,10 @@
       "verified": false
     },
     {
-      "id": "8f21514f95b484fd3e",
-      "name": "Gewinnen Sie Tickets für das Heimspiel des EHC Olten gegen die GDT Bellinzona - St. Galler Tagblatt",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNLUI2eVFRM1ZXcVpDT3JMRmpyNnlYRzhrdkhtdDhQLVBEbExWT1hBYm5MX1FiQ3hENno0MC1oVGJabkw1eUw1RHVXcHdySHUxakwzVVc1bjB0LXJOdDR5bDZmaERHX1ZkR0JXSWZQSmVfeVZZUUhGS1diREdiRVJBOFRNbGN2T0k5SlpDaFZtNnA1QUFTdTZmSmVjb0lmamg5LVluXy1RRnF1VUhWNm9FM19VWEdiUDVVNWZEMWg5SFByOG1KV0lwa2Jwa3hsdw?oc=5",
-      "source": "St. Galler Tagblatt",
+      "id": "a3b923bd2378db2594",
+      "name": "Gewinnen Sie Tickets für das Heimspiel des EHC Olten gegen die GDT Bellinzona - Solothurner Zeitung",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOQm5fMDRXM3F2NDBHM0dubmplM0ItOFQtYW5uYUtOZUh0OWtwdV9SMy03TVM5dHBaeDg5a182WGVhNGk3T0QyV2lVZnNlb25WMVhaellTZVR4M3pDUERCbjFCZDNVaHJ0YklwMy1IT2I5bW5lQmlDLXd4aFdFZWUwQjd3YURnYzZwOWJxRHg1aEtVXzBzUTFYSGJkSE10ZTN4S1RvODBfWHFJdTJ4QXhKdHVtdTlwMlcxRVFvem9sNEczZG8tUlJzLXUwYjRXVVpSckhDTGVUQ3A5bTg?oc=5",
+      "source": "Solothurner Zeitung",
       "language": "de",
       "published": "2026-12-08",
       "verified": false
@@ -147,15 +129,6 @@
       "verified": false
     },
     {
-      "id": "29b400fb0c52dc1ba5",
-      "name": "Adventswettbewerb – 2. Advent - BauernZeitung",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8ycUhtUW5Pb3BGdW85MEdBczhKc3I5azB1a1JnYXpVbWVzcThOeU5YWFVDR2JBQTFIdlJQNFJnZS1KcGNRUUtGN2NQYlFscmJ5MnhCTEhzOWc5LVZKVUliS2NQOE5WZHRPV1h1YXNPak5DdlRqYm9EYzl2SVZ5QQ?oc=5",
-      "source": "BauernZeitung",
-      "language": "de",
-      "published": "2026-12-05",
-      "verified": false
-    },
-    {
       "id": "5811299e0d0fef1ee9",
       "name": "Gewinnen! 500-Franken-Gutschein von LUMA Delikatessen - Gault Millau",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcGRTc1ZLR1lIQkc1TTl6UDY2S3U3UXVPdlRYMi1qVTFCUWtjUW10ZnZOV1FiZlVWNDNkR0JOLXhBcDZKb3Y3RVktQWdXZEFPVmh4WUhtZmktUWlXTEJFTXc0c2NjaEt0WW1fanExeWhnZDN1dTdaaWFUU0hwUl94ckktYlY?oc=5",
@@ -165,19 +138,19 @@
       "verified": false
     },
     {
-      "id": "edcc852030eed37dea",
-      "name": "Heute zu gewinnen: Wasch-Jeton im Wert von Fr. 250.–! - Zürioberland24: News vom Zürcher Oberland",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdFZULTZqVWhHVDRCbFM0V3ctbjVRSERqQUdtdlN3YjRzUnhFb2J5d0hLWDI1TjNHMUE1XzVnMVJRbS1CVjUtaTVvZnhYNWNrWEpFbDFyY3hqSFFhajN2djIwZDFZSEw2eTBmZ3hnSUxWUm0xNWc3aWMwUXY5dWZSbHZwSVRVUEwwQVM5RHZlVDdUYU84UXc?oc=5",
-      "source": "Zürioberland24: News vom Zürcher Oberland",
+      "id": "1e45fd163b2b14af9d",
+      "name": "EVZ vs. EHC Biel-Bienne: Stehplatz-Tickets zu gewinnen - St. Galler Tagblatt",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTkNNRHM1NUN1LTI1YzV5Z2FxNHVTalhQenY2YVZNUlkxbEhmcUxsci1HZ0pzb25Oc1ptbS1tdDN1empVdFRUc0Q5dllXa0pyM1lfQ25zOGNCbDU5WW9zZTZzLVQyZUxuenJoQUNhTDQzcnQtUEFKSHhkcHNQX0N1S052bVpkTXprbnFLZW5CYzV4V1QwMDRaak5Rak1pQlhrclNLeW5zRldzR051?oc=5",
+      "source": "St. Galler Tagblatt",
       "language": "de",
       "published": "2026-12-04",
       "verified": false
     },
     {
-      "id": "1e45fd163b2b14af9d",
-      "name": "EVZ vs. EHC Biel-Bienne: Stehplatz-Tickets zu gewinnen - St. Galler Tagblatt",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTkNNRHM1NUN1LTI1YzV5Z2FxNHVTalhQenY2YVZNUlkxbEhmcUxsci1HZ0pzb25Oc1ptbS1tdDN1empVdFRUc0Q5dllXa0pyM1lfQ25zOGNCbDU5WW9zZTZzLVQyZUxuenJoQUNhTDQzcnQtUEFKSHhkcHNQX0N1S052bVpkTXprbnFLZW5CYzV4V1QwMDRaak5Rak1pQlhrclNLeW5zRldzR051?oc=5",
-      "source": "St. Galler Tagblatt",
+      "id": "edcc852030eed37dea",
+      "name": "Heute zu gewinnen: Wasch-Jeton im Wert von Fr. 250.–! - Zürioberland24: News vom Zürcher Oberland",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdFZULTZqVWhHVDRCbFM0V3ctbjVRSERqQUdtdlN3YjRzUnhFb2J5d0hLWDI1TjNHMUE1XzVnMVJRbS1CVjUtaTVvZnhYNWNrWEpFbDFyY3hqSFFhajN2djIwZDFZSEw2eTBmZ3hnSUxWUm0xNWc3aWMwUXY5dWZSbHZwSVRVUEwwQVM5RHZlVDdUYU84UXc?oc=5",
+      "source": "Zürioberland24: News vom Zürcher Oberland",
       "language": "de",
       "published": "2026-12-04",
       "verified": false
@@ -225,6 +198,15 @@
       "source": "Wiamedia",
       "language": "fr",
       "published": "2026-12-01",
+      "verified": false
+    },
+    {
+      "id": "d9fac092d002bfb78c",
+      "name": "Wettbewerb: Preise für 3690 Franken zu gewinnen! - AUTO&Wirtschaft",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNHNsMkR2cHZ0ZHRfM0hBZnh2bHdDX2tGbmxOb3hkV3VsZHV0Q1ZYekF6aF9FN1liS0tSdUJsLUZUSTNlRDAzTmFPTXlOVnFERDAtM2QyeFk5WnM2UkVfRmxLc2FZMC1PSG14QnBnNWc3N0Z3UnRPTWVaTW5ObXFmNmpRRVMtT00?oc=5",
+      "source": "AUTO&Wirtschaft",
+      "language": "de",
+      "published": "2026-11-30",
       "verified": false
     },
     {
