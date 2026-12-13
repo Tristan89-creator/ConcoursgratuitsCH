@@ -1,7 +1,16 @@
 {
-  "updated": "2026-12-13T05:11:59+00:00",
+  "updated": "2026-12-13T07:18:03+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
+    {
+      "id": "745a7fd7bdd5537e16",
+      "name": "Miles & More Weihnachtsgewinnspiel 2026 – Lufthansa-Fluggutscheine im Wert von je 5.000 Euro - meilenoptimieren",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5PSUZYUFZzRHk0S18yN1d4cUlaSzJQQ09aaVZnNUQ3anVtWGNQam9LQlhtdVA3bFVnUHl6Sm1YU0xscnBYVk0zaUR3Mi16VHJRNFl5ems1OUctQjJZTUFkUDFhNnFxV0U?oc=5",
+      "source": "meilenoptimieren",
+      "language": "de",
+      "published": "2026-12-13",
+      "verified": false
+    },
     {
       "id": "9c8ea854312db036ce",
       "name": "Heute zu gewinnen: Wohlfühl-Geschenkboxen - Zürioberland24: News vom Zürcher Oberland",
@@ -183,11 +192,11 @@
       "verified": false
     },
     {
-      "id": "dfdf87db8872a7b337",
-      "name": "Concours Lindt : une Fiat 500e et des boules LINDOR - Avantages Familles",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQU13RDFHZ1FqdE1YWUs3ajJCTWhuNFozM0N2aFdCT1lHWVh0eHBTSkRoeElIU1hoRmpqNHI4MDhQam0wMDlsU042V3FNYm90VEFxNlUxVlp0TjFJY0JDcmI2M2MzNVZIR09mN0NmMms4OFVKbzVKejF1MzNlWTNob2F4ZEZJNTB4YkRNMlE5VQ?oc=5",
-      "source": "Avantages Familles",
-      "language": "fr",
+      "id": "9a24eda312d9e783ca",
+      "name": "Gewinnen Sie zwei VIP-Tickets für das Heimspiel des FCL gegen den Servette FC - Obwaldner Zeitung",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5UNjQyTDBEV09BUFZEdDczTmhPY2pRSkxCYTJkcDczUW01LXNXRkhVcWZzbHdHS2VLU3BBLVRuNHFxTkgwRlgyX1RQV2VZRkI2aGNqdXpIaTdmczJseFEwWGZ2X2xUQ25NakF5VFpmRl9idTdSNlJrZzRB?oc=5",
+      "source": "Obwaldner Zeitung",
+      "language": "de",
       "published": "2026-12-03",
       "verified": false
     },
@@ -207,15 +216,6 @@
       "source": "Wiamedia",
       "language": "fr",
       "published": "2026-12-01",
-      "verified": false
-    },
-    {
-      "id": "d9fac092d002bfb78c",
-      "name": "Wettbewerb: Preise für 3690 Franken zu gewinnen! - AUTO&Wirtschaft",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNHNsMkR2cHZ0ZHRfM0hBZnh2bHdDX2tGbmxOb3hkV3VsZHV0Q1ZYekF6aF9FN1liS0tSdUJsLUZUSTNlRDAzTmFPTXlOVnFERDAtM2QyeFk5WnM2UkVfRmxLc2FZMC1PSG14QnBnNWc3N0Z3UnRPTWVaTW5ObXFmNmpRRVMtT00?oc=5",
-      "source": "AUTO&Wirtschaft",
-      "language": "de",
-      "published": "2026-11-30",
       "verified": false
     },
     {
@@ -449,15 +449,6 @@
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPYnRxeDMzWG51bmp3M2JPM0t5VU9jRzhGdzhVa1ZyaWZXYzNlak42dkRRSFZoWVQtWjFkUjI1ME52X2NhRXFubnd6elFyYk1BalRZUDZ5SDdHcWJGNjM2VHlERjhlX3poYUc3V2lmUGQ5djRhX1dWRmpTR2dYSVVLNFBCZW1IV3l4Q1ZqN3BiYktxNHUtZDY3RFlyREZEZTZndDF6SWQ1UmhTaDNFQlB5QTJidXhmcEU5bGdnNkNGNWkzOE05Y2NreERPTDNzVFk?oc=5",
       "source": "rts.ch",
       "language": "fr",
-      "published": "2026-11-13",
-      "verified": false
-    },
-    {
-      "id": "42274d9eac28a792a7",
-      "name": "EVZ vs. EHC Kloten: Stehplatz-Tickets zu gewinnen - Obwaldner Zeitung",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9HcEFCX3pqcGY0bkFDRm50emlIQVQ2VGNHbUhRRW5MQ2szdnMwUERkT193NzhJYThSa3hsSWl0YUhRTmZJU0xqelJwdEZPamlMNjRFMHdvQ3oyLXN6WGNMZm55azhpTWhNdnRRMHlTeUlVZ2xpbGc3VEFn?oc=5",
-      "source": "Obwaldner Zeitung",
-      "language": "de",
       "published": "2026-11-13",
       "verified": false
     },
