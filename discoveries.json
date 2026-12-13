@@ -1,7 +1,16 @@
 {
-  "updated": "2026-12-13T17:25:57+00:00",
+  "updated": "2026-12-13T19:30:20+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
+    {
+      "id": "d906d110de826b0517",
+      "name": "Martigny: Tamara Pfammater remporte le concours de bûches de Noël. «Je pensais être hors-sujet» - Le Nouvelliste",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNeHVKNzgzcFd5Zkg2WFZCNTNwdjNISkhTNGxNQzNwcHBYblF2TXdlV3NyUFkyM2lsOGc0WDdRN05Sd2JqTEI1NFZOdjVqaWlRWkxfYWx1a2o0Y2Y5bExReWFlblN3TmpHaFlpRzRqa0Y1a0UwQnpxWlFpam9PTTN4NWJHdzJUcnA1UDJjYU5jZE8yZlY4QjVHRDBjZXQ3MUlLSHpwbnUwS3JzU3ZhOWxXTHJZYy1zbzdwOENpR3NxZUdNckZidmVuTmtCb0lENGEwcGxrWGxBc3FGOUVHV1cxYllMRk1wbzRITmZBZ2EyR0QxRE1KU3F2RXRIX1BjVnNucTZhYk5qNWhKNk1sY1E?oc=5",
+      "source": "Le Nouvelliste",
+      "language": "fr",
+      "published": "2026-12-13",
+      "verified": false
+    },
     {
       "id": "745a7fd7bdd5537e16",
       "name": "Miles & More Weihnachtsgewinnspiel 2026 – Lufthansa-Fluggutscheine im Wert von je 5.000 Euro - meilenoptimieren",
@@ -12,8 +21,8 @@
       "verified": false
     },
     {
-      "id": "db5290cf0dbbd2eda1",
-      "name": "Miles & More Verlosung: Lufthansa Fluggutscheine über je 5.000 Euro gewinnen - reisetopia",
+      "id": "a3bdef519ace52b858",
+      "name": "Miles & More Gewinnspiel: Lufthansa Fluggutscheine gewinnen - reisetopia",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82OHZWVF85d05Yblh2THp4bHJ3YUtBWE80M3RLbXRscFZ3U1hYa3FIbk5GTEl6b2NidFdwQTNJNUQtR0x4M1BlUTRZQWdnSW5aU254TWVNVFRpTzVVWTgtSWZjRmpyOGhaSjUxcVlJRG9kc3FScDFydjFmNA?oc=5",
       "source": "reisetopia",
       "language": "de",
@@ -57,19 +66,19 @@
       "verified": false
     },
     {
-      "id": "2752b402f98b305f56",
-      "name": "EVZ vs. SCL Tigers: Stehplatz-Tickets zu gewinnen - Urner Zeitung",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQb3Ytb1A5Z3N2SHE4TVlKVUZwdHlqczZtRWxXdlVJMUFBV0tORTBodlRKVnNvbUYwVlNNdE1xa0JoVktrbnMyUXE4VklXX3BRcEp5WXh2Z2k2YXl4dWtXU1ZRTTEtRTRnME83emZMOHZ4dWY2aXd1TFdJN0NLZ0VZaFdyaE5WTS0xekh6VWY3cHhpQlV3SXZid3BhU2tsd0tQUzI4b0I5OTB5VTJqRGN5cQ?oc=5",
-      "source": "Urner Zeitung",
+      "id": "b3aa0af95198eb1aca",
+      "name": "Heute zu gewinnen: Gutschein vom Landgasthof Hasenstrick - Zürioberland24: News vom Zürcher Oberland",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWUtwNENwZWFUX21XcGFOdlVqa0NkeHNBbFdKdHlpbnRSeWtLdFdQUnc2Y0czQ1RsVmx5blMyOTFtOHhEQmhULXV3SGttUW1HeWt1b1h3ekVINUV1YktPY0x2WnlMX0hTaXJKY1JkV3NlVFJTQjlqbndpaTRkdTJqWWw0UWZPSWtFOEFHMjRIOXE5bGZPVThRaDV5ZlNWNDg?oc=5",
+      "source": "Zürioberland24: News vom Zürcher Oberland",
       "language": "de",
       "published": "2026-12-11",
       "verified": false
     },
     {
-      "id": "b3aa0af95198eb1aca",
-      "name": "Heute zu gewinnen: Gutschein vom Landgasthof Hasenstrick - Zürioberland24: News vom Zürcher Oberland",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWUtwNENwZWFUX21XcGFOdlVqa0NkeHNBbFdKdHlpbnRSeWtLdFdQUnc2Y0czQ1RsVmx5blMyOTFtOHhEQmhULXV3SGttUW1HeWt1b1h3ekVINUV1YktPY0x2WnlMX0hTaXJKY1JkV3NlVFJTQjlqbndpaTRkdTJqWWw0UWZPSWtFOEFHMjRIOXE5bGZPVThRaDV5ZlNWNDg?oc=5",
-      "source": "Zürioberland24: News vom Zürcher Oberland",
+      "id": "2752b402f98b305f56",
+      "name": "EVZ vs. SCL Tigers: Stehplatz-Tickets zu gewinnen - Urner Zeitung",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQb3Ytb1A5Z3N2SHE4TVlKVUZwdHlqczZtRWxXdlVJMUFBV0tORTBodlRKVnNvbUYwVlNNdE1xa0JoVktrbnMyUXE4VklXX3BRcEp5WXh2Z2k2YXl4dWtXU1ZRTTEtRTRnME83emZMOHZ4dWY2aXd1TFdJN0NLZ0VZaFdyaE5WTS0xekh6VWY3cHhpQlV3SXZid3BhU2tsd0tQUzI4b0I5OTB5VTJqRGN5cQ?oc=5",
+      "source": "Urner Zeitung",
       "language": "de",
       "published": "2026-12-11",
       "verified": false
