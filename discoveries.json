@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T16:55:07+00:00",
+  "updated": "2026-12-14T18:39:22+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
     {
@@ -18,15 +18,6 @@
       "source": "BauernZeitung",
       "language": "de",
       "published": "2026-12-14",
-      "verified": false
-    },
-    {
-      "id": "cca5b39146ce335cd1",
-      "name": "Martigny: Tamara Pfammatter remporte le concours de bûches de Noël. «Je pensais être hors-sujet» - Le Nouvelliste",
-      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNeHVKNzgzcFd5Zkg2WFZCNTNwdjNISkhTNGxNQzNwcHBYblF2TXdlV3NyUFkyM2lsOGc0WDdRN05Sd2JqTEI1NFZOdjVqaWlRWkxfYWx1a2o0Y2Y5bExReWFlblN3TmpHaFlpRzRqa0Y1a0UwQnpxWlFpam9PTTN4NWJHdzJUcnA1UDJjYU5jZE8yZlY4QjVHRDBjZXQ3MUlLSHpwbnUwS3JzU3ZhOWxXTHJZYy1zbzdwOENpR3NxZUdNckZidmVuTmtCb0lENGEwcGxrWGxBc3FGOUVHV1cxYllMRk1wbzRITmZBZ2EyR0QxRE1KU3F2RXRIX1BjVnNucTZhYk5qNWhKNk1sY1E?oc=5",
-      "source": "Le Nouvelliste",
-      "language": "fr",
-      "published": "2026-12-13",
       "verified": false
     },
     {
@@ -180,6 +171,15 @@
       "source": "St. Galler Tagblatt",
       "language": "de",
       "published": "2026-12-04",
+      "verified": false
+    },
+    {
+      "id": "17b3708666c7d9bb45",
+      "name": "Concours de Noël Lidl : un an de courses et des milliers de lots - Avantages Familles",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNkMzMlozQU12YUJkUjFaRXFYcDhMUHVURmFqcURmNXVNeVBMTDg0MWxpVG1pQ3paTG52akNiSUhmMFJCemVjMU5hU0pOV2RkNWVQcHJvWmtLU3J6YTBkWXdPNVhMT3JrdTFiVld6U1VzTk9WOXV2bUZpZ1h0eGZPbWxSNmdjd04wWUo4MDJR?oc=5",
+      "source": "Avantages Familles",
+      "language": "fr",
+      "published": "2026-12-03",
       "verified": false
     },
     {
