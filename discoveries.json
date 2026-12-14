@@ -1,7 +1,16 @@
 {
-  "updated": "2026-12-14T11:11:37+00:00",
+  "updated": "2026-12-14T12:59:55+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
+    {
+      "id": "745a7fd7bdd5537e16",
+      "name": "Miles & More Weihnachtsgewinnspiel 2026 – Lufthansa-Fluggutscheine im Wert von je 5.000 Euro - meilenoptimieren",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5PSUZYUFZzRHk0S18yN1d4cUlaSzJQQ09aaVZnNUQ3anVtWGNQam9LQlhtdVA3bFVnUHl6Sm1YU0xscnBYVk0zaUR3Mi16VHJRNFl5ems1OUctQjJZTUFkUDFhNnFxV0U?oc=5",
+      "source": "meilenoptimieren",
+      "language": "de",
+      "published": "2026-12-14",
+      "verified": false
+    },
     {
       "id": "770810dc57ce189d1b",
       "name": "Das Buch «Endlich Frieden am Hof» gewinnen - BauernZeitung",
@@ -16,6 +25,15 @@
       "name": "Martigny: Tamara Pfammatter remporte le concours de bûches de Noël. «Je pensais être hors-sujet» - Le Nouvelliste",
       "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNeHVKNzgzcFd5Zkg2WFZCNTNwdjNISkhTNGxNQzNwcHBYblF2TXdlV3NyUFkyM2lsOGc0WDdRN05Sd2JqTEI1NFZOdjVqaWlRWkxfYWx1a2o0Y2Y5bExReWFlblN3TmpHaFlpRzRqa0Y1a0UwQnpxWlFpam9PTTN4NWJHdzJUcnA1UDJjYU5jZE8yZlY4QjVHRDBjZXQ3MUlLSHpwbnUwS3JzU3ZhOWxXTHJZYy1zbzdwOENpR3NxZUdNckZidmVuTmtCb0lENGEwcGxrWGxBc3FGOUVHV1cxYllMRk1wbzRITmZBZ2EyR0QxRE1KU3F2RXRIX1BjVnNucTZhYk5qNWhKNk1sY1E?oc=5",
       "source": "Le Nouvelliste",
+      "language": "fr",
+      "published": "2026-12-13",
+      "verified": false
+    },
+    {
+      "id": "e0e666a2a51265748c",
+      "name": "Concours : gagne une séance de bodyboard chez XStream Park - Wiamedia",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSXZkYzhZSXFFbDlJcG5QLU4zam1IbHNPclRyQl9lVHNYS1JRVFpKekJFY0puZVZtX05MVWk0TG5rZnJhZnI4Vk1nMS1ucG05czJydUFNdlNLU0V3SjR3NUFGUjhCcW5hWEJsTzlfYWhHenh4LTVaVXp2T0VPSmgwSlBPMHRqaFBkNFE?oc=5",
+      "source": "Wiamedia",
       "language": "fr",
       "published": "2026-12-13",
       "verified": false
@@ -57,19 +75,19 @@
       "verified": false
     },
     {
-      "id": "2752b402f98b305f56",
-      "name": "EVZ vs. SCL Tigers: Stehplatz-Tickets zu gewinnen - Urner Zeitung",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQb3Ytb1A5Z3N2SHE4TVlKVUZwdHlqczZtRWxXdlVJMUFBV0tORTBodlRKVnNvbUYwVlNNdE1xa0JoVktrbnMyUXE4VklXX3BRcEp5WXh2Z2k2YXl4dWtXU1ZRTTEtRTRnME83emZMOHZ4dWY2aXd1TFdJN0NLZ0VZaFdyaE5WTS0xekh6VWY3cHhpQlV3SXZid3BhU2tsd0tQUzI4b0I5OTB5VTJqRGN5cQ?oc=5",
-      "source": "Urner Zeitung",
+      "id": "b3aa0af95198eb1aca",
+      "name": "Heute zu gewinnen: Gutschein vom Landgasthof Hasenstrick - Zürioberland24: News vom Zürcher Oberland",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWUtwNENwZWFUX21XcGFOdlVqa0NkeHNBbFdKdHlpbnRSeWtLdFdQUnc2Y0czQ1RsVmx5blMyOTFtOHhEQmhULXV3SGttUW1HeWt1b1h3ekVINUV1YktPY0x2WnlMX0hTaXJKY1JkV3NlVFJTQjlqbndpaTRkdTJqWWw0UWZPSWtFOEFHMjRIOXE5bGZPVThRaDV5ZlNWNDg?oc=5",
+      "source": "Zürioberland24: News vom Zürcher Oberland",
       "language": "de",
       "published": "2026-12-11",
       "verified": false
     },
     {
-      "id": "b3aa0af95198eb1aca",
-      "name": "Heute zu gewinnen: Gutschein vom Landgasthof Hasenstrick - Zürioberland24: News vom Zürcher Oberland",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWUtwNENwZWFUX21XcGFOdlVqa0NkeHNBbFdKdHlpbnRSeWtLdFdQUnc2Y0czQ1RsVmx5blMyOTFtOHhEQmhULXV3SGttUW1HeWt1b1h3ekVINUV1YktPY0x2WnlMX0hTaXJKY1JkV3NlVFJTQjlqbndpaTRkdTJqWWw0UWZPSWtFOEFHMjRIOXE5bGZPVThRaDV5ZlNWNDg?oc=5",
-      "source": "Zürioberland24: News vom Zürcher Oberland",
+      "id": "2752b402f98b305f56",
+      "name": "EVZ vs. SCL Tigers: Stehplatz-Tickets zu gewinnen - Urner Zeitung",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQb3Ytb1A5Z3N2SHE4TVlKVUZwdHlqczZtRWxXdlVJMUFBV0tORTBodlRKVnNvbUYwVlNNdE1xa0JoVktrbnMyUXE4VklXX3BRcEp5WXh2Z2k2YXl4dWtXU1ZRTTEtRTRnME83emZMOHZ4dWY2aXd1TFdJN0NLZ0VZaFdyaE5WTS0xekh6VWY3cHhpQlV3SXZid3BhU2tsd0tQUzI4b0I5OTB5VTJqRGN5cQ?oc=5",
+      "source": "Urner Zeitung",
       "language": "de",
       "published": "2026-12-11",
       "verified": false
@@ -105,15 +123,6 @@
       "id": "0427631e0161733598",
       "name": "Heute zu gewinnen: Gutschein vom FBW Museum - Zürioberland24: News vom Zürcher Oberland",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQV2RjWnRuamxoRnA5U1dXS0VIbVlWVWg3NUJudDRucWxIdzltU0szZE85WVBWQTZYaGIxRFlBSmFzNkJsOXBJUkxXSnRTa01keWpIRHhYQ0ZTNGhJenJteWxEQS1uam94bjVhSjA1SVViMTFELVQzVmFPMWV4MlpaMGxTS2JmaVMxLURPWDBxcDF1UUE?oc=5",
-      "source": "Zürioberland24: News vom Zürcher Oberland",
-      "language": "de",
-      "published": "2026-12-10",
-      "verified": false
-    },
-    {
-      "id": "a655605f6adcf912a6",
-      "name": "Heute zu gewinnen: Seifenspender - Zürioberland24: News vom Zürcher Oberland",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5yNUd3ZkJuQ0NFUVFvZ0Fmb3N0MExvUVlnbUhOdmZZVUFPdGxBbWpHVGYxeUFZUF9rWEZNaHR4ZHdDYVNuR1pTb0FxSktReWQ2Tl94d3NDaXJQSDYwYzNBOWNoMy1kMkFFUXpJRnBWcG04dkZwc0VxaFRWNk1rYzQ?oc=5",
       "source": "Zürioberland24: News vom Zürcher Oberland",
       "language": "de",
       "published": "2026-12-10",
@@ -156,6 +165,15 @@
       "verified": false
     },
     {
+      "id": "5811299e0d0fef1ee9",
+      "name": "Gewinnen! 500-Franken-Gutschein von LUMA Delikatessen - Gault Millau",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcGRTc1ZLR1lIQkc1TTl6UDY2S3U3UXVPdlRYMi1qVTFCUWtjUW10ZnZOV1FiZlVWNDNkR0JOLXhBcDZKb3Y3RVktQWdXZEFPVmh4WUhtZmktUWlXTEJFTXc0c2NjaEt0WW1fanExeWhnZDN1dTdaaWFUU0hwUl94ckktYlY?oc=5",
+      "source": "Gault Millau",
+      "language": "de",
+      "published": "2026-12-04",
+      "verified": false
+    },
+    {
       "id": "1e45fd163b2b14af9d",
       "name": "EVZ vs. EHC Biel-Bienne: Stehplatz-Tickets zu gewinnen - St. Galler Tagblatt",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTkNNRHM1NUN1LTI1YzV5Z2FxNHVTalhQenY2YVZNUlkxbEhmcUxsci1HZ0pzb25Oc1ptbS1tdDN1empVdFRUc0Q5dllXa0pyM1lfQ25zOGNCbDU5WW9zZTZzLVQyZUxuenJoQUNhTDQzcnQtUEFKSHhkcHNQX0N1S052bVpkTXprbnFLZW5CYzV4V1QwMDRaak5Rak1pQlhrclNLeW5zRldzR051?oc=5",
@@ -169,15 +187,6 @@
       "name": "Concours l’Agenda du Mois : Décembre 2026 - www.loisirs.ch",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9QNWpXTG5RVkwzS0NmRVoyYk9vejVnaHZoRmYtMlU4a0I1MnJUQ1E2dWlUUXh4cWd3dW1LeVEtZkp3aTZIT1pnV3NqaXFucld4clBzeWZuYkU1LVctNmpXU1NtSFZTV2M?oc=5",
       "source": "www.loisirs.ch",
-      "language": "fr",
-      "published": "2026-12-01",
-      "verified": false
-    },
-    {
-      "id": "4afa704685265ae708",
-      "name": "Calendrier de l’Avent Wiamedia 2026 : un concours par jour - Wiamedia",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBKMDF6eUhaN3o4cFpqbEY3NUtkdzRSTnFraFpDVzFkbWE5LUpXeFVvUEZlQW1RMWtfVnJIZnlna2h0VmJnUy02VWk2V2pLVTFVcVVpbkktZGk0bVRVRTBKSmR1TnZGVXhsVl9nVjRFREJsV05OVk5MOQ?oc=5",
-      "source": "Wiamedia",
       "language": "fr",
       "published": "2026-12-01",
       "verified": false
@@ -300,6 +309,15 @@
       "verified": false
     },
     {
+      "id": "bda6dd6adaf912f9c9",
+      "name": "Schweizer Genussmomente: Aufenthalt & RAUSCH-Verwöhnpakete gewinnen! - weekend.at",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1xU091dWhENkdhSmV0eTlrRXJDUU15c1BKcGVVWW10bXRXTW5Ycm1Zb28zUnpyUjc0dTBnYmNfVzdfbE1OQjc4dTAtUmNDbjVfOC1YVF9mRFN0VVJvZU9SUTB4NGtQZEZnMldVdnJraHVFeExfTFZ4U0hB?oc=5",
+      "source": "weekend.at",
+      "language": "de",
+      "published": "2026-11-18",
+      "verified": false
+    },
+    {
       "id": "aec56e46fda1cf5b4a",
       "name": "Wettbewerb: Der Rätselspass des Landboten - Tages-Anzeiger",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPN01zTEE5azZqdTFWWERTaV92SURzSExNSHg4WHVNWl9nVXF0aXRfYnIzSDJGdktHdlUta1lrU1Eyd1h0R0ZZWFpFaGp2UGk2aHZ5SDFQQl9VOXJSa0V1UVQ0NktjUlA3MlpIRlh1d1JybUI0NTgzYkgzZXFnS0V6UlJKRmJzQQ?oc=5",
@@ -354,8 +372,8 @@
       "verified": false
     },
     {
-      "id": "eef7dbc613963d5f11",
-      "name": "Abgelaufen: Eine Million PartnerPlusBenefit-Punkte bei Lufthansa zu gewinnen - reisetopia.ch",
+      "id": "ee6597dd1b55e5f953",
+      "name": "Lufthansa: Eine Million PartnerPlusBenefit-Punkte zu gewinnen - reisetopia.ch",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSFBpa3hfUjNXNENDRzNOYTRtVUJ2blVwakRVeXIwemRXSEctQWI2c29MZEcxTDVraXdJMzQwalRzTG9BaUUxeWpJQ2lrS2pxcjI0MmlBLUNYdHNTQm5lMlh2QUZ4SnZ0TkQ0SjczZnl3YjBWb3hia0hPSm44bjByX25n?oc=5",
       "source": "reisetopia.ch",
       "language": "de",
