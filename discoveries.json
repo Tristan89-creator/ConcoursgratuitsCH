@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T15:12:25+00:00",
+  "updated": "2026-12-14T16:55:07+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
     {
@@ -286,6 +286,15 @@
       "name": "Au Concours de Genève, Unsuk Chin porte un regard sur les nouvelles générations - Classicagenda",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNS3ZlUi1tOW9vMldxb3loaDVpY29SZ3JKUVFMLUwyb04td05RY00wMEFiakdlaEZScG42bVNYRjQ1aVpfYS1VMHNadnBZNHdIbi1HNDdJSm45V2o5eVdnY2I4ZlFtaDdSSGY4bDJGcEpKd2RHMmk3bDlGTFF0YXk0SnlpSzdnZDR1c0ZhZS1OdkpWMXltOGNzU3dnTXUycVFhX1FTUGhCYw?oc=5",
       "source": "Classicagenda",
+      "language": "fr",
+      "published": "2026-11-20",
+      "verified": false
+    },
+    {
+      "id": "ee7abcde861e0973a6",
+      "name": "CONCOURS de l’avent - Avenches Tattoo",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9PbVJvVzA4RW5QTG5SNG1MaU9LZVB1WXBJcnlGaG96WDgtLUJzTmRjVllmSnVnX05fc2lXc05KUWw2eG1ncU1WVkYtYw?oc=5",
+      "source": "Avenches Tattoo",
       "language": "fr",
       "published": "2026-11-20",
       "verified": false
