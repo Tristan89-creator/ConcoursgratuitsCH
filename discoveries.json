@@ -1,31 +1,22 @@
 {
-  "updated": "2026-12-14T08:46:55+00:00",
+  "updated": "2026-12-14T11:11:37+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
+    {
+      "id": "770810dc57ce189d1b",
+      "name": "Das Buch «Endlich Frieden am Hof» gewinnen - BauernZeitung",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOU2xEZFZoNFRZYXVhUnVqV2lDN2x2TlZPakc3SUtoOFhiREl4WkZGN0QxYWp0WEZPaWJra3V2ZV9XSmxTaDRRTWJBeS0wek95RkxwbkFGNGFwR3lOdFA1ZFl0THllaGFNWGt0QndkZkR6Q1lrMllUUWVQbFhwNHdHZ2duSkkyMVpDYXlLaVpjTTRjaFk1RFdV?oc=5",
+      "source": "BauernZeitung",
+      "language": "de",
+      "published": "2026-12-14",
+      "verified": false
+    },
     {
       "id": "cca5b39146ce335cd1",
       "name": "Martigny: Tamara Pfammatter remporte le concours de bûches de Noël. «Je pensais être hors-sujet» - Le Nouvelliste",
       "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNeHVKNzgzcFd5Zkg2WFZCNTNwdjNISkhTNGxNQzNwcHBYblF2TXdlV3NyUFkyM2lsOGc0WDdRN05Sd2JqTEI1NFZOdjVqaWlRWkxfYWx1a2o0Y2Y5bExReWFlblN3TmpHaFlpRzRqa0Y1a0UwQnpxWlFpam9PTTN4NWJHdzJUcnA1UDJjYU5jZE8yZlY4QjVHRDBjZXQ3MUlLSHpwbnUwS3JzU3ZhOWxXTHJZYy1zbzdwOENpR3NxZUdNckZidmVuTmtCb0lENGEwcGxrWGxBc3FGOUVHV1cxYllMRk1wbzRITmZBZ2EyR0QxRE1KU3F2RXRIX1BjVnNucTZhYk5qNWhKNk1sY1E?oc=5",
       "source": "Le Nouvelliste",
       "language": "fr",
-      "published": "2026-12-13",
-      "verified": false
-    },
-    {
-      "id": "745a7fd7bdd5537e16",
-      "name": "Miles & More Weihnachtsgewinnspiel 2026 – Lufthansa-Fluggutscheine im Wert von je 5.000 Euro - meilenoptimieren",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5PSUZYUFZzRHk0S18yN1d4cUlaSzJQQ09aaVZnNUQ3anVtWGNQam9LQlhtdVA3bFVnUHl6Sm1YU0xscnBYVk0zaUR3Mi16VHJRNFl5ems1OUctQjJZTUFkUDFhNnFxV0U?oc=5",
-      "source": "meilenoptimieren",
-      "language": "de",
-      "published": "2026-12-13",
-      "verified": false
-    },
-    {
-      "id": "a3bdef519ace52b858",
-      "name": "Miles & More Gewinnspiel: Lufthansa Fluggutscheine gewinnen - reisetopia",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82OHZWVF85d05Yblh2THp4bHJ3YUtBWE80M3RLbXRscFZ3U1hYa3FIbk5GTEl6b2NidFdwQTNJNUQtR0x4M1BlUTRZQWdnSW5aU254TWVNVFRpTzVVWTgtSWZjRmpyOGhaSjUxcVlJRG9kc3FScDFydjFmNA?oc=5",
-      "source": "reisetopia",
-      "language": "de",
       "published": "2026-12-13",
       "verified": false
     },
@@ -147,21 +138,21 @@
       "verified": false
     },
     {
+      "id": "c0420919d53f31c0f5",
+      "name": "Gewinnen Sie Family-Tickets für den Weltcup in Adelboden - Plattform J",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9tdjRZakZoeXdVZ1pQWlpTTlpCLVY3S29WSmhDbmRwZXk0QzdxSm5vUmxHZ0dWZF9iMHN0M2phZ2dPQzZieDhhangtaWU1Z3NYTkow?oc=5",
+      "source": "Plattform J",
+      "language": "de",
+      "published": "2026-12-07",
+      "verified": false
+    },
+    {
       "id": "cb17d31e9f0c540f60",
       "name": "2 Tickets für die Silvesterparty im Gaswerk Seewen zu gewinnen! - www.bote.ch",
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPRXUxd2JaRzFDcXRnRTc2Qzlsb2FXVm8wZUdrQUlqTjRoUEhJUFJlOXY0V29sZnRmdTd5SWVQSU05aktjaTVnVWxlWS1IRXRnSWtqMWIwbmd1NXE1UVJ0TkdOVWQ3dUFDc3RLZzlWeldmVG05WkVCMk1CamYzVE5BQVpJRlFOX1BCdkRJcVZMUS1oSldiMm12Uk1mYmJBU3h4UW85MkRYRXZfaUVCUHVoUGVIeTE5c01rMTVyNWpmQ1pFQVBsekRwMzlJbDdFQ0FpUmFNY1JhRkw?oc=5",
       "source": "www.bote.ch",
       "language": "de",
       "published": "2026-12-07",
-      "verified": false
-    },
-    {
-      "id": "5811299e0d0fef1ee9",
-      "name": "Gewinnen! 500-Franken-Gutschein von LUMA Delikatessen - Gault Millau",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcGRTc1ZLR1lIQkc1TTl6UDY2S3U3UXVPdlRYMi1qVTFCUWtjUW10ZnZOV1FiZlVWNDNkR0JOLXhBcDZKb3Y3RVktQWdXZEFPVmh4WUhtZmktUWlXTEJFTXc0c2NjaEt0WW1fanExeWhnZDN1dTdaaWFUU0hwUl94ckktYlY?oc=5",
-      "source": "Gault Millau",
-      "language": "de",
-      "published": "2026-12-04",
       "verified": false
     },
     {
@@ -309,15 +300,6 @@
       "verified": false
     },
     {
-      "id": "bda6dd6adaf912f9c9",
-      "name": "Schweizer Genussmomente: Aufenthalt & RAUSCH-Verwöhnpakete gewinnen! - weekend.at",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1xU091dWhENkdhSmV0eTlrRXJDUU15c1BKcGVVWW10bXRXTW5Ycm1Zb28zUnpyUjc0dTBnYmNfVzdfbE1OQjc4dTAtUmNDbjVfOC1YVF9mRFN0VVJvZU9SUTB4NGtQZEZnMldVdnJraHVFeExfTFZ4U0hB?oc=5",
-      "source": "weekend.at",
-      "language": "de",
-      "published": "2026-11-18",
-      "verified": false
-    },
-    {
       "id": "aec56e46fda1cf5b4a",
       "name": "Wettbewerb: Der Rätselspass des Landboten - Tages-Anzeiger",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPN01zTEE5azZqdTFWWERTaV92SURzSExNSHg4WHVNWl9nVXF0aXRfYnIzSDJGdktHdlUta1lrU1Eyd1h0R0ZZWFpFaGp2UGk2aHZ5SDFQQl9VOXJSa0V1UVQ0NktjUlA3MlpIRlh1d1JybUI0NTgzYkgzZXFnS0V6UlJKRmJzQQ?oc=5",
@@ -372,8 +354,8 @@
       "verified": false
     },
     {
-      "id": "ee6597dd1b55e5f953",
-      "name": "Lufthansa: Eine Million PartnerPlusBenefit-Punkte zu gewinnen - reisetopia.ch",
+      "id": "eef7dbc613963d5f11",
+      "name": "Abgelaufen: Eine Million PartnerPlusBenefit-Punkte bei Lufthansa zu gewinnen - reisetopia.ch",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSFBpa3hfUjNXNENDRzNOYTRtVUJ2blVwakRVeXIwemRXSEctQWI2c29MZEcxTDVraXdJMzQwalRzTG9BaUUxeWpJQ2lrS2pxcjI0MmlBLUNYdHNTQm5lMlh2QUZ4SnZ0TkQ0SjczZnl3YjBWb3hia0hPSm44bjByX25n?oc=5",
       "source": "reisetopia.ch",
       "language": "de",
