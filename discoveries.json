@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-15T13:58:39+00:00",
+  "updated": "2026-12-15T15:52:33+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
     {
-      "id": "6661a638899cce7cc3",
-      "name": "Concours de l’Avent du 15 au 21 décembre 2026 - www.loisirs.ch",
+      "id": "c007b6404b856b0b6b",
+      "name": "Concours de l’Avent du 15 au 21 décembre 2026 - Loisirs.ch",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOc0pJS0xwcUVGcXdBTVVMVU5acEx5dmlRemVEbDZyOVFrRGxmdVotWC0yNFdEeWRxZTBvM1Y3WHhxOFluV20yTVc1RVM4ZmpaZ1U4T3lac0tPdDBmbDRjWlVIRnNadTFpbTVmMFl0MGh3eG4zQURPR0xIXzYybUhTcjlKbVFKeWVvaEIwYmpB?oc=5",
-      "source": "www.loisirs.ch",
+      "source": "Loisirs.ch",
       "language": "fr",
       "published": "2026-12-15",
       "verified": false
@@ -39,8 +39,8 @@
       "verified": false
     },
     {
-      "id": "9bb7e255987b44b941",
-      "name": "Gagnez l'un des 10 iPhone et recevez-le avant Noël - Blick",
+      "id": "926d58b0394f3bb806",
+      "name": "Concours: Gagnez l'un des 10 iPhone et recevez-le avant Noël - Blick",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPb3hsSXVvM25iTWljanllQTBoenNNWjdUOGp6NFFXcERqak41X21RT2hmNDgwc3pOUldyWlc5ekRtTFlIUWliU1lKWVR6Q203UVdpb0tULUVtbUViMVJBZ0g1LWxfanUzSVFCenFNaFR6S2NMZ2lRdWFMMHNXQXY3VDd6eVdsX0FKaVZjT3dYMHQ?oc=5",
       "source": "Blick",
       "language": "fr",
@@ -48,10 +48,10 @@
       "verified": false
     },
     {
-      "id": "a96fedf90a158e890a",
-      "name": "Concours Let’s Go – 3 abonnements d’un mois à gagner - malleylumieres.ch",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObGNWUm5KZDg4dnpfaTZ3RXJnMnNaajdZNUhzSkJSN0hyUDRpTldqUUtuXzVnX1JSQ0JUUDg3VTRrZlh4VXhDNUZVTnRPelBpdFRFMmZGSVdkeUwzN3lhNE9fRHV6M3BqcXRfeXk3azZsZVllQmN0SUliRi1OdzV1WmFlaE1XTWozbEtsWTVfb1gxR0t1WjFRNlRB?oc=5",
-      "source": "malleylumieres.ch",
+      "id": "d24b3f614c38e2e0d6",
+      "name": "Concours Calendrier de l'Avent CASIO - Gagnez des beaux cadeaux - Concours.ch",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNY3pQcDJlZ2tFX2JFT0JyNXRDdFd4UEVHTUhSSlVUUWtJLWFlbG94cDlrN19xM1l6d1UxWTBCVUdrT1RySE5TSENWTHUxZEU4WVh3UEFubm1KTTJaUmdjdmJiQkhYRHBxZjBSbk5YZG50M21OVVpLRjRvT3Jhd1owQzlUX1NWNk84dy13?oc=5",
+      "source": "Concours.ch",
       "language": "fr",
       "published": "2026-12-14",
       "verified": false
@@ -207,15 +207,6 @@
       "source": "St. Galler Tagblatt",
       "language": "de",
       "published": "2026-12-04",
-      "verified": false
-    },
-    {
-      "id": "17b3708666c7d9bb45",
-      "name": "Concours de Noël Lidl : un an de courses et des milliers de lots - Avantages Familles",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNkMzMlozQU12YUJkUjFaRXFYcDhMUHVURmFqcURmNXVNeVBMTDg0MWxpVG1pQ3paTG52akNiSUhmMFJCemVjMU5hU0pOV2RkNWVQcHJvWmtLU3J6YTBkWXdPNVhMT3JrdTFiVld6U1VzTk9WOXV2bUZpZ1h0eGZPbWxSNmdjd04wWUo4MDJR?oc=5",
-      "source": "Avantages Familles",
-      "language": "fr",
-      "published": "2026-12-03",
       "verified": false
     },
     {
