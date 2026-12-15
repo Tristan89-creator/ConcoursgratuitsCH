@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T04:56:21+00:00",
+  "updated": "2026-12-15T06:56:07+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
     {
@@ -50,7 +50,7 @@
     {
       "id": "0427631e0161733598",
       "name": "Heute zu gewinnen: Gutschein vom FBW Museum - Zürioberland24: News vom Zürcher Oberland",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQV2RjWnRuamxoRnA5U1dXS0VIbVlWVWg3NUJudDRucWxIdzltU0szZE85WVBWQTZYaGIxRFlBSmFzNkJsOXBJUkxXSnRTa01keWpIRHhYQ0ZTNGhJenJteWxEQS1uam94bjVhSjA1SVViMTFELVQzVmFPMWV4MlpaMGxTS2JmaVMxLURPWDBxcDF1UUE?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObHlrQ19ac1V1dlo1YW1jSUdJN1RLUHQyM09YdmMtRHN1cTV3dm1aekxsUU94ZlRIZ29lbWJGaUJFazZyM200dTluTlZ2QkRoQ25EY054aTNSSGsxamJqZE5lYXM4aDZVM1pTeHh0MTVZTy1US2NMQTNEQ3NOYWVXQVJhREhyRl9KZ2xKV2NR?oc=5",
       "source": "Zürioberland24: News vom Zürcher Oberland",
       "language": "de",
       "published": "2026-12-14",
@@ -84,30 +84,21 @@
       "verified": false
     },
     {
+      "id": "dc5bd51ee80c08d456",
+      "name": "Concours Hello Family : un séjour familial de CHF 5 000 - Avantages Familles",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONkRSSXNqemxJT2s1bnhSaVVkcXdtSTFyeEZZd2xhNmJvYjUtQm1QbnBobzRnVUFILUlfa0ZzRHBSWHZadk1Md3pJR1hQNDRhN3Fmcm5sR1o3Vk4wa3pYQUM2RUhrMnVCQlBRWHpYUGNnUlB4MGI4MkhrQkNjTFFQRVJDSldmR1RUVkFoWkExQ1J2eE9h?oc=5",
+      "source": "Avantages Familles",
+      "language": "fr",
+      "published": "2026-12-12",
+      "verified": false
+    },
+    {
       "id": "9c8ea854312db036ce",
       "name": "Heute zu gewinnen: Wohlfühl-Geschenkboxen - Zürioberland24: News vom Zürcher Oberland",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZnUwaGJkdUxpVXBFc3FjU2lVclF2NzdYbTNzRlRZTUd6N1dMQnBDUVB6eUZkazhpbEoyUUk3R2VWRnlraDI4MC1sbVdZWWxqLUFCeUdLMHZfSmRWT3c3SDZob1FLRFp4c19DRGNpODZETmZETmhRRVFFaGJRX09VcEl6blExQ3ZINVpvcjlvMEhUZw?oc=5",
       "source": "Zürioberland24: News vom Zürcher Oberland",
       "language": "de",
       "published": "2026-12-12",
-      "verified": false
-    },
-    {
-      "id": "7404fc953930cc1a38",
-      "name": "Concours Calendrier de l'Avent City Luzern - Gagnez des beaux cadeaux - Concours.ch",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZWk2Y2tCLUZmRUtzSGlPX3BjbW5pWWRab3cyVlZ0Q0hhMFVJdEw3STJyQzdVRUNKS1V6NTVDQWdzdG1tVzdSeWRVWlVXS3dZM09FbmlldWJ3TW9FZXR5dkVrV0Q5WGZ1SGpJc0RLbVpCdUljNkJVa0RMa05tTFJKZlRBaWNSZVlDdDR3N0x1ZkEyQm8?oc=5",
-      "source": "Concours.ch",
-      "language": "fr",
-      "published": "2026-12-11",
-      "verified": false
-    },
-    {
-      "id": "6ca0cb9ba0ce2d44ea",
-      "name": "Concours Calendrier de l'Avent Thurgau Travel - Gagnez des beaux cadeaux - Concours.ch",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWVBYWTc0eGl2VWpNcG9RekU2QTdyOW5INlRIX2FZZkpMOWNSWTMwcnlrbGRpQnh4UG5sc0N4VnZrNnlpRXhlekVhSXdJTG85ZEFHeUJWbjFiUWprUF8zdnh5RGVPVmVacjRZWW1BOHU3cGU1OVQ3Snd0bVF4Uy1ZWUZwN3BWdXdUWmthZUEtQlMtLUZQN0p3?oc=5",
-      "source": "Concours.ch",
-      "language": "fr",
-      "published": "2026-12-11",
       "verified": false
     },
     {
@@ -138,6 +129,15 @@
       "verified": false
     },
     {
+      "id": "5851b2709344b9cd5c",
+      "name": "Schlagernacht Luzern 2027: VIP-Tickets mit Backstage-Tour zu gewinnen - Luzerner Zeitung",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWlZ3bFpTbThNQzdYOFNvaTIzNDI2cjkyTkRRQTNYWmJpNXpjQlk1QzF6S2wwM3d3MVpuc0NQY0c1STF1S0ZFcTJJSVN4bGFqQlhWZ0JSMGZsemlnV3AtX2hTOER3LUJXVGNEZHNKeTUyQWhKTmd0SmNaYnRiZEJUYlRLZTVpb19SZHQzaFAxX1RHTHRpRktzQTF3ZkNsTEFaeHBxelR3VXFYRzktVE9UV2dieThFS09wMU5XcGZIb0Y?oc=5",
+      "source": "Luzerner Zeitung",
+      "language": "de",
+      "published": "2026-12-11",
+      "verified": false
+    },
+    {
       "id": "9a434dd01786aca21b",
       "name": "Schweden gewinnt weiter, während Dahlqvist und Svahn den Teamsprint von Davos gewinnen - ProXCskiing",
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOcVV6UzlZYVA0SU42c3A0RWZmcDJZc2VnMjZrUTBEcFFiVUotbkxtd1pzMDRoRFNid25nWUQzY3RCamFSei1ZVUotU1k3SDJHZk40M2Jlc0l1dGJvSnVJR19oVVBFZzhRYjJWWXBnTFhydDI1VkFhdWptZERWc1VGTzNoUjFQMVVJMjlDMEhfMG8wNmhEcFFnZ0VjeTRHdFdqaUMwX3dyMFJEa1NWN0tNX0ZqYWhZLURpTnZKX043VlRUN2pwMVFLQTRZR2JxQjNBVWc?oc=5",
@@ -151,15 +151,6 @@
       "name": "Tickets für den Zentralschweizer Basketballtag zu gewinnen - Obwaldner Zeitung",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBZa2h2OFVYWW9CbHJwSkxSeWJhREVKUlVWT1N6UDN3YVdXZkk0VDZSLXNSRzhNQ25LOFNCVm9nTFNPeWNydml5RGNaY1FZQVBmRlE2NGRydmxESllfY1JxWU05cHZvLUstMFJnVF8yWmR5WWJmakxrRWlR?oc=5",
       "source": "Obwaldner Zeitung",
-      "language": "de",
-      "published": "2026-12-10",
-      "verified": false
-    },
-    {
-      "id": "36bc6cc1ae90c5a403",
-      "name": "Tickets für den Zentralschweizer Basketballtag zu gewinnen - Urner Zeitung",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBWRHZ2cmRDUkFyTkVVYVBxRWQ5dTg3MkdXR0NlY292ZDNwdHNXbTNXclVlbHAtSThWMXVYb2tHcGRmOW1DQjZKQTRzcWFDZnRyWGF2NUlvRlpjUjhsVzVyQlAtcGVfb2NPZTFpd0M2OUU4am8?oc=5",
-      "source": "Urner Zeitung",
       "language": "de",
       "published": "2026-12-10",
       "verified": false
@@ -264,19 +255,19 @@
       "verified": false
     },
     {
-      "id": "97f6b20c22ac5d9a8c",
-      "name": "J Gewinnspiel - Jetzt VIP-Party-Tickets für die Stadtgeflüster-Party im Kursaal gewinnen - Plattform J",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBoR1lxNm5sZmNGOGw4dUY4eDNhVVJJbGduZWFPbEFReEJiMXN4Z2o2SGw0aUc1ZkpmWFNnYVIya1NON3dKQVpGODRHaFM1UXhWeDJB?oc=5",
-      "source": "Plattform J",
+      "id": "4f0130832c9970e68b",
+      "name": "«Mit diesem Erfolg haben wir nicht gerechnet»: Zürcher Geigenbauer gewinnen in Cleveland zweimal Doppelgold - 20 Minuten",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObTdiMUVkVlljMGJid0FBUi02UDRDVkVhOEo5NjBVNVZ5MEQ1UDFpYm5KZ2pBWGEyeVhqNFhqa1hMWlY0SUdMT0JNWHhhQlJBN1hnaVRmTXJ0Qjh1VFFKaGxnUS1GRi1TeXhLVUt3Tk1iQi11TEVIVmt6Tkc4dHNZRU1kdUhCSlJ4NzNiOGJ5dC1FRmU0WkdIak1DWmNGd2thTUhDUnhQT1lIUTQ?oc=5",
+      "source": "20 Minuten",
       "language": "de",
       "published": "2026-11-30",
       "verified": false
     },
     {
-      "id": "4f0130832c9970e68b",
-      "name": "«Mit diesem Erfolg haben wir nicht gerechnet»: Zürcher Geigenbauer gewinnen in Cleveland zweimal Doppelgold - 20 Minuten",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObTdiMUVkVlljMGJid0FBUi02UDRDVkVhOEo5NjBVNVZ5MEQ1UDFpYm5KZ2pBWGEyeVhqNFhqa1hMWlY0SUdMT0JNWHhhQlJBN1hnaVRmTXJ0Qjh1VFFKaGxnUS1GRi1TeXhLVUt3Tk1iQi11TEVIVmt6Tkc4dHNZRU1kdUhCSlJ4NzNiOGJ5dC1FRmU0WkdIak1DWmNGd2thTUhDUnhQT1lIUTQ?oc=5",
-      "source": "20 Minuten",
+      "id": "97f6b20c22ac5d9a8c",
+      "name": "J Gewinnspiel - Jetzt VIP-Party-Tickets für die Stadtgeflüster-Party im Kursaal gewinnen - Plattform J",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBoR1lxNm5sZmNGOGw4dUY4eDNhVVJJbGduZWFPbEFReEJiMXN4Z2o2SGw0aUc1ZkpmWFNnYVIya1NON3dKQVpGODRHaFM1UXhWeDJB?oc=5",
+      "source": "Plattform J",
       "language": "de",
       "published": "2026-11-30",
       "verified": false
