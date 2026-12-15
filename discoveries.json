@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T00:27:46+00:00",
+  "updated": "2026-12-15T02:59:03+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
     {
@@ -66,6 +66,15 @@
       "verified": false
     },
     {
+      "id": "cca5b39146ce335cd1",
+      "name": "Martigny: Tamara Pfammatter remporte le concours de bûches de Noël. «Je pensais être hors-sujet» - Le Nouvelliste",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNeHVKNzgzcFd5Zkg2WFZCNTNwdjNISkhTNGxNQzNwcHBYblF2TXdlV3NyUFkyM2lsOGc0WDdRN05Sd2JqTEI1NFZOdjVqaWlRWkxfYWx1a2o0Y2Y5bExReWFlblN3TmpHaFlpRzRqa0Y1a0UwQnpxWlFpam9PTTN4NWJHdzJUcnA1UDJjYU5jZE8yZlY4QjVHRDBjZXQ3MUlLSHpwbnUwS3JzU3ZhOWxXTHJZYy1zbzdwOENpR3NxZUdNckZidmVuTmtCb0lENGEwcGxrWGxBc3FGOUVHV1cxYllMRk1wbzRITmZBZ2EyR0QxRE1KU3F2RXRIX1BjVnNucTZhYk5qNWhKNk1sY1E?oc=5",
+      "source": "Le Nouvelliste",
+      "language": "fr",
+      "published": "2026-12-13",
+      "verified": false
+    },
+    {
       "id": "4f4cb4f0e519979f94",
       "name": "Heute zu gewinnen: 2 Kinderbücher «Olli sucht das Glück» - Zürioberland24: News vom Zürcher Oberland",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZlpJbW91WXk0elNac2hPRHZGclBlZFpLUVhCNmpIN0ZSYXV4cUpGRnREdGl2UFFCakg5d2IwZ1lrZ1JpaFVmalZjT3VncWZMOVFBN1duRGJvei11TXA1eUVQTWk3N2lPeTJ3cmdzNUhmUTdFRGpsbzZDUUZuRER5Ymd4d1NRTngycUdCcGZVV3BCLWpCd2tIWFVxUEpIV2s?oc=5",
@@ -81,6 +90,24 @@
       "source": "Zürioberland24: News vom Zürcher Oberland",
       "language": "de",
       "published": "2026-12-12",
+      "verified": false
+    },
+    {
+      "id": "7404fc953930cc1a38",
+      "name": "Concours Calendrier de l'Avent City Luzern - Gagnez des beaux cadeaux - Concours.ch",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZWk2Y2tCLUZmRUtzSGlPX3BjbW5pWWRab3cyVlZ0Q0hhMFVJdEw3STJyQzdVRUNKS1V6NTVDQWdzdG1tVzdSeWRVWlVXS3dZM09FbmlldWJ3TW9FZXR5dkVrV0Q5WGZ1SGpJc0RLbVpCdUljNkJVa0RMa05tTFJKZlRBaWNSZVlDdDR3N0x1ZkEyQm8?oc=5",
+      "source": "Concours.ch",
+      "language": "fr",
+      "published": "2026-12-11",
+      "verified": false
+    },
+    {
+      "id": "6ca0cb9ba0ce2d44ea",
+      "name": "Concours Calendrier de l'Avent Thurgau Travel - Gagnez des beaux cadeaux - Concours.ch",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWVBYWTc0eGl2VWpNcG9RekU2QTdyOW5INlRIX2FZZkpMOWNSWTMwcnlrbGRpQnh4UG5sc0N4VnZrNnlpRXhlekVhSXdJTG85ZEFHeUJWbjFiUWprUF8zdnh5RGVPVmVacjRZWW1BOHU3cGU1OVQ3Snd0bVF4Uy1ZWUZwN3BWdXdUWmthZUEtQlMtLUZQN0p3?oc=5",
+      "source": "Concours.ch",
+      "language": "fr",
+      "published": "2026-12-11",
       "verified": false
     },
     {
@@ -156,15 +183,6 @@
       "verified": false
     },
     {
-      "id": "c0420919d53f31c0f5",
-      "name": "Gewinnen Sie Family-Tickets für den Weltcup in Adelboden - Plattform J",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9tdjRZakZoeXdVZ1pQWlpTTlpCLVY3S29WSmhDbmRwZXk0QzdxSm5vUmxHZ0dWZF9iMHN0M2phZ2dPQzZieDhhangtaWU1Z3NYTkow?oc=5",
-      "source": "Plattform J",
-      "language": "de",
-      "published": "2026-12-07",
-      "verified": false
-    },
-    {
       "id": "cb17d31e9f0c540f60",
       "name": "2 Tickets für die Silvesterparty im Gaswerk Seewen zu gewinnen! - www.bote.ch",
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPRXUxd2JaRzFDcXRnRTc2Qzlsb2FXVm8wZUdrQUlqTjRoUEhJUFJlOXY0V29sZnRmdTd5SWVQSU05aktjaTVnVWxlWS1IRXRnSWtqMWIwbmd1NXE1UVJ0TkdOVWQ3dUFDc3RLZzlWeldmVG05WkVCMk1CamYzVE5BQVpJRlFOX1BCdkRJcVZMUS1oSldiMm12Uk1mYmJBU3h4UW85MkRYRXZfaUVCUHVoUGVIeTE5c01rMTVyNWpmQ1pFQVBsekRwMzlJbDdFQ0FpUmFNY1JhRkw?oc=5",
@@ -201,11 +219,11 @@
       "verified": false
     },
     {
-      "id": "dfdf87db8872a7b337",
-      "name": "Concours Lindt : une Fiat 500e et des boules LINDOR - Avantages Familles",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQU13RDFHZ1FqdE1YWUs3ajJCTWhuNFozM0N2aFdCT1lHWVh0eHBTSkRoeElIU1hoRmpqNHI4MDhQam0wMDlsU042V3FNYm90VEFxNlUxVlp0TjFJY0JDcmI2M2MzNVZIR09mN0NmMms4OFVKbzVKejF1MzNlWTNob2F4ZEZJNTB4YkRNMlE5VQ?oc=5",
-      "source": "Avantages Familles",
-      "language": "fr",
+      "id": "185f6431605a0cc66a",
+      "name": "Tickets für die neue Illusionsshow von Peter Marvey gewinnen - Blick",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVzd0YVBNejhpS1B6ZVd0ZF9Sel9FN0h1VGpxeGxyZUNvLVVwaW15ZjJaOG55LXlNODBFaXZrSC1UcVg1RnNqelBmUDhQN3F0ZkZaWGhmWkMyZmwyWUZyRXNMcm1LY0E5ZHlKVXowV2gwMVN4N2F5cU1lcm1kQnFabHFTWHlJSWZtbHFDTkFNdmRZUXVnNUFqUFBlZE9IZERk?oc=5",
+      "source": "Blick",
+      "language": "de",
       "published": "2026-12-03",
       "verified": false
     },
@@ -215,6 +233,15 @@
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9QNWpXTG5RVkwzS0NmRVoyYk9vejVnaHZoRmYtMlU4a0I1MnJUQ1E2dWlUUXh4cWd3dW1LeVEtZkp3aTZIT1pnV3NqaXFucld4clBzeWZuYkU1LVctNmpXU1NtSFZTV2M?oc=5",
       "source": "www.loisirs.ch",
       "language": "fr",
+      "published": "2026-12-01",
+      "verified": false
+    },
+    {
+      "id": "30cc0564e0b06fd659",
+      "name": "Wettbewerbe beim «Bock» - Schaffhausen24",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1TcDYycGRIVHZxR2VWem9WNl9oaTNkT1FyNE53OWFIR1dXU252TGxPR1hMS1BvNmhfQ20teVBXaFhEU1hwOEdrcnJsdlVHQV9KZExLRzJ1SmUzZE9abTlEc3g2bUh4Q1BLaGdUWGg4S1Y?oc=5",
+      "source": "Schaffhausen24",
+      "language": "de",
       "published": "2026-12-01",
       "verified": false
     },
@@ -282,10 +309,10 @@
       "verified": false
     },
     {
-      "id": "f1f224a77535a8bfdc",
-      "name": "5 x 2 Sitzplatztickets für FC St. Gallen 1879 vs. FC Vaduz zu gewinnen! - Aargauer Zeitung",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5VdTlhMkswQnNBdkNrS1FTVm83Q09xdENlZmRVNXd6by1melBlUXI0SVE0X0VRRzNnMGlNbTBPUjI0cm0yQ21SUmdhcUwyNXBDNDlLeHUzc3h5bWJBc09OZFcxRHkxSHpjQnZLbDVZOGlpeUNWaGtxMg?oc=5",
-      "source": "Aargauer Zeitung",
+      "id": "e0b807ed0fc6be5da0",
+      "name": "5 x 2 Sitzplatztickets für FC St. Gallen 1879 vs. FC Vaduz zu gewinnen! - St. Galler Tagblatt",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1LOHZRTWhIRVN0V19TdjNIVzVqTFFyOTVneTg4NV9XbzA5UkpNZEZSQW5mOGNWOFpZc0tJVEZ1Ui1lYlUzcnVRZk9yVktad0xNdHZjd05ib05rRDJJVzI2S1lqWWlaRklfWkFxUEQtbw?oc=5",
+      "source": "St. Galler Tagblatt",
       "language": "de",
       "published": "2026-11-23",
       "verified": false
@@ -369,6 +396,15 @@
       "source": "EchantillonsClub.com",
       "language": "fr",
       "published": "2026-11-17",
+      "verified": false
+    },
+    {
+      "id": "e514d35c9cc0ace609",
+      "name": "Gewinnen Sie den offiziellen Schwingerkalender 2027 - BauernZeitung",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9lTTZvM1JqUllJSnVMWjdYb09heHZ0TThKdWJGWXQ1cDdockVOa1pvNnk1dUczWS1uOTdxb1ctaGlZVW4xR3BKNzNIRlFobW9pQmdRWWJJTng1cVg0OVQ0SG5lT3o4Um43ZG9TdmhwZ0Jrd3IxLV9qUg?oc=5",
+      "source": "BauernZeitung",
+      "language": "de",
+      "published": "2026-11-16",
       "verified": false
     },
     {
