@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T17:43:26+00:00",
+  "updated": "2026-12-15T19:45:12+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
     {
@@ -66,15 +66,6 @@
       "verified": false
     },
     {
-      "id": "03fd5061a6c24416d9",
-      "name": "CHI Basel 2027 – Mitmachen und gewinnen! - Swiss Equestrian",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8zTEhpQ1BPRTZpU19oSks0M0E1VzVVWm5wTDZVQ3RqZ205dXlySjhlZ203TjNUaGd5UjlhM054MTZfSGRrNV9GcFZibmpQbFZxSTRDWHlTeDlmd3ZCWnRrZDhkbU9ra1dtem9XOHJJdDRURTQ?oc=5",
-      "source": "Swiss Equestrian",
-      "language": "de",
-      "published": "2026-12-14",
-      "verified": false
-    },
-    {
       "id": "0427631e0161733598",
       "name": "Heute zu gewinnen: Gutschein vom FBW Museum - Zürioberland24: News vom Zürcher Oberland",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObHlrQ19ac1V1dlo1YW1jSUdJN1RLUHQyM09YdmMtRHN1cTV3dm1aekxsUU94ZlRIZ29lbWJGaUJFazZyM200dTluTlZ2QkRoQ25EY054aTNSSGsxamJqZE5lYXM4aDZVM1pTeHh0MTVZTy1US2NMQTNEQ3NOYWVXQVJhREhyRl9KZ2xKV2NR?oc=5",
@@ -102,21 +93,21 @@
       "verified": false
     },
     {
-      "id": "dc5bd51ee80c08d456",
-      "name": "Concours Hello Family : un séjour familial de CHF 5 000 - Avantages Familles",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONkRSSXNqemxJT2s1bnhSaVVkcXdtSTFyeEZZd2xhNmJvYjUtQm1QbnBobzRnVUFILUlfa0ZzRHBSWHZadk1Md3pJR1hQNDRhN3Fmcm5sR1o3Vk4wa3pYQUM2RUhrMnVCQlBRWHpYUGNnUlB4MGI4MkhrQkNjTFFQRVJDSldmR1RUVkFoWkExQ1J2eE9h?oc=5",
-      "source": "Avantages Familles",
-      "language": "fr",
-      "published": "2026-12-12",
-      "verified": false
-    },
-    {
       "id": "9c8ea854312db036ce",
       "name": "Heute zu gewinnen: Wohlfühl-Geschenkboxen - Zürioberland24: News vom Zürcher Oberland",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZnUwaGJkdUxpVXBFc3FjU2lVclF2NzdYbTNzRlRZTUd6N1dMQnBDUVB6eUZkazhpbEoyUUk3R2VWRnlraDI4MC1sbVdZWWxqLUFCeUdLMHZfSmRWT3c3SDZob1FLRFp4c19DRGNpODZETmZETmhRRVFFaGJRX09VcEl6blExQ3ZINVpvcjlvMEhUZw?oc=5",
       "source": "Zürioberland24: News vom Zürcher Oberland",
       "language": "de",
       "published": "2026-12-12",
+      "verified": false
+    },
+    {
+      "id": "6ca0cb9ba0ce2d44ea",
+      "name": "Concours Calendrier de l'Avent Thurgau Travel - Gagnez des beaux cadeaux - Concours.ch",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWVBYWTc0eGl2VWpNcG9RekU2QTdyOW5INlRIX2FZZkpMOWNSWTMwcnlrbGRpQnh4UG5sc0N4VnZrNnlpRXhlekVhSXdJTG85ZEFHeUJWbjFiUWprUF8zdnh5RGVPVmVacjRZWW1BOHU3cGU1OVQ3Snd0bVF4Uy1ZWUZwN3BWdXdUWmthZUEtQlMtLUZQN0p3?oc=5",
+      "source": "Concours.ch",
+      "language": "fr",
+      "published": "2026-12-11",
       "verified": false
     },
     {
@@ -367,15 +358,6 @@
       "name": "CONCOURS de l’avent - Avenches Tattoo",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9PbVJvVzA4RW5QTG5SNG1MaU9LZVB1WXBJcnlGaG96WDgtLUJzTmRjVllmSnVnX05fc2lXc05KUWw2eG1ncU1WVkYtYw?oc=5",
       "source": "Avenches Tattoo",
-      "language": "fr",
-      "published": "2026-11-20",
-      "verified": false
-    },
-    {
-      "id": "2ab9619bf0fc5e9bfa",
-      "name": "Concours Goûts et Terroirs 2026 : gagnez 5 × 2 entrées pour le salon à Bulle ! - Avantages Familles",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVU9Ga3FrZ1p4UFVaQUp4bm1obFQwR09pRGd3VGVrSmREZk5KSExJZFdRUGZCa2t3UEk0QWtmRlgyLWxOdUFYR3Jpd2U0Mm9KRE0zY21Qd1Zvc0tJTmsxNk5nRUxnSGlHQWN1aDlyZ19KUExyd1kwckhIbHZtaVVndkxYWlBaSUFQZHBqaVNGU2xKWlVheDF3a2ptNUUxME12ZjduOFMxWmZPOTRrMFI4SVc5NEM?oc=5",
-      "source": "Avantages Familles",
       "language": "fr",
       "published": "2026-11-20",
       "verified": false
