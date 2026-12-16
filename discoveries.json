@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T16:55:53+00:00",
+  "updated": "2026-12-16T17:48:11+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
     {
@@ -43,6 +43,15 @@
       "name": "Des cartes cadeaux Migros à gagner | Famigros - migros.ch",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9lM2gtQ1ZvWU5GMGx4UGJUTjl5ci12a1VmTUlpU2llS3ZxTTVnbDZvWmpGMUVSdmFWTGdfX29COHhPSHNmRmRuaGFhYXdBMVBmQ2xxR2JTU0dNck5iTjd5VXJ0cl9MX19OcWxWeEhoMFMzc1ZCUk5laGZ3?oc=5",
       "source": "migros.ch",
+      "language": "fr",
+      "published": "2026-12-15",
+      "verified": false
+    },
+    {
+      "id": "fc3da0ad30b1c4bb1a",
+      "name": "Participez aux meilleurs concours en Suisse - Radin.ch",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8zXzU4R1BqUmFnM1FPTGVLUmpTT0pWeXIzWUxmYUZyZkNUMFFPV3FYUmJvWnp4eTZlaFlnUTZSQ1hJWVk3RjlEMEV3YmdOQ2otN243NVJkdXppZEM4VHRtUy1R?oc=5",
+      "source": "Radin.ch",
       "language": "fr",
       "published": "2026-12-15",
       "verified": false
@@ -93,6 +102,15 @@
       "verified": false
     },
     {
+      "id": "d24b3f614c38e2e0d6",
+      "name": "Concours Calendrier de l'Avent CASIO - Gagnez des beaux cadeaux - Concours.ch",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNY3pQcDJlZ2tFX2JFT0JyNXRDdFd4UEVHTUhSSlVUUWtJLWFlbG94cDlrN19xM1l6d1UxWTBCVUdrT1RySE5TSENWTHUxZEU4WVh3UEFubm1KTTJaUmdjdmJiQkhYRHBxZjBSbk5YZG50M21OVVpLRjRvT3Jhd1owQzlUX1NWNk84dy13?oc=5",
+      "source": "Concours.ch",
+      "language": "fr",
+      "published": "2026-12-14",
+      "verified": false
+    },
+    {
       "id": "a96fedf90a158e890a",
       "name": "Concours Let’s Go – 3 abonnements d’un mois à gagner - malleylumieres.ch",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObGNWUm5KZDg4dnpfaTZ3RXJnMnNaajdZNUhzSkJSN0hyUDRpTldqUUtuXzVnX1JSQ0JUUDg3VTRrZlh4VXhDNUZVTnRPelBpdFRFMmZGSVdkeUwzN3lhNE9fRHV6M3BqcXRfeXk3azZsZVllQmN0SUliRi1OdzV1WmFlaE1XTWozbEtsWTVfb1gxR0t1WjFRNlRB?oc=5",
@@ -138,15 +156,6 @@
       "verified": false
     },
     {
-      "id": "e0e666a2a51265748c",
-      "name": "Concours : gagne une séance de bodyboard chez XStream Park - Wiamedia",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSXZkYzhZSXFFbDlJcG5QLU4zam1IbHNPclRyQl9lVHNYS1JRVFpKekJFY0puZVZtX05MVWk0TG5rZnJhZnI4Vk1nMS1ucG05czJydUFNdlNLU0V3SjR3NUFGUjhCcW5hWEJsTzlfYWhHenh4LTVaVXp2T0VPSmgwSlBPMHRqaFBkNFE?oc=5",
-      "source": "Wiamedia",
-      "language": "fr",
-      "published": "2026-12-13",
-      "verified": false
-    },
-    {
       "id": "dc5bd51ee80c08d456",
       "name": "Concours Hello Family : un séjour familial de CHF 5 000 - Avantages Familles",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONkRSSXNqemxJT2s1bnhSaVVkcXdtSTFyeEZZd2xhNmJvYjUtQm1QbnBobzRnVUFILUlfa0ZzRHBSWHZadk1Md3pJR1hQNDRhN3Fmcm5sR1o3Vk4wa3pYQUM2RUhrMnVCQlBRWHpYUGNnUlB4MGI4MkhrQkNjTFFQRVJDSldmR1RUVkFoWkExQ1J2eE9h?oc=5",
@@ -189,6 +198,15 @@
       "source": "ProXCskiing",
       "language": "de",
       "published": "2026-12-11",
+      "verified": false
+    },
+    {
+      "id": "dc3c4fd35aa13cf71b",
+      "name": "Heute zu gewinnen: 2 Einkaufsgutscheine von GGs Favorites - Zürioberland24: News vom Zürcher Oberland",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVFEwMlBoQ2ZvcGViTDdaNkdjQUZib0NuOGwtdkx1cWhlaHZiSTNwVDZYTTczQjdKd0FRS3FpbHluaTBzM0txaFF5dDJsak9jMFM4a2hOaWpKUHNpdFR6WWVjRUI3bHZFMXNGZzN4Z3lpQV9LYnk2eTFkcERWNVBPcUUxUGE0ZFJKb3FkTkhjQWRaTFNteEc1dDNBTDlaZ240TDBZblF3?oc=5",
+      "source": "Zürioberland24: News vom Zürcher Oberland",
+      "language": "de",
+      "published": "2026-12-09",
       "verified": false
     },
     {
@@ -282,15 +300,6 @@
       "verified": false
     },
     {
-      "id": "7e0e25c1e53b716150",
-      "name": "Concours : Gagnez des invitations pour le film » ASTERIX – LE ROYAUME DE NUBIE » - Daily Movies",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSUs5bi05bDQ1VURNVW0yWFRRX0w4dkpVODdSVHU3S2JtWHByNGF5dXFzcHpZZjJQcWhJNW94WHJtcVlEQk5PQ3BFaGxWWmhwa3cxY2FUZkgyaXZkWHlyNVFzZ1BkMzZGY2swVl9IaERUUnhKVEVNQ2UwQVFfcEIwbzJXNmpnTjVMYXhFYWZPMErSAZYBQVVfeXFMT2Vrcl9NdS1vUFN0R2xuRGZpcjVvclI0ZmNxdk5FVDFJUlRiSFg4ODUtYk80R2JvWlYzQUEzenpub1M5VjRDQWtzRVA1ZjRZSVpJaFZlZ3lRaWVnTXAxUUhNUzRuZDVpZGthQjlNUDZEd21vTjVPZHphSHNFc3BuZlZFTHJUdklrdmRCZWZQSE1jLWU1MzRB?oc=5",
-      "source": "Daily Movies",
-      "language": "fr",
-      "published": "2026-12-01",
-      "verified": false
-    },
-    {
       "id": "30cc0564e0b06fd659",
       "name": "Wettbewerbe beim «Bock» - Schaffhausen24",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1TcDYycGRIVHZxR2VWem9WNl9oaTNkT1FyNE53OWFIR1dXU252TGxPR1hMS1BvNmhfQ20teVBXaFhEU1hwOEdrcnJsdlVHQV9KZExLRzJ1SmUzZE9abTlEc3g2bUh4Q1BLaGdUWGg4S1Y?oc=5",
@@ -360,15 +369,6 @@
       "source": "freizeit.ch",
       "language": "de",
       "published": "2026-11-26",
-      "verified": false
-    },
-    {
-      "id": "f4c451aad74a1ecee2",
-      "name": "Mission 10.12 : une PS5 et GTA 6 à gagner avec Kito - Kito Publicité",
-      "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE80Nmk5V1d2VGI5TjNuRndLbzd2eXEzbzhKbWdJNEtXS1ZPdUV5cEJ4NFJMNUtLWUZzS3dzdVFn?oc=5",
-      "source": "Kito Publicité",
-      "language": "fr",
-      "published": "2026-11-25",
       "verified": false
     },
     {
@@ -504,15 +504,6 @@
       "source": "TF1+",
       "language": "fr",
       "published": "2026-11-19",
-      "verified": false
-    },
-    {
-      "id": "bda6dd6adaf912f9c9",
-      "name": "Schweizer Genussmomente: Aufenthalt & RAUSCH-Verwöhnpakete gewinnen! - weekend.at",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1xU091dWhENkdhSmV0eTlrRXJDUU15c1BKcGVVWW10bXRXTW5Ycm1Zb28zUnpyUjc0dTBnYmNfVzdfbE1OQjc4dTAtUmNDbjVfOC1YVF9mRFN0VVJvZU9SUTB4NGtQZEZnMldVdnJraHVFeExfTFZ4U0hB?oc=5",
-      "source": "weekend.at",
-      "language": "de",
-      "published": "2026-11-18",
       "verified": false
     },
     {
