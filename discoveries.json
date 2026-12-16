@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T21:53:19+00:00",
+  "updated": "2026-12-16T22:48:46+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
     {
@@ -228,15 +228,6 @@
       "verified": false
     },
     {
-      "id": "165b83724f20d343fb",
-      "name": "Concours de Noël - animalia.ch",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE52aXBMVzc2S1JKXzNvMWpKUmhfLUw0Q1ZPbEFlY0hGaG1JNWlYaDZadHpya2ZZNlp0bEJ1OUJKUy03R2R1T3VXMFlJZWpkbjBRaTQtMHFhYzI?oc=5",
-      "source": "animalia.ch",
-      "language": "fr",
-      "published": "2026-12-02",
-      "verified": false
-    },
-    {
       "id": "8879420a742d43d037",
       "name": "Concours l’Agenda du Mois : Décembre 2026 - www.loisirs.ch",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9QNWpXTG5RVkwzS0NmRVoyYk9vejVnaHZoRmYtMlU4a0I1MnJUQ1E2dWlUUXh4cWd3dW1LeVEtZkp3aTZIT1pnV3NqaXFucld4clBzeWZuYkU1LVctNmpXU1NtSFZTV2M?oc=5",
@@ -333,15 +324,6 @@
       "source": "freizeit.ch",
       "language": "de",
       "published": "2026-11-26",
-      "verified": false
-    },
-    {
-      "id": "f4c451aad74a1ecee2",
-      "name": "Mission 10.12 : une PS5 et GTA 6 à gagner avec Kito - Kito Publicité",
-      "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE80Nmk5V1d2VGI5TjNuRndLbzd2eXEzbzhKbWdJNEtXS1ZPdUV5cEJ4NFJMNUtLWUZzS3dzdVFn?oc=5",
-      "source": "Kito Publicité",
-      "language": "fr",
-      "published": "2026-11-25",
       "verified": false
     },
     {
@@ -468,6 +450,15 @@
       "source": "TF1+",
       "language": "fr",
       "published": "2026-11-19",
+      "verified": false
+    },
+    {
+      "id": "aee9f749232b4d9421",
+      "name": "Weihnachts-Malwettbewerb – Mitmachen und tolle Preise gewinnen! - www.bote.ch",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNY0RDQ3VlTERUMldKb09pREFUWHRVbWxSS3IyRDM1Z0FjLWlRSG5DYXdSRU5DeXlEdEdnVmNpVk1GRExqb1QxZFVQOW1wNmk1dTNmdVlKd0tmV3gyU0l1MjdfMVM2UVQxSzJjTk0yVmdZZ195R050R1IzYjhwUDdyX09kT2lScHpLVzRjN0lud0Y2V2tUZUhJa3JZeVF4WUtreEc4eXlQM0ZJRWx5eGt5U2RkOEpKVHpNaFFxNEVidXBNSFRzbWdiT3lwbV9saW5naWc?oc=5",
+      "source": "www.bote.ch",
+      "language": "de",
+      "published": "2026-11-18",
       "verified": false
     },
     {
