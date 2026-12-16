@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T04:56:56+00:00",
+  "updated": "2026-12-16T05:54:09+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
     {
@@ -111,6 +111,15 @@
       "verified": false
     },
     {
+      "id": "80eb39172ffc9e7052",
+      "name": "Des cartes cadeaux Migros à gagner | Famigros - migros.ch",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9lM2gtQ1ZvWU5GMGx4UGJUTjl5ci12a1VmTUlpU2llS3ZxTTVnbDZvWmpGMUVSdmFWTGdfX29COHhPSHNmRmRuaGFhYXdBMVBmQ2xxR2JTU0dNck5iTjd5VXJ0cl9MX19OcWxWeEhoMFMzc1ZCUk5laGZ3?oc=5",
+      "source": "migros.ch",
+      "language": "fr",
+      "published": "2026-12-12",
+      "verified": false
+    },
+    {
       "id": "dc5bd51ee80c08d456",
       "name": "Concours Hello Family : un séjour familial de CHF 5 000 - Avantages Familles",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONkRSSXNqemxJT2s1bnhSaVVkcXdtSTFyeEZZd2xhNmJvYjUtQm1QbnBobzRnVUFILUlfa0ZzRHBSWHZadk1Md3pJR1hQNDRhN3Fmcm5sR1o3Vk4wa3pYQUM2RUhrMnVCQlBRWHpYUGNnUlB4MGI4MkhrQkNjTFFQRVJDSldmR1RUVkFoWkExQ1J2eE9h?oc=5",
@@ -174,6 +183,15 @@
       "verified": false
     },
     {
+      "id": "7af923ab365de958d9",
+      "name": "Calendrier de l’Avent One FM, des cadeaux à gagner jusqu’à Noël - www.onefm.ch",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMmJacHY3U1NodWZmdVZYMG9lRjdHanFkUmNhaTRiZThaZlBQOW9UdGJ2Q3RoU1NTWUpqQ2RkMnVoazFMSFFVRS1xeVZUQnJ3RXI3Y0tCdXlOSXYyT2Q0QmxyU2YtbmdHRVhHUVU2dHBneW53c2loQ2tyenRZVU1zSXdaSE12Sl9tSmtEeTAtR1huZnB4SUE?oc=5",
+      "source": "www.onefm.ch",
+      "language": "fr",
+      "published": "2026-12-07",
+      "verified": false
+    },
+    {
       "id": "cb17d31e9f0c540f60",
       "name": "2 Tickets für die Silvesterparty im Gaswerk Seewen zu gewinnen! - www.bote.ch",
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPRXUxd2JaRzFDcXRnRTc2Qzlsb2FXVm8wZUdrQUlqTjRoUEhJUFJlOXY0V29sZnRmdTd5SWVQSU05aktjaTVnVWxlWS1IRXRnSWtqMWIwbmd1NXE1UVJ0TkdOVWQ3dUFDc3RLZzlWeldmVG05WkVCMk1CamYzVE5BQVpJRlFOX1BCdkRJcVZMUS1oSldiMm12Uk1mYmJBU3h4UW85MkRYRXZfaUVCUHVoUGVIeTE5c01rMTVyNWpmQ1pFQVBsekRwMzlJbDdFQ0FpUmFNY1JhRkw?oc=5",
@@ -198,6 +216,42 @@
       "source": "St. Galler Tagblatt",
       "language": "de",
       "published": "2026-12-04",
+      "verified": false
+    },
+    {
+      "id": "17b3708666c7d9bb45",
+      "name": "Concours de Noël Lidl : un an de courses et des milliers de lots - Avantages Familles",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNkMzMlozQU12YUJkUjFaRXFYcDhMUHVURmFqcURmNXVNeVBMTDg0MWxpVG1pQ3paTG52akNiSUhmMFJCemVjMU5hU0pOV2RkNWVQcHJvWmtLU3J6YTBkWXdPNVhMT3JrdTFiVld6U1VzTk9WOXV2bUZpZ1h0eGZPbWxSNmdjd04wWUo4MDJR?oc=5",
+      "source": "Avantages Familles",
+      "language": "fr",
+      "published": "2026-12-03",
+      "verified": false
+    },
+    {
+      "id": "46295b88b64c6c2555",
+      "name": "Concours Coop Pronto : 3 bons d’achat sluups de CHF 100.– - Avantages Familles",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbUhESmZYT1piU3FxVjd2Q2syeG1ic0hiLVpGbzJVZVlNVDRXTWpJNENtVXBvM0ctcmZwRlNSU0dnT2lUbFpvVG9Ddm5qSW9wTTNPT053TGdNR25HTTdwS2VQV1owY0VUTzZmR2dYeGo0N0x2dlpjWWdvQ2h0N2FjUFEzQkw5S0lDczBmNWM0VHdtZVpqb3RmVkRvR253ak80NXc?oc=5",
+      "source": "Avantages Familles",
+      "language": "fr",
+      "published": "2026-12-03",
+      "verified": false
+    },
+    {
+      "id": "3028b11f71d9fda9f5",
+      "name": "Grand concours de Noël Migros Neuchâtel-Fribourg - Avantages Familles",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQldtTVFKelFDcXFrRExqZGFSc0hxMGtSWjB2enBZTEdKSmdsZGdyWjNOMlE1a1RSTjIyLUk4cVI0RmxySTNvSGVZMl9nZGlxczhfdTFXZG43Wlg5MEh6UndrVHhKTDY2YTBoYUpNYkNaV2psVGRNbk9uNjkxc0QyRjBNQ2JvaktsZVZJOUhHYV9yYkNVNW5NXw?oc=5",
+      "source": "Avantages Familles",
+      "language": "fr",
+      "published": "2026-12-03",
+      "verified": false
+    },
+    {
+      "id": "185f6431605a0cc66a",
+      "name": "Tickets für die neue Illusionsshow von Peter Marvey gewinnen - Blick",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVzd0YVBNejhpS1B6ZVd0ZF9Sel9FN0h1VGpxeGxyZUNvLVVwaW15ZjJaOG55LXlNODBFaXZrSC1UcVg1RnNqelBmUDhQN3F0ZkZaWGhmWkMyZmwyWUZyRXNMcm1LY0E5ZHlKVXowV2gwMVN4N2F5cU1lcm1kQnFabHFTWHlJSWZtbHFDTkFNdmRZUXVnNUFqUFBlZE9IZERk?oc=5",
+      "source": "Blick",
+      "language": "de",
+      "published": "2026-12-03",
       "verified": false
     },
     {
@@ -363,6 +417,15 @@
       "verified": false
     },
     {
+      "id": "12b5413d7a288bd652",
+      "name": "*TERMINÉ*Un calendrier de l’Avent 100% genevois à gagner sur Radio Lac! - Radio Lac",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTnZYMlNmYzRKSHYteV91eDhvRllXYnR1ZUVlYmRWREdUTkFpN1NVRm9ZTkVZd1ZNMkxERy1nelFXdnZtTWh0a3FpUkdrZGxMU3QtVGV0RXZnSzZKMW52a0prSnpadUZTRHlSYkNvY0owM2dENFAtbEdzQ3pLSVRoWmMxUFhmRU1KeHQyQlU5VW81emhtcVE3YmtEeEdrV3dyWUFnMg?oc=5",
+      "source": "Radio Lac",
+      "language": "fr",
+      "published": "2026-11-20",
+      "verified": false
+    },
+    {
       "id": "8be73622e0a5cdf52b",
       "name": "La BOX COLLECTOR de INDOCHINE, L’ARENA TOUR LE FILM à gagner - TF1+",
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNZUh2ZzF4SU81WEJBQWNtUGI2ck8wSEVPVEZJWWZJR2RBeUJzM0xqcUo1b0M5SEZFTVd0YzVLYTJsbHRkOE1PR3hFaVFuRjRpX3JVc2hLaXhXVDRZY1JxWjFVbzRYbjRfQklBbFd2YmVBVDdoOE5vN0JuTEJjVHh5b1NuYjlhTjZPRWJHcDZrWTVsb3dJLVg4d3hWbGdEOTVtT1l5cjJTcm5leGtHNlZRZ19ndHZTSlVqRFhJcV90Vm94a1ppdm5Cb1g4WkNuQlROVUFyazlzUkxDUTA?oc=5",
@@ -376,15 +439,6 @@
       "name": "Schweizer Genussmomente: Aufenthalt & RAUSCH-Verwöhnpakete gewinnen! - weekend.at",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1xU091dWhENkdhSmV0eTlrRXJDUU15c1BKcGVVWW10bXRXTW5Ycm1Zb28zUnpyUjc0dTBnYmNfVzdfbE1OQjc4dTAtUmNDbjVfOC1YVF9mRFN0VVJvZU9SUTB4NGtQZEZnMldVdnJraHVFeExfTFZ4U0hB?oc=5",
       "source": "weekend.at",
-      "language": "de",
-      "published": "2026-11-18",
-      "verified": false
-    },
-    {
-      "id": "aec56e46fda1cf5b4a",
-      "name": "Wettbewerb: Der Rätselspass des Landboten - Tages-Anzeiger",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPN01zTEE5azZqdTFWWERTaV92SURzSExNSHg4WHVNWl9nVXF0aXRfYnIzSDJGdktHdlUta1lrU1Eyd1h0R0ZZWFpFaGp2UGk2aHZ5SDFQQl9VOXJSa0V1UVQ0NktjUlA3MlpIRlh1d1JybUI0NTgzYkgzZXFnS0V6UlJKRmJzQQ?oc=5",
-      "source": "Tages-Anzeiger",
       "language": "de",
       "published": "2026-11-18",
       "verified": false
@@ -405,6 +459,15 @@
       "source": "EchantillonsClub.com",
       "language": "fr",
       "published": "2026-11-17",
+      "verified": false
+    },
+    {
+      "id": "cbd2109f20d7cde848",
+      "name": "CONCOURS GTA IV - Concours terminés - rouge.ch",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9mbWJ6RHVjQ3g3QkpxdlNPdWpfVlA3SndTNU1ENE0xX05kNDRVZnJOMFBPdTRibzNLV0l0SmZaSlkxVHlnUVlyM0F1Ymp1a0hlT241Rg?oc=5",
+      "source": "rouge.ch",
+      "language": "fr",
+      "published": "2026-11-16",
       "verified": false
     },
     {
