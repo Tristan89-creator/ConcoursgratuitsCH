@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T02:55:30+00:00",
+  "updated": "2026-12-16T03:56:34+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
     {
@@ -12,10 +12,10 @@
       "verified": false
     },
     {
-      "id": "e7498bdf3233fb3532",
-      "name": "Gewinnen Sie Tickets für einen Chomedy-Abend mit Judith Bach und Les Papillons - Luzerner Zeitung",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQ0w5YXB3dGVzMnA1R1A0X3hsMFZ2N1JvZ01vQVlnMWNINXBXWFJXdEVJYWhNbkgycFRaUGdBX1B1eVpYbWxrSjhLRG1JYzJxLWl5aWZWeVMzRHpqMHRDSXlTRFBBeUVuc0F4cVB3Nl84WlQzUzMzc0NmUGFwNXo2YnV3MEU5cVU?oc=5",
-      "source": "Luzerner Zeitung",
+      "id": "b62594d61eb02ec261",
+      "name": "Gewinnen Sie Tickets für einen Chomedy-Abend mit Judith Bach und Les Papillons - St. Galler Tagblatt",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBoY1FUMVJNX2xHVVhWWjJoN1BDbUpteDYwZ3J6OUY4Q3QxVHNDdUhkTTRWbURjLVh1UlBLVGV3WE9QMHJlZDh5dndFbmZkVW9vVUF0eXhYNl9uLXlxZVpuUldhWmQyTk9ueTdCWUZRRFNNMi1mMTVGVDhnRXg3dw?oc=5",
+      "source": "St. Galler Tagblatt",
       "language": "de",
       "published": "2026-12-15",
       "verified": false
@@ -43,15 +43,6 @@
       "name": "Concours: Gagnez l'un des 10 iPhone et recevez-le avant Noël - Blick",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPb3hsSXVvM25iTWljanllQTBoenNNWjdUOGp6NFFXcERqak41X21RT2hmNDgwc3pOUldyWlc5ekRtTFlIUWliU1lKWVR6Q203UVdpb0tULUVtbUViMVJBZ0g1LWxfanUzSVFCenFNaFR6S2NMZ2lRdWFMMHNXQXY3VDd6eVdsX0FKaVZjT3dYMHQ?oc=5",
       "source": "Blick",
-      "language": "fr",
-      "published": "2026-12-14",
-      "verified": false
-    },
-    {
-      "id": "d24b3f614c38e2e0d6",
-      "name": "Concours Calendrier de l'Avent CASIO - Gagnez des beaux cadeaux - Concours.ch",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNY3pQcDJlZ2tFX2JFT0JyNXRDdFd4UEVHTUhSSlVUUWtJLWFlbG94cDlrN19xM1l6d1UxWTBCVUdrT1RySE5TSENWTHUxZEU4WVh3UEFubm1KTTJaUmdjdmJiQkhYRHBxZjBSbk5YZG50M21OVVpLRjRvT3Jhd1owQzlUX1NWNk84dy13?oc=5",
-      "source": "Concours.ch",
       "language": "fr",
       "published": "2026-12-14",
       "verified": false
@@ -108,6 +99,15 @@
       "source": "Zürioberland24: News vom Zürcher Oberland",
       "language": "de",
       "published": "2026-12-13",
+      "verified": false
+    },
+    {
+      "id": "dc5bd51ee80c08d456",
+      "name": "Concours Hello Family : un séjour familial de CHF 5 000 - Avantages Familles",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONkRSSXNqemxJT2s1bnhSaVVkcXdtSTFyeEZZd2xhNmJvYjUtQm1QbnBobzRnVUFILUlfa0ZzRHBSWHZadk1Md3pJR1hQNDRhN3Fmcm5sR1o3Vk4wa3pYQUM2RUhrMnVCQlBRWHpYUGNnUlB4MGI4MkhrQkNjTFFQRVJDSldmR1RUVkFoWkExQ1J2eE9h?oc=5",
+      "source": "Avantages Familles",
+      "language": "fr",
+      "published": "2026-12-12",
       "verified": false
     },
     {
@@ -183,9 +183,9 @@
       "verified": false
     },
     {
-      "id": "dfdf87db8872a7b337",
-      "name": "Concours Lindt : une Fiat 500e et des boules LINDOR - Avantages Familles",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQU13RDFHZ1FqdE1YWUs3ajJCTWhuNFozM0N2aFdCT1lHWVh0eHBTSkRoeElIU1hoRmpqNHI4MDhQam0wMDlsU042V3FNYm90VEFxNlUxVlp0TjFJY0JDcmI2M2MzNVZIR09mN0NmMms4OFVKbzVKejF1MzNlWTNob2F4ZEZJNTB4YkRNMlE5VQ?oc=5",
+      "id": "17b3708666c7d9bb45",
+      "name": "Concours de Noël Lidl : un an de courses et des milliers de lots - Avantages Familles",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNkMzMlozQU12YUJkUjFaRXFYcDhMUHVURmFqcURmNXVNeVBMTDg0MWxpVG1pQ3paTG52akNiSUhmMFJCemVjMU5hU0pOV2RkNWVQcHJvWmtLU3J6YTBkWXdPNVhMT3JrdTFiVld6U1VzTk9WOXV2bUZpZ1h0eGZPbWxSNmdjd04wWUo4MDJR?oc=5",
       "source": "Avantages Familles",
       "language": "fr",
       "published": "2026-12-03",
@@ -309,15 +309,6 @@
       "verified": false
     },
     {
-      "id": "bc6cd98fad339cb559",
-      "name": "Schweizer Auto des Jahres 2027 wählen und Smart #1 gewinnen - Blick",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUjNpWndpbm40U3NYSG9sdGJLclpBalQtMmpLVWktN0ZtWlFaQ0FjSUplWEhCSDZSUXR0WVF1RGhER0VKYVdFRmN1Wk5nbldfSTFNZGpZZENuMHJQZGtVa1BScEU3d2VYYjJHb1doRUoyandFV0xGb3lZdmhBZXdydVpsSl9kTGNJcGZZVTc4Z2tkQl8tTkgwczMxVm5SeHZBWmZBV0VodDROY2Za?oc=5",
-      "source": "Blick",
-      "language": "de",
-      "published": "2026-11-21",
-      "verified": false
-    },
-    {
       "id": "9ac700847a02ea76be",
       "name": "Vier junge Pianistinnen aus dem Kosovo gewinnen Preise bei einem internationalen Klavierwettbewerb in Wien - Albinfo",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOOVRYcTdzOWVBVXJxQnBjM1JfTVpCNVFqTGxyTTJiYzNzQldqS3lXeklsZTNKYl93bmUtU3pMTU9ZcU1FZUxoYWhtYThwcmdmTnlTOHlDcmtrVE1FZlJyVk1EWE92aXJUcnRySlJQQWdiN0RoRE5ZTHlxb292VVZvSXlPbGpxTWRfdDJBZjZIM2FWOExwUDBfZV9yZG1STjhUVGQ2MGVUUDYzd1h3X2MzTHdSQkFzRWM?oc=5",
@@ -358,6 +349,15 @@
       "name": "Schweizer Genussmomente: Aufenthalt & RAUSCH-Verwöhnpakete gewinnen! - weekend.at",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1xU091dWhENkdhSmV0eTlrRXJDUU15c1BKcGVVWW10bXRXTW5Ycm1Zb28zUnpyUjc0dTBnYmNfVzdfbE1OQjc4dTAtUmNDbjVfOC1YVF9mRFN0VVJvZU9SUTB4NGtQZEZnMldVdnJraHVFeExfTFZ4U0hB?oc=5",
       "source": "weekend.at",
+      "language": "de",
+      "published": "2026-11-18",
+      "verified": false
+    },
+    {
+      "id": "aec56e46fda1cf5b4a",
+      "name": "Wettbewerb: Der Rätselspass des Landboten - Tages-Anzeiger",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPN01zTEE5azZqdTFWWERTaV92SURzSExNSHg4WHVNWl9nVXF0aXRfYnIzSDJGdktHdlUta1lrU1Eyd1h0R0ZZWFpFaGp2UGk2aHZ5SDFQQl9VOXJSa0V1UVQ0NktjUlA3MlpIRlh1d1JybUI0NTgzYkgzZXFnS0V6UlJKRmJzQQ?oc=5",
+      "source": "Tages-Anzeiger",
       "language": "de",
       "published": "2026-11-18",
       "verified": false
@@ -405,6 +405,15 @@
       "source": "www.wirtschaftszeit.ch",
       "language": "de",
       "published": "2026-11-16",
+      "verified": false
+    },
+    {
+      "id": "dcd59ffe967bd823c7",
+      "name": "Grand concours de décembre 2026 — CHF 2'000.- de bons à gagner - UCOM Martigny",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8yOFJ5aXYzN3NwLWNuWXFDbnhBUGlXODk1RmdrZEYxZEEtSjhLMFhBd2VMbmpiU0NLV2dZT25YMGdGY3pPTTNicDZiQVRSZw?oc=5",
+      "source": "UCOM Martigny",
+      "language": "fr",
+      "published": "2026-11-11",
       "verified": false
     }
   ]
