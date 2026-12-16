@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T11:01:44+00:00",
+  "updated": "2026-12-16T11:57:25+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
     {
@@ -12,18 +12,9 @@
       "verified": false
     },
     {
-      "id": "dfe9aaf61dead20846",
-      "name": "Concours : gagne un abonnement jeune ViviProd - Wiamedia",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNanJOZ01EY0V6OGlGRzdVamo0TDZwbEhheV85R3BwcmFtZWVfQkxTdDRlbm0tR3piSEwtdDRsVTAyQWxHcEltc3lxakVWaHd5YkhKMldRZnJTaEJXdW50bUI2SU01dlp6WXV3WERGTUdwemFHZlVFYmYzeXFNQ3llcnRUOFFldmpNdVFNSl9hTEZVTUtzLUlB?oc=5",
-      "source": "Wiamedia",
-      "language": "fr",
-      "published": "2026-12-16",
-      "verified": false
-    },
-    {
       "id": "88f64896f5ec5f9a8c",
       "name": "Heute zu gewinnen: Grillbesteck-Set - Zürioberland24: News vom Zürcher Oberland",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQM3hFejhBelBSeG9td1RNcUJ1YVJiaElFTXdxQ2tnUy1CQnFZaXo2TFFORGZGdi14T0FwT2o2YkU1Rl9kM1BaX09UYjlPYXR2d3BiaWF5OUZIYjZBWWRheWRkRXZlMHJOTC1XQ3A5c0thTUVXcEdPME1aTi13b1lBVG1BZVdyU1JO?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQYjF3T0RvU1F0R0tXM20tdVFTX2hHbGNRTFB3bzhrOXhvOXdXOXZkRzl3cWJkV04tRDU1WE1aRDRwN2Q3aGhmamlsLWtYbDhvMmo2OWtJOWFkNHlsLUFXZTNzQXl6bG5jRXBaOEZSVVhneXZlQkJSYmh1NnZZeVhKUVBnTQ?oc=5",
       "source": "Zürioberland24: News vom Zürcher Oberland",
       "language": "de",
       "published": "2026-12-16",
@@ -43,15 +34,6 @@
       "name": "Participez aux meilleurs concours en Suisse - Radin.ch",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8zXzU4R1BqUmFnM1FPTGVLUmpTT0pWeXIzWUxmYUZyZkNUMFFPV3FYUmJvWnp4eTZlaFlnUTZSQ1hJWVk3RjlEMEV3YmdOQ2otN243NVJkdXppZEM4VHRtUy1R?oc=5",
       "source": "Radin.ch",
-      "language": "fr",
-      "published": "2026-12-15",
-      "verified": false
-    },
-    {
-      "id": "b4f3418cdfdcd3aa43",
-      "name": "Concours: Gagnez des invitations pour l’Exposition « MINALIMA » à La Tour du Fantastique de Neuchâtel - Daily Movies",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYkxabXlaRTlCS3pFempubktwcXViVlowZDJfNkRXaVBtQjlGZkdZb3RwZk41dTlKSENzVTIwN1ZxdmFNYnlkN2JLbmpaanVlc3B2OTlpMmNLMjE3bHFWWmdXY2lIS2dIbFl5bHlFc0o2dmc2U1JFMHRqMk5qZkk0ZmxKWDU5d9IBiwFBVV95cUxQSUxxLXh0R19mQnRxSzcya2Iza0UxX3U1bVI0NFFwMk1KX1NGeGJ4dXA4OXJRX3V0VFBfQTdXRDJzaTA2X2NuT1NETG9IcGVPdUc4S0RHOWNWcS1pX0VEdDJvY1NHdzhacFJvb0JtMEtYSkRmTW1neThwRTdhcE93cEhzY3c2WFRUcmdv?oc=5",
-      "source": "Daily Movies",
       "language": "fr",
       "published": "2026-12-15",
       "verified": false
@@ -111,6 +93,15 @@
       "verified": false
     },
     {
+      "id": "745a7fd7bdd5537e16",
+      "name": "Miles & More Weihnachtsgewinnspiel 2026 – Lufthansa-Fluggutscheine im Wert von je 5.000 Euro - meilenoptimieren",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5PSUZYUFZzRHk0S18yN1d4cUlaSzJQQ09aaVZnNUQ3anVtWGNQam9LQlhtdVA3bFVnUHl6Sm1YU0xscnBYVk0zaUR3Mi16VHJRNFl5ems1OUctQjJZTUFkUDFhNnFxV0U?oc=5",
+      "source": "meilenoptimieren",
+      "language": "de",
+      "published": "2026-12-14",
+      "verified": false
+    },
+    {
       "id": "03fd5061a6c24416d9",
       "name": "CHI Basel 2027 – Mitmachen und gewinnen! - Swiss Equestrian",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8zTEhpQ1BPRTZpU19oSks0M0E1VzVVWm5wTDZVQ3RqZ205dXlySjhlZ203TjNUaGd5UjlhM054MTZfSGRrNV9GcFZibmpQbFZxSTRDWHlTeDlmd3ZCWnRrZDhkbU9ra1dtem9XOHJJdDRURTQ?oc=5",
@@ -165,15 +156,6 @@
       "verified": false
     },
     {
-      "id": "645bbca7e1311a0185",
-      "name": "Concours: «EA Sports FC 27» - OutNow",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBDMEdXNjdyUk95MU1aY2xOTG1uZmJIYzNkU283cmFJZ0tRSnRtRFFBMUgwUmVnanJtZ1RhQlFxWk80RUlJUGFXQ0NwVFNsYjh2X1IzeUQ4cGJTZw?oc=5",
-      "source": "OutNow",
-      "language": "fr",
-      "published": "2026-12-12",
-      "verified": false
-    },
-    {
       "id": "9c8ea854312db036ce",
       "name": "Heute zu gewinnen: Wohlfühl-Geschenkboxen - Zürioberland24: News vom Zürcher Oberland",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZnUwaGJkdUxpVXBFc3FjU2lVclF2NzdYbTNzRlRZTUd6N1dMQnBDUVB6eUZkazhpbEoyUUk3R2VWRnlraDI4MC1sbVdZWWxqLUFCeUdLMHZfSmRWT3c3SDZob1FLRFp4c19DRGNpODZETmZETmhRRVFFaGJRX09VcEl6blExQ3ZINVpvcjlvMEhUZw?oc=5",
@@ -210,15 +192,6 @@
       "verified": false
     },
     {
-      "id": "463677e37d9f7273c3",
-      "name": "Concours : Gagnez des invitations pour le film « WILDWOOD, LA PROPHETIE DE LA FORET » : - Daily Movies",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPLUVKZ1FoMGdpMUs2OUpnSFNEdU95bkwwUEtaSklEXzBmZ1FBajZuT0dIMW1PSjRFdXBic29wYjNLOUt1bXdnVFdvc09aNmhFaGVwQl9XdXFRTEZrTERCd1g0UVpYUldJMmtjelV3dWNiSS1pOUFBUzZ4MmVzeDBMTkFjTU9KdVpDd2kyQjVGazFfRHNtWGNMaGR5MVB2NGI3ajB2LUNuSm95Z9IBrwFBVV95cUxNa0g1dUVHeXEwYWJMNDcxVmhsSWF3T0xlalFoY0gtUzRnZEhSMG9EbVZRdG9jU0t5cTJjSjBDQkNDRUhxZ2dxeWk1WVdSektmQU1ySnVjV0VXaGZhNy0ySUdCSVJDQkNncnVKQjhLV1N6UGQxMnJONjBqd29sS1NwbW1oUGQ4SGNMVDVBYjliaHhPRndtcWlJTVFaRkFCSktRRjRZOWJfR2hpRzZveXlV?oc=5",
-      "source": "Daily Movies",
-      "language": "fr",
-      "published": "2026-12-08",
-      "verified": false
-    },
-    {
       "id": "8f21514f95b484fd3e",
       "name": "Gewinnen Sie Tickets für das Heimspiel des EHC Olten gegen die GDT Bellinzona - St. Galler Tagblatt",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNLUI2eVFRM1ZXcVpDT3JMRmpyNnlYRzhrdkhtdDhQLVBEbExWT1hBYm5MX1FiQ3hENno0MC1oVGJabkw1eUw1RHVXcHdySHUxakwzVVc1bjB0LXJOdDR5bDZmaERHX1ZkR0JXSWZQSmVfeVZZUUhGS1diREdiRVJBOFRNbGN2T0k5SlpDaFZtNnA1QUFTdTZmSmVjb0lmamg5LVluXy1RRnF1VUhWNm9FM19VWEdiUDVVNWZEMWg5SFByOG1KV0lwa2Jwa3hsdw?oc=5",
@@ -252,6 +225,15 @@
       "source": "www.bote.ch",
       "language": "de",
       "published": "2026-12-07",
+      "verified": false
+    },
+    {
+      "id": "5811299e0d0fef1ee9",
+      "name": "Gewinnen! 500-Franken-Gutschein von LUMA Delikatessen - Gault Millau",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcGRTc1ZLR1lIQkc1TTl6UDY2S3U3UXVPdlRYMi1qVTFCUWtjUW10ZnZOV1FiZlVWNDNkR0JOLXhBcDZKb3Y3RVktQWdXZEFPVmh4WUhtZmktUWlXTEJFTXc0c2NjaEt0WW1fanExeWhnZDN1dTdaaWFUU0hwUl94ckktYlY?oc=5",
+      "source": "Gault Millau",
+      "language": "de",
+      "published": "2026-12-04",
       "verified": false
     },
     {
@@ -381,6 +363,24 @@
       "verified": false
     },
     {
+      "id": "7ba53f7e79289d58bf",
+      "name": "Coupe du monde de ski 2026/2027 : participez au concours RTS - rts.ch",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPa2RZVDQ1bGFJQ2JVZjZYd3V4bEh3SVdZU1RFVW9IREhaN0JqNnRBUzlILVVYMkI3OFhrQ2QyLWEyOEUzVFVZLUJNRFhCLVdyNlF1WjBBWnp6a1VQRlJLd0gzdUt5a2FKQks2WUp2T0ltRUNORHVya0ZCS284NS1LU0FYWGR1MGdRZzdFWXJ1OUZULVpJY3dYWkMtRHFNd29YTXpNVEpjMWZVMmZBTUFLU092NA?oc=5",
+      "source": "rts.ch",
+      "language": "fr",
+      "published": "2026-11-24",
+      "verified": false
+    },
+    {
+      "id": "9cf4fc98830230d4cd",
+      "name": "Vos places pour FOREVER - THE BEST SHOW ABOUT THE KING OF POP à gagner - TF1+",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxONVRUamlSSEx5aExtWGV4SkdPVXNZc1pNSUl5c0xTUHBpV3Z2WlB6SDIxbjFsRmRPOXE0R0pzOTZvTDUyNUlXckt4aUR3ZXBOeWRnMmR0ZG5pZ3RXekdtZWdlYUdJNVhPMzNyLWI4ei1MM3FZcVV1ejl5WWpKZW02S01pVnQ3cXBydHhNMGFOck1RU0dtbnQyVERPU3A0OFQwMjlhYWFranlSNV9aclFrVUdXamNrQTFWdUJaRTRPOHpDMDNDYUtnbUZRY1dBUU9zWFlfS0RPZkk2UzdybWVVazQxMXZLWHhN?oc=5",
+      "source": "TF1+",
+      "language": "fr",
+      "published": "2026-11-24",
+      "verified": false
+    },
+    {
       "id": "8dc457807fabe80efd",
       "name": "Tirage au sort pour gagner un aspirateur - Landi",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdHQ0by1SS1UtcTFfWjIxUTByMVI0ZzFienliRENhb0xpY2w4bGpPOTlWLXBoc3dua2dkajBiVDR2b0FPX0RFQmlrTElHSXlZMHoyb3hFVWE0bkI4Q2ctaUZnbE5kWjc2VUdHX0xnQUt2WUNUVUpJcWU5Ympuel83S0ZsTUU3Zw?oc=5",
@@ -390,12 +390,12 @@
       "verified": false
     },
     {
-      "id": "7ba53f7e79289d58bf",
-      "name": "Coupe du monde de ski 2026/2027 : participez au concours RTS - rts.ch",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPa2RZVDQ1bGFJQ2JVZjZYd3V4bEh3SVdZU1RFVW9IREhaN0JqNnRBUzlILVVYMkI3OFhrQ2QyLWEyOEUzVFVZLUJNRFhCLVdyNlF1WjBBWnp6a1VQRlJLd0gzdUt5a2FKQks2WUp2T0ltRUNORHVya0ZCS284NS1LU0FYWGR1MGdRZzdFWXJ1OUZULVpJY3dYWkMtRHFNd29YTXpNVEpjMWZVMmZBTUFLU092NA?oc=5",
-      "source": "rts.ch",
+      "id": "28feecf57d507483b0",
+      "name": "Concours Faites le plein de Sport chez Décathlon 1000$ à Gagner avec Salut Bonjour! - Concours du Jour",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZUl0YnkydnR6Y3h2Z1lQZFcwQWkycjVHMkRTYUJvRlpBNVF5WlpwVW5hVV9pU3RUTUdaNTROYmd2ZTE4bTR0V0JhY0NwVW9JZ1JaZldSNkRxQ2RkaTJrNV9VZGhPV3dEOF9FRWpLbExVX0JFbDQzakRQOHVfSWNLRldwcGtDSW9NX3JPcU5SNktqVmE0ZkVYa1QwcFR1S1EyQUpQMTRqbVRPSkdhRGFqdUg3OA?oc=5",
+      "source": "Concours du Jour",
       "language": "fr",
-      "published": "2026-11-24",
+      "published": "2026-11-23",
       "verified": false
     },
     {
@@ -462,6 +462,24 @@
       "verified": false
     },
     {
+      "id": "8be73622e0a5cdf52b",
+      "name": "La BOX COLLECTOR de INDOCHINE, L’ARENA TOUR LE FILM à gagner - TF1+",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNZUh2ZzF4SU81WEJBQWNtUGI2ck8wSEVPVEZJWWZJR2RBeUJzM0xqcUo1b0M5SEZFTVd0YzVLYTJsbHRkOE1PR3hFaVFuRjRpX3JVc2hLaXhXVDRZY1JxWjFVbzRYbjRfQklBbFd2YmVBVDdoOE5vN0JuTEJjVHh5b1NuYjlhTjZPRWJHcDZrWTVsb3dJLVg4d3hWbGdEOTVtT1l5cjJTcm5leGtHNlZRZ19ndHZTSlVqRFhJcV90Vm94a1ppdm5Cb1g4WkNuQlROVUFyazlzUkxDUTA?oc=5",
+      "source": "TF1+",
+      "language": "fr",
+      "published": "2026-11-19",
+      "verified": false
+    },
+    {
+      "id": "bda6dd6adaf912f9c9",
+      "name": "Schweizer Genussmomente: Aufenthalt & RAUSCH-Verwöhnpakete gewinnen! - weekend.at",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1xU091dWhENkdhSmV0eTlrRXJDUU15c1BKcGVVWW10bXRXTW5Ycm1Zb28zUnpyUjc0dTBnYmNfVzdfbE1OQjc4dTAtUmNDbjVfOC1YVF9mRFN0VVJvZU9SUTB4NGtQZEZnMldVdnJraHVFeExfTFZ4U0hB?oc=5",
+      "source": "weekend.at",
+      "language": "de",
+      "published": "2026-11-18",
+      "verified": false
+    },
+    {
       "id": "aee9f749232b4d9421",
       "name": "Weihnachts-Malwettbewerb – Mitmachen und tolle Preise gewinnen! - www.bote.ch",
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNY0RDQ3VlTERUMldKb09pREFUWHRVbWxSS3IyRDM1Z0FjLWlRSG5DYXdSRU5DeXlEdEdnVmNpVk1GRExqb1QxZFVQOW1wNmk1dTNmdVlKd0tmV3gyU0l1MjdfMVM2UVQxSzJjTk0yVmdZZ195R050R1IzYjhwUDdyX09kT2lScHpLVzRjN0lud0Y2V2tUZUhJa3JZeVF4WUtreEc4eXlQM0ZJRWx5eGt5U2RkOEpKVHpNaFFxNEVidXBNSFRzbWdiT3lwbV9saW5naWc?oc=5",
@@ -477,6 +495,15 @@
       "source": "Gault Millau",
       "language": "de",
       "published": "2026-11-18",
+      "verified": false
+    },
+    {
+      "id": "68bca2ab801ee9b71c",
+      "name": "Jeu King Jouet KPop Demon Hunters : 11 box de cadeaux à gagner - EchantillonsClub.com",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPd0pKVlJ0TTVQWEZTNW1TUnBTSktsaG9RMDFDZW1Xa3dnSTE2YUQ3dTRYTzFmLWNPc0VNVERtanVabTlCR243WmR3N25LbHpSdkVEYXhseV8zVGpEek9NNllLcGI0Zzc3ZFhNc3pSZFFpcXV4SnBBLXltdHExLVhEeUx5UzJUdjhzWUVaUGplWWFralRzMXN4WWU3LTlNcVpldzlHQW1fTG4?oc=5",
+      "source": "EchantillonsClub.com",
+      "language": "fr",
+      "published": "2026-11-17",
       "verified": false
     },
     {
