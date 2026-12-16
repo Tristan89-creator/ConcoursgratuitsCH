@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T18:58:41+00:00",
+  "updated": "2026-12-16T19:50:49+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
     {
@@ -264,15 +264,6 @@
       "verified": false
     },
     {
-      "id": "dd54a3b164c3ab08fe",
-      "name": "Concours annuel Fondation Pierre Gianadda - Loisirs.ch",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBleFFwTXFHX21CVTdtM1h6RTlzc3VwdHhMNDZiZS0tdVhKelpVTnV2cnhBZzNJcnBiaFJMRzRBcmdoV00yc3pxZlhvZkVPQ2VLMFJqSloxNGM0YmJtTVRJbk91N1ZiSmVHVVE?oc=5",
-      "source": "Loisirs.ch",
-      "language": "fr",
-      "published": "2026-12-02",
-      "verified": false
-    },
-    {
       "id": "8879420a742d43d037",
       "name": "Concours l’Agenda du Mois : Décembre 2026 - www.loisirs.ch",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9QNWpXTG5RVkwzS0NmRVoyYk9vejVnaHZoRmYtMlU4a0I1MnJUQ1E2dWlUUXh4cWd3dW1LeVEtZkp3aTZIT1pnV3NqaXFucld4clBzeWZuYkU1LVctNmpXU1NtSFZTV2M?oc=5",
@@ -300,21 +291,21 @@
       "verified": false
     },
     {
+      "id": "b20060ebca272f0304",
+      "name": "Tickets für den Famigros-Tag im Europa-Park 2027 gewinnen! - www.migros.ch",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1mRENPdnYyNTZxQUNyUms2YXBoczdGZlJwaVVaaWQ0Sjh4bDNYYWJ3WDhudTA4cHMxcXdSNnBQTUc1dUNzLUZNQzdfUk1lOEw3NDZNd1c0TFZMVFhGV1BjS2V3dDFmcTI2?oc=5",
+      "source": "www.migros.ch",
+      "language": "de",
+      "published": "2026-12-01",
+      "verified": false
+    },
+    {
       "id": "30cc0564e0b06fd659",
       "name": "Wettbewerbe beim «Bock» - Schaffhausen24",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1TcDYycGRIVHZxR2VWem9WNl9oaTNkT1FyNE53OWFIR1dXU252TGxPR1hMS1BvNmhfQ20teVBXaFhEU1hwOEdrcnJsdlVHQV9KZExLRzJ1SmUzZE9abTlEc3g2bUh4Q1BLaGdUWGg4S1Y?oc=5",
       "source": "Schaffhausen24",
       "language": "de",
       "published": "2026-12-01",
-      "verified": false
-    },
-    {
-      "id": "983e0481cc17a91642",
-      "name": "Gagnez votre marmite de l’Escalade La Bonbonnière avec Radio Lac! - Radio Lac",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMUtvc19pTExWQ3lxVmlQcXM3Y3hrWXZvY3lvR2Z1Zng5SE9seG1mXzAzUEVwNHptZURqUUhNaFF3dG5JcnowWGppdmFRLV9xRTFOd1NHTkpsRHRHWENvc3dzUkRxcVhkb0JrcE9MTUREdjVRZW1CeG9USEVCbzJwSEhKUE96RUNpWThneGdHZERrZkdCQ0w5WGx0LURfdw?oc=5",
-      "source": "Radio Lac",
-      "language": "fr",
-      "published": "2026-11-30",
       "verified": false
     },
     {
@@ -372,6 +363,15 @@
       "verified": false
     },
     {
+      "id": "f4c451aad74a1ecee2",
+      "name": "Mission 10.12 : une PS5 et GTA 6 à gagner avec Kito - Kito Publicité",
+      "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE80Nmk5V1d2VGI5TjNuRndLbzd2eXEzbzhKbWdJNEtXS1ZPdUV5cEJ4NFJMNUtLWUZzS3dzdVFn?oc=5",
+      "source": "Kito Publicité",
+      "language": "fr",
+      "published": "2026-11-25",
+      "verified": false
+    },
+    {
       "id": "0135ba65ee2d85d25f",
       "name": "Architekturbüros aus Leipzig und Stuttgart gewinnen Wettbewerb für Niesky - Sächsische Zeitung",
       "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNZHhPOGpsZFhnVVFoRmF4dXZwS3hUOWNqOFJLbFc1SjZadG9fbEZ2cUl2TFpVSW1xZkdBT0F1V2RIbkNJZ0w4YTZIQVJqdnE0c3pJczV5SUh4SDJvZnlHN0FnVnpvX3QwYWtuOExOeVR4RlY2UDNoeVFsOXZXWWNWNzZObFJZQjliTmtMZ1VJUmhLX19udzY1SnpnREZBQkUwN1VQRlRsUXVqRXU4Sk9hZ0N6c29RSW9OdHdjT3hvY2hKX25fLXJINmE1amprdEtZcmdHanZaZDdtanBIckhOT2pJMFBCbDV3TGdNNlFPbGFIaXljYmfSAZICQVVfeXFMT09PcS1QX09iZDd3YXBKM1ZLUTAyRWVBZnlJVHlicTJSTG92clc3WHFmQmcyNENZQ0FSQTZoT3A4ZjMwejU3ajVEVFYzT0dvS000RFBCVUlmQ21UN1lXYlVRLThmXzhHQzR0azNXSkF1X0tlRl9iOGtDd3dzZW8ta29id0Q5VjJfT2RhTTY1cXBSb2haMzd4LW1POW4xdFJ2M2VMU0JLTzkwWXlOZDA1ejBkRXZzVXFIeW5obmtOa09DeGF5OHI4NHBIS1hnTTc4WnNqMkVrOGVBZFItS3BmOHhrNGZ3Zk1ta3V1aWVJQ2Z5TV9rUTdqYnlmSjBHblhfNUF4TnV5bHlCWXZ6QXlMNllMdw?oc=5",
@@ -394,6 +394,15 @@
       "name": "Vos places pour FOREVER - THE BEST SHOW ABOUT THE KING OF POP à gagner - TF1+",
       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxONVRUamlSSEx5aExtWGV4SkdPVXNZc1pNSUl5c0xTUHBpV3Z2WlB6SDIxbjFsRmRPOXE0R0pzOTZvTDUyNUlXckt4aUR3ZXBOeWRnMmR0ZG5pZ3RXekdtZWdlYUdJNVhPMzNyLWI4ei1MM3FZcVV1ejl5WWpKZW02S01pVnQ3cXBydHhNMGFOck1RU0dtbnQyVERPU3A0OFQwMjlhYWFranlSNV9aclFrVUdXamNrQTFWdUJaRTRPOHpDMDNDYUtnbUZRY1dBUU9zWFlfS0RPZkk2UzdybWVVazQxMXZLWHhN?oc=5",
       "source": "TF1+",
+      "language": "fr",
+      "published": "2026-11-24",
+      "verified": false
+    },
+    {
+      "id": "8dc457807fabe80efd",
+      "name": "Tirage au sort pour gagner un aspirateur - Landi",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdHQ0by1SS1UtcTFfWjIxUTByMVI0ZzFienliRENhb0xpY2w4bGpPOTlWLXBoc3dua2dkajBiVDR2b0FPX0RFQmlrTElHSXlZMHoyb3hFVWE0bkI4Q2ctaUZnbE5kWjc2VUdHX0xnQUt2WUNUVUpJcWU5Ympuel83S0ZsTUU3Zw?oc=5",
+      "source": "Landi",
       "language": "fr",
       "published": "2026-11-24",
       "verified": false
