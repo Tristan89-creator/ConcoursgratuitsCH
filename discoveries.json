@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T19:50:49+00:00",
+  "updated": "2026-12-16T20:54:50+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
     {
@@ -192,15 +192,6 @@
       "verified": false
     },
     {
-      "id": "dc3c4fd35aa13cf71b",
-      "name": "Heute zu gewinnen: 2 Einkaufsgutscheine von GGs Favorites - Zürioberland24: News vom Zürcher Oberland",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVFEwMlBoQ2ZvcGViTDdaNkdjQUZib0NuOGwtdkx1cWhlaHZiSTNwVDZYTTczQjdKd0FRS3FpbHluaTBzM0txaFF5dDJsak9jMFM4a2hOaWpKUHNpdFR6WWVjRUI3bHZFMXNGZzN4Z3lpQV9LYnk2eTFkcERWNVBPcUUxUGE0ZFJKb3FkTkhjQWRaTFNteEc1dDNBTDlaZ240TDBZblF3?oc=5",
-      "source": "Zürioberland24: News vom Zürcher Oberland",
-      "language": "de",
-      "published": "2026-12-09",
-      "verified": false
-    },
-    {
       "id": "8f21514f95b484fd3e",
       "name": "Gewinnen Sie Tickets für das Heimspiel des EHC Olten gegen die GDT Bellinzona - St. Galler Tagblatt",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNLUI2eVFRM1ZXcVpDT3JMRmpyNnlYRzhrdkhtdDhQLVBEbExWT1hBYm5MX1FiQ3hENno0MC1oVGJabkw1eUw1RHVXcHdySHUxakwzVVc1bjB0LXJOdDR5bDZmaERHX1ZkR0JXSWZQSmVfeVZZUUhGS1diREdiRVJBOFRNbGN2T0k5SlpDaFZtNnA1QUFTdTZmSmVjb0lmamg5LVluXy1RRnF1VUhWNm9FM19VWEdiUDVVNWZEMWg5SFByOG1KV0lwa2Jwa3hsdw?oc=5",
@@ -264,19 +255,19 @@
       "verified": false
     },
     {
+      "id": "dd54a3b164c3ab08fe",
+      "name": "Concours annuel Fondation Pierre Gianadda - Loisirs.ch",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBleFFwTXFHX21CVTdtM1h6RTlzc3VwdHhMNDZiZS0tdVhKelpVTnV2cnhBZzNJcnBiaFJMRzRBcmdoV00yc3pxZlhvZkVPQ2VLMFJqSloxNGM0YmJtTVRJbk91N1ZiSmVHVVE?oc=5",
+      "source": "Loisirs.ch",
+      "language": "fr",
+      "published": "2026-12-02",
+      "verified": false
+    },
+    {
       "id": "8879420a742d43d037",
       "name": "Concours l’Agenda du Mois : Décembre 2026 - www.loisirs.ch",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9QNWpXTG5RVkwzS0NmRVoyYk9vejVnaHZoRmYtMlU4a0I1MnJUQ1E2dWlUUXh4cWd3dW1LeVEtZkp3aTZIT1pnV3NqaXFucld4clBzeWZuYkU1LVctNmpXU1NtSFZTV2M?oc=5",
       "source": "www.loisirs.ch",
-      "language": "fr",
-      "published": "2026-12-01",
-      "verified": false
-    },
-    {
-      "id": "36160edf56fd8dd5bc",
-      "name": "Un Noël magique et une Citroën C3 à gagner ! - Coop Center",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMXdNMTlSSG1FUjR4U21tcWEzMXJEY0hpUzJ6N3dxalh4aDNiYTFSQXliVjF0RGx1UXBDQnctQ0dOSTE3Vk9Jc2FCSlZhd3c2Qk5DWHJodTlScVlaWldRZ1RlbTRsNzc3Zi1QNWFXbzZfd1pucTJibjFkX01YbDJCMk1HR2NKVHhNRWRnY0stR19Yb3NCR2xrY01DUUFjQnYwcDNYdw?oc=5",
-      "source": "Coop Center",
       "language": "fr",
       "published": "2026-12-01",
       "verified": false
@@ -309,6 +300,15 @@
       "verified": false
     },
     {
+      "id": "983e0481cc17a91642",
+      "name": "Gagnez votre marmite de l’Escalade La Bonbonnière avec Radio Lac! - Radio Lac",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMUtvc19pTExWQ3lxVmlQcXM3Y3hrWXZvY3lvR2Z1Zng5SE9seG1mXzAzUEVwNHptZURqUUhNaFF3dG5JcnowWGppdmFRLV9xRTFOd1NHTkpsRHRHWENvc3dzUkRxcVhkb0JrcE9MTUREdjVRZW1CeG9USEVCbzJwSEhKUE96RUNpWThneGdHZERrZkdCQ0w5WGx0LURfdw?oc=5",
+      "source": "Radio Lac",
+      "language": "fr",
+      "published": "2026-11-30",
+      "verified": false
+    },
+    {
       "id": "d9fac092d002bfb78c",
       "name": "Wettbewerb: Preise für 3690 Franken zu gewinnen! - AUTO&Wirtschaft",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNHNsMkR2cHZ0ZHRfM0hBZnh2bHdDX2tGbmxOb3hkV3VsZHV0Q1ZYekF6aF9FN1liS0tSdUJsLUZUSTNlRDAzTmFPTXlOVnFERDAtM2QyeFk5WnM2UkVfRmxLc2FZMC1PSG14QnBnNWc3N0Z3UnRPTWVaTW5ObXFmNmpRRVMtT00?oc=5",
@@ -327,19 +327,19 @@
       "verified": false
     },
     {
-      "id": "8856b2ca957612d63b",
-      "name": "Beim PCtipp-Adventskalender 2026 mitmachen und viele coole Preise gewinnen - PCtipp",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUUs0X0RLOFVfd0N3bGV6NGtwQ0xGdkQ5QUxXUFRsMW9qenBTRWdqOXlROXhHYlR5Qy1CM29RMk9obG1jQ1cxVGlqSlJFcF9QdlVRd3RaTHl2cFA2SXpNZ0lzNVZtY00wQmRwQkRtZVRpcnBsT0hWdkQ4Skg2UW54YURCby1JVVhfR0VnWlZBclFYLUd1SWZWNw?oc=5",
-      "source": "PCtipp",
+      "id": "97f6b20c22ac5d9a8c",
+      "name": "J Gewinnspiel - Jetzt VIP-Party-Tickets für die Stadtgeflüster-Party im Kursaal gewinnen - Plattform J",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBoR1lxNm5sZmNGOGw4dUY4eDNhVVJJbGduZWFPbEFReEJiMXN4Z2o2SGw0aUc1ZkpmWFNnYVIya1NON3dKQVpGODRHaFM1UXhWeDJB?oc=5",
+      "source": "Plattform J",
       "language": "de",
       "published": "2026-11-30",
       "verified": false
     },
     {
-      "id": "97f6b20c22ac5d9a8c",
-      "name": "J Gewinnspiel - Jetzt VIP-Party-Tickets für die Stadtgeflüster-Party im Kursaal gewinnen - Plattform J",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBoR1lxNm5sZmNGOGw4dUY4eDNhVVJJbGduZWFPbEFReEJiMXN4Z2o2SGw0aUc1ZkpmWFNnYVIya1NON3dKQVpGODRHaFM1UXhWeDJB?oc=5",
-      "source": "Plattform J",
+      "id": "8856b2ca957612d63b",
+      "name": "Beim PCtipp-Adventskalender 2026 mitmachen und viele coole Preise gewinnen - PCtipp",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUUs0X0RLOFVfd0N3bGV6NGtwQ0xGdkQ5QUxXUFRsMW9qenBTRWdqOXlROXhHYlR5Qy1CM29RMk9obG1jQ1cxVGlqSlJFcF9QdlVRd3RaTHl2cFA2SXpNZ0lzNVZtY00wQmRwQkRtZVRpcnBsT0hWdkQ4Skg2UW54YURCby1JVVhfR0VnWlZBclFYLUd1SWZWNw?oc=5",
+      "source": "PCtipp",
       "language": "de",
       "published": "2026-11-30",
       "verified": false
@@ -360,15 +360,6 @@
       "source": "freizeit.ch",
       "language": "de",
       "published": "2026-11-26",
-      "verified": false
-    },
-    {
-      "id": "f4c451aad74a1ecee2",
-      "name": "Mission 10.12 : une PS5 et GTA 6 à gagner avec Kito - Kito Publicité",
-      "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE80Nmk5V1d2VGI5TjNuRndLbzd2eXEzbzhKbWdJNEtXS1ZPdUV5cEJ4NFJMNUtLWUZzS3dzdVFn?oc=5",
-      "source": "Kito Publicité",
-      "language": "fr",
-      "published": "2026-11-25",
       "verified": false
     },
     {
@@ -394,15 +385,6 @@
       "name": "Vos places pour FOREVER - THE BEST SHOW ABOUT THE KING OF POP à gagner - TF1+",
       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxONVRUamlSSEx5aExtWGV4SkdPVXNZc1pNSUl5c0xTUHBpV3Z2WlB6SDIxbjFsRmRPOXE0R0pzOTZvTDUyNUlXckt4aUR3ZXBOeWRnMmR0ZG5pZ3RXekdtZWdlYUdJNVhPMzNyLWI4ei1MM3FZcVV1ejl5WWpKZW02S01pVnQ3cXBydHhNMGFOck1RU0dtbnQyVERPU3A0OFQwMjlhYWFranlSNV9aclFrVUdXamNrQTFWdUJaRTRPOHpDMDNDYUtnbUZRY1dBUU9zWFlfS0RPZkk2UzdybWVVazQxMXZLWHhN?oc=5",
       "source": "TF1+",
-      "language": "fr",
-      "published": "2026-11-24",
-      "verified": false
-    },
-    {
-      "id": "8dc457807fabe80efd",
-      "name": "Tirage au sort pour gagner un aspirateur - Landi",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdHQ0by1SS1UtcTFfWjIxUTByMVI0ZzFienliRENhb0xpY2w4bGpPOTlWLXBoc3dua2dkajBiVDR2b0FPX0RFQmlrTElHSXlZMHoyb3hFVWE0bkI4Q2ctaUZnbE5kWjc2VUdHX0xnQUt2WUNUVUpJcWU5Ympuel83S0ZsTUU3Zw?oc=5",
-      "source": "Landi",
       "language": "fr",
       "published": "2026-11-24",
       "verified": false
