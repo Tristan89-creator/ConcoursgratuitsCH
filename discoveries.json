@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T23:46:25+00:00",
+  "updated": "2026-12-17T01:17:39+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
     {
@@ -84,29 +84,11 @@
       "verified": false
     },
     {
-      "id": "d24b3f614c38e2e0d6",
-      "name": "Concours Calendrier de l'Avent CASIO - Gagnez des beaux cadeaux - Concours.ch",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNY3pQcDJlZ2tFX2JFT0JyNXRDdFd4UEVHTUhSSlVUUWtJLWFlbG94cDlrN19xM1l6d1UxWTBCVUdrT1RySE5TSENWTHUxZEU4WVh3UEFubm1KTTJaUmdjdmJiQkhYRHBxZjBSbk5YZG50M21OVVpLRjRvT3Jhd1owQzlUX1NWNk84dy13?oc=5",
-      "source": "Concours.ch",
-      "language": "fr",
-      "published": "2026-12-14",
-      "verified": false
-    },
-    {
       "id": "a96fedf90a158e890a",
       "name": "Concours Let’s Go – 3 abonnements d’un mois à gagner - malleylumieres.ch",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObGNWUm5KZDg4dnpfaTZ3RXJnMnNaajdZNUhzSkJSN0hyUDRpTldqUUtuXzVnX1JSQ0JUUDg3VTRrZlh4VXhDNUZVTnRPelBpdFRFMmZGSVdkeUwzN3lhNE9fRHV6M3BqcXRfeXk3azZsZVllQmN0SUliRi1OdzV1WmFlaE1XTWozbEtsWTVfb1gxR0t1WjFRNlRB?oc=5",
       "source": "malleylumieres.ch",
       "language": "fr",
-      "published": "2026-12-14",
-      "verified": false
-    },
-    {
-      "id": "745a7fd7bdd5537e16",
-      "name": "Miles & More Weihnachtsgewinnspiel 2026 – Lufthansa-Fluggutscheine im Wert von je 5.000 Euro - meilenoptimieren",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5PSUZYUFZzRHk0S18yN1d4cUlaSzJQQ09aaVZnNUQ3anVtWGNQam9LQlhtdVA3bFVnUHl6Sm1YU0xscnBYVk0zaUR3Mi16VHJRNFl5ems1OUctQjJZTUFkUDFhNnFxV0U?oc=5",
-      "source": "meilenoptimieren",
-      "language": "de",
       "published": "2026-12-14",
       "verified": false
     },
@@ -142,6 +124,15 @@
       "name": "Miles & More Gewinnspiel: Lufthansa Fluggutscheine gewinnen - reisetopia",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82OHZWVF85d05Yblh2THp4bHJ3YUtBWE80M3RLbXRscFZ3U1hYa3FIbk5GTEl6b2NidFdwQTNJNUQtR0x4M1BlUTRZQWdnSW5aU254TWVNVFRpTzVVWTgtSWZjRmpyOGhaSjUxcVlJRG9kc3FScDFydjFmNA?oc=5",
       "source": "reisetopia",
+      "language": "de",
+      "published": "2026-12-13",
+      "verified": false
+    },
+    {
+      "id": "745a7fd7bdd5537e16",
+      "name": "Miles & More Weihnachtsgewinnspiel 2026 – Lufthansa-Fluggutscheine im Wert von je 5.000 Euro - meilenoptimieren",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5PSUZYUFZzRHk0S18yN1d4cUlaSzJQQ09aaVZnNUQ3anVtWGNQam9LQlhtdVA3bFVnUHl6Sm1YU0xscnBYVk0zaUR3Mi16VHJRNFl5ems1OUctQjJZTUFkUDFhNnFxV0U?oc=5",
+      "source": "meilenoptimieren",
       "language": "de",
       "published": "2026-12-13",
       "verified": false
@@ -241,15 +232,6 @@
       "name": "Concours l’Agenda du Mois : Décembre 2026 - www.loisirs.ch",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9QNWpXTG5RVkwzS0NmRVoyYk9vejVnaHZoRmYtMlU4a0I1MnJUQ1E2dWlUUXh4cWd3dW1LeVEtZkp3aTZIT1pnV3NqaXFucld4clBzeWZuYkU1LVctNmpXU1NtSFZTV2M?oc=5",
       "source": "www.loisirs.ch",
-      "language": "fr",
-      "published": "2026-12-01",
-      "verified": false
-    },
-    {
-      "id": "36160edf56fd8dd5bc",
-      "name": "Un Noël magique et une Citroën C3 à gagner ! - Coop Center",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMXdNMTlSSG1FUjR4U21tcWEzMXJEY0hpUzJ6N3dxalh4aDNiYTFSQXliVjF0RGx1UXBDQnctQ0dOSTE3Vk9Jc2FCSlZhd3c2Qk5DWHJodTlScVlaWldRZ1RlbTRsNzc3Zi1QNWFXbzZfd1pucTJibjFkX01YbDJCMk1HR2NKVHhNRWRnY0stR19Yb3NCR2xrY01DUUFjQnYwcDNYdw?oc=5",
-      "source": "Coop Center",
       "language": "fr",
       "published": "2026-12-01",
       "verified": false
@@ -376,15 +358,6 @@
       "name": "Concours Faites le plein de Sport chez Décathlon 1000$ à Gagner avec Salut Bonjour! - Concours du Jour",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZUl0YnkydnR6Y3h2Z1lQZFcwQWkycjVHMkRTYUJvRlpBNVF5WlpwVW5hVV9pU3RUTUdaNTROYmd2ZTE4bTR0V0JhY0NwVW9JZ1JaZldSNkRxQ2RkaTJrNV9VZGhPV3dEOF9FRWpLbExVX0JFbDQzakRQOHVfSWNLRldwcGtDSW9NX3JPcU5SNktqVmE0ZkVYa1QwcFR1S1EyQUpQMTRqbVRPSkdhRGFqdUg3OA?oc=5",
       "source": "Concours du Jour",
-      "language": "fr",
-      "published": "2026-11-23",
-      "verified": false
-    },
-    {
-      "id": "cc219a8ac8c6e3afce",
-      "name": "Un noël magique, avec à la clef, une voiture à gagner ! - Le Câro Bulle",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4zRUEtQUEtMHZmZWExYzdVbzdnRlpHcnV5Y2czLWFNRVJKd3JhUldBT1NBRUI0YmdZX2w2S094V2tfWlZfalJKYlc0c1pyRlFWZmpEV3ZyNUJfSzF2b2xIZ1BycURHQQ?oc=5",
-      "source": "Le Câro Bulle",
       "language": "fr",
       "published": "2026-11-23",
       "verified": false
