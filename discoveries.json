@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T01:17:39+00:00",
+  "updated": "2026-12-17T02:57:24+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
     {
@@ -79,6 +79,15 @@
       "name": "Concours: Gagnez l'un des 10 iPhone et recevez-le avant Noël - Blick",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPb3hsSXVvM25iTWljanllQTBoenNNWjdUOGp6NFFXcERqak41X21RT2hmNDgwc3pOUldyWlc5ekRtTFlIUWliU1lKWVR6Q203UVdpb0tULUVtbUViMVJBZ0g1LWxfanUzSVFCenFNaFR6S2NMZ2lRdWFMMHNXQXY3VDd6eVdsX0FKaVZjT3dYMHQ?oc=5",
       "source": "Blick",
+      "language": "fr",
+      "published": "2026-12-14",
+      "verified": false
+    },
+    {
+      "id": "d24b3f614c38e2e0d6",
+      "name": "Concours Calendrier de l'Avent CASIO - Gagnez des beaux cadeaux - Concours.ch",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNY3pQcDJlZ2tFX2JFT0JyNXRDdFd4UEVHTUhSSlVUUWtJLWFlbG94cDlrN19xM1l6d1UxWTBCVUdrT1RySE5TSENWTHUxZEU4WVh3UEFubm1KTTJaUmdjdmJiQkhYRHBxZjBSbk5YZG50M21OVVpLRjRvT3Jhd1owQzlUX1NWNk84dy13?oc=5",
+      "source": "Concours.ch",
       "language": "fr",
       "published": "2026-12-14",
       "verified": false
@@ -174,15 +183,6 @@
       "verified": false
     },
     {
-      "id": "dc3c4fd35aa13cf71b",
-      "name": "Heute zu gewinnen: 2 Einkaufsgutscheine von GGs Favorites - Zürioberland24: News vom Zürcher Oberland",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVFEwMlBoQ2ZvcGViTDdaNkdjQUZib0NuOGwtdkx1cWhlaHZiSTNwVDZYTTczQjdKd0FRS3FpbHluaTBzM0txaFF5dDJsak9jMFM4a2hOaWpKUHNpdFR6WWVjRUI3bHZFMXNGZzN4Z3lpQV9LYnk2eTFkcERWNVBPcUUxUGE0ZFJKb3FkTkhjQWRaTFNteEc1dDNBTDlaZ240TDBZblF3?oc=5",
-      "source": "Zürioberland24: News vom Zürcher Oberland",
-      "language": "de",
-      "published": "2026-12-09",
-      "verified": false
-    },
-    {
       "id": "8f21514f95b484fd3e",
       "name": "Gewinnen Sie Tickets für das Heimspiel des EHC Olten gegen die GDT Bellinzona - St. Galler Tagblatt",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNLUI2eVFRM1ZXcVpDT3JMRmpyNnlYRzhrdkhtdDhQLVBEbExWT1hBYm5MX1FiQ3hENno0MC1oVGJabkw1eUw1RHVXcHdySHUxakwzVVc1bjB0LXJOdDR5bDZmaERHX1ZkR0JXSWZQSmVfeVZZUUhGS1diREdiRVJBOFRNbGN2T0k5SlpDaFZtNnA1QUFTdTZmSmVjb0lmamg5LVluXy1RRnF1VUhWNm9FM19VWEdiUDVVNWZEMWg5SFByOG1KV0lwa2Jwa3hsdw?oc=5",
@@ -192,11 +192,11 @@
       "verified": false
     },
     {
-      "id": "7af923ab365de958d9",
-      "name": "Calendrier de l’Avent One FM, des cadeaux à gagner jusqu’à Noël - www.onefm.ch",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMmJacHY3U1NodWZmdVZYMG9lRjdHanFkUmNhaTRiZThaZlBQOW9UdGJ2Q3RoU1NTWUpqQ2RkMnVoazFMSFFVRS1xeVZUQnJ3RXI3Y0tCdXlOSXYyT2Q0QmxyU2YtbmdHRVhHUVU2dHBneW53c2loQ2tyenRZVU1zSXdaSE12Sl9tSmtEeTAtR1huZnB4SUE?oc=5",
-      "source": "www.onefm.ch",
-      "language": "fr",
+      "id": "6ba66fa6c990c9e217",
+      "name": "Glatttaler im Wert von 200 Franken gewinnen - Blick",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOWJldFY3d01kdG9XV1ZsYW5ER01sN1NaZXYwdnhBUmQzNDdjd1lKalB3NFloSVkxVzB3S3JybU41WW9rSVhlQUczSW1GWHpWRVNfbDVqZkNFU0Y0ZC1JV05GdHV4S2JGbHNWaS11N2JlbVZGbHNaOXhVMXIwWmlaVWZvd1ZydE9jbnJ1U25BMm15WDhtazhfZGM3cFYtczBCcnVz?oc=5",
+      "source": "Blick",
+      "language": "de",
       "published": "2026-12-07",
       "verified": false
     },
@@ -225,15 +225,6 @@
       "source": "St. Galler Tagblatt",
       "language": "de",
       "published": "2026-12-04",
-      "verified": false
-    },
-    {
-      "id": "8879420a742d43d037",
-      "name": "Concours l’Agenda du Mois : Décembre 2026 - www.loisirs.ch",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9QNWpXTG5RVkwzS0NmRVoyYk9vejVnaHZoRmYtMlU4a0I1MnJUQ1E2dWlUUXh4cWd3dW1LeVEtZkp3aTZIT1pnV3NqaXFucld4clBzeWZuYkU1LVctNmpXU1NtSFZTV2M?oc=5",
-      "source": "www.loisirs.ch",
-      "language": "fr",
-      "published": "2026-12-01",
       "verified": false
     },
     {
@@ -273,6 +264,15 @@
       "verified": false
     },
     {
+      "id": "8856b2ca957612d63b",
+      "name": "Beim PCtipp-Adventskalender 2026 mitmachen und viele coole Preise gewinnen - PCtipp",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUUs0X0RLOFVfd0N3bGV6NGtwQ0xGdkQ5QUxXUFRsMW9qenBTRWdqOXlROXhHYlR5Qy1CM29RMk9obG1jQ1cxVGlqSlJFcF9QdlVRd3RaTHl2cFA2SXpNZ0lzNVZtY00wQmRwQkRtZVRpcnBsT0hWdkQ4Skg2UW54YURCby1JVVhfR0VnWlZBclFYLUd1SWZWNw?oc=5",
+      "source": "PCtipp",
+      "language": "de",
+      "published": "2026-11-30",
+      "verified": false
+    },
+    {
       "id": "4f0130832c9970e68b",
       "name": "«Mit diesem Erfolg haben wir nicht gerechnet»: Zürcher Geigenbauer gewinnen in Cleveland zweimal Doppelgold - 20 Minuten",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObTdiMUVkVlljMGJid0FBUi02UDRDVkVhOEo5NjBVNVZ5MEQ1UDFpYm5KZ2pBWGEyeVhqNFhqa1hMWlY0SUdMT0JNWHhhQlJBN1hnaVRmTXJ0Qjh1VFFKaGxnUS1GRi1TeXhLVUt3Tk1iQi11TEVIVmt6Tkc4dHNZRU1kdUhCSlJ4NzNiOGJ5dC1FRmU0WkdIak1DWmNGd2thTUhDUnhQT1lIUTQ?oc=5",
@@ -286,15 +286,6 @@
       "name": "J Gewinnspiel - Jetzt VIP-Party-Tickets für die Stadtgeflüster-Party im Kursaal gewinnen - Plattform J",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBoR1lxNm5sZmNGOGw4dUY4eDNhVVJJbGduZWFPbEFReEJiMXN4Z2o2SGw0aUc1ZkpmWFNnYVIya1NON3dKQVpGODRHaFM1UXhWeDJB?oc=5",
       "source": "Plattform J",
-      "language": "de",
-      "published": "2026-11-30",
-      "verified": false
-    },
-    {
-      "id": "8856b2ca957612d63b",
-      "name": "Beim PCtipp-Adventskalender 2026 mitmachen und viele coole Preise gewinnen - PCtipp",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUUs0X0RLOFVfd0N3bGV6NGtwQ0xGdkQ5QUxXUFRsMW9qenBTRWdqOXlROXhHYlR5Qy1CM29RMk9obG1jQ1cxVGlqSlJFcF9QdlVRd3RaTHl2cFA2SXpNZ0lzNVZtY00wQmRwQkRtZVRpcnBsT0hWdkQ4Skg2UW54YURCby1JVVhfR0VnWlZBclFYLUd1SWZWNw?oc=5",
-      "source": "PCtipp",
       "language": "de",
       "published": "2026-11-30",
       "verified": false
@@ -417,15 +408,6 @@
       "verified": false
     },
     {
-      "id": "12b5413d7a288bd652",
-      "name": "*TERMINÉ*Un calendrier de l’Avent 100% genevois à gagner sur Radio Lac! - Radio Lac",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTnZYMlNmYzRKSHYteV91eDhvRllXYnR1ZUVlYmRWREdUTkFpN1NVRm9ZTkVZd1ZNMkxERy1nelFXdnZtTWh0a3FpUkdrZGxMU3QtVGV0RXZnSzZKMW52a0prSnpadUZTRHlSYkNvY0owM2dENFAtbEdzQ3pLSVRoWmMxUFhmRU1KeHQyQlU5VW81emhtcVE3YmtEeEdrV3dyWUFnMg?oc=5",
-      "source": "Radio Lac",
-      "language": "fr",
-      "published": "2026-11-20",
-      "verified": false
-    },
-    {
       "id": "8be73622e0a5cdf52b",
       "name": "La BOX COLLECTOR de INDOCHINE, L’ARENA TOUR LE FILM à gagner - TF1+",
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNZUh2ZzF4SU81WEJBQWNtUGI2ck8wSEVPVEZJWWZJR2RBeUJzM0xqcUo1b0M5SEZFTVd0YzVLYTJsbHRkOE1PR3hFaVFuRjRpX3JVc2hLaXhXVDRZY1JxWjFVbzRYbjRfQklBbFd2YmVBVDdoOE5vN0JuTEJjVHh5b1NuYjlhTjZPRWJHcDZrWTVsb3dJLVg4d3hWbGdEOTVtT1l5cjJTcm5leGtHNlZRZ19ndHZTSlVqRFhJcV90Vm94a1ppdm5Cb1g4WkNuQlROVUFyazlzUkxDUTA?oc=5",
@@ -458,6 +440,15 @@
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPd0pKVlJ0TTVQWEZTNW1TUnBTSktsaG9RMDFDZW1Xa3dnSTE2YUQ3dTRYTzFmLWNPc0VNVERtanVabTlCR243WmR3N25LbHpSdkVEYXhseV8zVGpEek9NNllLcGI0Zzc3ZFhNc3pSZFFpcXV4SnBBLXltdHExLVhEeUx5UzJUdjhzWUVaUGplWWFralRzMXN4WWU3LTlNcVpldzlHQW1fTG4?oc=5",
       "source": "EchantillonsClub.com",
       "language": "fr",
+      "published": "2026-11-17",
+      "verified": false
+    },
+    {
+      "id": "6aa56b072f64724778",
+      "name": "Die Gewinner des Folklorenachwuchs-Wettbewerbs 2026 stehen fest - SRF",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPLTJVVHphSWp1bEFxN1M0dlo2M2RFWkJCQ0xjb1NhUkFTbmd1STBlWE1kY3pDbF9JNTRWaDFYa0M5VHhpQmtTdXp4ak8wRWlGeVlkVFRmRVpzZEhPOS1RcmRHT2RJZmlvNU84S2hIMGFxdWpKaEZEY2k0bkUtOTFoMWY1bVZrZXBWUkFRaExqdDk4TmNISWl6ZVFEYm0zUjZPQW1SZ0pTdnh2ODBoN1ZBSTg5cnEwVV9qMDFnRWJObkRUVjJ5?oc=5",
+      "source": "SRF",
+      "language": "de",
       "published": "2026-11-17",
       "verified": false
     },
