@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T19:50:24+00:00",
+  "updated": "2026-12-17T20:53:25+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
     {
@@ -156,6 +156,15 @@
       "verified": false
     },
     {
+      "id": "7859d385e0aa283827",
+      "name": "Spielspass zu gewinnen! - www.bote.ch",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOS19IOExhZFJ5bXNrQ1lQSWpTTTJIWFh5ZUR2XzVSUGZVcElZYXVwTnlhQUQ1U0RwaTJYNUJzM1pfZXJkWGFPRy1Md0tEeXJueUhPaEZMNFlPaklFNFk0N1ROUEFjMWVRd3VjUVh2WndOcVFNeU5xSV9VUlZVQ1ExdFVKeDFGVGlZQlFHamNrTFhvY3pfcjZfcHoybTBiZ0k?oc=5",
+      "source": "www.bote.ch",
+      "language": "de",
+      "published": "2026-12-14",
+      "verified": false
+    },
+    {
       "id": "770810dc57ce189d1b",
       "name": "Das Buch «Endlich Frieden am Hof» gewinnen - BauernZeitung",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOU2xEZFZoNFRZYXVhUnVqV2lDN2x2TlZPakc3SUtoOFhiREl4WkZGN0QxYWp0WEZPaWJra3V2ZV9XSmxTaDRRTWJBeS0wek95RkxwbkFGNGFwR3lOdFA1ZFl0THllaGFNWGt0QndkZkR6Q1lrMllUUWVQbFhwNHdHZ2duSkkyMVpDYXlLaVpjTTRjaFk1RFdV?oc=5",
@@ -264,19 +273,19 @@
       "verified": false
     },
     {
-      "id": "c0420919d53f31c0f5",
-      "name": "Gewinnen Sie Family-Tickets für den Weltcup in Adelboden - Plattform J",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9tdjRZakZoeXdVZ1pQWlpTTlpCLVY3S29WSmhDbmRwZXk0QzdxSm5vUmxHZ0dWZF9iMHN0M2phZ2dPQzZieDhhangtaWU1Z3NYTkow?oc=5",
-      "source": "Plattform J",
-      "language": "de",
+      "id": "7af923ab365de958d9",
+      "name": "Calendrier de l’Avent One FM, des cadeaux à gagner jusqu’à Noël - www.onefm.ch",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMmJacHY3U1NodWZmdVZYMG9lRjdHanFkUmNhaTRiZThaZlBQOW9UdGJ2Q3RoU1NTWUpqQ2RkMnVoazFMSFFVRS1xeVZUQnJ3RXI3Y0tCdXlOSXYyT2Q0QmxyU2YtbmdHRVhHUVU2dHBneW53c2loQ2tyenRZVU1zSXdaSE12Sl9tSmtEeTAtR1huZnB4SUE?oc=5",
+      "source": "www.onefm.ch",
+      "language": "fr",
       "published": "2026-12-07",
       "verified": false
     },
     {
-      "id": "6ba66fa6c990c9e217",
-      "name": "Glatttaler im Wert von 200 Franken gewinnen - Blick",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOWJldFY3d01kdG9XV1ZsYW5ER01sN1NaZXYwdnhBUmQzNDdjd1lKalB3NFloSVkxVzB3S3JybU41WW9rSVhlQUczSW1GWHpWRVNfbDVqZkNFU0Y0ZC1JV05GdHV4S2JGbHNWaS11N2JlbVZGbHNaOXhVMXIwWmlaVWZvd1ZydE9jbnJ1U25BMm15WDhtazhfZGM3cFYtczBCcnVz?oc=5",
-      "source": "Blick",
+      "id": "c0420919d53f31c0f5",
+      "name": "Gewinnen Sie Family-Tickets für den Weltcup in Adelboden - Plattform J",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9tdjRZakZoeXdVZ1pQWlpTTlpCLVY3S29WSmhDbmRwZXk0QzdxSm5vUmxHZ0dWZF9iMHN0M2phZ2dPQzZieDhhangtaWU1Z3NYTkow?oc=5",
+      "source": "Plattform J",
       "language": "de",
       "published": "2026-12-07",
       "verified": false
