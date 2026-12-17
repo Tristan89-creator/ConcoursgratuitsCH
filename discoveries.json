@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T03:55:51+00:00",
+  "updated": "2026-12-17T04:58:35+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
     {
@@ -79,6 +79,15 @@
       "name": "Concours: Gagnez l'un des 10 iPhone et recevez-le avant Noël - Blick",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPb3hsSXVvM25iTWljanllQTBoenNNWjdUOGp6NFFXcERqak41X21RT2hmNDgwc3pOUldyWlc5ekRtTFlIUWliU1lKWVR6Q203UVdpb0tULUVtbUViMVJBZ0g1LWxfanUzSVFCenFNaFR6S2NMZ2lRdWFMMHNXQXY3VDd6eVdsX0FKaVZjT3dYMHQ?oc=5",
       "source": "Blick",
+      "language": "fr",
+      "published": "2026-12-14",
+      "verified": false
+    },
+    {
+      "id": "d24b3f614c38e2e0d6",
+      "name": "Concours Calendrier de l'Avent CASIO - Gagnez des beaux cadeaux - Concours.ch",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNY3pQcDJlZ2tFX2JFT0JyNXRDdFd4UEVHTUhSSlVUUWtJLWFlbG94cDlrN19xM1l6d1UxWTBCVUdrT1RySE5TSENWTHUxZEU4WVh3UEFubm1KTTJaUmdjdmJiQkhYRHBxZjBSbk5YZG50M21OVVpLRjRvT3Jhd1owQzlUX1NWNk84dy13?oc=5",
+      "source": "Concours.ch",
       "language": "fr",
       "published": "2026-12-14",
       "verified": false
@@ -174,12 +183,30 @@
       "verified": false
     },
     {
+      "id": "dc3c4fd35aa13cf71b",
+      "name": "Heute zu gewinnen: 2 Einkaufsgutscheine von GGs Favorites - Zürioberland24: News vom Zürcher Oberland",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVFEwMlBoQ2ZvcGViTDdaNkdjQUZib0NuOGwtdkx1cWhlaHZiSTNwVDZYTTczQjdKd0FRS3FpbHluaTBzM0txaFF5dDJsak9jMFM4a2hOaWpKUHNpdFR6WWVjRUI3bHZFMXNGZzN4Z3lpQV9LYnk2eTFkcERWNVBPcUUxUGE0ZFJKb3FkTkhjQWRaTFNteEc1dDNBTDlaZ240TDBZblF3?oc=5",
+      "source": "Zürioberland24: News vom Zürcher Oberland",
+      "language": "de",
+      "published": "2026-12-09",
+      "verified": false
+    },
+    {
       "id": "8f21514f95b484fd3e",
       "name": "Gewinnen Sie Tickets für das Heimspiel des EHC Olten gegen die GDT Bellinzona - St. Galler Tagblatt",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNLUI2eVFRM1ZXcVpDT3JMRmpyNnlYRzhrdkhtdDhQLVBEbExWT1hBYm5MX1FiQ3hENno0MC1oVGJabkw1eUw1RHVXcHdySHUxakwzVVc1bjB0LXJOdDR5bDZmaERHX1ZkR0JXSWZQSmVfeVZZUUhGS1diREdiRVJBOFRNbGN2T0k5SlpDaFZtNnA1QUFTdTZmSmVjb0lmamg5LVluXy1RRnF1VUhWNm9FM19VWEdiUDVVNWZEMWg5SFByOG1KV0lwa2Jwa3hsdw?oc=5",
       "source": "St. Galler Tagblatt",
       "language": "de",
       "published": "2026-12-08",
+      "verified": false
+    },
+    {
+      "id": "7af923ab365de958d9",
+      "name": "Calendrier de l’Avent One FM, des cadeaux à gagner jusqu’à Noël - www.onefm.ch",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMmJacHY3U1NodWZmdVZYMG9lRjdHanFkUmNhaTRiZThaZlBQOW9UdGJ2Q3RoU1NTWUpqQ2RkMnVoazFMSFFVRS1xeVZUQnJ3RXI3Y0tCdXlOSXYyT2Q0QmxyU2YtbmdHRVhHUVU2dHBneW53c2loQ2tyenRZVU1zSXdaSE12Sl9tSmtEeTAtR1huZnB4SUE?oc=5",
+      "source": "www.onefm.ch",
+      "language": "fr",
+      "published": "2026-12-07",
       "verified": false
     },
     {
@@ -237,15 +264,6 @@
       "verified": false
     },
     {
-      "id": "261f7cabd42fba3524",
-      "name": "Le jeu concours - Maître Macaron",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBkajN5NmtYbjR5MDFQRUdMbnJJYWc4eVJnTkFTck4xNlZxemNkTWgxczRpdEIwb0JVTG9RNE1iNjBLQ2dDc3VhbA?oc=5",
-      "source": "Maître Macaron",
-      "language": "fr",
-      "published": "2026-12-01",
-      "verified": false
-    },
-    {
       "id": "b20060ebca272f0304",
       "name": "Tickets für den Famigros-Tag im Europa-Park 2027 gewinnen! - www.migros.ch",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1mRENPdnYyNTZxQUNyUms2YXBoczdGZlJwaVVaaWQ0Sjh4bDNYYWJ3WDhudTA4cHMxcXdSNnBQTUc1dUNzLUZNQzdfUk1lOEw3NDZNd1c0TFZMVFhGV1BjS2V3dDFmcTI2?oc=5",
@@ -264,20 +282,11 @@
       "verified": false
     },
     {
-      "id": "d9fac092d002bfb78c",
-      "name": "Wettbewerb: Preise für 3690 Franken zu gewinnen! - AUTO&Wirtschaft",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNHNsMkR2cHZ0ZHRfM0hBZnh2bHdDX2tGbmxOb3hkV3VsZHV0Q1ZYekF6aF9FN1liS0tSdUJsLUZUSTNlRDAzTmFPTXlOVnFERDAtM2QyeFk5WnM2UkVfRmxLc2FZMC1PSG14QnBnNWc3N0Z3UnRPTWVaTW5ObXFmNmpRRVMtT00?oc=5",
-      "source": "AUTO&Wirtschaft",
-      "language": "de",
-      "published": "2026-11-30",
-      "verified": false
-    },
-    {
-      "id": "8856b2ca957612d63b",
-      "name": "Beim PCtipp-Adventskalender 2026 mitmachen und viele coole Preise gewinnen - PCtipp",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUUs0X0RLOFVfd0N3bGV6NGtwQ0xGdkQ5QUxXUFRsMW9qenBTRWdqOXlROXhHYlR5Qy1CM29RMk9obG1jQ1cxVGlqSlJFcF9QdlVRd3RaTHl2cFA2SXpNZ0lzNVZtY00wQmRwQkRtZVRpcnBsT0hWdkQ4Skg2UW54YURCby1JVVhfR0VnWlZBclFYLUd1SWZWNw?oc=5",
-      "source": "PCtipp",
-      "language": "de",
+      "id": "f27d13d125fa8ec21a",
+      "name": "Le grand concours de Noël : 24 cadeaux à gagner ! - Terre&Nature",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQl9idHpFMDFZeU1DaXdfWTI1ZDNzWTJ0OFRFRjU2el9yLWd6X3Z4by12b1JHZF9BU0tXazdXenFTb2RlRGUxSUlIZ3ByVFA0RnNUVzl6SzJjTHZqUHVwLUZaUUlQbkY2Rm5mcUdfNFE0Q3pYdkVwVV9MVGxmRlAyNWd0amU5VzVwLXc?oc=5",
+      "source": "Terre&Nature",
+      "language": "fr",
       "published": "2026-11-30",
       "verified": false
     },
@@ -295,6 +304,15 @@
       "name": "J Gewinnspiel - Jetzt VIP-Party-Tickets für die Stadtgeflüster-Party im Kursaal gewinnen - Plattform J",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBoR1lxNm5sZmNGOGw4dUY4eDNhVVJJbGduZWFPbEFReEJiMXN4Z2o2SGw0aUc1ZkpmWFNnYVIya1NON3dKQVpGODRHaFM1UXhWeDJB?oc=5",
       "source": "Plattform J",
+      "language": "de",
+      "published": "2026-11-30",
+      "verified": false
+    },
+    {
+      "id": "8856b2ca957612d63b",
+      "name": "Beim PCtipp-Adventskalender 2026 mitmachen und viele coole Preise gewinnen - PCtipp",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUUs0X0RLOFVfd0N3bGV6NGtwQ0xGdkQ5QUxXUFRsMW9qenBTRWdqOXlROXhHYlR5Qy1CM29RMk9obG1jQ1cxVGlqSlJFcF9QdlVRd3RaTHl2cFA2SXpNZ0lzNVZtY00wQmRwQkRtZVRpcnBsT0hWdkQ4Skg2UW54YURCby1JVVhfR0VnWlZBclFYLUd1SWZWNw?oc=5",
+      "source": "PCtipp",
       "language": "de",
       "published": "2026-11-30",
       "verified": false
