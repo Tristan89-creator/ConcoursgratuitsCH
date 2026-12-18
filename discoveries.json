@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T13:10:26+00:00",
+  "updated": "2026-12-18T14:03:05+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
     {
@@ -174,19 +174,19 @@
       "verified": false
     },
     {
-      "id": "7859d385e0aa283827",
-      "name": "Spielspass zu gewinnen! - www.bote.ch",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOS19IOExhZFJ5bXNrQ1lQSWpTTTJIWFh5ZUR2XzVSUGZVcElZYXVwTnlhQUQ1U0RwaTJYNUJzM1pfZXJkWGFPRy1Md0tEeXJueUhPaEZMNFlPaklFNFk0N1ROUEFjMWVRd3VjUVh2WndOcVFNeU5xSV9VUlZVQ1ExdFVKeDFGVGlZQlFHamNrTFhvY3pfcjZfcHoybTBiZ0k?oc=5",
-      "source": "www.bote.ch",
+      "id": "770810dc57ce189d1b",
+      "name": "Das Buch «Endlich Frieden am Hof» gewinnen - BauernZeitung",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOU2xEZFZoNFRZYXVhUnVqV2lDN2x2TlZPakc3SUtoOFhiREl4WkZGN0QxYWp0WEZPaWJra3V2ZV9XSmxTaDRRTWJBeS0wek95RkxwbkFGNGFwR3lOdFA1ZFl0THllaGFNWGt0QndkZkR6Q1lrMllUUWVQbFhwNHdHZ2duSkkyMVpDYXlLaVpjTTRjaFk1RFdV?oc=5",
+      "source": "BauernZeitung",
       "language": "de",
       "published": "2026-12-14",
       "verified": false
     },
     {
-      "id": "770810dc57ce189d1b",
-      "name": "Das Buch «Endlich Frieden am Hof» gewinnen - BauernZeitung",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOU2xEZFZoNFRZYXVhUnVqV2lDN2x2TlZPakc3SUtoOFhiREl4WkZGN0QxYWp0WEZPaWJra3V2ZV9XSmxTaDRRTWJBeS0wek95RkxwbkFGNGFwR3lOdFA1ZFl0THllaGFNWGt0QndkZkR6Q1lrMllUUWVQbFhwNHdHZ2duSkkyMVpDYXlLaVpjTTRjaFk1RFdV?oc=5",
-      "source": "BauernZeitung",
+      "id": "7859d385e0aa283827",
+      "name": "Spielspass zu gewinnen! - www.bote.ch",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOS19IOExhZFJ5bXNrQ1lQSWpTTTJIWFh5ZUR2XzVSUGZVcElZYXVwTnlhQUQ1U0RwaTJYNUJzM1pfZXJkWGFPRy1Md0tEeXJueUhPaEZMNFlPaklFNFk0N1ROUEFjMWVRd3VjUVh2WndOcVFNeU5xSV9VUlZVQ1ExdFVKeDFGVGlZQlFHamNrTFhvY3pfcjZfcHoybTBiZ0k?oc=5",
+      "source": "www.bote.ch",
       "language": "de",
       "published": "2026-12-14",
       "verified": false
@@ -394,6 +394,15 @@
       "name": "«Mit diesem Erfolg haben wir nicht gerechnet»: Zürcher Geigenbauer gewinnen in Cleveland zweimal Doppelgold - 20 Minuten",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObTdiMUVkVlljMGJid0FBUi02UDRDVkVhOEo5NjBVNVZ5MEQ1UDFpYm5KZ2pBWGEyeVhqNFhqa1hMWlY0SUdMT0JNWHhhQlJBN1hnaVRmTXJ0Qjh1VFFKaGxnUS1GRi1TeXhLVUt3Tk1iQi11TEVIVmt6Tkc4dHNZRU1kdUhCSlJ4NzNiOGJ5dC1FRmU0WkdIak1DWmNGd2thTUhDUnhQT1lIUTQ?oc=5",
       "source": "20 Minuten",
+      "language": "de",
+      "published": "2026-11-30",
+      "verified": false
+    },
+    {
+      "id": "b8fa0881fe270a7671",
+      "name": "Zürich: Junge Musiktalente gewinnen den MKZ Förderpreis Klassik - Nau.ch",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNenRvYWpkREk0SzViS3B6NU1UcG9JRndzZ3hZamRjN1dhS3BWWHp1VDU1dk15YWlIUTV6dllaR25oTmxIcGQzYWZGQXFkSXdxRC1pRUx2TFVlVHpoOVlfaUxhV2RlYmRxeVVpYzF3MXl4X0FSaG5pMDdqTjU4WWZNMHZxWC1Ua0xuZ0thYlNneUFjdnNqbDVkU1ZwemxDSGVDbGZn?oc=5",
+      "source": "Nau.ch",
       "language": "de",
       "published": "2026-11-30",
       "verified": false
