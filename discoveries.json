@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T23:45:01+00:00",
+  "updated": "2026-12-18T01:16:47+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
     {
@@ -129,6 +129,15 @@
       "verified": false
     },
     {
+      "id": "c10fc9156e113d2698",
+      "name": "Gagnez vos places pour le derby entre le GSHC et Fribourg-Gottéron! - Radio Lac",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbU1NZzB6bnFncFNnU2lDS2U5VHdZbkZVM3F3X2w3b3QtSmlheUw5TTdESkowY3ZxOExQY0hDbWdKUFNkNDVYZTBZTnh0eUNaa25NRlRoQUxpb2x0MnRnTjNiQUJtSjBNUEJyWjlVRWNodHgxaEhINDQ0eUZydDFRU2kyV215aXR0WDNOajN6amx2UFl0YkMwX0VJUEtBNmUxdUE?oc=5",
+      "source": "Radio Lac",
+      "language": "fr",
+      "published": "2026-12-14",
+      "verified": false
+    },
+    {
       "id": "926d58b0394f3bb806",
       "name": "Concours: Gagnez l'un des 10 iPhone et recevez-le avant Noël - Blick",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPb3hsSXVvM25iTWljanllQTBoenNNWjdUOGp6NFFXcERqak41X21RT2hmNDgwc3pOUldyWlc5ekRtTFlIUWliU1lKWVR6Q203UVdpb0tULUVtbUViMVJBZ0g1LWxfanUzSVFCenFNaFR6S2NMZ2lRdWFMMHNXQXY3VDd6eVdsX0FKaVZjT3dYMHQ?oc=5",
@@ -183,15 +192,6 @@
       "verified": false
     },
     {
-      "id": "745a7fd7bdd5537e16",
-      "name": "Miles & More Weihnachtsgewinnspiel 2026 – Lufthansa-Fluggutscheine im Wert von je 5.000 Euro - meilenoptimieren",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5PSUZYUFZzRHk0S18yN1d4cUlaSzJQQ09aaVZnNUQ3anVtWGNQam9LQlhtdVA3bFVnUHl6Sm1YU0xscnBYVk0zaUR3Mi16VHJRNFl5ems1OUctQjJZTUFkUDFhNnFxV0U?oc=5",
-      "source": "meilenoptimieren",
-      "language": "de",
-      "published": "2026-12-13",
-      "verified": false
-    },
-    {
       "id": "0d47bfd351863c23bb",
       "name": "Zuschauer-Wettbewerb «Ski Alpin Weltcup» Saison 2026/2027 - SRF",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNnItNnB4SGRXaHN1blBpMjlEY3U2QWRlQVhybm8yZWdsY1B3amhLRWlFVllwamtVcjRwTEJKWkpxSk5jZ1o0cGNnZnhwZFJlVDktOWNaMGNIdWtvMnFSRWtXSUtMMF9YcC05ektQV3NKUUdEQmItdklqeG13UzNUQnBybGIwNUktUmJURkx1YWhFYzFKV3V3REs1bHFwVVRGTWZHeWxFSG1PLUlJ?oc=5",
@@ -216,15 +216,6 @@
       "source": "ProXCskiing",
       "language": "de",
       "published": "2026-12-11",
-      "verified": false
-    },
-    {
-      "id": "dc3c4fd35aa13cf71b",
-      "name": "Heute zu gewinnen: 2 Einkaufsgutscheine von GGs Favorites - Zürioberland24: News vom Zürcher Oberland",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVFEwMlBoQ2ZvcGViTDdaNkdjQUZib0NuOGwtdkx1cWhlaHZiSTNwVDZYTTczQjdKd0FRS3FpbHluaTBzM0txaFF5dDJsak9jMFM4a2hOaWpKUHNpdFR6WWVjRUI3bHZFMXNGZzN4Z3lpQV9LYnk2eTFkcERWNVBPcUUxUGE0ZFJKb3FkTkhjQWRaTFNteEc1dDNBTDlaZ240TDBZblF3?oc=5",
-      "source": "Zürioberland24: News vom Zürcher Oberland",
-      "language": "de",
-      "published": "2026-12-09",
       "verified": false
     },
     {
@@ -336,10 +327,10 @@
       "verified": false
     },
     {
-      "id": "30cc0564e0b06fd659",
-      "name": "Wettbewerbe beim «Bock» - Schaffhausen24",
+      "id": "f4dcf6cff9732fb37f",
+      "name": "Wettbewerbe beim «Bock» - Schaffhauser Bock",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1TcDYycGRIVHZxR2VWem9WNl9oaTNkT1FyNE53OWFIR1dXU252TGxPR1hMS1BvNmhfQ20teVBXaFhEU1hwOEdrcnJsdlVHQV9KZExLRzJ1SmUzZE9abTlEc3g2bUh4Q1BLaGdUWGg4S1Y?oc=5",
-      "source": "Schaffhausen24",
+      "source": "Schaffhauser Bock",
       "language": "de",
       "published": "2026-12-01",
       "verified": false
@@ -381,10 +372,10 @@
       "verified": false
     },
     {
-      "id": "f9a96458ed706ec6ce",
-      "name": "Zürich: Junge Musiktalente gewinnen den MKZ Förderpreis Klassik - Nau",
+      "id": "b8fa0881fe270a7671",
+      "name": "Zürich: Junge Musiktalente gewinnen den MKZ Förderpreis Klassik - Nau.ch",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNenRvYWpkREk0SzViS3B6NU1UcG9JRndzZ3hZamRjN1dhS3BWWHp1VDU1dk15YWlIUTV6dllaR25oTmxIcGQzYWZGQXFkSXdxRC1pRUx2TFVlVHpoOVlfaUxhV2RlYmRxeVVpYzF3MXl4X0FSaG5pMDdqTjU4WWZNMHZxWC1Ua0xuZ0thYlNneUFjdnNqbDVkU1ZwemxDSGVDbGZn?oc=5",
-      "source": "Nau",
+      "source": "Nau.ch",
       "language": "de",
       "published": "2026-11-30",
       "verified": false
@@ -432,15 +423,6 @@
       "source": "Basler Zeitung",
       "language": "de",
       "published": "2026-11-24",
-      "verified": false
-    },
-    {
-      "id": "28feecf57d507483b0",
-      "name": "Concours Faites le plein de Sport chez Décathlon 1000$ à Gagner avec Salut Bonjour! - Concours du Jour",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZUl0YnkydnR6Y3h2Z1lQZFcwQWkycjVHMkRTYUJvRlpBNVF5WlpwVW5hVV9pU3RUTUdaNTROYmd2ZTE4bTR0V0JhY0NwVW9JZ1JaZldSNkRxQ2RkaTJrNV9VZGhPV3dEOF9FRWpLbExVX0JFbDQzakRQOHVfSWNLRldwcGtDSW9NX3JPcU5SNktqVmE0ZkVYa1QwcFR1S1EyQUpQMTRqbVRPSkdhRGFqdUg3OA?oc=5",
-      "source": "Concours du Jour",
-      "language": "fr",
-      "published": "2026-11-23",
       "verified": false
     },
     {
