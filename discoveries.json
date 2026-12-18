@@ -1,14 +1,23 @@
 {
-  "updated": "2026-12-18T07:22:15+00:00",
+  "updated": "2026-12-18T09:01:38+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
     {
-      "id": "840feb7d05a1e12bf7",
-      "name": "Et si votre café crème du matin portait la signature d'un chef 19 points? Deux coffrets Nespresso à gagner! - www.gaultmillau.ch",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdXZ4bGo1VG4zbXkwemNKWTJySklBSXJlUWgtT3ZhVkY1Tmc1dnUyUUEzTXNFYWQydXFTVzgyQ25kQkF5dWNDeHBvSmNKcmhLc3JlLW5KWk5YWG9PSlItSnExR2dCN3l6WGFXZmdlMTczSFctX3ZqenU0dXVqb0VhZkhidGJOM09UNjdla0tLQWtraHBOampLeXVUMDM5dFAyNWRXXzBLUk5odDBO?oc=5",
-      "source": "www.gaultmillau.ch",
+      "id": "e290fb7619e90059b8",
+      "name": "Calendrier de l’Avent – 18 décembre : Gagnez un bon Migros de 50 CHF ! - Avantages Familles",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUldyUDMtdnBBM2xkOVZUYy0wVEx0OEI3T0JQUG1qRmp5QWZyRjJPRnp6YVR3R1NEdWQ1QkIweGkybmViaWxoUTRfUWxXenBLbzVoRm5xRFRCYVFBcjBPekpIcllIcnVscmFZd242Q2xJSjJqMFhRVkU4QkhSN1F0LUc3eHNBWHZTbE03cEdiX0x4NEpDLVdUckpWRjdPbnB0ZXg4eUtn?oc=5",
+      "source": "Avantages Familles",
       "language": "fr",
-      "published": "2026-12-17",
+      "published": "2026-12-18",
+      "verified": false
+    },
+    {
+      "id": "5c7c7ae1348e1828de",
+      "name": "Heute zu gewinnen: Ein Set für die kalte Jahreszeit - Zürioberland24: News vom Zürcher Oberland",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYnVSZFpNNWRQTHdZeExnejZLYnVxMU1xLVZ0QWsyQzhGbDUtMms0SWxaUVRqcEMzTldEUzNpWUFuT0hIYWQtLUpXdXJIMk4yUF9WT0p6MElyLXZ1alRPTU5MMlZUZWZ3YzNMZkdJZEZFTm1vZkV1bmg0NFJydTN3aHBKVHZ0bjRiYXJJaEhJX1VuRUNDUFVqcTR3?oc=5",
+      "source": "Zürioberland24: News vom Zürcher Oberland",
+      "language": "de",
+      "published": "2026-12-18",
       "verified": false
     },
     {
@@ -219,6 +228,15 @@
       "verified": false
     },
     {
+      "id": "dc3c4fd35aa13cf71b",
+      "name": "Heute zu gewinnen: 2 Einkaufsgutscheine von GGs Favorites - Zürioberland24: News vom Zürcher Oberland",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVFEwMlBoQ2ZvcGViTDdaNkdjQUZib0NuOGwtdkx1cWhlaHZiSTNwVDZYTTczQjdKd0FRS3FpbHluaTBzM0txaFF5dDJsak9jMFM4a2hOaWpKUHNpdFR6WWVjRUI3bHZFMXNGZzN4Z3lpQV9LYnk2eTFkcERWNVBPcUUxUGE0ZFJKb3FkTkhjQWRaTFNteEc1dDNBTDlaZ240TDBZblF3?oc=5",
+      "source": "Zürioberland24: News vom Zürcher Oberland",
+      "language": "de",
+      "published": "2026-12-09",
+      "verified": false
+    },
+    {
       "id": "02a4230e21503c68a4",
       "name": "«La force du Concours hippique de Genève, c’est de réunir les Romands» - Tribune de Genève",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOREFaUXRnckt1dU1VSV9ORl9tRUwwZXRFbFM0VjZlaF9mVUxSWE1GZ0lhSmZ1UGFuTWxtbEVGVmQxMlJ6ekdzaUgybGI5MjdocWlOa3JpSmlJb2luTE50Mm8wX1F3VlhnM0FXeWpVY1c4YTlUVi1oc1k0RzJKNHhuR2VNcE54X2d2QlQ2Vw?oc=5",
@@ -315,6 +333,15 @@
       "source": "animalia.ch",
       "language": "fr",
       "published": "2026-12-02",
+      "verified": false
+    },
+    {
+      "id": "cc219a8ac8c6e3afce",
+      "name": "Un noël magique, avec à la clef, une voiture à gagner ! - Le Câro Bulle",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4zRUEtQUEtMHZmZWExYzdVbzdnRlpHcnV5Y2czLWFNRVJKd3JhUldBT1NBRUI0YmdZX2w2S094V2tfWlZfalJKYlc0c1pyRlFWZmpEV3ZyNUJfSzF2b2xIZ1BycURHQQ?oc=5",
+      "source": "Le Câro Bulle",
+      "language": "fr",
+      "published": "2026-12-01",
       "verified": false
     },
     {
@@ -435,10 +462,10 @@
       "verified": false
     },
     {
-      "id": "cc219a8ac8c6e3afce",
-      "name": "Un noël magique, avec à la clef, une voiture à gagner ! - Le Câro Bulle",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4zRUEtQUEtMHZmZWExYzdVbzdnRlpHcnV5Y2czLWFNRVJKd3JhUldBT1NBRUI0YmdZX2w2S094V2tfWlZfalJKYlc0c1pyRlFWZmpEV3ZyNUJfSzF2b2xIZ1BycURHQQ?oc=5",
-      "source": "Le Câro Bulle",
+      "id": "beeaecc38df4179993",
+      "name": "Calendrier de l’Avent 2026, 25 jours de cadeaux à gagner - Socialize Magazine",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOaWRkSjBZSTVRR1RXOU02SElpalRaVWFsZmU0RFRRR3V6Q2pXVkh3aGwzNUNoTTlXYWRGbkViaUZaNjlRajNWOGJmSjIzOFFBZ3BnRm9XaFlRckZ0dXFhd1E3ckxoY3Qwc1R3QkYya1Q0TFQzQm9wdm1RWmloeDlHYXhZemtKMXpuYmd4dVRpNA?oc=5",
+      "source": "Socialize Magazine",
       "language": "fr",
       "published": "2026-11-23",
       "verified": false
@@ -498,21 +525,12 @@
       "verified": false
     },
     {
-      "id": "aee9f749232b4d9421",
-      "name": "Weihnachts-Malwettbewerb – Mitmachen und tolle Preise gewinnen! - www.bote.ch",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNY0RDQ3VlTERUMldKb09pREFUWHRVbWxSS3IyRDM1Z0FjLWlRSG5DYXdSRU5DeXlEdEdnVmNpVk1GRExqb1QxZFVQOW1wNmk1dTNmdVlKd0tmV3gyU0l1MjdfMVM2UVQxSzJjTk0yVmdZZ195R050R1IzYjhwUDdyX09kT2lScHpLVzRjN0lud0Y2V2tUZUhJa3JZeVF4WUtreEc4eXlQM0ZJRWx5eGt5U2RkOEpKVHpNaFFxNEVidXBNSFRzbWdiT3lwbV9saW5naWc?oc=5",
-      "source": "www.bote.ch",
-      "language": "de",
-      "published": "2026-11-18",
-      "verified": false
-    },
-    {
-      "id": "d52a4e6a7d9deb4be4",
-      "name": "Internationaler Nachwuchs-Kochwettbewerb: Die Schweiz räumt ab! - Gault Millau",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQd183bm5UNW8tSlJtdU1PQ1AzYnppTng3VWZLWUdvS1hoaUZSeDFOUjFGWkFieGR4a3dvQl83Vl9nRWlqLVJHenMxQ3JNS0tQR19MS1dHNkdsYmRQN3Noc29CU2VQQlVXMktxUlBhMkRDX2JLNDdYRjhiZWRQeE9CNE15azdKcng0OEpQZg?oc=5",
-      "source": "Gault Millau",
-      "language": "de",
-      "published": "2026-11-18",
+      "id": "12b5413d7a288bd652",
+      "name": "*TERMINÉ*Un calendrier de l’Avent 100% genevois à gagner sur Radio Lac! - Radio Lac",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTnZYMlNmYzRKSHYteV91eDhvRllXYnR1ZUVlYmRWREdUTkFpN1NVRm9ZTkVZd1ZNMkxERy1nelFXdnZtTWh0a3FpUkdrZGxMU3QtVGV0RXZnSzZKMW52a0prSnpadUZTRHlSYkNvY0owM2dENFAtbEdzQ3pLSVRoWmMxUFhmRU1KeHQyQlU5VW81emhtcVE3YmtEeEdrV3dyWUFnMg?oc=5",
+      "source": "Radio Lac",
+      "language": "fr",
+      "published": "2026-11-20",
       "verified": false
     },
     {
