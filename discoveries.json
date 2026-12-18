@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T04:59:05+00:00",
+  "updated": "2026-12-18T05:54:42+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
     {
@@ -306,6 +306,15 @@
       "source": "NeoTeo",
       "language": "de",
       "published": "2026-12-04",
+      "verified": false
+    },
+    {
+      "id": "165b83724f20d343fb",
+      "name": "Concours de Noël - animalia.ch",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE52aXBMVzc2S1JKXzNvMWpKUmhfLUw0Q1ZPbEFlY0hGaG1JNWlYaDZadHpya2ZZNlp0bEJ1OUJKUy03R2R1T3VXMFlJZWpkbjBRaTQtMHFhYzI?oc=5",
+      "source": "animalia.ch",
+      "language": "fr",
+      "published": "2026-12-02",
       "verified": false
     },
     {
