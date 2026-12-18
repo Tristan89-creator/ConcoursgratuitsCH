@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T21:49:21+00:00",
+  "updated": "2026-12-18T22:47:54+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
     {
@@ -12,11 +12,20 @@
       "verified": false
     },
     {
-      "id": "80eb39172ffc9e7052",
-      "name": "Des cartes cadeaux Migros à gagner | Famigros - migros.ch",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9lM2gtQ1ZvWU5GMGx4UGJUTjl5ci12a1VmTUlpU2llS3ZxTTVnbDZvWmpGMUVSdmFWTGdfX29COHhPSHNmRmRuaGFhYXdBMVBmQ2xxR2JTU0dNck5iTjd5VXJ0cl9MX19OcWxWeEhoMFMzc1ZCUk5laGZ3?oc=5",
-      "source": "migros.ch",
+      "id": "48a8aecda09ae9608a",
+      "name": "Concours : gagne un coffret de soins Tatcha - Wiamedia",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBQYlN4aGUwaHI4bld2YU1mZ3ozbDJXYkJFNkc5d3FqVVpoZzcxR2NrUG9QQ3JEbDFwbDFVRnc0WEgtaVY5SWFXR2xrMFY4WHB3SlR4U056UzU1b0ZSNy1RcURzSmpqNTl6UFktMXlPaVhaazlqZlpMbA?oc=5",
+      "source": "Wiamedia",
       "language": "fr",
+      "published": "2026-12-18",
+      "verified": false
+    },
+    {
+      "id": "28e3a5a52da01f3cbb",
+      "name": "Zürcher Geigenbauer gewinnen international Gold - SRF",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPYjBDMXdpVm1RZW1GRVlRQTVOdjRQS0xPalRraTVJQUNObl9KaXd5ZzF6bFEzYTBPdUkyZk9EeTR0WUYxcFhZTnBrcWVHdjdKV3I2WU03b1p4MkhubUhWc2U3TjhUdUNlX0dRNW5DYnNfcXNQQ1ZGVEFkeFFmVTE3c0lNcW1POFl1ZnpmZWZSYmREVkpTNlE?oc=5",
+      "source": "SRF",
+      "language": "de",
       "published": "2026-12-18",
       "verified": false
     },
@@ -61,6 +70,15 @@
       "name": "EVZ vs. SC Bern: Stehplatz-Tickets zu gewinnen - St. Galler Tagblatt",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeVhuVTVKM01hSmljRUJsUnVUQzJ0ZWRrYXhWRVZQUEpPZEtDWFFtTmpnUUc2UGtPWkpCdFdaeHB6TS1pRnZTT0oyT0dtWDJCcTRaZVBPMkZicUNKVTRLWXFQemNqRlEtRTFkQk9aOFJCdW1CNmpwUUt3MWdfMXcxdXpjS29haHZ2bmJwOTlGZWZ2ZDdyY2p3c25hakt2VENRQUxBVE5XMU15bzJ6?oc=5",
       "source": "St. Galler Tagblatt",
+      "language": "de",
+      "published": "2026-12-17",
+      "verified": false
+    },
+    {
+      "id": "65dcf8c78322e4fd68",
+      "name": "Heute zu gewinnen: Übernachtung auf dem Atzmännig - Zürioberland24: News vom Zürcher Oberland",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMU9SNHRqRlJfSlRPRDBXdUhoMkozbkRNcEZZeElXWm9SdVlZWGQ3LVVpTGFMdk85YW8xd0d0VU41Rm5ZOTFIa3hBbk1ISWgybnZJLUdodE5jWDRYemhZSGdvVDFuWWo0SEV3SUFDek13T3FjNXR4ZXdKYUR3RmpMMEc2R214ZWV1WTA3TTU0YTdpVGlPX2RnSg?oc=5",
+      "source": "Zürioberland24: News vom Zürcher Oberland",
       "language": "de",
       "published": "2026-12-17",
       "verified": false
@@ -133,15 +151,6 @@
       "name": "Gewinnen Sie Tickets für einen Chomedy-Abend mit Judith Bach und Les Papillons - Luzerner Zeitung",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQ0w5YXB3dGVzMnA1R1A0X3hsMFZ2N1JvZ01vQVlnMWNINXBXWFJXdEVJYWhNbkgycFRaUGdBX1B1eVpYbWxrSjhLRG1JYzJxLWl5aWZWeVMzRHpqMHRDSXlTRFBBeUVuc0F4cVB3Nl84WlQzUzMzc0NmUGFwNXo2YnV3MEU5cVU?oc=5",
       "source": "Luzerner Zeitung",
-      "language": "de",
-      "published": "2026-12-15",
-      "verified": false
-    },
-    {
-      "id": "65dcf8c78322e4fd68",
-      "name": "Heute zu gewinnen: Übernachtung auf dem Atzmännig - Zürioberland24: News vom Zürcher Oberland",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMU9SNHRqRlJfSlRPRDBXdUhoMkozbkRNcEZZeElXWm9SdVlZWGQ3LVVpTGFMdk85YW8xd0d0VU41Rm5ZOTFIa3hBbk1ISWgybnZJLUdodE5jWDRYemhZSGdvVDFuWWo0SEV3SUFDek13T3FjNXR4ZXdKYUR3RmpMMEc2R214ZWV1WTA3TTU0YTdpVGlPX2RnSg?oc=5",
-      "source": "Zürioberland24: News vom Zürcher Oberland",
       "language": "de",
       "published": "2026-12-15",
       "verified": false
@@ -351,15 +360,6 @@
       "source": "Schaffhauser Bock",
       "language": "de",
       "published": "2026-12-01",
-      "verified": false
-    },
-    {
-      "id": "f27d13d125fa8ec21a",
-      "name": "Le grand concours de Noël : 24 cadeaux à gagner ! - Terre&Nature",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQl9idHpFMDFZeU1DaXdfWTI1ZDNzWTJ0OFRFRjU2el9yLWd6X3Z4by12b1JHZF9BU0tXazdXenFTb2RlRGUxSUlIZ3ByVFA0RnNUVzl6SzJjTHZqUHVwLUZaUUlQbkY2Rm5mcUdfNFE0Q3pYdkVwVV9MVGxmRlAyNWd0amU5VzVwLXc?oc=5",
-      "source": "Terre&Nature",
-      "language": "fr",
-      "published": "2026-11-30",
       "verified": false
     },
     {
