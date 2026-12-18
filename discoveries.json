@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T11:53:24+00:00",
+  "updated": "2026-12-18T13:10:26+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
     {
@@ -9,6 +9,15 @@
       "source": "Zürioberland24: News vom Zürcher Oberland",
       "language": "de",
       "published": "2026-12-18",
+      "verified": false
+    },
+    {
+      "id": "840feb7d05a1e12bf7",
+      "name": "Et si votre café crème du matin portait la signature d'un chef 19 points? Deux coffrets Nespresso à gagner! - www.gaultmillau.ch",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdXZ4bGo1VG4zbXkwemNKWTJySklBSXJlUWgtT3ZhVkY1Tmc1dnUyUUEzTXNFYWQydXFTVzgyQ25kQkF5dWNDeHBvSmNKcmhLc3JlLW5KWk5YWG9PSlItSnExR2dCN3l6WGFXZmdlMTczSFctX3ZqenU0dXVqb0VhZkhidGJOM09UNjdla0tLQWtraHBOampLeXVUMDM5dFAyNWRXXzBLUk5odDBO?oc=5",
+      "source": "www.gaultmillau.ch",
+      "language": "fr",
+      "published": "2026-12-17",
       "verified": false
     },
     {
@@ -336,6 +345,15 @@
       "verified": false
     },
     {
+      "id": "261f7cabd42fba3524",
+      "name": "Le jeu concours - Maître Macaron",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBkajN5NmtYbjR5MDFQRUdMbnJJYWc4eVJnTkFTck4xNlZxemNkTWgxczRpdEIwb0JVTG9RNE1iNjBLQ2dDc3VhbA?oc=5",
+      "source": "Maître Macaron",
+      "language": "fr",
+      "published": "2026-12-01",
+      "verified": false
+    },
+    {
       "id": "b20060ebca272f0304",
       "name": "Tickets für den Famigros-Tag im Europa-Park 2027 gewinnen! - www.migros.ch",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1mRENPdnYyNTZxQUNyUms2YXBoczdGZlJwaVVaaWQ0Sjh4bDNYYWJ3WDhudTA4cHMxcXdSNnBQTUc1dUNzLUZNQzdfUk1lOEw3NDZNd1c0TFZMVFhGV1BjS2V3dDFmcTI2?oc=5",
@@ -385,15 +403,6 @@
       "name": "J Gewinnspiel - Jetzt VIP-Party-Tickets für die Stadtgeflüster-Party im Kursaal gewinnen - Plattform J",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBoR1lxNm5sZmNGOGw4dUY4eDNhVVJJbGduZWFPbEFReEJiMXN4Z2o2SGw0aUc1ZkpmWFNnYVIya1NON3dKQVpGODRHaFM1UXhWeDJB?oc=5",
       "source": "Plattform J",
-      "language": "de",
-      "published": "2026-11-30",
-      "verified": false
-    },
-    {
-      "id": "b8fa0881fe270a7671",
-      "name": "Zürich: Junge Musiktalente gewinnen den MKZ Förderpreis Klassik - Nau.ch",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNenRvYWpkREk0SzViS3B6NU1UcG9JRndzZ3hZamRjN1dhS3BWWHp1VDU1dk15YWlIUTV6dllaR25oTmxIcGQzYWZGQXFkSXdxRC1pRUx2TFVlVHpoOVlfaUxhV2RlYmRxeVVpYzF3MXl4X0FSaG5pMDdqTjU4WWZNMHZxWC1Ua0xuZ0thYlNneUFjdnNqbDVkU1ZwemxDSGVDbGZn?oc=5",
-      "source": "Nau.ch",
       "language": "de",
       "published": "2026-11-30",
       "verified": false
@@ -484,15 +493,6 @@
       "name": "Au Concours de Genève, Unsuk Chin porte un regard sur les nouvelles générations - Classicagenda",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNS3ZlUi1tOW9vMldxb3loaDVpY29SZ3JKUVFMLUwyb04td05RY00wMEFiakdlaEZScG42bVNYRjQ1aVpfYS1VMHNadnBZNHdIbi1HNDdJSm45V2o5eVdnY2I4ZlFtaDdSSGY4bDJGcEpKd2RHMmk3bDlGTFF0YXk0SnlpSzdnZDR1c0ZhZS1OdkpWMXltOGNzU3dnTXUycVFhX1FTUGhCYw?oc=5",
       "source": "Classicagenda",
-      "language": "fr",
-      "published": "2026-11-20",
-      "verified": false
-    },
-    {
-      "id": "ee7abcde861e0973a6",
-      "name": "CONCOURS de l’avent - Avenches Tattoo",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9PbVJvVzA4RW5QTG5SNG1MaU9LZVB1WXBJcnlGaG96WDgtLUJzTmRjVllmSnVnX05fc2lXc05KUWw2eG1ncU1WVkYtYw?oc=5",
-      "source": "Avenches Tattoo",
       "language": "fr",
       "published": "2026-11-20",
       "verified": false
