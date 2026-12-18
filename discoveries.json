@@ -1,16 +1,7 @@
 {
-  "updated": "2026-12-18T01:16:47+00:00",
+  "updated": "2026-12-18T02:05:24+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
-    {
-      "id": "840feb7d05a1e12bf7",
-      "name": "Et si votre café crème du matin portait la signature d'un chef 19 points? Deux coffrets Nespresso à gagner! - www.gaultmillau.ch",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdXZ4bGo1VG4zbXkwemNKWTJySklBSXJlUWgtT3ZhVkY1Tmc1dnUyUUEzTXNFYWQydXFTVzgyQ25kQkF5dWNDeHBvSmNKcmhLc3JlLW5KWk5YWG9PSlItSnExR2dCN3l6WGFXZmdlMTczSFctX3ZqenU0dXVqb0VhZkhidGJOM09UNjdla0tLQWtraHBOampLeXVUMDM5dFAyNWRXXzBLUk5odDBO?oc=5",
-      "source": "www.gaultmillau.ch",
-      "language": "fr",
-      "published": "2026-12-17",
-      "verified": false
-    },
     {
       "id": "0c6bdc7e94b7a28326",
       "name": "Töff Awards 2027 – mitmachen und gewinnen! - moto.ch",
@@ -102,10 +93,10 @@
       "verified": false
     },
     {
-      "id": "e7498bdf3233fb3532",
-      "name": "Gewinnen Sie Tickets für einen Chomedy-Abend mit Judith Bach und Les Papillons - Luzerner Zeitung",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQ0w5YXB3dGVzMnA1R1A0X3hsMFZ2N1JvZ01vQVlnMWNINXBXWFJXdEVJYWhNbkgycFRaUGdBX1B1eVpYbWxrSjhLRG1JYzJxLWl5aWZWeVMzRHpqMHRDSXlTRFBBeUVuc0F4cVB3Nl84WlQzUzMzc0NmUGFwNXo2YnV3MEU5cVU?oc=5",
-      "source": "Luzerner Zeitung",
+      "id": "b62594d61eb02ec261",
+      "name": "Gewinnen Sie Tickets für einen Chomedy-Abend mit Judith Bach und Les Papillons - St. Galler Tagblatt",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBoY1FUMVJNX2xHVVhWWjJoN1BDbUpteDYwZ3J6OUY4Q3QxVHNDdUhkTTRWbURjLVh1UlBLVGV3WE9QMHJlZDh5dndFbmZkVW9vVUF0eXhYNl9uLXlxZVpuUldhWmQyTk9ueTdCWUZRRFNNMi1mMTVGVDhnRXg3dw?oc=5",
+      "source": "St. Galler Tagblatt",
       "language": "de",
       "published": "2026-12-15",
       "verified": false
@@ -309,6 +300,15 @@
       "verified": false
     },
     {
+      "id": "cc219a8ac8c6e3afce",
+      "name": "Un noël magique, avec à la clef, une voiture à gagner ! - Le Câro Bulle",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4zRUEtQUEtMHZmZWExYzdVbzdnRlpHcnV5Y2czLWFNRVJKd3JhUldBT1NBRUI0YmdZX2w2S094V2tfWlZfalJKYlc0c1pyRlFWZmpEV3ZyNUJfSzF2b2xIZ1BycURHQQ?oc=5",
+      "source": "Le Câro Bulle",
+      "language": "fr",
+      "published": "2026-12-01",
+      "verified": false
+    },
+    {
       "id": "36160edf56fd8dd5bc",
       "name": "Un Noël magique et une Citroën C3 à gagner ! - Coop Center",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMXdNMTlSSG1FUjR4U21tcWEzMXJEY0hpUzJ6N3dxalh4aDNiYTFSQXliVjF0RGx1UXBDQnctQ0dOSTE3Vk9Jc2FCSlZhd3c2Qk5DWHJodTlScVlaWldRZ1RlbTRsNzc3Zi1QNWFXbzZfd1pucTJibjFkX01YbDJCMk1HR2NKVHhNRWRnY0stR19Yb3NCR2xrY01DUUFjQnYwcDNYdw?oc=5",
@@ -372,10 +372,10 @@
       "verified": false
     },
     {
-      "id": "b8fa0881fe270a7671",
-      "name": "Zürich: Junge Musiktalente gewinnen den MKZ Förderpreis Klassik - Nau.ch",
+      "id": "f9a96458ed706ec6ce",
+      "name": "Zürich: Junge Musiktalente gewinnen den MKZ Förderpreis Klassik - Nau",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNenRvYWpkREk0SzViS3B6NU1UcG9JRndzZ3hZamRjN1dhS3BWWHp1VDU1dk15YWlIUTV6dllaR25oTmxIcGQzYWZGQXFkSXdxRC1pRUx2TFVlVHpoOVlfaUxhV2RlYmRxeVVpYzF3MXl4X0FSaG5pMDdqTjU4WWZNMHZxWC1Ua0xuZ0thYlNneUFjdnNqbDVkU1ZwemxDSGVDbGZn?oc=5",
-      "source": "Nau.ch",
+      "source": "Nau",
       "language": "de",
       "published": "2026-11-30",
       "verified": false
@@ -466,15 +466,6 @@
       "name": "CONCOURS de l’avent - Avenches Tattoo",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9PbVJvVzA4RW5QTG5SNG1MaU9LZVB1WXBJcnlGaG96WDgtLUJzTmRjVllmSnVnX05fc2lXc05KUWw2eG1ncU1WVkYtYw?oc=5",
       "source": "Avenches Tattoo",
-      "language": "fr",
-      "published": "2026-11-20",
-      "verified": false
-    },
-    {
-      "id": "2ab9619bf0fc5e9bfa",
-      "name": "Concours Goûts et Terroirs 2026 : gagnez 5 × 2 entrées pour le salon à Bulle ! - Avantages Familles",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVU9Ga3FrZ1p4UFVaQUp4bm1obFQwR09pRGd3VGVrSmREZk5KSExJZFdRUGZCa2t3UEk0QWtmRlgyLWxOdUFYR3Jpd2U0Mm9KRE0zY21Qd1Zvc0tJTmsxNk5nRUxnSGlHQWN1aDlyZ19KUExyd1kwckhIbHZtaVVndkxYWlBaSUFQZHBqaVNGU2xKWlVheDF3a2ptNUUxME12ZjduOFMxWmZPOTRrMFI4SVc5NEM?oc=5",
-      "source": "Avantages Familles",
       "language": "fr",
       "published": "2026-11-20",
       "verified": false
