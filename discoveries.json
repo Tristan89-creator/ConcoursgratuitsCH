@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T09:50:45+00:00",
+  "updated": "2026-12-19T10:46:25+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
     {
@@ -48,6 +48,15 @@
       "verified": false
     },
     {
+      "id": "80eb39172ffc9e7052",
+      "name": "Des cartes cadeaux Migros à gagner | Famigros - migros.ch",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9lM2gtQ1ZvWU5GMGx4UGJUTjl5ci12a1VmTUlpU2llS3ZxTTVnbDZvWmpGMUVSdmFWTGdfX29COHhPSHNmRmRuaGFhYXdBMVBmQ2xxR2JTU0dNck5iTjd5VXJ0cl9MX19OcWxWeEhoMFMzc1ZCUk5laGZ3?oc=5",
+      "source": "migros.ch",
+      "language": "fr",
+      "published": "2026-12-18",
+      "verified": false
+    },
+    {
       "id": "28e3a5a52da01f3cbb",
       "name": "Zürcher Geigenbauer gewinnen international Gold - SRF",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPYjBDMXdpVm1RZW1GRVlRQTVOdjRQS0xPalRraTVJQUNObl9KaXd5ZzF6bFEzYTBPdUkyZk9EeTR0WUYxcFhZTnBrcWVHdjdKV3I2WU03b1p4MkhubUhWc2U3TjhUdUNlX0dRNW5DYnNfcXNQQ1ZGVEFkeFFmVTE3c0lNcW1POFl1ZnpmZWZSYmREVkpTNlE?oc=5",
@@ -57,18 +66,18 @@
       "verified": false
     },
     {
-      "id": "ea9689edf604fde420",
-      "name": "Heute zu gewinnen: Mini-Cocottes von Le Creuset - Zürioberland24: News vom Zürcher Oberland",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbUFUN01VOW5TNkp4YmlHaTZGYkxlZ1JTRjFLQXh1M09uQVhpMzVGX0lQdHhMaXpGNFRpZlBfbFBmb0F0RGhTM1A0UHRZN2RjdEx0cEphQ1FOSFZSTncxcHhvYjNTcXZTOWVEdGp0em9wcGptMWZKZi12X0NKSDUyd29kSTMyTlV3YUx5X3UwblFPbFk?oc=5",
+      "id": "5c7c7ae1348e1828de",
+      "name": "Heute zu gewinnen: Ein Set für die kalte Jahreszeit - Zürioberland24: News vom Zürcher Oberland",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYnVSZFpNNWRQTHdZeExnejZLYnVxMU1xLVZ0QWsyQzhGbDUtMms0SWxaUVRqcEMzTldEUzNpWUFuT0hIYWQtLUpXdXJIMk4yUF9WT0p6MElyLXZ1alRPTU5MMlZUZWZ3YzNMZkdJZEZFTm1vZkV1bmg0NFJydTN3aHBKVHZ0bjRiYXJJaEhJX1VuRUNDUFVqcTR3?oc=5",
       "source": "Zürioberland24: News vom Zürcher Oberland",
       "language": "de",
       "published": "2026-12-18",
       "verified": false
     },
     {
-      "id": "5c7c7ae1348e1828de",
-      "name": "Heute zu gewinnen: Ein Set für die kalte Jahreszeit - Zürioberland24: News vom Zürcher Oberland",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYnVSZFpNNWRQTHdZeExnejZLYnVxMU1xLVZ0QWsyQzhGbDUtMms0SWxaUVRqcEMzTldEUzNpWUFuT0hIYWQtLUpXdXJIMk4yUF9WT0p6MElyLXZ1alRPTU5MMlZUZWZ3YzNMZkdJZEZFTm1vZkV1bmg0NFJydTN3aHBKVHZ0bjRiYXJJaEhJX1VuRUNDUFVqcTR3?oc=5",
+      "id": "ea9689edf604fde420",
+      "name": "Heute zu gewinnen: Mini-Cocottes von Le Creuset - Zürioberland24: News vom Zürcher Oberland",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbUFUN01VOW5TNkp4YmlHaTZGYkxlZ1JTRjFLQXh1M09uQVhpMzVGX0lQdHhMaXpGNFRpZlBfbFBmb0F0RGhTM1A0UHRZN2RjdEx0cEphQ1FOSFZSTncxcHhvYjNTcXZTOWVEdGp0em9wcGptMWZKZi12X0NKSDUyd29kSTMyTlV3YUx5X3UwblFPbFk?oc=5",
       "source": "Zürioberland24: News vom Zürcher Oberland",
       "language": "de",
       "published": "2026-12-18",
@@ -147,15 +156,6 @@
       "verified": false
     },
     {
-      "id": "eb3ff0599cd9960d67",
-      "name": "Calendrier de l’Avent – 15 décembre : Gagnez 4 entrées aux Grottes de Vallorbe ! - Avantages Familles",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQX09rb09nVGNWaFBrWDR2UlVVRVhJckZMcjNEUkFEaU84NE02TEpRZktaZjVpbHpicFIzLTczVER3OXY5ZzNmbi01ci1pQmJxQW1Wcno4YWhlQlIxYWxBaE1FbVBDZC01Q1hZNGNiMXJnenlVbUY5YmtXOUh0TlR4M0hGMlYxODRrOExObnFGNVpSVC1XdVNzdkNEQW9zVFRpZjU3OWhFRFRzRzFHTThZV25rVQ?oc=5",
-      "source": "Avantages Familles",
-      "language": "fr",
-      "published": "2026-12-15",
-      "verified": false
-    },
-    {
       "id": "0427631e0161733598",
       "name": "Heute zu gewinnen: Gutschein vom FBW Museum - Zürioberland24: News vom Zürcher Oberland",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObHlrQ19ac1V1dlo1YW1jSUdJN1RLUHQyM09YdmMtRHN1cTV3dm1aekxsUU94ZlRIZ29lbWJGaUJFazZyM200dTluTlZ2QkRoQ25EY054aTNSSGsxamJqZE5lYXM4aDZVM1pTeHh0MTVZTy1US2NMQTNEQ3NOYWVXQVJhREhyRl9KZ2xKV2NR?oc=5",
@@ -189,6 +189,15 @@
       "source": "Zürioberland24: News vom Zürcher Oberland",
       "language": "de",
       "published": "2026-12-15",
+      "verified": false
+    },
+    {
+      "id": "c10fc9156e113d2698",
+      "name": "Gagnez vos places pour le derby entre le GSHC et Fribourg-Gottéron! - Radio Lac",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbU1NZzB6bnFncFNnU2lDS2U5VHdZbkZVM3F3X2w3b3QtSmlheUw5TTdESkowY3ZxOExQY0hDbWdKUFNkNDVYZTBZTnh0eUNaa25NRlRoQUxpb2x0MnRnTjNiQUJtSjBNUEJyWjlVRWNodHgxaEhINDQ0eUZydDFRU2kyV215aXR0WDNOajN6amx2UFl0YkMwX0VJUEtBNmUxdUE?oc=5",
+      "source": "Radio Lac",
+      "language": "fr",
+      "published": "2026-12-14",
       "verified": false
     },
     {
@@ -228,19 +237,19 @@
       "verified": false
     },
     {
-      "id": "770810dc57ce189d1b",
-      "name": "Das Buch «Endlich Frieden am Hof» gewinnen - BauernZeitung",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOU2xEZFZoNFRZYXVhUnVqV2lDN2x2TlZPakc3SUtoOFhiREl4WkZGN0QxYWp0WEZPaWJra3V2ZV9XSmxTaDRRTWJBeS0wek95RkxwbkFGNGFwR3lOdFA1ZFl0THllaGFNWGt0QndkZkR6Q1lrMllUUWVQbFhwNHdHZ2duSkkyMVpDYXlLaVpjTTRjaFk1RFdV?oc=5",
-      "source": "BauernZeitung",
-      "language": "de",
-      "published": "2026-12-14",
-      "verified": false
-    },
-    {
       "id": "a3bdef519ace52b858",
       "name": "Miles & More Gewinnspiel: Lufthansa Fluggutscheine gewinnen - reisetopia",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82OHZWVF85d05Yblh2THp4bHJ3YUtBWE80M3RLbXRscFZ3U1hYa3FIbk5GTEl6b2NidFdwQTNJNUQtR0x4M1BlUTRZQWdnSW5aU254TWVNVFRpTzVVWTgtSWZjRmpyOGhaSjUxcVlJRG9kc3FScDFydjFmNA?oc=5",
       "source": "reisetopia",
+      "language": "de",
+      "published": "2026-12-13",
+      "verified": false
+    },
+    {
+      "id": "745a7fd7bdd5537e16",
+      "name": "Miles & More Weihnachtsgewinnspiel 2026 – Lufthansa-Fluggutscheine im Wert von je 5.000 Euro - meilenoptimieren",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5PSUZYUFZzRHk0S18yN1d4cUlaSzJQQ09aaVZnNUQ3anVtWGNQam9LQlhtdVA3bFVnUHl6Sm1YU0xscnBYVk0zaUR3Mi16VHJRNFl5ems1OUctQjJZTUFkUDFhNnFxV0U?oc=5",
+      "source": "meilenoptimieren",
       "language": "de",
       "published": "2026-12-13",
       "verified": false
@@ -291,12 +300,30 @@
       "verified": false
     },
     {
+      "id": "02a4230e21503c68a4",
+      "name": "«La force du Concours hippique de Genève, c’est de réunir les Romands» - Tribune de Genève",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOREFaUXRnckt1dU1VSV9ORl9tRUwwZXRFbFM0VjZlaF9mVUxSWE1GZ0lhSmZ1UGFuTWxtbEVGVmQxMlJ6ekdzaUgybGI5MjdocWlOa3JpSmlJb2luTE50Mm8wX1F3VlhnM0FXeWpVY1c4YTlUVi1oc1k0RzJKNHhuR2VNcE54X2d2QlQ2Vw?oc=5",
+      "source": "Tribune de Genève",
+      "language": "fr",
+      "published": "2026-12-08",
+      "verified": false
+    },
+    {
       "id": "43f6588e22f183e294",
       "name": "Un maillot de foot dans une boutique de contrefaçons ? Découvrez Zurich Cyber et gagnez un ballon de foot dédicacé - Schweizerischer Fussballverband",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQekZRVjd6c2xEQXpsd0sxR0JVQW43UXRldjNzY09KZmc4ZkJKVzA1ZDFJeWdZcWdla1ZmRjJDbEdqelVTaW9zMzNpMmF4TExkUGQ0R1NfMWJUUHdqb29lS2xtZHNsZ3VQbi1XYWttWHJvRTVXTjUtcUJlWmY0WmNSeFIyYjFOTEROdElvMDBqZzh3bnF4ZVIxWlpNcWFLbFd5UmxjdGdyU1J5V0pHajhRQk9XVVB0akU3aEZTWmk4dzI?oc=5",
       "source": "Schweizerischer Fussballverband",
       "language": "fr",
       "published": "2026-12-08",
+      "verified": false
+    },
+    {
+      "id": "5fb8f7983e258d8558",
+      "name": "Concours de l’Avent du 1er au 7 décembre 2026 - Loisirs.ch",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbVBJMjJNUXM1aUlwMTh3cF81LUFsZV9DSENWdGZSZi1BOE16MUlpMnRzMVc1TWJlOFRiaFNuWXVTOXljTXVMXzZzV0xMMVBseDM5Q0VSV2g0SmpLNzNQNk5sU180S0ZHV0d3ZFktVnZoaFQwVTQ2MlFYeVBvUUtybWF6ck56MXhpcXByQ0xB?oc=5",
+      "source": "Loisirs.ch",
+      "language": "fr",
+      "published": "2026-12-07",
       "verified": false
     },
     {
@@ -354,6 +381,15 @@
       "verified": false
     },
     {
+      "id": "e816b8e86c456a60fe",
+      "name": "Jeu-concours de l'Avent 2026 : quatre lots à gagner - Alja.ch",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zM3FaTzVaTU82ZjY0dF9qWGYzR2l1WHR0VVBTWjdNSDBva1FrQTFNak50YXF5aUpQTFBOUmF3eHVCeURJVXNuVjRWTlhINFJUOEFtdURLbkdqTTQ?oc=5",
+      "source": "Alja.ch",
+      "language": "fr",
+      "published": "2026-12-01",
+      "verified": false
+    },
+    {
       "id": "b20060ebca272f0304",
       "name": "Tickets für den Famigros-Tag im Europa-Park 2027 gewinnen! - www.migros.ch",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1mRENPdnYyNTZxQUNyUms2YXBoczdGZlJwaVVaaWQ0Sjh4bDNYYWJ3WDhudTA4cHMxcXdSNnBQTUc1dUNzLUZNQzdfUk1lOEw3NDZNd1c0TFZMVFhGV1BjS2V3dDFmcTI2?oc=5",
@@ -405,15 +441,6 @@
       "source": "Nau.ch",
       "language": "de",
       "published": "2026-11-30",
-      "verified": false
-    },
-    {
-      "id": "e0f5f8fe38ecd06dc7",
-      "name": "Gewinnen Sie ein Familienticket für die Eispaläste Schwarzsee! - freizeit.ch",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPN3lnalU0Qzc4NzFPd0J2Y1NSSGQyVXBJclBQbGZlaFZCTjRzUC03eHVkSmZRVHgxUUt6SlpFRDg0VWE4NjdwZlFYSXZGb0hzVHBjWWx2VG9OLUFGWDRNQ1FiUkRPdlMzVzc0SXgzRktPNDIwV1FoZlNTRXdtY0tyM1NhYzZNX1RGUmxyVGIyM0JYdEpHYUtGejl1c2M1Q1BS?oc=5",
-      "source": "freizeit.ch",
-      "language": "de",
-      "published": "2026-11-26",
       "verified": false
     },
     {
@@ -486,6 +513,15 @@
       "source": "Albinfo",
       "language": "de",
       "published": "2026-11-21",
+      "verified": false
+    },
+    {
+      "id": "6b7bbfdd87caae8bc3",
+      "name": "Au Concours de Genève, Unsuk Chin porte un regard sur les nouvelles générations - Classicagenda",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNS3ZlUi1tOW9vMldxb3loaDVpY29SZ3JKUVFMLUwyb04td05RY00wMEFiakdlaEZScG42bVNYRjQ1aVpfYS1VMHNadnBZNHdIbi1HNDdJSm45V2o5eVdnY2I4ZlFtaDdSSGY4bDJGcEpKd2RHMmk3bDlGTFF0YXk0SnlpSzdnZDR1c0ZhZS1OdkpWMXltOGNzU3dnTXUycVFhX1FTUGhCYw?oc=5",
+      "source": "Classicagenda",
+      "language": "fr",
+      "published": "2026-11-20",
       "verified": false
     }
   ]
