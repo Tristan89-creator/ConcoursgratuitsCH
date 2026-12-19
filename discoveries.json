@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T10:46:25+00:00",
+  "updated": "2026-12-19T11:45:42+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
     {
@@ -75,6 +75,15 @@
       "verified": false
     },
     {
+      "id": "0d4d43caee5f3fdad5",
+      "name": "Weltpremiere in Wildegg: Pilotanlage soll mehr Strom aus Holz gewinnen - Aargauer Zeitung",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQbDQ0Z2x1WldTbDMyUkZLUXJDaXVFdTdXZG14b21Xb2p0TTMtcVVycEI1d0RvazdETnNDUklvTXRVMUhqU2lPVElOQjNEbmdJVFhMNHd5eV9wMW41Z2V5M2JqckNFX1NsUWlBcFpuci1XSjJDcnM4MWF4QVJFNlRUc0ZjOEpXSnpSeUtvOVROMEcySTRBNXpwSmRyOHdoa3hvSC15WHFOcklTTS1kQkpDZEctR0kzUTl3X3RERWx2M19jeXNFUTNSYmdXT24?oc=5",
+      "source": "Aargauer Zeitung",
+      "language": "de",
+      "published": "2026-12-18",
+      "verified": false
+    },
+    {
       "id": "ea9689edf604fde420",
       "name": "Heute zu gewinnen: Mini-Cocottes von Le Creuset - Zürioberland24: News vom Zürcher Oberland",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbUFUN01VOW5TNkp4YmlHaTZGYkxlZ1JTRjFLQXh1M09uQVhpMzVGX0lQdHhMaXpGNFRpZlBfbFBmb0F0RGhTM1A0UHRZN2RjdEx0cEphQ1FOSFZSTncxcHhvYjNTcXZTOWVEdGp0em9wcGptMWZKZi12X0NKSDUyd29kSTMyTlV3YUx5X3UwblFPbFk?oc=5",
@@ -124,6 +133,15 @@
       "name": "Heute zu gewinnen: Abo für die Schloss-Eisbahn Grüningen - Zürioberland24: News vom Zürcher Oberland",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbTFpS1R6MTJQcUU5RnBBWnJCTTB0anZUeDJjYW1Ia1JKVFhaQl94dnJ3am1rUU0zX29XMHJaa2xicllWVk1LckY3OHBCTS10UDZTaHdlcU03VzZkQU1lTnN1aDVTZzhWeXRQWXN5SWIyclVyZnJvWWE2MDZPV1I3WFNhOXBreGJMU1p4ell0SHhYTWZVR2JZNjVZdzJqOGFjN2c?oc=5",
       "source": "Zürioberland24: News vom Zürcher Oberland",
+      "language": "de",
+      "published": "2026-12-17",
+      "verified": false
+    },
+    {
+      "id": "1db2452b04899f32b0",
+      "name": "Riesa: Spaß-Wettbewerb „HeiSZ auf Eis“ sucht Teilnehmer – 100 Euro zu gewinnen - Sächsische Zeitung",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQT3cwa19rdVEwenZaY1dGNTlWTDZNZlFDQ0tlQm1PR3JEekZ5UWhIamRpRTNOOVNPNHhvU2ZaeDRQVTg4a3RGZmg3bWJKSUdNRVF2QmJhOFRfbHptQW53Y3JxVHVadF9aOHdNVnc0bHI1d0drWUJGMDMzNGpCWmFaZEVTcnBacHhkbk5qNFoxblQ5WkxVVUt5bnhfMEZ6RkIwMi1GTDlQUzR3NDk5U0tPclZlT3hyR2pWZWFiX3hTTGl2S2pZZ3JLeUhGNjN6a3VKbFZOSV9wazZsYnRDN0VCdzZILWxrbnItNUxNcklNZ9IBiwJBVV95cUxPV2dxOUM4WXFZdFJoNS00WEVmb05kTDYwUEpCQWUyWkgzNXYzUkZ1eGxVc0QxZmVvNEliYm43SW91S2Q3NVhGMjlnOGlOdXNIQ0VHTi1uT1RMR3ZXY3J1cG9DOHd5TjJ4aHJYZS1VYTJhZkhzLUw2aDZrVGZIVU9CeWpTbnBDcGE1b0hlRHZWaTNKWTFZUEU4bnQ0U1ZCVG13OWhoQmZBNXpIY29zWlNXMkx2Rlpvckw2MHZLTmRRSndlUVpRVjZpZ0Iza1puODJwRjk0SC1nMEJ1QTIzclRTSGVHbDg5Z01mOENRcWtGZWtOYndKZVZLZmhPUzNsUVg2SjNiSUQyQkc0aW8?oc=5",
+      "source": "Sächsische Zeitung",
       "language": "de",
       "published": "2026-12-17",
       "verified": false
@@ -345,15 +363,6 @@
       "verified": false
     },
     {
-      "id": "06a496c879df9bfb47",
-      "name": "FC Aarau vs. FC Winterthur : Gewinnen Sie Tickets für die Assaman-Lounge - Luzerner Zeitung",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOS2VxLThvcU4yU3VrNkY4dnZqUnJjVmFvazhGQ0NFMXhsWllqSVRDN2hmZWdUaFdPZkw4cFZ3WVpvYmI1amtMQ3dhM0cyaEdobGtzT0FJMU45Rzk4dUVhVGpuNEdLOGJmcjNCVkxteFNqT096SVQ4a09qc0Z2WnQ5OEJGeXpJWlp2Y3NwcHFvbDVsSk8tS1RvTVM0T1NzdGcxY2xqNm4xeEhNR1RGbHZiZngzN0JPOV90T3I4?oc=5",
-      "source": "Luzerner Zeitung",
-      "language": "de",
-      "published": "2026-12-07",
-      "verified": false
-    },
-    {
       "id": "5811299e0d0fef1ee9",
       "name": "Gewinnen! 500-Franken-Gutschein von LUMA Delikatessen - Gault Millau",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcGRTc1ZLR1lIQkc1TTl6UDY2S3U3UXVPdlRYMi1qVTFCUWtjUW10ZnZOV1FiZlVWNDNkR0JOLXhBcDZKb3Y3RVktQWdXZEFPVmh4WUhtZmktUWlXTEJFTXc0c2NjaEt0WW1fanExeWhnZDN1dTdaaWFUU0hwUl94ckktYlY?oc=5",
@@ -444,6 +453,15 @@
       "verified": false
     },
     {
+      "id": "e0f5f8fe38ecd06dc7",
+      "name": "Gewinnen Sie ein Familienticket für die Eispaläste Schwarzsee! - freizeit.ch",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPN3lnalU0Qzc4NzFPd0J2Y1NSSGQyVXBJclBQbGZlaFZCTjRzUC03eHVkSmZRVHgxUUt6SlpFRDg0VWE4NjdwZlFYSXZGb0hzVHBjWWx2VG9OLUFGWDRNQ1FiUkRPdlMzVzc0SXgzRktPNDIwV1FoZlNTRXdtY0tyM1NhYzZNX1RGUmxyVGIyM0JYdEpHYUtGejl1c2M1Q1BS?oc=5",
+      "source": "freizeit.ch",
+      "language": "de",
+      "published": "2026-11-26",
+      "verified": false
+    },
+    {
       "id": "236fc41b899aabb9d5",
       "name": "Calendrier de l'Avent 2026 : gagnez chaque jour - CHRIST Uhren & Schmuck",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9hV0tHRzJrNFRWaWgycnZRWmYzLWRQbmJhNGs2d1ZXYW13R0xXUTRQUGhaRS1UOF9hdEI0Q3Q2aWY4dkdSTVJvSlFyNFRmMTlSNER6dkp5ODk3REhQbFJDY0lvRDdIUEpTZnc?oc=5",
@@ -466,15 +484,6 @@
       "name": "Coupe du monde de ski 2026/2027 : participez au concours RTS - rts.ch",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPa2RZVDQ1bGFJQ2JVZjZYd3V4bEh3SVdZU1RFVW9IREhaN0JqNnRBUzlILVVYMkI3OFhrQ2QyLWEyOEUzVFVZLUJNRFhCLVdyNlF1WjBBWnp6a1VQRlJLd0gzdUt5a2FKQks2WUp2T0ltRUNORHVya0ZCS284NS1LU0FYWGR1MGdRZzdFWXJ1OUZULVpJY3dYWkMtRHFNd29YTXpNVEpjMWZVMmZBTUFLU092NA?oc=5",
       "source": "rts.ch",
-      "language": "fr",
-      "published": "2026-11-24",
-      "verified": false
-    },
-    {
-      "id": "9cf4fc98830230d4cd",
-      "name": "Vos places pour FOREVER - THE BEST SHOW ABOUT THE KING OF POP à gagner - TF1+",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxONVRUamlSSEx5aExtWGV4SkdPVXNZc1pNSUl5c0xTUHBpV3Z2WlB6SDIxbjFsRmRPOXE0R0pzOTZvTDUyNUlXckt4aUR3ZXBOeWRnMmR0ZG5pZ3RXekdtZWdlYUdJNVhPMzNyLWI4ei1MM3FZcVV1ejl5WWpKZW02S01pVnQ3cXBydHhNMGFOck1RU0dtbnQyVERPU3A0OFQwMjlhYWFranlSNV9aclFrVUdXamNrQTFWdUJaRTRPOHpDMDNDYUtnbUZRY1dBUU9zWFlfS0RPZkk2UzdybWVVazQxMXZLWHhN?oc=5",
-      "source": "TF1+",
       "language": "fr",
       "published": "2026-11-24",
       "verified": false
