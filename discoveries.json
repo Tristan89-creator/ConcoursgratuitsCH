@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T20:48:12+00:00",
+  "updated": "2026-12-19T21:45:12+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
     {
@@ -30,15 +30,6 @@
       "verified": false
     },
     {
-      "id": "0a0baedc580e0f0d2f",
-      "name": "Victorieuse en ouverture de saison à Innsbruck voici 8 jours, Mathilde Gremaud a remis ça samedi à Pékin, s'adjugeant le 2e concours de Big Air de cette Coupe du monde 2026/27 - rt",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9aaDdDOFdaWk52ZkFRbDFFTkdpZUtMOWFZTVNabTNHNG9JaXRwY1dnX2NKUHlNVjdwdEtpLXItOTNQMFZzcWRaQXlIaS1IQ3A5eGtxbQ?oc=5",
-      "source": "rts.ch",
-      "language": "fr",
-      "published": "2026-12-18",
-      "verified": false
-    },
-    {
       "id": "e830b3164c74783243",
       "name": "Gagnez la machine à café automatique A8 de JURA - Concours.ch",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVktDc1RGVEZNSW9kXzgtM0NuTzJoQjRNc2kycng0NzRBRDNrYjlqNy04RzN5UFlVNlZCWVV4OFVJdktDVkZVY1JNd1dVcjVPd2gtc055YkNPMm1PaWRhLVIyYWlSZjQ1YVBhZ2xGY0hNTmRHaWsyZFFOdWZUVUtWbnZSbVVJZDZ2T0NYWA?oc=5",
@@ -57,19 +48,19 @@
       "verified": false
     },
     {
-      "id": "77eb0b06e7ec58046e",
-      "name": "Fondation Pierre Gianadda 2 places à gagner - Concours.ch",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdnEtV3pLOEotbVhsQko3RnBEcVM0SmdDVTFNUE9qak1nSWNDZXBscFk2MHJGTzU1N0gxTTlYMUp5WDFpbzFCNVA2VXIzR1JJVng3ZjJyOEFMTVpvelU5UWM1aHpRZ1hLelMyem9ndncwN2tNNGJlcFFhSXJaU1o5MlNvU0lvSDFaWlNRQzduVUFPc0ItTUVDWVpDSURzaUc4dGx2b19vQXNucEcxeE51Vw?oc=5",
-      "source": "Concours.ch",
+      "id": "80eb39172ffc9e7052",
+      "name": "Des cartes cadeaux Migros à gagner | Famigros - migros.ch",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9lM2gtQ1ZvWU5GMGx4UGJUTjl5ci12a1VmTUlpU2llS3ZxTTVnbDZvWmpGMUVSdmFWTGdfX29COHhPSHNmRmRuaGFhYXdBMVBmQ2xxR2JTU0dNck5iTjd5VXJ0cl9MX19OcWxWeEhoMFMzc1ZCUk5laGZ3?oc=5",
+      "source": "migros.ch",
       "language": "fr",
       "published": "2026-12-18",
       "verified": false
     },
     {
-      "id": "80eb39172ffc9e7052",
-      "name": "Des cartes cadeaux Migros à gagner | Famigros - migros.ch",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9lM2gtQ1ZvWU5GMGx4UGJUTjl5ci12a1VmTUlpU2llS3ZxTTVnbDZvWmpGMUVSdmFWTGdfX29COHhPSHNmRmRuaGFhYXdBMVBmQ2xxR2JTU0dNck5iTjd5VXJ0cl9MX19OcWxWeEhoMFMzc1ZCUk5laGZ3?oc=5",
-      "source": "migros.ch",
+      "id": "77eb0b06e7ec58046e",
+      "name": "Fondation Pierre Gianadda 2 places à gagner - Concours.ch",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdnEtV3pLOEotbVhsQko3RnBEcVM0SmdDVTFNUE9qak1nSWNDZXBscFk2MHJGTzU1N0gxTTlYMUp5WDFpbzFCNVA2VXIzR1JJVng3ZjJyOEFMTVpvelU5UWM1aHpRZ1hLelMyem9ndncwN2tNNGJlcFFhSXJaU1o5MlNvU0lvSDFaWlNRQzduVUFPc0ItTUVDWVpDSURzaUc4dGx2b19vQXNucEcxeE51Vw?oc=5",
+      "source": "Concours.ch",
       "language": "fr",
       "published": "2026-12-18",
       "verified": false
@@ -277,6 +268,15 @@
       "name": "Zuschauer-Wettbewerb «Ski Alpin Weltcup» Saison 2026/2027 - SRF",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNnItNnB4SGRXaHN1blBpMjlEY3U2QWRlQVhybm8yZWdsY1B3amhLRWlFVllwamtVcjRwTEJKWkpxSk5jZ1o0cGNnZnhwZFJlVDktOWNaMGNIdWtvMnFSRWtXSUtMMF9YcC05ektQV3NKUUdEQmItdklqeG13UzNUQnBybGIwNUktUmJURkx1YWhFYzFKV3V3REs1bHFwVVRGTWZHeWxFSG1PLUlJ?oc=5",
       "source": "SRF",
+      "language": "de",
+      "published": "2026-12-11",
+      "verified": false
+    },
+    {
+      "id": "a444579c30f0892af6",
+      "name": "EVZ vs. SCL Tigers: Stehplatz-Tickets zu gewinnen - Zuger Zeitung",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTFdJZU9Wdnc3UUJycWFqSHF3aGsyOUZNMXdXUWZyS1JVc2xCUUNEZVh3X3JKbWc2Z3VJQ081Qloyc3Mwa1AyWHU2bzdoOVk3WlJIM3ctWGh0VjRXaTZVUXlEQkxDTUZOa043SEtyMFUtdlRkZEZ5SmVXVFBMelphWVU0ZGZYOThkVkZ3Vzg1UnJJVlJ2Vl9aekg3Z2U3QVpnaXVDSHV6VjJ4QXZXQWFKZ1B3?oc=5",
+      "source": "Zuger Zeitung",
       "language": "de",
       "published": "2026-12-11",
       "verified": false
