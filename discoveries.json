@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T02:04:16+00:00",
+  "updated": "2026-12-19T02:55:40+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
     {
@@ -30,24 +30,6 @@
       "verified": false
     },
     {
-      "id": "b3ee0b676b74d910b0",
-      "name": "Gagnez un séjour gastronomique avec nuitée pour deux à l’Hôtel Belvedere Grindelwald - Concours.ch",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWHo1Y1dOdVp5S0tFV1hqeFJPYzhXQkJ3eHJQU1NubkVMVzdpU1VVbGgwMHdMdjlvNVZYdW5Ha2ZQaWd2ZHBJTVhTTW5YQUMyOFo5ckhTZHk0aWJRS3l4b0pTMHdYRldRYXUzTEYzNkFUc0FiRElNUlRHSG12OUJTTXQydW9Jd05aNGlINHJJSlZxbC1VWUh6UGtUNHJCekh5NXpiY3pIX1QwaG91TUwydVBYeEFlTFBQWEFLbm5tbmktZEgt?oc=5",
-      "source": "Concours.ch",
-      "language": "fr",
-      "published": "2026-12-18",
-      "verified": false
-    },
-    {
-      "id": "77eb0b06e7ec58046e",
-      "name": "Fondation Pierre Gianadda 2 places à gagner - Concours.ch",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdnEtV3pLOEotbVhsQko3RnBEcVM0SmdDVTFNUE9qak1nSWNDZXBscFk2MHJGTzU1N0gxTTlYMUp5WDFpbzFCNVA2VXIzR1JJVng3ZjJyOEFMTVpvelU5UWM1aHpRZ1hLelMyem9ndncwN2tNNGJlcFFhSXJaU1o5MlNvU0lvSDFaWlNRQzduVUFPc0ItTUVDWVpDSURzaUc4dGx2b19vQXNucEcxeE51Vw?oc=5",
-      "source": "Concours.ch",
-      "language": "fr",
-      "published": "2026-12-18",
-      "verified": false
-    },
-    {
       "id": "28e3a5a52da01f3cbb",
       "name": "Zürcher Geigenbauer gewinnen international Gold - SRF",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPYjBDMXdpVm1RZW1GRVlRQTVOdjRQS0xPalRraTVJQUNObl9KaXd5ZzF6bFEzYTBPdUkyZk9EeTR0WUYxcFhZTnBrcWVHdjdKV3I2WU03b1p4MkhubUhWc2U3TjhUdUNlX0dRNW5DYnNfcXNQQ1ZGVEFkeFFmVTE3c0lNcW1POFl1ZnpmZWZSYmREVkpTNlE?oc=5",
@@ -61,6 +43,15 @@
       "name": "Heute zu gewinnen: Ein Set für die kalte Jahreszeit - Zürioberland24: News vom Zürcher Oberland",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYnVSZFpNNWRQTHdZeExnejZLYnVxMU1xLVZ0QWsyQzhGbDUtMms0SWxaUVRqcEMzTldEUzNpWUFuT0hIYWQtLUpXdXJIMk4yUF9WT0p6MElyLXZ1alRPTU5MMlZUZWZ3YzNMZkdJZEZFTm1vZkV1bmg0NFJydTN3aHBKVHZ0bjRiYXJJaEhJX1VuRUNDUFVqcTR3?oc=5",
       "source": "Zürioberland24: News vom Zürcher Oberland",
+      "language": "de",
+      "published": "2026-12-18",
+      "verified": false
+    },
+    {
+      "id": "0d4d43caee5f3fdad5",
+      "name": "Weltpremiere in Wildegg: Pilotanlage soll mehr Strom aus Holz gewinnen - Aargauer Zeitung",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQbDQ0Z2x1WldTbDMyUkZLUXJDaXVFdTdXZG14b21Xb2p0TTMtcVVycEI1d0RvazdETnNDUklvTXRVMUhqU2lPVElOQjNEbmdJVFhMNHd5eV9wMW41Z2V5M2JqckNFX1NsUWlBcFpuci1XSjJDcnM4MWF4QVJFNlRUc0ZjOEpXSnpSeUtvOVROMEcySTRBNXpwSmRyOHdoa3hvSC15WHFOcklTTS1kQkpDZEctR0kzUTl3X3RERWx2M19jeXNFUTNSYmdXT24?oc=5",
+      "source": "Aargauer Zeitung",
       "language": "de",
       "published": "2026-12-18",
       "verified": false
@@ -115,15 +106,6 @@
       "name": "Heute zu gewinnen: Abo für die Schloss-Eisbahn Grüningen - Zürioberland24: News vom Zürcher Oberland",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbTFpS1R6MTJQcUU5RnBBWnJCTTB0anZUeDJjYW1Ia1JKVFhaQl94dnJ3am1rUU0zX29XMHJaa2xicllWVk1LckY3OHBCTS10UDZTaHdlcU03VzZkQU1lTnN1aDVTZzhWeXRQWXN5SWIyclVyZnJvWWE2MDZPV1I3WFNhOXBreGJMU1p4ell0SHhYTWZVR2JZNjVZdzJqOGFjN2c?oc=5",
       "source": "Zürioberland24: News vom Zürcher Oberland",
-      "language": "de",
-      "published": "2026-12-17",
-      "verified": false
-    },
-    {
-      "id": "1db2452b04899f32b0",
-      "name": "Riesa: Spaß-Wettbewerb „HeiSZ auf Eis“ sucht Teilnehmer – 100 Euro zu gewinnen - Sächsische Zeitung",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQT3cwa19rdVEwenZaY1dGNTlWTDZNZlFDQ0tlQm1PR3JEekZ5UWhIamRpRTNOOVNPNHhvU2ZaeDRQVTg4a3RGZmg3bWJKSUdNRVF2QmJhOFRfbHptQW53Y3JxVHVadF9aOHdNVnc0bHI1d0drWUJGMDMzNGpCWmFaZEVTcnBacHhkbk5qNFoxblQ5WkxVVUt5bnhfMEZ6RkIwMi1GTDlQUzR3NDk5U0tPclZlT3hyR2pWZWFiX3hTTGl2S2pZZ3JLeUhGNjN6a3VKbFZOSV9wazZsYnRDN0VCdzZILWxrbnItNUxNcklNZ9IBiwJBVV95cUxPV2dxOUM4WXFZdFJoNS00WEVmb05kTDYwUEpCQWUyWkgzNXYzUkZ1eGxVc0QxZmVvNEliYm43SW91S2Q3NVhGMjlnOGlOdXNIQ0VHTi1uT1RMR3ZXY3J1cG9DOHd5TjJ4aHJYZS1VYTJhZkhzLUw2aDZrVGZIVU9CeWpTbnBDcGE1b0hlRHZWaTNKWTFZUEU4bnQ0U1ZCVG13OWhoQmZBNXpIY29zWlNXMkx2Rlpvckw2MHZLTmRRSndlUVpRVjZpZ0Iza1puODJwRjk0SC1nMEJ1QTIzclRTSGVHbDg5Z01mOENRcWtGZWtOYndKZVZLZmhPUzNsUVg2SjNiSUQyQkc0aW8?oc=5",
-      "source": "Sächsische Zeitung",
       "language": "de",
       "published": "2026-12-17",
       "verified": false
@@ -414,6 +396,15 @@
       "source": "Nau.ch",
       "language": "de",
       "published": "2026-11-30",
+      "verified": false
+    },
+    {
+      "id": "e0f5f8fe38ecd06dc7",
+      "name": "Gewinnen Sie ein Familienticket für die Eispaläste Schwarzsee! - freizeit.ch",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPN3lnalU0Qzc4NzFPd0J2Y1NSSGQyVXBJclBQbGZlaFZCTjRzUC03eHVkSmZRVHgxUUt6SlpFRDg0VWE4NjdwZlFYSXZGb0hzVHBjWWx2VG9OLUFGWDRNQ1FiUkRPdlMzVzc0SXgzRktPNDIwV1FoZlNTRXdtY0tyM1NhYzZNX1RGUmxyVGIyM0JYdEpHYUtGejl1c2M1Q1BS?oc=5",
+      "source": "freizeit.ch",
+      "language": "de",
+      "published": "2026-11-26",
       "verified": false
     },
     {
