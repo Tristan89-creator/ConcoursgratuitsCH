@@ -1,7 +1,16 @@
 {
-  "updated": "2026-12-19T19:46:18+00:00",
+  "updated": "2026-12-19T20:48:12+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
+    {
+      "id": "6a0d04f84902580b1e",
+      "name": "Concours : gagne l’Hydrosonic Black is White de Curaprox - Wiamedia",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOc21iTFZNRVp2SUR0T09UaHk4NGpzU0xPVDlaVmN4UzZpNnEzM3Fhdl9hdmhtWkFBSzhURS1iWHZJYk5oN3dCUVdadGNaai1yd2swVXhtZDJVaHl2dmE4UFFqUUllRWdVOHNKb3FRZUR5cHhsemIwQ2lWZEtoVG1DOVM0SlplV2ZKWVBKcmpfeFFwX1VOOEZLQVpR?oc=5",
+      "source": "Wiamedia",
+      "language": "fr",
+      "published": "2026-12-19",
+      "verified": false
+    },
     {
       "id": "a555c7b32583b7692f",
       "name": "GRAND JEU DODO : gagnez une carte cadeau de 500€ DODO - TF1+",
@@ -16,6 +25,15 @@
       "name": "Concours : gagne un coffret de soins Tatcha - Wiamedia",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBQYlN4aGUwaHI4bld2YU1mZ3ozbDJXYkJFNkc5d3FqVVpoZzcxR2NrUG9QQ3JEbDFwbDFVRnc0WEgtaVY5SWFXR2xrMFY4WHB3SlR4U056UzU1b0ZSNy1RcURzSmpqNTl6UFktMXlPaVhaazlqZlpMbA?oc=5",
       "source": "Wiamedia",
+      "language": "fr",
+      "published": "2026-12-18",
+      "verified": false
+    },
+    {
+      "id": "0a0baedc580e0f0d2f",
+      "name": "Victorieuse en ouverture de saison à Innsbruck voici 8 jours, Mathilde Gremaud a remis ça samedi à Pékin, s'adjugeant le 2e concours de Big Air de cette Coupe du monde 2026/27 - rt",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9aaDdDOFdaWk52ZkFRbDFFTkdpZUtMOWFZTVNabTNHNG9JaXRwY1dnX2NKUHlNVjdwdEtpLXItOTNQMFZzcWRaQXlIaS1IQ3A5eGtxbQ?oc=5",
+      "source": "rts.ch",
       "language": "fr",
       "published": "2026-12-18",
       "verified": false
@@ -66,18 +84,18 @@
       "verified": false
     },
     {
-      "id": "5c7c7ae1348e1828de",
-      "name": "Heute zu gewinnen: Ein Set für die kalte Jahreszeit - Zürioberland24: News vom Zürcher Oberland",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYnVSZFpNNWRQTHdZeExnejZLYnVxMU1xLVZ0QWsyQzhGbDUtMms0SWxaUVRqcEMzTldEUzNpWUFuT0hIYWQtLUpXdXJIMk4yUF9WT0p6MElyLXZ1alRPTU5MMlZUZWZ3YzNMZkdJZEZFTm1vZkV1bmg0NFJydTN3aHBKVHZ0bjRiYXJJaEhJX1VuRUNDUFVqcTR3?oc=5",
+      "id": "ea9689edf604fde420",
+      "name": "Heute zu gewinnen: Mini-Cocottes von Le Creuset - Zürioberland24: News vom Zürcher Oberland",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbUFUN01VOW5TNkp4YmlHaTZGYkxlZ1JTRjFLQXh1M09uQVhpMzVGX0lQdHhMaXpGNFRpZlBfbFBmb0F0RGhTM1A0UHRZN2RjdEx0cEphQ1FOSFZSTncxcHhvYjNTcXZTOWVEdGp0em9wcGptMWZKZi12X0NKSDUyd29kSTMyTlV3YUx5X3UwblFPbFk?oc=5",
       "source": "Zürioberland24: News vom Zürcher Oberland",
       "language": "de",
       "published": "2026-12-18",
       "verified": false
     },
     {
-      "id": "ea9689edf604fde420",
-      "name": "Heute zu gewinnen: Mini-Cocottes von Le Creuset - Zürioberland24: News vom Zürcher Oberland",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbUFUN01VOW5TNkp4YmlHaTZGYkxlZ1JTRjFLQXh1M09uQVhpMzVGX0lQdHhMaXpGNFRpZlBfbFBmb0F0RGhTM1A0UHRZN2RjdEx0cEphQ1FOSFZSTncxcHhvYjNTcXZTOWVEdGp0em9wcGptMWZKZi12X0NKSDUyd29kSTMyTlV3YUx5X3UwblFPbFk?oc=5",
+      "id": "5c7c7ae1348e1828de",
+      "name": "Heute zu gewinnen: Ein Set für die kalte Jahreszeit - Zürioberland24: News vom Zürcher Oberland",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYnVSZFpNNWRQTHdZeExnejZLYnVxMU1xLVZ0QWsyQzhGbDUtMms0SWxaUVRqcEMzTldEUzNpWUFuT0hIYWQtLUpXdXJIMk4yUF9WT0p6MElyLXZ1alRPTU5MMlZUZWZ3YzNMZkdJZEZFTm1vZkV1bmg0NFJydTN3aHBKVHZ0bjRiYXJJaEhJX1VuRUNDUFVqcTR3?oc=5",
       "source": "Zürioberland24: News vom Zürcher Oberland",
       "language": "de",
       "published": "2026-12-18",
@@ -255,10 +273,10 @@
       "verified": false
     },
     {
-      "id": "a444579c30f0892af6",
-      "name": "EVZ vs. SCL Tigers: Stehplatz-Tickets zu gewinnen - Zuger Zeitung",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTFdJZU9Wdnc3UUJycWFqSHF3aGsyOUZNMXdXUWZyS1JVc2xCUUNEZVh3X3JKbWc2Z3VJQ081Qloyc3Mwa1AyWHU2bzdoOVk3WlJIM3ctWGh0VjRXaTZVUXlEQkxDTUZOa043SEtyMFUtdlRkZEZ5SmVXVFBMelphWVU0ZGZYOThkVkZ3Vzg1UnJJVlJ2Vl9aekg3Z2U3QVpnaXVDSHV6VjJ4QXZXQWFKZ1B3?oc=5",
-      "source": "Zuger Zeitung",
+      "id": "0d47bfd351863c23bb",
+      "name": "Zuschauer-Wettbewerb «Ski Alpin Weltcup» Saison 2026/2027 - SRF",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNnItNnB4SGRXaHN1blBpMjlEY3U2QWRlQVhybm8yZWdsY1B3amhLRWlFVllwamtVcjRwTEJKWkpxSk5jZ1o0cGNnZnhwZFJlVDktOWNaMGNIdWtvMnFSRWtXSUtMMF9YcC05ektQV3NKUUdEQmItdklqeG13UzNUQnBybGIwNUktUmJURkx1YWhFYzFKV3V3REs1bHFwVVRGTWZHeWxFSG1PLUlJ?oc=5",
+      "source": "SRF",
       "language": "de",
       "published": "2026-12-11",
       "verified": false
@@ -313,6 +331,15 @@
       "name": "Concours de l’Avent du 1er au 7 décembre 2026 - Loisirs.ch",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbVBJMjJNUXM1aUlwMTh3cF81LUFsZV9DSENWdGZSZi1BOE16MUlpMnRzMVc1TWJlOFRiaFNuWXVTOXljTXVMXzZzV0xMMVBseDM5Q0VSV2g0SmpLNzNQNk5sU180S0ZHV0d3ZFktVnZoaFQwVTQ2MlFYeVBvUUtybWF6ck56MXhpcXByQ0xB?oc=5",
       "source": "Loisirs.ch",
+      "language": "fr",
+      "published": "2026-12-07",
+      "verified": false
+    },
+    {
+      "id": "7af923ab365de958d9",
+      "name": "Calendrier de l’Avent One FM, des cadeaux à gagner jusqu’à Noël - www.onefm.ch",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMmJacHY3U1NodWZmdVZYMG9lRjdHanFkUmNhaTRiZThaZlBQOW9UdGJ2Q3RoU1NTWUpqQ2RkMnVoazFMSFFVRS1xeVZUQnJ3RXI3Y0tCdXlOSXYyT2Q0QmxyU2YtbmdHRVhHUVU2dHBneW53c2loQ2tyenRZVU1zSXdaSE12Sl9tSmtEeTAtR1huZnB4SUE?oc=5",
+      "source": "www.onefm.ch",
       "language": "fr",
       "published": "2026-12-07",
       "verified": false
@@ -376,6 +403,15 @@
       "name": "Un noël magique, avec à la clef, une voiture à gagner ! - Le Câro Bulle",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4zRUEtQUEtMHZmZWExYzdVbzdnRlpHcnV5Y2czLWFNRVJKd3JhUldBT1NBRUI0YmdZX2w2S094V2tfWlZfalJKYlc0c1pyRlFWZmpEV3ZyNUJfSzF2b2xIZ1BycURHQQ?oc=5",
       "source": "Le Câro Bulle",
+      "language": "fr",
+      "published": "2026-12-01",
+      "verified": false
+    },
+    {
+      "id": "36160edf56fd8dd5bc",
+      "name": "Un Noël magique et une Citroën C3 à gagner ! - Coop Center",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMXdNMTlSSG1FUjR4U21tcWEzMXJEY0hpUzJ6N3dxalh4aDNiYTFSQXliVjF0RGx1UXBDQnctQ0dOSTE3Vk9Jc2FCSlZhd3c2Qk5DWHJodTlScVlaWldRZ1RlbTRsNzc3Zi1QNWFXbzZfd1pucTJibjFkX01YbDJCMk1HR2NKVHhNRWRnY0stR19Yb3NCR2xrY01DUUFjQnYwcDNYdw?oc=5",
+      "source": "Coop Center",
       "language": "fr",
       "published": "2026-12-01",
       "verified": false
