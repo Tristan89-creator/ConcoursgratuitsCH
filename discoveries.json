@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T23:44:31+00:00",
+  "updated": "2026-12-19T01:16:00+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
     {
@@ -21,11 +21,38 @@
       "verified": false
     },
     {
+      "id": "e830b3164c74783243",
+      "name": "Gagnez la machine à café automatique A8 de JURA - Concours.ch",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVktDc1RGVEZNSW9kXzgtM0NuTzJoQjRNc2kycng0NzRBRDNrYjlqNy04RzN5UFlVNlZCWVV4OFVJdktDVkZVY1JNd1dVcjVPd2gtc055YkNPMm1PaWRhLVIyYWlSZjQ1YVBhZ2xGY0hNTmRHaWsyZFFOdWZUVUtWbnZSbVVJZDZ2T0NYWA?oc=5",
+      "source": "Concours.ch",
+      "language": "fr",
+      "published": "2026-12-18",
+      "verified": false
+    },
+    {
+      "id": "23c0a22ad4c2d453c5",
+      "name": "Concours Stilpalast - Gagnez un séjour gastronomique avec nuitée pour deux à l’Hôtel Belvedere Grindelwald - Concours.ch",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWHo1Y1dOdVp5S0tFV1hqeFJPYzhXQkJ3eHJQU1NubkVMVzdpU1VVbGgwMHdMdjlvNVZYdW5Ha2ZQaWd2ZHBJTVhTTW5YQUMyOFo5ckhTZHk0aWJRS3l4b0pTMHdYRldRYXUzTEYzNkFUc0FiRElNUlRHSG12OUJTTXQydW9Jd05aNGlINHJJSlZxbC1VWUh6UGtUNHJCekh5NXpiY3pIX1QwaG91TUwydVBYeEFlTFBQWEFLbm5tbmktZEgt?oc=5",
+      "source": "Concours.ch",
+      "language": "fr",
+      "published": "2026-12-18",
+      "verified": false
+    },
+    {
       "id": "77eb0b06e7ec58046e",
       "name": "Fondation Pierre Gianadda 2 places à gagner - Concours.ch",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdnEtV3pLOEotbVhsQko3RnBEcVM0SmdDVTFNUE9qak1nSWNDZXBscFk2MHJGTzU1N0gxTTlYMUp5WDFpbzFCNVA2VXIzR1JJVng3ZjJyOEFMTVpvelU5UWM1aHpRZ1hLelMyem9ndncwN2tNNGJlcFFhSXJaU1o5MlNvU0lvSDFaWlNRQzduVUFPc0ItTUVDWVpDSURzaUc4dGx2b19vQXNucEcxeE51Vw?oc=5",
       "source": "Concours.ch",
       "language": "fr",
+      "published": "2026-12-18",
+      "verified": false
+    },
+    {
+      "id": "28e3a5a52da01f3cbb",
+      "name": "Zürcher Geigenbauer gewinnen international Gold - SRF",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPYjBDMXdpVm1RZW1GRVlRQTVOdjRQS0xPalRraTVJQUNObl9KaXd5ZzF6bFEzYTBPdUkyZk9EeTR0WUYxcFhZTnBrcWVHdjdKV3I2WU03b1p4MkhubUhWc2U3TjhUdUNlX0dRNW5DYnNfcXNQQ1ZGVEFkeFFmVTE3c0lNcW1POFl1ZnpmZWZSYmREVkpTNlE?oc=5",
+      "source": "SRF",
+      "language": "de",
       "published": "2026-12-18",
       "verified": false
     },
@@ -192,15 +219,6 @@
       "verified": false
     },
     {
-      "id": "a96fedf90a158e890a",
-      "name": "Concours Let’s Go – 3 abonnements d’un mois à gagner - malleylumieres.ch",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObGNWUm5KZDg4dnpfaTZ3RXJnMnNaajdZNUhzSkJSN0hyUDRpTldqUUtuXzVnX1JSQ0JUUDg3VTRrZlh4VXhDNUZVTnRPelBpdFRFMmZGSVdkeUwzN3lhNE9fRHV6M3BqcXRfeXk3azZsZVllQmN0SUliRi1OdzV1WmFlaE1XTWozbEtsWTVfb1gxR0t1WjFRNlRB?oc=5",
-      "source": "malleylumieres.ch",
-      "language": "fr",
-      "published": "2026-12-14",
-      "verified": false
-    },
-    {
       "id": "03fd5061a6c24416d9",
       "name": "CHI Basel 2027 – Mitmachen und gewinnen! - Swiss Equestrian",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8zTEhpQ1BPRTZpU19oSks0M0E1VzVVWm5wTDZVQ3RqZ205dXlySjhlZ203TjNUaGd5UjlhM054MTZfSGRrNV9GcFZibmpQbFZxSTRDWHlTeDlmd3ZCWnRrZDhkbU9ra1dtem9XOHJJdDRURTQ?oc=5",
@@ -286,15 +304,6 @@
       "name": "«La force du Concours hippique de Genève, c’est de réunir les Romands» - Tribune de Genève",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOREFaUXRnckt1dU1VSV9ORl9tRUwwZXRFbFM0VjZlaF9mVUxSWE1GZ0lhSmZ1UGFuTWxtbEVGVmQxMlJ6ekdzaUgybGI5MjdocWlOa3JpSmlJb2luTE50Mm8wX1F3VlhnM0FXeWpVY1c4YTlUVi1oc1k0RzJKNHhuR2VNcE54X2d2QlQ2Vw?oc=5",
       "source": "Tribune de Genève",
-      "language": "fr",
-      "published": "2026-12-08",
-      "verified": false
-    },
-    {
-      "id": "43f6588e22f183e294",
-      "name": "Un maillot de foot dans une boutique de contrefaçons ? Découvrez Zurich Cyber et gagnez un ballon de foot dédicacé - Schweizerischer Fussballverband",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQekZRVjd6c2xEQXpsd0sxR0JVQW43UXRldjNzY09KZmc4ZkJKVzA1ZDFJeWdZcWdla1ZmRjJDbEdqelVTaW9zMzNpMmF4TExkUGQ0R1NfMWJUUHdqb29lS2xtZHNsZ3VQbi1XYWttWHJvRTVXTjUtcUJlWmY0WmNSeFIyYjFOTEROdElvMDBqZzh3bnF4ZVIxWlpNcWFLbFd5UmxjdGdyU1J5V0pHajhRQk9XVVB0akU3aEZTWmk4dzI?oc=5",
-      "source": "Schweizerischer Fussballverband",
       "language": "fr",
       "published": "2026-12-08",
       "verified": false
