@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T21:45:12+00:00",
+  "updated": "2026-12-19T22:44:54+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
     {
@@ -30,10 +30,10 @@
       "verified": false
     },
     {
-      "id": "e830b3164c74783243",
-      "name": "Gagnez la machine à café automatique A8 de JURA - Concours.ch",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVktDc1RGVEZNSW9kXzgtM0NuTzJoQjRNc2kycng0NzRBRDNrYjlqNy04RzN5UFlVNlZCWVV4OFVJdktDVkZVY1JNd1dVcjVPd2gtc055YkNPMm1PaWRhLVIyYWlSZjQ1YVBhZ2xGY0hNTmRHaWsyZFFOdWZUVUtWbnZSbVVJZDZ2T0NYWA?oc=5",
-      "source": "Concours.ch",
+      "id": "0a0baedc580e0f0d2f",
+      "name": "Victorieuse en ouverture de saison à Innsbruck voici 8 jours, Mathilde Gremaud a remis ça samedi à Pékin, s'adjugeant le 2e concours de Big Air de cette Coupe du monde 2026/27 - rt",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9aaDdDOFdaWk52ZkFRbDFFTkdpZUtMOWFZTVNabTNHNG9JaXRwY1dnX2NKUHlNVjdwdEtpLXItOTNQMFZzcWRaQXlIaS1IQ3A5eGtxbQ?oc=5",
+      "source": "rts.ch",
       "language": "fr",
       "published": "2026-12-18",
       "verified": false
@@ -42,6 +42,15 @@
       "id": "23c0a22ad4c2d453c5",
       "name": "Concours Stilpalast - Gagnez un séjour gastronomique avec nuitée pour deux à l’Hôtel Belvedere Grindelwald - Concours.ch",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWHo1Y1dOdVp5S0tFV1hqeFJPYzhXQkJ3eHJQU1NubkVMVzdpU1VVbGgwMHdMdjlvNVZYdW5Ha2ZQaWd2ZHBJTVhTTW5YQUMyOFo5ckhTZHk0aWJRS3l4b0pTMHdYRldRYXUzTEYzNkFUc0FiRElNUlRHSG12OUJTTXQydW9Jd05aNGlINHJJSlZxbC1VWUh6UGtUNHJCekh5NXpiY3pIX1QwaG91TUwydVBYeEFlTFBQWEFLbm5tbmktZEgt?oc=5",
+      "source": "Concours.ch",
+      "language": "fr",
+      "published": "2026-12-18",
+      "verified": false
+    },
+    {
+      "id": "e830b3164c74783243",
+      "name": "Gagnez la machine à café automatique A8 de JURA - Concours.ch",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVktDc1RGVEZNSW9kXzgtM0NuTzJoQjRNc2kycng0NzRBRDNrYjlqNy04RzN5UFlVNlZCWVV4OFVJdktDVkZVY1JNd1dVcjVPd2gtc055YkNPMm1PaWRhLVIyYWlSZjQ1YVBhZ2xGY0hNTmRHaWsyZFFOdWZUVUtWbnZSbVVJZDZ2T0NYWA?oc=5",
       "source": "Concours.ch",
       "language": "fr",
       "published": "2026-12-18",
