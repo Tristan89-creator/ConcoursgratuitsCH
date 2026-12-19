@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T17:43:24+00:00",
+  "updated": "2026-12-19T18:54:31+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
     {
@@ -16,6 +16,15 @@
       "name": "Concours : gagne un coffret de soins Tatcha - Wiamedia",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBQYlN4aGUwaHI4bld2YU1mZ3ozbDJXYkJFNkc5d3FqVVpoZzcxR2NrUG9QQ3JEbDFwbDFVRnc0WEgtaVY5SWFXR2xrMFY4WHB3SlR4U056UzU1b0ZSNy1RcURzSmpqNTl6UFktMXlPaVhaazlqZlpMbA?oc=5",
       "source": "Wiamedia",
+      "language": "fr",
+      "published": "2026-12-18",
+      "verified": false
+    },
+    {
+      "id": "0a0baedc580e0f0d2f",
+      "name": "Victorieuse en ouverture de saison à Innsbruck voici 8 jours, Mathilde Gremaud a remis ça samedi à Pékin, s'adjugeant le 2e concours de Big Air de cette Coupe du monde 2026/27 - rt",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9aaDdDOFdaWk52ZkFRbDFFTkdpZUtMOWFZTVNabTNHNG9JaXRwY1dnX2NKUHlNVjdwdEtpLXItOTNQMFZzcWRaQXlIaS1IQ3A5eGtxbQ?oc=5",
+      "source": "rts.ch",
       "language": "fr",
       "published": "2026-12-18",
       "verified": false
@@ -255,15 +264,6 @@
       "verified": false
     },
     {
-      "id": "0d47bfd351863c23bb",
-      "name": "Zuschauer-Wettbewerb «Ski Alpin Weltcup» Saison 2026/2027 - SRF",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNnItNnB4SGRXaHN1blBpMjlEY3U2QWRlQVhybm8yZWdsY1B3amhLRWlFVllwamtVcjRwTEJKWkpxSk5jZ1o0cGNnZnhwZFJlVDktOWNaMGNIdWtvMnFSRWtXSUtMMF9YcC05ektQV3NKUUdEQmItdklqeG13UzNUQnBybGIwNUktUmJURkx1YWhFYzFKV3V3REs1bHFwVVRGTWZHeWxFSG1PLUlJ?oc=5",
-      "source": "SRF",
-      "language": "de",
-      "published": "2026-12-11",
-      "verified": false
-    },
-    {
       "id": "a444579c30f0892af6",
       "name": "EVZ vs. SCL Tigers: Stehplatz-Tickets zu gewinnen - Zuger Zeitung",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTFdJZU9Wdnc3UUJycWFqSHF3aGsyOUZNMXdXUWZyS1JVc2xCUUNEZVh3X3JKbWc2Z3VJQ081Qloyc3Mwa1AyWHU2bzdoOVk3WlJIM3ctWGh0VjRXaTZVUXlEQkxDTUZOa043SEtyMFUtdlRkZEZ5SmVXVFBMelphWVU0ZGZYOThkVkZ3Vzg1UnJJVlJ2Vl9aekg3Z2U3QVpnaXVDSHV6VjJ4QXZXQWFKZ1B3?oc=5",
@@ -417,10 +417,10 @@
       "verified": false
     },
     {
-      "id": "f4dcf6cff9732fb37f",
-      "name": "Wettbewerbe beim «Bock» - Schaffhauser Bock",
+      "id": "30cc0564e0b06fd659",
+      "name": "Wettbewerbe beim «Bock» - Schaffhausen24",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1TcDYycGRIVHZxR2VWem9WNl9oaTNkT1FyNE53OWFIR1dXU252TGxPR1hMS1BvNmhfQ20teVBXaFhEU1hwOEdrcnJsdlVHQV9KZExLRzJ1SmUzZE9abTlEc3g2bUh4Q1BLaGdUWGg4S1Y?oc=5",
-      "source": "Schaffhauser Bock",
+      "source": "Schaffhausen24",
       "language": "de",
       "published": "2026-12-01",
       "verified": false
