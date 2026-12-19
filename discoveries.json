@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T13:00:00+00:00",
+  "updated": "2026-12-19T13:50:53+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
     {
@@ -16,6 +16,15 @@
       "name": "Concours : gagne un coffret de soins Tatcha - Wiamedia",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBQYlN4aGUwaHI4bld2YU1mZ3ozbDJXYkJFNkc5d3FqVVpoZzcxR2NrUG9QQ3JEbDFwbDFVRnc0WEgtaVY5SWFXR2xrMFY4WHB3SlR4U056UzU1b0ZSNy1RcURzSmpqNTl6UFktMXlPaVhaazlqZlpMbA?oc=5",
       "source": "Wiamedia",
+      "language": "fr",
+      "published": "2026-12-18",
+      "verified": false
+    },
+    {
+      "id": "0a0baedc580e0f0d2f",
+      "name": "Victorieuse en ouverture de saison à Innsbruck voici 8 jours, Mathilde Gremaud a remis ça samedi à Pékin, s'adjugeant le 2e concours de Big Air de cette Coupe du monde 2026/27 - rt",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9aaDdDOFdaWk52ZkFRbDFFTkdpZUtMOWFZTVNabTNHNG9JaXRwY1dnX2NKUHlNVjdwdEtpLXItOTNQMFZzcWRaQXlIaS1IQ3A5eGtxbQ?oc=5",
+      "source": "rts.ch",
       "language": "fr",
       "published": "2026-12-18",
       "verified": false
@@ -79,15 +88,6 @@
       "name": "Heute zu gewinnen: Mini-Cocottes von Le Creuset - Zürioberland24: News vom Zürcher Oberland",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbUFUN01VOW5TNkp4YmlHaTZGYkxlZ1JTRjFLQXh1M09uQVhpMzVGX0lQdHhMaXpGNFRpZlBfbFBmb0F0RGhTM1A0UHRZN2RjdEx0cEphQ1FOSFZSTncxcHhvYjNTcXZTOWVEdGp0em9wcGptMWZKZi12X0NKSDUyd29kSTMyTlV3YUx5X3UwblFPbFk?oc=5",
       "source": "Zürioberland24: News vom Zürcher Oberland",
-      "language": "de",
-      "published": "2026-12-18",
-      "verified": false
-    },
-    {
-      "id": "0d4d43caee5f3fdad5",
-      "name": "Weltpremiere in Wildegg: Pilotanlage soll mehr Strom aus Holz gewinnen - Aargauer Zeitung",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQbDQ0Z2x1WldTbDMyUkZLUXJDaXVFdTdXZG14b21Xb2p0TTMtcVVycEI1d0RvazdETnNDUklvTXRVMUhqU2lPVElOQjNEbmdJVFhMNHd5eV9wMW41Z2V5M2JqckNFX1NsUWlBcFpuci1XSjJDcnM4MWF4QVJFNlRUc0ZjOEpXSnpSeUtvOVROMEcySTRBNXpwSmRyOHdoa3hvSC15WHFOcklTTS1kQkpDZEctR0kzUTl3X3RERWx2M19jeXNFUTNSYmdXT24?oc=5",
-      "source": "Aargauer Zeitung",
       "language": "de",
       "published": "2026-12-18",
       "verified": false
@@ -390,15 +390,6 @@
       "verified": false
     },
     {
-      "id": "e816b8e86c456a60fe",
-      "name": "Jeu-concours de l'Avent 2026 : quatre lots à gagner - Alja.ch",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zM3FaTzVaTU82ZjY0dF9qWGYzR2l1WHR0VVBTWjdNSDBva1FrQTFNak50YXF5aUpQTFBOUmF3eHVCeURJVXNuVjRWTlhINFJUOEFtdURLbkdqTTQ?oc=5",
-      "source": "Alja.ch",
-      "language": "fr",
-      "published": "2026-12-01",
-      "verified": false
-    },
-    {
       "id": "b20060ebca272f0304",
       "name": "Tickets für den Famigros-Tag im Europa-Park 2027 gewinnen! - www.migros.ch",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1mRENPdnYyNTZxQUNyUms2YXBoczdGZlJwaVVaaWQ0Sjh4bDNYYWJ3WDhudTA4cHMxcXdSNnBQTUc1dUNzLUZNQzdfUk1lOEw3NDZNd1c0TFZMVFhGV1BjS2V3dDFmcTI2?oc=5",
@@ -450,15 +441,6 @@
       "source": "Nau.ch",
       "language": "de",
       "published": "2026-11-30",
-      "verified": false
-    },
-    {
-      "id": "236fc41b899aabb9d5",
-      "name": "Calendrier de l'Avent 2026 : gagnez chaque jour - CHRIST Uhren & Schmuck",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9hV0tHRzJrNFRWaWgycnZRWmYzLWRQbmJhNGs2d1ZXYW13R0xXUTRQUGhaRS1UOF9hdEI0Q3Q2aWY4dkdSTVJvSlFyNFRmMTlSNER6dkp5ODk3REhQbFJDY0lvRDdIUEpTZnc?oc=5",
-      "source": "CHRIST Uhren & Schmuck",
-      "language": "fr",
-      "published": "2026-11-25",
       "verified": false
     },
     {
