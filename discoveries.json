@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-20T09:48:44+00:00",
+  "updated": "2026-12-20T10:47:19+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
     {
       "id": "80c6a77aa24e9bf4ef",
       "name": "Heute zu gewinnen: elegantes Schreibset - Zürioberland24: News vom Zürcher Oberland",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOd0Eza3FWZThYMURpelU2V1gxbXFVOU1GQktLY09lbm5Jb3A5alAyXzNveU43RkJMQ3pYeWMxMjFwZEUzUklydm5LOWgzaVN2MnViVjhzSzBxeko0al9iOG0wY0xQN1NJRWczMUdKZ0ZWdjllY3kxbXExRUVGWTNfbVZaUGFPU3lIX3BEQVp3?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMS0yc1V2R1E1U1FPNFV6czg0aEtRZ1c3bTVRZkVfSGMzUzZodWZSZi1oeFdjOU5SeURZdzBIRFBVbGZYOUkwWTJJRnBwVjVlbjhQNkVHU1ZocGZRd0FOM2pZZzRWcGRlcmlqcEJETXVRanVMNldEcDI5Y0RJczE5X1o4cDQwWHUz?oc=5",
       "source": "Zürioberland24: News vom Zürcher Oberland",
       "language": "de",
       "published": "2026-12-20",
@@ -273,10 +273,10 @@
       "verified": false
     },
     {
-      "id": "a444579c30f0892af6",
-      "name": "EVZ vs. SCL Tigers: Stehplatz-Tickets zu gewinnen - Zuger Zeitung",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTFdJZU9Wdnc3UUJycWFqSHF3aGsyOUZNMXdXUWZyS1JVc2xCUUNEZVh3X3JKbWc2Z3VJQ081Qloyc3Mwa1AyWHU2bzdoOVk3WlJIM3ctWGh0VjRXaTZVUXlEQkxDTUZOa043SEtyMFUtdlRkZEZ5SmVXVFBMelphWVU0ZGZYOThkVkZ3Vzg1UnJJVlJ2Vl9aekg3Z2U3QVpnaXVDSHV6VjJ4QXZXQWFKZ1B3?oc=5",
-      "source": "Zuger Zeitung",
+      "id": "2752b402f98b305f56",
+      "name": "EVZ vs. SCL Tigers: Stehplatz-Tickets zu gewinnen - Urner Zeitung",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUWNBWmZpcnZsTDctVEtKRDZiTFlSSjJKWW9EbkdUYnExSkFqUnZtSmtDcmVhSGVKNC1FWS1qNTN4c3IwY0FObFRRVE43MkVxLVNmSFRzbDQyYUswQWZBT1NRQkNWSExFY0trclpfUXRxWFRKdjBtQ1Y4X05WeXFjdjZ1d0lhYmxja0tUUms1clg3TS1qbURmSEV4ei1jLW1LeVR3QVE3dXRqYjVQbXgtNkV3?oc=5",
+      "source": "Urner Zeitung",
       "language": "de",
       "published": "2026-12-11",
       "verified": false
@@ -351,6 +351,15 @@
       "source": "www.bote.ch",
       "language": "de",
       "published": "2026-12-07",
+      "verified": false
+    },
+    {
+      "id": "46161245f609d63aa5",
+      "name": "Concours Calendrier de l'Avent MIGROL - Gagnez des beaux cadeaux - Concours.ch",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZzdCbVFTT3dSOHNFaUlIY0EwVmZsUDJlOUdvQXVMMWdvTEZRQXlFalJFVWg2RGJ5aTY2MGpHWUU0eGlLM2I5UUo3al9veTBGVlh0UUtGdmhLRGFNRW1iaGlCOFNQbmVpVUFfd2h0Z0U0b1d0VmxUaWRHZGZDQXVsZ3c2TzJvejNmZzY4Sg?oc=5",
+      "source": "Concours.ch",
+      "language": "fr",
+      "published": "2026-12-06",
       "verified": false
     },
     {
