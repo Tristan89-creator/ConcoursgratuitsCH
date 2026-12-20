@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T08:55:04+00:00",
+  "updated": "2026-12-20T09:48:44+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
     {
@@ -69,6 +69,15 @@
       "id": "77eb0b06e7ec58046e",
       "name": "Fondation Pierre Gianadda 2 places à gagner - Concours.ch",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdnEtV3pLOEotbVhsQko3RnBEcVM0SmdDVTFNUE9qak1nSWNDZXBscFk2MHJGTzU1N0gxTTlYMUp5WDFpbzFCNVA2VXIzR1JJVng3ZjJyOEFMTVpvelU5UWM1aHpRZ1hLelMyem9ndncwN2tNNGJlcFFhSXJaU1o5MlNvU0lvSDFaWlNRQzduVUFPc0ItTUVDWVpDSURzaUc4dGx2b19vQXNucEcxeE51Vw?oc=5",
+      "source": "Concours.ch",
+      "language": "fr",
+      "published": "2026-12-18",
+      "verified": false
+    },
+    {
+      "id": "23c0a22ad4c2d453c5",
+      "name": "Concours Stilpalast - Gagnez un séjour gastronomique avec nuitée pour deux à l’Hôtel Belvedere Grindelwald - Concours.ch",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWHo1Y1dOdVp5S0tFV1hqeFJPYzhXQkJ3eHJQU1NubkVMVzdpU1VVbGgwMHdMdjlvNVZYdW5Ha2ZQaWd2ZHBJTVhTTW5YQUMyOFo5ckhTZHk0aWJRS3l4b0pTMHdYRldRYXUzTEYzNkFUc0FiRElNUlRHSG12OUJTTXQydW9Jd05aNGlINHJJSlZxbC1VWUh6UGtUNHJCekh5NXpiY3pIX1QwaG91TUwydVBYeEFlTFBQWEFLbm5tbmktZEgt?oc=5",
       "source": "Concours.ch",
       "language": "fr",
       "published": "2026-12-18",
@@ -440,15 +449,6 @@
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQl9idHpFMDFZeU1DaXdfWTI1ZDNzWTJ0OFRFRjU2el9yLWd6X3Z4by12b1JHZF9BU0tXazdXenFTb2RlRGUxSUlIZ3ByVFA0RnNUVzl6SzJjTHZqUHVwLUZaUUlQbkY2Rm5mcUdfNFE0Q3pYdkVwVV9MVGxmRlAyNWd0amU5VzVwLXc?oc=5",
       "source": "Terre&Nature",
       "language": "fr",
-      "published": "2026-11-30",
-      "verified": false
-    },
-    {
-      "id": "8856b2ca957612d63b",
-      "name": "Beim PCtipp-Adventskalender 2026 mitmachen und viele coole Preise gewinnen - PCtipp",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUUs0X0RLOFVfd0N3bGV6NGtwQ0xGdkQ5QUxXUFRsMW9qenBTRWdqOXlROXhHYlR5Qy1CM29RMk9obG1jQ1cxVGlqSlJFcF9QdlVRd3RaTHl2cFA2SXpNZ0lzNVZtY00wQmRwQkRtZVRpcnBsT0hWdkQ4Skg2UW54YURCby1JVVhfR0VnWlZBclFYLUd1SWZWNw?oc=5",
-      "source": "PCtipp",
-      "language": "de",
       "published": "2026-11-30",
       "verified": false
     },
