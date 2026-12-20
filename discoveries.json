@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T15:50:25+00:00",
+  "updated": "2026-12-20T17:05:49+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
     {
@@ -27,15 +27,6 @@
       "source": "Loisirs.ch",
       "language": "fr",
       "published": "2026-12-19",
-      "verified": false
-    },
-    {
-      "id": "a555c7b32583b7692f",
-      "name": "GRAND JEU DODO : gagnez une carte cadeau de 500€ DODO - TF1+",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOclB1ZWlOQ3JneE9ucUdGVWtNZWU4RVQyaHdqSEVjM0RZWllmRlMybTg2dXZxMFRvTnRQc1JYa0l5aFVVLVVlczAtMURhS0cxd0ItQ1VZZWJfSmxmbFBrVWRoYmR6dUFIUzkwMFR2UDJNS1BXSWhyLXdKZzNBUGFXa0Fjei10R29aMG5VYkVGNFZGY0RNaGFNbEM3dFY4a1lZLVpad0RmWGxZMUtRSW0ydlFGTGJtSFZ0?oc=5",
-      "source": "TF1+",
-      "language": "fr",
-      "published": "2026-12-18",
       "verified": false
     },
     {
@@ -372,15 +363,6 @@
       "verified": false
     },
     {
-      "id": "261f7cabd42fba3524",
-      "name": "Le jeu concours - Maître Macaron",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBkajN5NmtYbjR5MDFQRUdMbnJJYWc4eVJnTkFTck4xNlZxemNkTWgxczRpdEIwb0JVTG9RNE1iNjBLQ2dDc3VhbA?oc=5",
-      "source": "Maître Macaron",
-      "language": "fr",
-      "published": "2026-12-01",
-      "verified": false
-    },
-    {
       "id": "b20060ebca272f0304",
       "name": "Tickets für den Famigros-Tag im Europa-Park 2027 gewinnen! - www.migros.ch",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1mRENPdnYyNTZxQUNyUms2YXBoczdGZlJwaVVaaWQ0Sjh4bDNYYWJ3WDhudTA4cHMxcXdSNnBQTUc1dUNzLUZNQzdfUk1lOEw3NDZNd1c0TFZMVFhGV1BjS2V3dDFmcTI2?oc=5",
@@ -441,6 +423,15 @@
       "source": "Nau.ch",
       "language": "de",
       "published": "2026-11-30",
+      "verified": false
+    },
+    {
+      "id": "7b5269991206be3136",
+      "name": "Brass-Band-Wettbewerb in Montreux: Sechs Luzerner auf dem Podest - Luzerner Zeitung",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxON3ZkRjg3UnNQRjNRb09tT0w0NEZoYnZvRVpQY01aQnUtMDZtS3NhU2c5RjFFbHZlMFFNZzJNRTczMHhPMlNxa2VBcUltSS05d0N6dS1lWm5JdHUwbU82c1FMd0lFQnNoc19wVHdhNXZwdlJOcHd6UURQNkU2aVRqazJsSGMxbVExMzFyeWpNRm41U3Vta21ZdlIwWGFTYS0yTXNrWkZ1VnNLZkdkeklyZkYwejRLalQ1b2FSN2RDSVlKTDlMeHRhSDJpRC1Rc2c?oc=5",
+      "source": "Luzerner Zeitung",
+      "language": "de",
+      "published": "2026-11-29",
       "verified": false
     },
     {
