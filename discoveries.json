@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T17:05:49+00:00",
+  "updated": "2026-12-20T17:58:41+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
     {
@@ -27,6 +27,15 @@
       "source": "Loisirs.ch",
       "language": "fr",
       "published": "2026-12-19",
+      "verified": false
+    },
+    {
+      "id": "a555c7b32583b7692f",
+      "name": "GRAND JEU DODO : gagnez une carte cadeau de 500€ DODO - TF1+",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOclB1ZWlOQ3JneE9ucUdGVWtNZWU4RVQyaHdqSEVjM0RZWllmRlMybTg2dXZxMFRvTnRQc1JYa0l5aFVVLVVlczAtMURhS0cxd0ItQ1VZZWJfSmxmbFBrVWRoYmR6dUFIUzkwMFR2UDJNS1BXSWhyLXdKZzNBUGFXa0Fjei10R29aMG5VYkVGNFZGY0RNaGFNbEM3dFY4a1lZLVpad0RmWGxZMUtRSW0ydlFGTGJtSFZ0?oc=5",
+      "source": "TF1+",
+      "language": "fr",
+      "published": "2026-12-18",
       "verified": false
     },
     {
@@ -358,6 +367,15 @@
       "name": "Un noël magique, avec à la clef, une voiture à gagner ! - Le Câro Bulle",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4zRUEtQUEtMHZmZWExYzdVbzdnRlpHcnV5Y2czLWFNRVJKd3JhUldBT1NBRUI0YmdZX2w2S094V2tfWlZfalJKYlc0c1pyRlFWZmpEV3ZyNUJfSzF2b2xIZ1BycURHQQ?oc=5",
       "source": "Le Câro Bulle",
+      "language": "fr",
+      "published": "2026-12-01",
+      "verified": false
+    },
+    {
+      "id": "261f7cabd42fba3524",
+      "name": "Le jeu concours - Maître Macaron",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBkajN5NmtYbjR5MDFQRUdMbnJJYWc4eVJnTkFTck4xNlZxemNkTWgxczRpdEIwb0JVTG9RNE1iNjBLQ2dDc3VhbA?oc=5",
+      "source": "Maître Macaron",
       "language": "fr",
       "published": "2026-12-01",
       "verified": false
