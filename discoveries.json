@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T07:58:26+00:00",
+  "updated": "2026-12-20T08:55:04+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
     {
@@ -7,6 +7,15 @@
       "name": "Heute zu gewinnen: elegantes Schreibset - Zürioberland24: News vom Zürcher Oberland",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOd0Eza3FWZThYMURpelU2V1gxbXFVOU1GQktLY09lbm5Jb3A5alAyXzNveU43RkJMQ3pYeWMxMjFwZEUzUklydm5LOWgzaVN2MnViVjhzSzBxeko0al9iOG0wY0xQN1NJRWczMUdKZ0ZWdjllY3kxbXExRUVGWTNfbVZaUGFPU3lIX3BEQVp3?oc=5",
       "source": "Zürioberland24: News vom Zürcher Oberland",
+      "language": "de",
+      "published": "2026-12-20",
+      "verified": false
+    },
+    {
+      "id": "24e51150a6cc889873",
+      "name": "Schüler aus Lao Cai gewinnen den ersten Preis in einem Zeichenwettbewerb zum Thema Luftreinhaltung. - Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPc0NKM2NaVXR5Wk1DblQ3STdaTTI5Z2ZYQVU3dEQ3akhFbHNvVlZ2UllMSVZhTFVkM012MjhBd1hEQWdlMThjRXZOMHhnZmFFSmVkXzVUc25rVzdTVEVLODVubGhDNVZjUVQ4dV8zZThneFg4d0xZaXFUUjZHVi1mZjNyTzQ3T3dPOEdfaXpIMnJJbzJtY0NVclhybFd3V2xW?oc=5",
+      "source": "Vietnam.vn",
       "language": "de",
       "published": "2026-12-20",
       "verified": false
@@ -219,6 +228,15 @@
       "verified": false
     },
     {
+      "id": "770810dc57ce189d1b",
+      "name": "Das Buch «Endlich Frieden am Hof» gewinnen - BauernZeitung",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOU2xEZFZoNFRZYXVhUnVqV2lDN2x2TlZPakc3SUtoOFhiREl4WkZGN0QxYWp0WEZPaWJra3V2ZV9XSmxTaDRRTWJBeS0wek95RkxwbkFGNGFwR3lOdFA1ZFl0THllaGFNWGt0QndkZkR6Q1lrMllUUWVQbFhwNHdHZ2duSkkyMVpDYXlLaVpjTTRjaFk1RFdV?oc=5",
+      "source": "BauernZeitung",
+      "language": "de",
+      "published": "2026-12-14",
+      "verified": false
+    },
+    {
       "id": "a3bdef519ace52b858",
       "name": "Miles & More Gewinnspiel: Lufthansa Fluggutscheine gewinnen - reisetopia",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82OHZWVF85d05Yblh2THp4bHJ3YUtBWE80M3RLbXRscFZ3U1hYa3FIbk5GTEl6b2NidFdwQTNJNUQtR0x4M1BlUTRZQWdnSW5aU254TWVNVFRpTzVVWTgtSWZjRmpyOGhaSjUxcVlJRG9kc3FScDFydjFmNA?oc=5",
@@ -246,10 +264,10 @@
       "verified": false
     },
     {
-      "id": "2752b402f98b305f56",
-      "name": "EVZ vs. SCL Tigers: Stehplatz-Tickets zu gewinnen - Urner Zeitung",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUWNBWmZpcnZsTDctVEtKRDZiTFlSSjJKWW9EbkdUYnExSkFqUnZtSmtDcmVhSGVKNC1FWS1qNTN4c3IwY0FObFRRVE43MkVxLVNmSFRzbDQyYUswQWZBT1NRQkNWSExFY0trclpfUXRxWFRKdjBtQ1Y4X05WeXFjdjZ1d0lhYmxja0tUUms1clg3TS1qbURmSEV4ei1jLW1LeVR3QVE3dXRqYjVQbXgtNkV3?oc=5",
-      "source": "Urner Zeitung",
+      "id": "a444579c30f0892af6",
+      "name": "EVZ vs. SCL Tigers: Stehplatz-Tickets zu gewinnen - Zuger Zeitung",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTFdJZU9Wdnc3UUJycWFqSHF3aGsyOUZNMXdXUWZyS1JVc2xCUUNEZVh3X3JKbWc2Z3VJQ081Qloyc3Mwa1AyWHU2bzdoOVk3WlJIM3ctWGh0VjRXaTZVUXlEQkxDTUZOa043SEtyMFUtdlRkZEZ5SmVXVFBMelphWVU0ZGZYOThkVkZ3Vzg1UnJJVlJ2Vl9aekg3Z2U3QVpnaXVDSHV6VjJ4QXZXQWFKZ1B3?oc=5",
+      "source": "Zuger Zeitung",
       "language": "de",
       "published": "2026-12-11",
       "verified": false
@@ -354,6 +372,15 @@
       "verified": false
     },
     {
+      "id": "dfdf87db8872a7b337",
+      "name": "Concours Lindt : une Fiat 500e et des boules LINDOR - Avantages Familles",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQU13RDFHZ1FqdE1YWUs3ajJCTWhuNFozM0N2aFdCT1lHWVh0eHBTSkRoeElIU1hoRmpqNHI4MDhQam0wMDlsU042V3FNYm90VEFxNlUxVlp0TjFJY0JDcmI2M2MzNVZIR09mN0NmMms4OFVKbzVKejF1MzNlWTNob2F4ZEZJNTB4YkRNMlE5VQ?oc=5",
+      "source": "Avantages Familles",
+      "language": "fr",
+      "published": "2026-12-03",
+      "verified": false
+    },
+    {
       "id": "e816b8e86c456a60fe",
       "name": "Jeu-concours de l'Avent 2026 : quatre lots à gagner - Alja.ch",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zM3FaTzVaTU82ZjY0dF9qWGYzR2l1WHR0VVBTWjdNSDBva1FrQTFNak50YXF5aUpQTFBOUmF3eHVCeURJVXNuVjRWTlhINFJUOEFtdURLbkdqTTQ?oc=5",
@@ -381,6 +408,15 @@
       "verified": false
     },
     {
+      "id": "261f7cabd42fba3524",
+      "name": "Le jeu concours - Maître Macaron",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBkajN5NmtYbjR5MDFQRUdMbnJJYWc4eVJnTkFTck4xNlZxemNkTWgxczRpdEIwb0JVTG9RNE1iNjBLQ2dDc3VhbA?oc=5",
+      "source": "Maître Macaron",
+      "language": "fr",
+      "published": "2026-12-01",
+      "verified": false
+    },
+    {
       "id": "b20060ebca272f0304",
       "name": "Tickets für den Famigros-Tag im Europa-Park 2027 gewinnen! - www.migros.ch",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1mRENPdnYyNTZxQUNyUms2YXBoczdGZlJwaVVaaWQ0Sjh4bDNYYWJ3WDhudTA4cHMxcXdSNnBQTUc1dUNzLUZNQzdfUk1lOEw3NDZNd1c0TFZMVFhGV1BjS2V3dDFmcTI2?oc=5",
@@ -396,15 +432,6 @@
       "source": "Schaffhausen24",
       "language": "de",
       "published": "2026-12-01",
-      "verified": false
-    },
-    {
-      "id": "3036a90fa0c5e23ca0",
-      "name": "Concours: jeux vidéo et places de match à gagner pour Noël - Tribune de Genève",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPb0dyYThvbHdFaDk5MUxjVk5oSnlDOEZCTWVqZWU5WVhWRkhHYjFhcXVFWk4yT1VRSXhsc2YyZEV5NURFYUFrWU5ESEEyZnhXVDVqNUdka0h1OU1sRFdOMFJPNlpEYVMtWjl4LVZJVm1Gbkx4QmlWS2l6aUpCaXFhLTlmLTJNeVhRR2NHUVN5SzRHM00?oc=5",
-      "source": "Tribune de Genève",
-      "language": "fr",
-      "published": "2026-11-30",
       "verified": false
     },
     {
@@ -513,24 +540,6 @@
       "source": "Albinfo",
       "language": "de",
       "published": "2026-11-21",
-      "verified": false
-    },
-    {
-      "id": "6b7bbfdd87caae8bc3",
-      "name": "Au Concours de Genève, Unsuk Chin porte un regard sur les nouvelles générations - Classicagenda",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNS3ZlUi1tOW9vMldxb3loaDVpY29SZ3JKUVFMLUwyb04td05RY00wMEFiakdlaEZScG42bVNYRjQ1aVpfYS1VMHNadnBZNHdIbi1HNDdJSm45V2o5eVdnY2I4ZlFtaDdSSGY4bDJGcEpKd2RHMmk3bDlGTFF0YXk0SnlpSzdnZDR1c0ZhZS1OdkpWMXltOGNzU3dnTXUycVFhX1FTUGhCYw?oc=5",
-      "source": "Classicagenda",
-      "language": "fr",
-      "published": "2026-11-20",
-      "verified": false
-    },
-    {
-      "id": "2ab9619bf0fc5e9bfa",
-      "name": "Concours Goûts et Terroirs 2026 : gagnez 5 × 2 entrées pour le salon à Bulle ! - Avantages Familles",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVU9Ga3FrZ1p4UFVaQUp4bm1obFQwR09pRGd3VGVrSmREZk5KSExJZFdRUGZCa2t3UEk0QWtmRlgyLWxOdUFYR3Jpd2U0Mm9KRE0zY21Qd1Zvc0tJTmsxNk5nRUxnSGlHQWN1aDlyZ19KUExyd1kwckhIbHZtaVVndkxYWlBaSUFQZHBqaVNGU2xKWlVheDF3a2ptNUUxME12ZjduOFMxWmZPOTRrMFI4SVc5NEM?oc=5",
-      "source": "Avantages Familles",
-      "language": "fr",
-      "published": "2026-11-20",
       "verified": false
     },
     {
