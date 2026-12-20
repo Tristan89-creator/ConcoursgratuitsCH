@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T01:55:55+00:00",
+  "updated": "2026-12-20T02:54:33+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
     {
@@ -142,15 +142,6 @@
       "name": "Riesa: Spaß-Wettbewerb „HeiSZ auf Eis“ sucht Teilnehmer – 100 Euro zu gewinnen - Sächsische Zeitung",
       "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQT3cwa19rdVEwenZaY1dGNTlWTDZNZlFDQ0tlQm1PR3JEekZ5UWhIamRpRTNOOVNPNHhvU2ZaeDRQVTg4a3RGZmg3bWJKSUdNRVF2QmJhOFRfbHptQW53Y3JxVHVadF9aOHdNVnc0bHI1d0drWUJGMDMzNGpCWmFaZEVTcnBacHhkbk5qNFoxblQ5WkxVVUt5bnhfMEZ6RkIwMi1GTDlQUzR3NDk5U0tPclZlT3hyR2pWZWFiX3hTTGl2S2pZZ3JLeUhGNjN6a3VKbFZOSV9wazZsYnRDN0VCdzZILWxrbnItNUxNcklNZ9IBiwJBVV95cUxPV2dxOUM4WXFZdFJoNS00WEVmb05kTDYwUEpCQWUyWkgzNXYzUkZ1eGxVc0QxZmVvNEliYm43SW91S2Q3NVhGMjlnOGlOdXNIQ0VHTi1uT1RMR3ZXY3J1cG9DOHd5TjJ4aHJYZS1VYTJhZkhzLUw2aDZrVGZIVU9CeWpTbnBDcGE1b0hlRHZWaTNKWTFZUEU4bnQ0U1ZCVG13OWhoQmZBNXpIY29zWlNXMkx2Rlpvckw2MHZLTmRRSndlUVpRVjZpZ0Iza1puODJwRjk0SC1nMEJ1QTIzclRTSGVHbDg5Z01mOENRcWtGZWtOYndKZVZLZmhPUzNsUVg2SjNiSUQyQkc0aW8?oc=5",
       "source": "Sächsische Zeitung",
-      "language": "de",
-      "published": "2026-12-17",
-      "verified": false
-    },
-    {
-      "id": "56ef598a83167dae9e",
-      "name": "HCMUS-Studenten machen sich bei zwei internationalen IT-Wettbewerben einen Namen – Fakultät für Naturwissenschaften, VNU-HCM - Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdVZnd1lNeGFMekdGTlpxb1F0OWl6TFlKQUdJNjlWOVZpbVJTdmFWb2d4MERmbGtLSmhoSmFwYXBJZzdzdXpEZW1rNldHVE9EcXJkOWg3a3BLVktCRGZtUU8wODRFNmNQVFRTUDRsVU9RZ0pISmQ5cUNjb3Blb2dETWJ1SlBDVzBjeVZQUUdwSW9MZzlNbDdFNFAwWVVwX296bXltZW1zbmlfdGZvdG5USkc4NWNNR3VicFBRRDhkNGpkcWtoV2dYdnBkRUVHSkVfZWV3UG1TSjF5QQ?oc=5",
-      "source": "Vietnam.vn",
       "language": "de",
       "published": "2026-12-17",
       "verified": false
@@ -399,6 +390,15 @@
       "verified": false
     },
     {
+      "id": "dfdf87db8872a7b337",
+      "name": "Concours Lindt : une Fiat 500e et des boules LINDOR - Avantages Familles",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQU13RDFHZ1FqdE1YWUs3ajJCTWhuNFozM0N2aFdCT1lHWVh0eHBTSkRoeElIU1hoRmpqNHI4MDhQam0wMDlsU042V3FNYm90VEFxNlUxVlp0TjFJY0JDcmI2M2MzNVZIR09mN0NmMms4OFVKbzVKejF1MzNlWTNob2F4ZEZJNTB4YkRNMlE5VQ?oc=5",
+      "source": "Avantages Familles",
+      "language": "fr",
+      "published": "2026-12-03",
+      "verified": false
+    },
+    {
       "id": "e816b8e86c456a60fe",
       "name": "Jeu-concours de l'Avent 2026 : quatre lots à gagner - Alja.ch",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zM3FaTzVaTU82ZjY0dF9qWGYzR2l1WHR0VVBTWjdNSDBva1FrQTFNak50YXF5aUpQTFBOUmF3eHVCeURJVXNuVjRWTlhINFJUOEFtdURLbkdqTTQ?oc=5",
@@ -450,6 +450,15 @@
       "source": "Schaffhausen24",
       "language": "de",
       "published": "2026-12-01",
+      "verified": false
+    },
+    {
+      "id": "3036a90fa0c5e23ca0",
+      "name": "Concours: jeux vidéo et places de match à gagner pour Noël - Tribune de Genève",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPb0dyYThvbHdFaDk5MUxjVk5oSnlDOEZCTWVqZWU5WVhWRkhHYjFhcXVFWk4yT1VRSXhsc2YyZEV5NURFYUFrWU5ESEEyZnhXVDVqNUdka0h1OU1sRFdOMFJPNlpEYVMtWjl4LVZJVm1Gbkx4QmlWS2l6aUpCaXFhLTlmLTJNeVhRR2NHUVN5SzRHM00?oc=5",
+      "source": "Tribune de Genève",
+      "language": "fr",
+      "published": "2026-11-30",
       "verified": false
     },
     {
