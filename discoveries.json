@@ -1,7 +1,16 @@
 {
-  "updated": "2026-12-20T21:40:10+00:00",
+  "updated": "2026-12-21T01:17:54+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
+    {
+      "id": "2302738e4179fb9941",
+      "name": "Naples n'arrive plus à gagner, Allegri en danger - RFJ",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcWt2bWd5Mm5zNUxjM3p5N3ZTblJwNU1MOVc2UG5nUzFlWHR3VldSTlFIdnVfcGVGODM5cmt2d0JQdEJ3dWtqeUJHcHFDTzNIaDlBNWExM3ZSb2FrZFlUUGJ6aWppY0V3RnF5Ujhha3RndUdNZDlJcWN4Z3JkakxORDlrYVd6ekkxT3BYNmx1OHRWMkwweHRxdW1Vc1BQMHdV?oc=5",
+      "source": "RFJ",
+      "language": "fr",
+      "published": "2026-12-20",
+      "verified": false
+    },
     {
       "id": "80c6a77aa24e9bf4ef",
       "name": "Heute zu gewinnen: elegantes Schreibset - Zürioberland24: News vom Zürcher Oberland",
@@ -69,15 +78,6 @@
       "id": "77eb0b06e7ec58046e",
       "name": "Fondation Pierre Gianadda 2 places à gagner - Concours.ch",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdnEtV3pLOEotbVhsQko3RnBEcVM0SmdDVTFNUE9qak1nSWNDZXBscFk2MHJGTzU1N0gxTTlYMUp5WDFpbzFCNVA2VXIzR1JJVng3ZjJyOEFMTVpvelU5UWM1aHpRZ1hLelMyem9ndncwN2tNNGJlcFFhSXJaU1o5MlNvU0lvSDFaWlNRQzduVUFPc0ItTUVDWVpDSURzaUc4dGx2b19vQXNucEcxeE51Vw?oc=5",
-      "source": "Concours.ch",
-      "language": "fr",
-      "published": "2026-12-18",
-      "verified": false
-    },
-    {
-      "id": "23c0a22ad4c2d453c5",
-      "name": "Concours Stilpalast - Gagnez un séjour gastronomique avec nuitée pour deux à l’Hôtel Belvedere Grindelwald - Concours.ch",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWHo1Y1dOdVp5S0tFV1hqeFJPYzhXQkJ3eHJQU1NubkVMVzdpU1VVbGgwMHdMdjlvNVZYdW5Ha2ZQaWd2ZHBJTVhTTW5YQUMyOFo5ckhTZHk0aWJRS3l4b0pTMHdYRldRYXUzTEYzNkFUc0FiRElNUlRHSG12OUJTTXQydW9Jd05aNGlINHJJSlZxbC1VWUh6UGtUNHJCekh5NXpiY3pIX1QwaG91TUwydVBYeEFlTFBQWEFLbm5tbmktZEgt?oc=5",
       "source": "Concours.ch",
       "language": "fr",
       "published": "2026-12-18",
@@ -336,15 +336,6 @@
       "verified": false
     },
     {
-      "id": "46161245f609d63aa5",
-      "name": "Concours Calendrier de l'Avent MIGROL - Gagnez des beaux cadeaux - Concours.ch",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZzdCbVFTT3dSOHNFaUlIY0EwVmZsUDJlOUdvQXVMMWdvTEZRQXlFalJFVWg2RGJ5aTY2MGpHWUU0eGlLM2I5UUo3al9veTBGVlh0UUtGdmhLRGFNRW1iaGlCOFNQbmVpVUFfd2h0Z0U0b1d0VmxUaWRHZGZDQXVsZ3c2TzJvejNmZzY4Sg?oc=5",
-      "source": "Concours.ch",
-      "language": "fr",
-      "published": "2026-12-06",
-      "verified": false
-    },
-    {
       "id": "5811299e0d0fef1ee9",
       "name": "Gewinnen! 500-Franken-Gutschein von LUMA Delikatessen - Gault Millau",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcGRTc1ZLR1lIQkc1TTl6UDY2S3U3UXVPdlRYMi1qVTFCUWtjUW10ZnZOV1FiZlVWNDNkR0JOLXhBcDZKb3Y3RVktQWdXZEFPVmh4WUhtZmktUWlXTEJFTXc0c2NjaEt0WW1fanExeWhnZDN1dTdaaWFUU0hwUl94ckktYlY?oc=5",
@@ -381,15 +372,6 @@
       "verified": false
     },
     {
-      "id": "0207d9873b53492616",
-      "name": "Concours Famigros : 3 cartes cadeaux Migros de CHF 1 000 - Avantages Familles",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPV3F4VTd0dFM1VFhZTW83M2puR29TSG9CcmtWdTJ1aFhiWWVvc2I0eDBmR0NaLURvRV9ZbUU0TnltNnJhYWo1aW1yWm15SXBySXhsVGxOaDhaa3BWSWZqMmc3TXZnbUlycTRzUjd4djRSbHFzVnJicS1QeWp2d0p4VXJ5dURPcnNwR1BJRDYwQUVnYUFSdzhB?oc=5",
-      "source": "Avantages Familles",
-      "language": "fr",
-      "published": "2026-12-03",
-      "verified": false
-    },
-    {
       "id": "e816b8e86c456a60fe",
       "name": "Jeu-concours de l'Avent 2026 : quatre lots à gagner - Alja.ch",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zM3FaTzVaTU82ZjY0dF9qWGYzR2l1WHR0VVBTWjdNSDBva1FrQTFNak50YXF5aUpQTFBOUmF3eHVCeURJVXNuVjRWTlhINFJUOEFtdURLbkdqTTQ?oc=5",
@@ -403,24 +385,6 @@
       "name": "Un noël magique, avec à la clef, une voiture à gagner ! - Le Câro Bulle",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4zRUEtQUEtMHZmZWExYzdVbzdnRlpHcnV5Y2czLWFNRVJKd3JhUldBT1NBRUI0YmdZX2w2S094V2tfWlZfalJKYlc0c1pyRlFWZmpEV3ZyNUJfSzF2b2xIZ1BycURHQQ?oc=5",
       "source": "Le Câro Bulle",
-      "language": "fr",
-      "published": "2026-12-01",
-      "verified": false
-    },
-    {
-      "id": "36160edf56fd8dd5bc",
-      "name": "Un Noël magique et une Citroën C3 à gagner ! - Coop Center",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMXdNMTlSSG1FUjR4U21tcWEzMXJEY0hpUzJ6N3dxalh4aDNiYTFSQXliVjF0RGx1UXBDQnctQ0dOSTE3Vk9Jc2FCSlZhd3c2Qk5DWHJodTlScVlaWldRZ1RlbTRsNzc3Zi1QNWFXbzZfd1pucTJibjFkX01YbDJCMk1HR2NKVHhNRWRnY0stR19Yb3NCR2xrY01DUUFjQnYwcDNYdw?oc=5",
-      "source": "Coop Center",
-      "language": "fr",
-      "published": "2026-12-01",
-      "verified": false
-    },
-    {
-      "id": "261f7cabd42fba3524",
-      "name": "Le jeu concours - Maître Macaron",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBkajN5NmtYbjR5MDFQRUdMbnJJYWc4eVJnTkFTck4xNlZxemNkTWgxczRpdEIwb0JVTG9RNE1iNjBLQ2dDc3VhbA?oc=5",
-      "source": "Maître Macaron",
       "language": "fr",
       "published": "2026-12-01",
       "verified": false
