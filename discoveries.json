@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T08:59:33+00:00",
+  "updated": "2026-12-22T16:51:59+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
     {
@@ -30,19 +30,19 @@
       "verified": false
     },
     {
-      "id": "e3fb254a2d1427ee45",
-      "name": "Gewinnen Sie Tickets für das Heimspiel des EHC Olten gegen die EHC Chur - Aargauer Zeitung",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQYWtNWUItejB1M0JtVTNKODNHc1hLNUQ3b0FySXF3eFhXTWEzQUFsZGIyYy1XZ0w0WnpXSm9EbHI4b0tsaHFsRWRpc1BfNFFtczFicW0teE5iZllRWFlxQlk4MzRPSy1yX1VxWkkwTHh0djc1eFVaNEYxRzU2eHRWSXZxY0JWdW8tUm9vUzlTdF9ncjA5WmNUdVRHcVlybkRpcnNPa0R5OG9TMnNaT1hNdHR6X3BZU2FGZ2JNMWhteTVvLW9mSWpfWUt0WFpyWHc?oc=5",
-      "source": "Aargauer Zeitung",
-      "language": "de",
+      "id": "650b37a3ecfa83c676",
+      "name": "Gagnez 2x 1 carte cadeau Coop de CHF 250.- - Concours.ch",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQT24tMXlHVF9LalhRVzdDZDlmTnotdFpPSkZ6NGZTZkY5QjRGaTVXbGxnX0hfSmtCeHVSYWxiR0xTeXlidTE5NjQtaHRpNXdubVFXdEJxQjl2UmpFSnFMYTFFM2pqVDhfMkNfQWRtTEEya21BdDE4WV9OYTREQTNsWDFPQ2k5VGpydlJKa0t5RmNzcjlTa1ZTUDU0QU1uR1dPNlBZRUJHd1lIb3Ru?oc=5",
+      "source": "Concours.ch",
+      "language": "fr",
       "published": "2026-12-21",
       "verified": false
     },
     {
-      "id": "c361ceb83743fa3be4",
-      "name": "Gewinnen Sie Tickets für das Heimspiel des EHC Olten gegen die EHC Chur - bz Basel",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOR2kzbnowem5KTFNwd01IancyYUVNdE5laVBaZ2Rjd3I4eWZHZmlNcU5WQlZSV2ZId1JTS2gwenVJOFRhX3gyY0hnNllzUVJocVVSbzlFeTZycVNwMFhqMjVpN0tLSEd0ejZIc2RHOWZncWN2MkVZNGl1ckV6SG0zZmJpbkRNTjBnYzR3U3BLZDJtVTRtZWJmelk0eFA0aklCM3lkQ3hDazdwb3E3ckJBV0UzaUFiaVlWSm1BNTZlTTN0Z0Jz?oc=5",
-      "source": "bz Basel",
+      "id": "e3fb254a2d1427ee45",
+      "name": "Gewinnen Sie Tickets für das Heimspiel des EHC Olten gegen die EHC Chur - Aargauer Zeitung",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQYWtNWUItejB1M0JtVTNKODNHc1hLNUQ3b0FySXF3eFhXTWEzQUFsZGIyYy1XZ0w0WnpXSm9EbHI4b0tsaHFsRWRpc1BfNFFtczFicW0teE5iZllRWFlxQlk4MzRPSy1yX1VxWkkwTHh0djc1eFVaNEYxRzU2eHRWSXZxY0JWdW8tUm9vUzlTdF9ncjA5WmNUdVRHcVlybkRpcnNPa0R5OG9TMnNaT1hNdHR6X3BZU2FGZ2JNMWhteTVvLW9mSWpfWUt0WFpyWHc?oc=5",
+      "source": "Aargauer Zeitung",
       "language": "de",
       "published": "2026-12-21",
       "verified": false
@@ -63,6 +63,15 @@
       "source": "Zürioberland24: News vom Zürcher Oberland",
       "language": "de",
       "published": "2026-12-21",
+      "verified": false
+    },
+    {
+      "id": "2302738e4179fb9941",
+      "name": "Naples n'arrive plus à gagner, Allegri en danger - RFJ",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcWt2bWd5Mm5zNUxjM3p5N3ZTblJwNU1MOVc2UG5nUzFlWHR3VldSTlFIdnVfcGVGODM5cmt2d0JQdEJ3dWtqeUJHcHFDTzNIaDlBNWExM3ZSb2FrZFlUUGJ6aWppY0V3RnF5Ujhha3RndUdNZDlJcWN4Z3JkakxORDlrYVd6ekkxT3BYNmx1OHRWMkwweHRxdW1Vc1BQMHdV?oc=5",
+      "source": "RFJ",
+      "language": "fr",
+      "published": "2026-12-20",
       "verified": false
     },
     {
@@ -111,21 +120,21 @@
       "verified": false
     },
     {
-      "id": "36f86a85131fc4656e",
-      "name": "Concours & Shopping - carteb.ch",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE16Sk0xak5mdjcweWN2ZVEwMVlFbWpJeU5Kdkd5enVfODRlZ1NzaFUyWUFkRFo3RzFCVEZjOWZHZjdpWXhI?oc=5",
-      "source": "carteb.ch",
-      "language": "fr",
-      "published": "2026-12-18",
-      "verified": false
-    },
-    {
       "id": "28e3a5a52da01f3cbb",
       "name": "Zürcher Geigenbauer gewinnen international Gold - SRF",
       "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPMXVZb3JLX0tkczY4UWFEX2JqTFpxNGREb2kyczI0U1JfOEJkV3RxdjNDaWw3U1ZrQWtkUE42TVdDSm1xdE9YeDdnclpTaldXT3ZuNV9RMzhGbFo2OFdqZlgyejVWWTZkcXhVS1lUUUtCWVlnbTBkZGU3Y2hMZWpIeEpLcFFzMW5YMnhxVld6YzZjQnVzdWFYT2taZzVOWndlSlBhSUg5SGkyVG5kSmRrZGdpaThOQUpBb01qdEx1RzY3MjBnSVZ2WU1BQUtmVHpiQmZpWlg5RlBlX3NxRWEtbWs3OW11cnV4Q2Y5MmJ0OA?oc=5",
       "source": "SRF",
       "language": "de",
       "published": "2026-12-18",
+      "verified": false
+    },
+    {
+      "id": "9d8a67be099b57d20d",
+      "name": "EVZ vs. SC Bern: Stehplatz-Tickets zu gewinnen - St. Galler Tagblatt",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeVhuVTVKM01hSmljRUJsUnVUQzJ0ZWRrYXhWRVZQUEpPZEtDWFFtTmpnUUc2UGtPWkpCdFdaeHB6TS1pRnZTT0oyT0dtWDJCcTRaZVBPMkZicUNKVTRLWXFQemNqRlEtRTFkQk9aOFJCdW1CNmpwUUt3MWdfMXcxdXpjS29haHZ2bmJwOTlGZWZ2ZDdyY2p3c25hakt2VENRQUxBVE5XMU15bzJ6?oc=5",
+      "source": "St. Galler Tagblatt",
+      "language": "de",
+      "published": "2026-12-17",
       "verified": false
     },
     {
@@ -192,15 +201,6 @@
       "verified": false
     },
     {
-      "id": "03fd5061a6c24416d9",
-      "name": "CHI Basel 2027 – Mitmachen und gewinnen! - Swiss Equestrian",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8zTEhpQ1BPRTZpU19oSks0M0E1VzVVWm5wTDZVQ3RqZ205dXlySjhlZ203TjNUaGd5UjlhM054MTZfSGRrNV9GcFZibmpQbFZxSTRDWHlTeDlmd3ZCWnRrZDhkbU9ra1dtem9XOHJJdDRURTQ?oc=5",
-      "source": "Swiss Equestrian",
-      "language": "de",
-      "published": "2026-12-14",
-      "verified": false
-    },
-    {
       "id": "770810dc57ce189d1b",
       "name": "Das Buch «Endlich Frieden am Hof» gewinnen - BauernZeitung",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOU2xEZFZoNFRZYXVhUnVqV2lDN2x2TlZPakc3SUtoOFhiREl4WkZGN0QxYWp0WEZPaWJra3V2ZV9XSmxTaDRRTWJBeS0wek95RkxwbkFGNGFwR3lOdFA1ZFl0THllaGFNWGt0QndkZkR6Q1lrMllUUWVQbFhwNHdHZ2duSkkyMVpDYXlLaVpjTTRjaFk1RFdV?oc=5",
@@ -228,10 +228,10 @@
       "verified": false
     },
     {
-      "id": "2752b402f98b305f56",
-      "name": "EVZ vs. SCL Tigers: Stehplatz-Tickets zu gewinnen - Urner Zeitung",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUWNBWmZpcnZsTDctVEtKRDZiTFlSSjJKWW9EbkdUYnExSkFqUnZtSmtDcmVhSGVKNC1FWS1qNTN4c3IwY0FObFRRVE43MkVxLVNmSFRzbDQyYUswQWZBT1NRQkNWSExFY0trclpfUXRxWFRKdjBtQ1Y4X05WeXFjdjZ1d0lhYmxja0tUUms1clg3TS1qbURmSEV4ei1jLW1LeVR3QVE3dXRqYjVQbXgtNkV3?oc=5",
-      "source": "Urner Zeitung",
+      "id": "a444579c30f0892af6",
+      "name": "EVZ vs. SCL Tigers: Stehplatz-Tickets zu gewinnen - Zuger Zeitung",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTFdJZU9Wdnc3UUJycWFqSHF3aGsyOUZNMXdXUWZyS1JVc2xCUUNEZVh3X3JKbWc2Z3VJQ081Qloyc3Mwa1AyWHU2bzdoOVk3WlJIM3ctWGh0VjRXaTZVUXlEQkxDTUZOa043SEtyMFUtdlRkZEZ5SmVXVFBMelphWVU0ZGZYOThkVkZ3Vzg1UnJJVlJ2Vl9aekg3Z2U3QVpnaXVDSHV6VjJ4QXZXQWFKZ1B3?oc=5",
+      "source": "Zuger Zeitung",
       "language": "de",
       "published": "2026-12-11",
       "verified": false
@@ -354,6 +354,15 @@
       "verified": false
     },
     {
+      "id": "165b83724f20d343fb",
+      "name": "Concours de Noël - animalia.ch",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE52aXBMVzc2S1JKXzNvMWpKUmhfLUw0Q1ZPbEFlY0hGaG1JNWlYaDZadHpya2ZZNlp0bEJ1OUJKUy03R2R1T3VXMFlJZWpkbjBRaTQtMHFhYzI?oc=5",
+      "source": "animalia.ch",
+      "language": "fr",
+      "published": "2026-12-02",
+      "verified": false
+    },
+    {
       "id": "e816b8e86c456a60fe",
       "name": "Jeu-concours de l'Avent 2026 : quatre lots à gagner - Alja.ch",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zM3FaTzVaTU82ZjY0dF9qWGYzR2l1WHR0VVBTWjdNSDBva1FrQTFNak50YXF5aUpQTFBOUmF3eHVCeURJVXNuVjRWTlhINFJUOEFtdURLbkdqTTQ?oc=5",
@@ -459,6 +468,15 @@
       "source": "win4win.ch",
       "language": "fr",
       "published": "2026-11-28",
+      "verified": false
+    },
+    {
+      "id": "e0f5f8fe38ecd06dc7",
+      "name": "Gewinnen Sie ein Familienticket für die Eispaläste Schwarzsee! - freizeit.ch",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPN3lnalU0Qzc4NzFPd0J2Y1NSSGQyVXBJclBQbGZlaFZCTjRzUC03eHVkSmZRVHgxUUt6SlpFRDg0VWE4NjdwZlFYSXZGb0hzVHBjWWx2VG9OLUFGWDRNQ1FiUkRPdlMzVzc0SXgzRktPNDIwV1FoZlNTRXdtY0tyM1NhYzZNX1RGUmxyVGIyM0JYdEpHYUtGejl1c2M1Q1BS?oc=5",
+      "source": "freizeit.ch",
+      "language": "de",
+      "published": "2026-11-26",
       "verified": false
     },
     {
