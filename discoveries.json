@@ -1,16 +1,7 @@
 {
-  "updated": "2026-12-22T16:51:59+00:00",
+  "updated": "2026-12-22T22:02:03+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
-    {
-      "id": "d39575d544e01dc9fb",
-      "name": "Gagnez un séjour de rêve au palafitte - www.gaultmillau.ch",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORUpEamVFdFVaVWRGRDdVMG9BTzdxRmxDbENzcGVnSnVwNVhVUkYzbTl0c2hOa0p3WDRKMHZsY2E3V3pBd3hRcG5xdjkxUXlEN3dJZHlGbzRwZlhsTXVWR3RjdEc0QTZWQlE2VjJYR1JyS0l2SmVVWF94RFBTOUNlSFVLZ0pSaXQtVnEtVHRIZHdWUQ?oc=5",
-      "source": "www.gaultmillau.ch",
-      "language": "fr",
-      "published": "2026-12-22",
-      "verified": false
-    },
     {
       "id": "ca74d590acd334f97d",
       "name": "Heute zu gewinnen: Haarpflegeset - Zürioberland24: News vom Zürcher Oberland",
@@ -30,19 +21,19 @@
       "verified": false
     },
     {
-      "id": "650b37a3ecfa83c676",
-      "name": "Gagnez 2x 1 carte cadeau Coop de CHF 250.- - Concours.ch",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQT24tMXlHVF9LalhRVzdDZDlmTnotdFpPSkZ6NGZTZkY5QjRGaTVXbGxnX0hfSmtCeHVSYWxiR0xTeXlidTE5NjQtaHRpNXdubVFXdEJxQjl2UmpFSnFMYTFFM2pqVDhfMkNfQWRtTEEya21BdDE4WV9OYTREQTNsWDFPQ2k5VGpydlJKa0t5RmNzcjlTa1ZTUDU0QU1uR1dPNlBZRUJHd1lIb3Ru?oc=5",
-      "source": "Concours.ch",
-      "language": "fr",
-      "published": "2026-12-21",
-      "verified": false
-    },
-    {
       "id": "e3fb254a2d1427ee45",
       "name": "Gewinnen Sie Tickets für das Heimspiel des EHC Olten gegen die EHC Chur - Aargauer Zeitung",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQYWtNWUItejB1M0JtVTNKODNHc1hLNUQ3b0FySXF3eFhXTWEzQUFsZGIyYy1XZ0w0WnpXSm9EbHI4b0tsaHFsRWRpc1BfNFFtczFicW0teE5iZllRWFlxQlk4MzRPSy1yX1VxWkkwTHh0djc1eFVaNEYxRzU2eHRWSXZxY0JWdW8tUm9vUzlTdF9ncjA5WmNUdVRHcVlybkRpcnNPa0R5OG9TMnNaT1hNdHR6X3BZU2FGZ2JNMWhteTVvLW9mSWpfWUt0WFpyWHc?oc=5",
       "source": "Aargauer Zeitung",
+      "language": "de",
+      "published": "2026-12-21",
+      "verified": false
+    },
+    {
+      "id": "00927e52caa9f34bfa",
+      "name": "Gewinnen Sie Tickets für das Heimspiel des EHC Olten gegen die GCK Lions - Luzerner Zeitung",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOckRvS3BEVWdRd2J3MXkzejlOSzNDdWVENHN2VWZOOTVHUF9iNEFfOHpXVVpmS1BzbUdsMG1IMUYzQXBxU1VLcWRIVWRyVWlvZkhTVnZSWVhzeExQOFVySmxaR2E2c25iWHJ6clNtZnhvVlBlNWZCa1pfeDIwWHQ3cnpkMGU1RWRnTHNTeDRqTmhYeVRsanphcHBkcERSeWx2SVJ5NFZRNldPTmVOZ1pObFhMRTNRbXhnaVRxOFh4cW9YQlJRRU1BdXNsUlZpM2tT?oc=5",
+      "source": "Luzerner Zeitung",
       "language": "de",
       "published": "2026-12-21",
       "verified": false
@@ -66,39 +57,12 @@
       "verified": false
     },
     {
-      "id": "2302738e4179fb9941",
-      "name": "Naples n'arrive plus à gagner, Allegri en danger - RFJ",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcWt2bWd5Mm5zNUxjM3p5N3ZTblJwNU1MOVc2UG5nUzFlWHR3VldSTlFIdnVfcGVGODM5cmt2d0JQdEJ3dWtqeUJHcHFDTzNIaDlBNWExM3ZSb2FrZFlUUGJ6aWppY0V3RnF5Ujhha3RndUdNZDlJcWN4Z3JkakxORDlrYVd6ekkxT3BYNmx1OHRWMkwweHRxdW1Vc1BQMHdV?oc=5",
-      "source": "RFJ",
-      "language": "fr",
-      "published": "2026-12-20",
-      "verified": false
-    },
-    {
-      "id": "e093686c793ac01eb3",
-      "name": "Gagnez des moments lumineux au Lilu – Festival des lumières de Lucerne - Watson",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNLXpnS0NUYzl6ZG1MakNVNm9Gd2FZbllRa3ZYWmlRRmQtZnEyaGMtTUdobi1BVGdYVmxRR3Q5a0I5eFBvb2ptTWI2SkFqRGR4QXRsUmJvV0JaOHBZcHlGUXIzQTFTV1NSQ19JaXhqZXNzWFowZzU2R18zeFdKbWJIOWRtM0E3VnZxcExUamllMGhpREw3Y0QwOTdVZkhWZ0RXZGhWZVNURjNXWVlvVjBzcDVCdw?oc=5",
-      "source": "Watson",
-      "language": "fr",
-      "published": "2026-12-20",
-      "verified": false
-    },
-    {
       "id": "80c6a77aa24e9bf4ef",
       "name": "Heute zu gewinnen: elegantes Schreibset - Zürioberland24: News vom Zürcher Oberland",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMS0yc1V2R1E1U1FPNFV6czg0aEtRZ1c3bTVRZkVfSGMzUzZodWZSZi1oeFdjOU5SeURZdzBIRFBVbGZYOUkwWTJJRnBwVjVlbjhQNkVHU1ZocGZRd0FOM2pZZzRWcGRlcmlqcEJETXVRanVMNldEcDI5Y0RJczE5X1o4cDQwWHUz?oc=5",
       "source": "Zürioberland24: News vom Zürcher Oberland",
       "language": "de",
       "published": "2026-12-20",
-      "verified": false
-    },
-    {
-      "id": "80eb39172ffc9e7052",
-      "name": "Des cartes cadeaux Migros à gagner | Famigros - migros.ch",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9lM2gtQ1ZvWU5GMGx4UGJUTjl5ci12a1VmTUlpU2llS3ZxTTVnbDZvWmpGMUVSdmFWTGdfX29COHhPSHNmRmRuaGFhYXdBMVBmQ2xxR2JTU0dNck5iTjd5VXJ0cl9MX19OcWxWeEhoMFMzc1ZCUk5laGZ3?oc=5",
-      "source": "migros.ch",
-      "language": "fr",
-      "published": "2026-12-19",
       "verified": false
     },
     {
@@ -129,11 +93,20 @@
       "verified": false
     },
     {
-      "id": "9d8a67be099b57d20d",
-      "name": "EVZ vs. SC Bern: Stehplatz-Tickets zu gewinnen - St. Galler Tagblatt",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeVhuVTVKM01hSmljRUJsUnVUQzJ0ZWRrYXhWRVZQUEpPZEtDWFFtTmpnUUc2UGtPWkpCdFdaeHB6TS1pRnZTT0oyT0dtWDJCcTRaZVBPMkZicUNKVTRLWXFQemNqRlEtRTFkQk9aOFJCdW1CNmpwUUt3MWdfMXcxdXpjS29haHZ2bmJwOTlGZWZ2ZDdyY2p3c25hakt2VENRQUxBVE5XMU15bzJ6?oc=5",
-      "source": "St. Galler Tagblatt",
+      "id": "ea9689edf604fde420",
+      "name": "Heute zu gewinnen: Mini-Cocottes von Le Creuset - Zürioberland24: News vom Zürcher Oberland",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbUFUN01VOW5TNkp4YmlHaTZGYkxlZ1JTRjFLQXh1M09uQVhpMzVGX0lQdHhMaXpGNFRpZlBfbFBmb0F0RGhTM1A0UHRZN2RjdEx0cEphQ1FOSFZSTncxcHhvYjNTcXZTOWVEdGp0em9wcGptMWZKZi12X0NKSDUyd29kSTMyTlV3YUx5X3UwblFPbFk?oc=5",
+      "source": "Zürioberland24: News vom Zürcher Oberland",
       "language": "de",
+      "published": "2026-12-18",
+      "verified": false
+    },
+    {
+      "id": "840feb7d05a1e12bf7",
+      "name": "Et si votre café crème du matin portait la signature d'un chef 19 points? Deux coffrets Nespresso à gagner! - www.gaultmillau.ch",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdXZ4bGo1VG4zbXkwemNKWTJySklBSXJlUWgtT3ZhVkY1Tmc1dnUyUUEzTXNFYWQydXFTVzgyQ25kQkF5dWNDeHBvSmNKcmhLc3JlLW5KWk5YWG9PSlItSnExR2dCN3l6WGFXZmdlMTczSFctX3ZqenU0dXVqb0VhZkhidGJOM09UNjdla0tLQWtraHBOampLeXVUMDM5dFAyNWRXXzBLUk5odDBO?oc=5",
+      "source": "www.gaultmillau.ch",
+      "language": "fr",
       "published": "2026-12-17",
       "verified": false
     },
@@ -189,15 +162,6 @@
       "source": "Zürioberland24: News vom Zürcher Oberland",
       "language": "de",
       "published": "2026-12-15",
-      "verified": false
-    },
-    {
-      "id": "926d58b0394f3bb806",
-      "name": "Concours: Gagnez l'un des 10 iPhone et recevez-le avant Noël - Blick",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPb3hsSXVvM25iTWljanllQTBoenNNWjdUOGp6NFFXcERqak41X21RT2hmNDgwc3pOUldyWlc5ekRtTFlIUWliU1lKWVR6Q203UVdpb0tULUVtbUViMVJBZ0g1LWxfanUzSVFCenFNaFR6S2NMZ2lRdWFMMHNXQXY3VDd6eVdsX0FKaVZjT3dYMHQ?oc=5",
-      "source": "Blick",
-      "language": "fr",
-      "published": "2026-12-14",
       "verified": false
     },
     {
@@ -273,28 +237,19 @@
       "verified": false
     },
     {
+      "id": "ae8fe07a0c108a7b9e",
+      "name": "Concorso di Natale Famigros - migros.ch",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8yRXhJUWxPSGlwSkdPUnRURjBqMWI0Z1VNTjFPOGdVV1QyQmJObXRfN1ZpOWlnaEJ3eXBaVDBYeW1jZGVCR054SWt4VjU1NG1xd0o1MzNHeE1fNVhyN3dCNXBzbkJmZE9HdTNQTWFwWkd4dw?oc=5",
+      "source": "migros.ch",
+      "language": "it",
+      "published": "2026-12-08",
+      "verified": false
+    },
+    {
       "id": "5fb8f7983e258d8558",
       "name": "Concours de l’Avent du 1er au 7 décembre 2026 - Loisirs.ch",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbVBJMjJNUXM1aUlwMTh3cF81LUFsZV9DSENWdGZSZi1BOE16MUlpMnRzMVc1TWJlOFRiaFNuWXVTOXljTXVMXzZzV0xMMVBseDM5Q0VSV2g0SmpLNzNQNk5sU180S0ZHV0d3ZFktVnZoaFQwVTQ2MlFYeVBvUUtybWF6ck56MXhpcXByQ0xB?oc=5",
       "source": "Loisirs.ch",
-      "language": "fr",
-      "published": "2026-12-07",
-      "verified": false
-    },
-    {
-      "id": "7af923ab365de958d9",
-      "name": "Calendrier de l’Avent One FM, des cadeaux à gagner jusqu’à Noël - www.onefm.ch",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMmJacHY3U1NodWZmdVZYMG9lRjdHanFkUmNhaTRiZThaZlBQOW9UdGJ2Q3RoU1NTWUpqQ2RkMnVoazFMSFFVRS1xeVZUQnJ3RXI3Y0tCdXlOSXYyT2Q0QmxyU2YtbmdHRVhHUVU2dHBneW53c2loQ2tyenRZVU1zSXdaSE12Sl9tSmtEeTAtR1huZnB4SUE?oc=5",
-      "source": "www.onefm.ch",
-      "language": "fr",
-      "published": "2026-12-07",
-      "verified": false
-    },
-    {
-      "id": "80b3f9e98c21ae38c3",
-      "name": "ROUGE T'OFFRE 2000 CHF CASH - Concours terminés - rouge.ch",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE03ZUsyYnQ2d01RWm5xN1EwRkdvMDRzaktMV09Ja0EtQzNkSzJ4RGFuR1NCQ1hINnI1SFdMQTVicWVaZ1lCYWRhZTVmUUtwa21tcFRYSHlIelVRb1B1b1c2YkV4VQ?oc=5",
-      "source": "rouge.ch",
       "language": "fr",
       "published": "2026-12-07",
       "verified": false
@@ -306,15 +261,6 @@
       "source": "Plattform J",
       "language": "de",
       "published": "2026-12-07",
-      "verified": false
-    },
-    {
-      "id": "59716f071060713e85",
-      "name": "Le Servette Chênois Féminin face au Paris FC deux places à gagner! - Radio Lac",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYm80RndPN2VoVDRma0NuNWExd2Fja3BxQVd2Vmo1dDhuQ3lVUDZFSDBQY19LejFsYWFpN2JuOV9SSjNVaG9IRXktdEpIZF9YWE5QQ2N5RF9YZS1yXzhOQlZpUWRCNk5VRFdrOC1mWTBpWU5hdG5qbS1LQ2pEbEJHQUx5cGNNRFFzdG9EdmtWUjIwSnJmbS14UENzblYyTTZM?oc=5",
-      "source": "Radio Lac",
-      "language": "fr",
-      "published": "2026-12-06",
       "verified": false
     },
     {
@@ -336,69 +282,6 @@
       "verified": false
     },
     {
-      "id": "dfdf87db8872a7b337",
-      "name": "Concours Lindt : une Fiat 500e et des boules LINDOR - Avantages Familles",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQU13RDFHZ1FqdE1YWUs3ajJCTWhuNFozM0N2aFdCT1lHWVh0eHBTSkRoeElIU1hoRmpqNHI4MDhQam0wMDlsU042V3FNYm90VEFxNlUxVlp0TjFJY0JDcmI2M2MzNVZIR09mN0NmMms4OFVKbzVKejF1MzNlWTNob2F4ZEZJNTB4YkRNMlE5VQ?oc=5",
-      "source": "Avantages Familles",
-      "language": "fr",
-      "published": "2026-12-03",
-      "verified": false
-    },
-    {
-      "id": "0207d9873b53492616",
-      "name": "Concours Famigros : 3 cartes cadeaux Migros de CHF 1 000 - Avantages Familles",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPV3F4VTd0dFM1VFhZTW83M2puR29TSG9CcmtWdTJ1aFhiWWVvc2I0eDBmR0NaLURvRV9ZbUU0TnltNnJhYWo1aW1yWm15SXBySXhsVGxOaDhaa3BWSWZqMmc3TXZnbUlycTRzUjd4djRSbHFzVnJicS1QeWp2d0p4VXJ5dURPcnNwR1BJRDYwQUVnYUFSdzhB?oc=5",
-      "source": "Avantages Familles",
-      "language": "fr",
-      "published": "2026-12-03",
-      "verified": false
-    },
-    {
-      "id": "165b83724f20d343fb",
-      "name": "Concours de Noël - animalia.ch",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE52aXBMVzc2S1JKXzNvMWpKUmhfLUw0Q1ZPbEFlY0hGaG1JNWlYaDZadHpya2ZZNlp0bEJ1OUJKUy03R2R1T3VXMFlJZWpkbjBRaTQtMHFhYzI?oc=5",
-      "source": "animalia.ch",
-      "language": "fr",
-      "published": "2026-12-02",
-      "verified": false
-    },
-    {
-      "id": "e816b8e86c456a60fe",
-      "name": "Jeu-concours de l'Avent 2026 : quatre lots à gagner - Alja.ch",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zM3FaTzVaTU82ZjY0dF9qWGYzR2l1WHR0VVBTWjdNSDBva1FrQTFNak50YXF5aUpQTFBOUmF3eHVCeURJVXNuVjRWTlhINFJUOEFtdURLbkdqTTQ?oc=5",
-      "source": "Alja.ch",
-      "language": "fr",
-      "published": "2026-12-01",
-      "verified": false
-    },
-    {
-      "id": "cc219a8ac8c6e3afce",
-      "name": "Un noël magique, avec à la clef, une voiture à gagner ! - Le Câro Bulle",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4zRUEtQUEtMHZmZWExYzdVbzdnRlpHcnV5Y2czLWFNRVJKd3JhUldBT1NBRUI0YmdZX2w2S094V2tfWlZfalJKYlc0c1pyRlFWZmpEV3ZyNUJfSzF2b2xIZ1BycURHQQ?oc=5",
-      "source": "Le Câro Bulle",
-      "language": "fr",
-      "published": "2026-12-01",
-      "verified": false
-    },
-    {
-      "id": "261f7cabd42fba3524",
-      "name": "Le jeu concours - Maître Macaron",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBkajN5NmtYbjR5MDFQRUdMbnJJYWc4eVJnTkFTck4xNlZxemNkTWgxczRpdEIwb0JVTG9RNE1iNjBLQ2dDc3VhbA?oc=5",
-      "source": "Maître Macaron",
-      "language": "fr",
-      "published": "2026-12-01",
-      "verified": false
-    },
-    {
-      "id": "36160edf56fd8dd5bc",
-      "name": "Un Noël magique et une Citroën C3 à gagner ! - Coop Center",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMXdNMTlSSG1FUjR4U21tcWEzMXJEY0hpUzJ6N3dxalh4aDNiYTFSQXliVjF0RGx1UXBDQnctQ0dOSTE3Vk9Jc2FCSlZhd3c2Qk5DWHJodTlScVlaWldRZ1RlbTRsNzc3Zi1QNWFXbzZfd1pucTJibjFkX01YbDJCMk1HR2NKVHhNRWRnY0stR19Yb3NCR2xrY01DUUFjQnYwcDNYdw?oc=5",
-      "source": "Coop Center",
-      "language": "fr",
-      "published": "2026-12-01",
-      "verified": false
-    },
-    {
       "id": "b20060ebca272f0304",
       "name": "Tickets für den Famigros-Tag im Europa-Park 2027 gewinnen! - www.migros.ch",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1mRENPdnYyNTZxQUNyUms2YXBoczdGZlJwaVVaaWQ0Sjh4bDNYYWJ3WDhudTA4cHMxcXdSNnBQTUc1dUNzLUZNQzdfUk1lOEw3NDZNd1c0TFZMVFhGV1BjS2V3dDFmcTI2?oc=5",
@@ -414,24 +297,6 @@
       "source": "Schaffhausen24",
       "language": "de",
       "published": "2026-12-01",
-      "verified": false
-    },
-    {
-      "id": "3036a90fa0c5e23ca0",
-      "name": "Concours: jeux vidéo et places de match à gagner pour Noël - Tribune de Genève",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPb0dyYThvbHdFaDk5MUxjVk5oSnlDOEZCTWVqZWU5WVhWRkhHYjFhcXVFWk4yT1VRSXhsc2YyZEV5NURFYUFrWU5ESEEyZnhXVDVqNUdka0h1OU1sRFdOMFJPNlpEYVMtWjl4LVZJVm1Gbkx4QmlWS2l6aUpCaXFhLTlmLTJNeVhRR2NHUVN5SzRHM00?oc=5",
-      "source": "Tribune de Genève",
-      "language": "fr",
-      "published": "2026-11-30",
-      "verified": false
-    },
-    {
-      "id": "f27d13d125fa8ec21a",
-      "name": "Le grand concours de Noël : 24 cadeaux à gagner ! - Terre&Nature",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQl9idHpFMDFZeU1DaXdfWTI1ZDNzWTJ0OFRFRjU2el9yLWd6X3Z4by12b1JHZF9BU0tXazdXenFTb2RlRGUxSUlIZ3ByVFA0RnNUVzl6SzJjTHZqUHVwLUZaUUlQbkY2Rm5mcUdfNFE0Q3pYdkVwVV9MVGxmRlAyNWd0amU5VzVwLXc?oc=5",
-      "source": "Terre&Nature",
-      "language": "fr",
-      "published": "2026-11-30",
       "verified": false
     },
     {
@@ -462,30 +327,12 @@
       "verified": false
     },
     {
-      "id": "d754e777c79bd7994f",
-      "name": "Jeu-concours TCS – Gagnez l’une des 25 vignettes autoroutières 2027 - win4win.ch",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9WNlU0dHN6ZXYwOXc2UHhORXVrQXhNUzZONHk5NHBWY01rTjFmbHM5NzZibGN1T2I4eXlKS2dlc3RaVGFlalIyRXVBS0Z3ZFFtTkdkMmdVTFcxYnk5Y1BkOGlSdkFldS03?oc=5",
-      "source": "win4win.ch",
-      "language": "fr",
-      "published": "2026-11-28",
-      "verified": false
-    },
-    {
       "id": "e0f5f8fe38ecd06dc7",
       "name": "Gewinnen Sie ein Familienticket für die Eispaläste Schwarzsee! - freizeit.ch",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPN3lnalU0Qzc4NzFPd0J2Y1NSSGQyVXBJclBQbGZlaFZCTjRzUC03eHVkSmZRVHgxUUt6SlpFRDg0VWE4NjdwZlFYSXZGb0hzVHBjWWx2VG9OLUFGWDRNQ1FiUkRPdlMzVzc0SXgzRktPNDIwV1FoZlNTRXdtY0tyM1NhYzZNX1RGUmxyVGIyM0JYdEpHYUtGejl1c2M1Q1BS?oc=5",
       "source": "freizeit.ch",
       "language": "de",
       "published": "2026-11-26",
-      "verified": false
-    },
-    {
-      "id": "236fc41b899aabb9d5",
-      "name": "Calendrier de l'Avent 2026 : gagnez chaque jour - CHRIST Uhren & Schmuck",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9hV0tHRzJrNFRWaWgycnZRWmYzLWRQbmJhNGs2d1ZXYW13R0xXUTRQUGhaRS1UOF9hdEI0Q3Q2aWY4dkdSTVJvSlFyNFRmMTlSNER6dkp5ODk3REhQbFJDY0lvRDdIUEpTZnc?oc=5",
-      "source": "CHRIST Uhren & Schmuck",
-      "language": "fr",
-      "published": "2026-11-25",
       "verified": false
     },
     {
@@ -516,39 +363,12 @@
       "verified": false
     },
     {
-      "id": "beeaecc38df4179993",
-      "name": "Calendrier de l’Avent 2026, 25 jours de cadeaux à gagner - Socialize Magazine",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOaWRkSjBZSTVRR1RXOU02SElpalRaVWFsZmU0RFRRR3V6Q2pXVkh3aGwzNUNoTTlXYWRGbkViaUZaNjlRajNWOGJmSjIzOFFBZ3BnRm9XaFlRckZ0dXFhd1E3ckxoY3Qwc1R3QkYya1Q0TFQzQm9wdm1RWmloeDlHYXhZemtKMXpuYmd4dVRpNA?oc=5",
-      "source": "Socialize Magazine",
-      "language": "fr",
-      "published": "2026-11-23",
-      "verified": false
-    },
-    {
       "id": "f1f224a77535a8bfdc",
       "name": "5 x 2 Sitzplatztickets für FC St. Gallen 1879 vs. FC Vaduz zu gewinnen! - Aargauer Zeitung",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5VdTlhMkswQnNBdkNrS1FTVm83Q09xdENlZmRVNXd6by1melBlUXI0SVE0X0VRRzNnMGlNbTBPUjI0cm0yQ21SUmdhcUwyNXBDNDlLeHUzc3h5bWJBc09OZFcxRHkxSHpjQnZLbDVZOGlpeUNWaGtxMg?oc=5",
       "source": "Aargauer Zeitung",
       "language": "de",
       "published": "2026-11-23",
-      "verified": false
-    },
-    {
-      "id": "ee7abcde861e0973a6",
-      "name": "CONCOURS de l’avent - Avenches Tattoo",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9PbVJvVzA4RW5QTG5SNG1MaU9LZVB1WXBJcnlGaG96WDgtLUJzTmRjVllmSnVnX05fc2lXc05KUWw2eG1ncU1WVkYtYw?oc=5",
-      "source": "Avenches Tattoo",
-      "language": "fr",
-      "published": "2026-11-20",
-      "verified": false
-    },
-    {
-      "id": "dcd59ffe967bd823c7",
-      "name": "Grand concours de décembre 2026 — CHF 2'000.- de bons à gagner - UCOM Martigny",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8yOFJ5aXYzN3NwLWNuWXFDbnhBUGlXODk1RmdrZEYxZEEtSjhLMFhBd2VMbmpiU0NLV2dZT25YMGdGY3pPTTNicDZiQVRSZw?oc=5",
-      "source": "UCOM Martigny",
-      "language": "fr",
-      "published": "2026-11-11",
       "verified": false
     }
   ]
