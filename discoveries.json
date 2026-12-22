@@ -1,7 +1,16 @@
 {
-  "updated": "2026-12-21T19:03:43+00:00",
+  "updated": "2026-12-22T01:29:50+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
+    {
+      "id": "c007b6404b856b0b6b",
+      "name": "Concours de l’Avent du 15 au 21 décembre 2026 - Loisirs.ch",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOc0pJS0xwcUVGcXdBTVVMVU5acEx5dmlRemVEbDZyOVFrRGxmdVotWC0yNFdEeWRxZTBvM1Y3WHhxOFluV20yTVc1RVM4ZmpaZ1U4T3lac0tPdDBmbDRjWlVIRnNadTFpbTVmMFl0MGh3eG4zQURPR0xIXzYybUhTcjlKbVFKeWVvaEIwYmpB?oc=5",
+      "source": "Loisirs.ch",
+      "language": "fr",
+      "published": "2026-12-21",
+      "verified": false
+    },
     {
       "id": "db32b6a3b6eed8159f",
       "name": "Gagnez un voyage pour deux vers la destination de vos rêves ! ... - Radio LFM",
@@ -57,15 +66,6 @@
       "verified": false
     },
     {
-      "id": "c007b6404b856b0b6b",
-      "name": "Concours de l’Avent du 15 au 21 décembre 2026 - Loisirs.ch",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOc0pJS0xwcUVGcXdBTVVMVU5acEx5dmlRemVEbDZyOVFrRGxmdVotWC0yNFdEeWRxZTBvM1Y3WHhxOFluV20yTVc1RVM4ZmpaZ1U4T3lac0tPdDBmbDRjWlVIRnNadTFpbTVmMFl0MGh3eG4zQURPR0xIXzYybUhTcjlKbVFKeWVvaEIwYmpB?oc=5",
-      "source": "Loisirs.ch",
-      "language": "fr",
-      "published": "2026-12-19",
-      "verified": false
-    },
-    {
       "id": "80eb39172ffc9e7052",
       "name": "Des cartes cadeaux Migros à gagner | Famigros - migros.ch",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9lM2gtQ1ZvWU5GMGx4UGJUTjl5ci12a1VmTUlpU2llS3ZxTTVnbDZvWmpGMUVSdmFWTGdfX29COHhPSHNmRmRuaGFhYXdBMVBmQ2xxR2JTU0dNck5iTjd5VXJ0cl9MX19OcWxWeEhoMFMzc1ZCUk5laGZ3?oc=5",
@@ -116,15 +116,6 @@
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOb3dheXZsU19INGFFUnhwQXlTMjhkTUVWUTdfclZFNTVfeEpsdXBLYV85d0tOVEllc0d5dkRHNXVSb1FfN3A1ZHR2czNfOWhKMzVNUDRxV000dEprM3VSdy00aXpudk45MkhGS0xQeEg4aXc4bXVKQUxkbXRmMW5idUNpdVptYVFJT2c1cjJR?oc=5",
       "source": "Wiamedia",
       "language": "fr",
-      "published": "2026-12-17",
-      "verified": false
-    },
-    {
-      "id": "9d8a67be099b57d20d",
-      "name": "EVZ vs. SC Bern: Stehplatz-Tickets zu gewinnen - St. Galler Tagblatt",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeVhuVTVKM01hSmljRUJsUnVUQzJ0ZWRrYXhWRVZQUEpPZEtDWFFtTmpnUUc2UGtPWkpCdFdaeHB6TS1pRnZTT0oyT0dtWDJCcTRaZVBPMkZicUNKVTRLWXFQemNqRlEtRTFkQk9aOFJCdW1CNmpwUUt3MWdfMXcxdXpjS29haHZ2bmJwOTlGZWZ2ZDdyY2p3c25hakt2VENRQUxBVE5XMU15bzJ6?oc=5",
-      "source": "St. Galler Tagblatt",
-      "language": "de",
       "published": "2026-12-17",
       "verified": false
     },
@@ -216,6 +207,24 @@
       "source": "BauernZeitung",
       "language": "de",
       "published": "2026-12-14",
+      "verified": false
+    },
+    {
+      "id": "745a7fd7bdd5537e16",
+      "name": "Miles & More Weihnachtsgewinnspiel 2026 – Lufthansa-Fluggutscheine im Wert von je 5.000 Euro - meilenoptimieren",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5PSUZYUFZzRHk0S18yN1d4cUlaSzJQQ09aaVZnNUQ3anVtWGNQam9LQlhtdVA3bFVnUHl6Sm1YU0xscnBYVk0zaUR3Mi16VHJRNFl5ems1OUctQjJZTUFkUDFhNnFxV0U?oc=5",
+      "source": "meilenoptimieren",
+      "language": "de",
+      "published": "2026-12-13",
+      "verified": false
+    },
+    {
+      "id": "0d47bfd351863c23bb",
+      "name": "Zuschauer-Wettbewerb «Ski Alpin Weltcup» Saison 2026/2027 - SRF",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNnItNnB4SGRXaHN1blBpMjlEY3U2QWRlQVhybm8yZWdsY1B3amhLRWlFVllwamtVcjRwTEJKWkpxSk5jZ1o0cGNnZnhwZFJlVDktOWNaMGNIdWtvMnFSRWtXSUtMMF9YcC05ektQV3NKUUdEQmItdklqeG13UzNUQnBybGIwNUktUmJURkx1YWhFYzFKV3V3REs1bHFwVVRGTWZHeWxFSG1PLUlJ?oc=5",
+      "source": "SRF",
+      "language": "de",
+      "published": "2026-12-11",
       "verified": false
     },
     {
@@ -399,15 +408,6 @@
       "verified": false
     },
     {
-      "id": "7b5269991206be3136",
-      "name": "Brass-Band-Wettbewerb in Montreux: Sechs Luzerner auf dem Podest - Luzerner Zeitung",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxON3ZkRjg3UnNQRjNRb09tT0w0NEZoYnZvRVpQY01aQnUtMDZtS3NhU2c5RjFFbHZlMFFNZzJNRTczMHhPMlNxa2VBcUltSS05d0N6dS1lWm5JdHUwbU82c1FMd0lFQnNoc19wVHdhNXZwdlJOcHd6UURQNkU2aVRqazJsSGMxbVExMzFyeWpNRm41U3Vta21ZdlIwWGFTYS0yTXNrWkZ1VnNLZkdkeklyZkYwejRLalQ1b2FSN2RDSVlKTDlMeHRhSDJpRC1Rc2c?oc=5",
-      "source": "Luzerner Zeitung",
-      "language": "de",
-      "published": "2026-11-29",
-      "verified": false
-    },
-    {
       "id": "d754e777c79bd7994f",
       "name": "Jeu-concours TCS – Gagnez l’une des 25 vignettes autoroutières 2027 - win4win.ch",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9WNlU0dHN6ZXYwOXc2UHhORXVrQXhNUzZONHk5NHBWY01rTjFmbHM5NzZibGN1T2I4eXlKS2dlc3RaVGFlalIyRXVBS0Z3ZFFtTkdkMmdVTFcxYnk5Y1BkOGlSdkFldS03?oc=5",
@@ -439,15 +439,6 @@
       "name": "Coupe du monde de ski 2026/2027 : participez au concours RTS - rts.ch",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPa2RZVDQ1bGFJQ2JVZjZYd3V4bEh3SVdZU1RFVW9IREhaN0JqNnRBUzlILVVYMkI3OFhrQ2QyLWEyOEUzVFVZLUJNRFhCLVdyNlF1WjBBWnp6a1VQRlJLd0gzdUt5a2FKQks2WUp2T0ltRUNORHVya0ZCS284NS1LU0FYWGR1MGdRZzdFWXJ1OUZULVpJY3dYWkMtRHFNd29YTXpNVEpjMWZVMmZBTUFLU092NA?oc=5",
       "source": "rts.ch",
-      "language": "fr",
-      "published": "2026-11-24",
-      "verified": false
-    },
-    {
-      "id": "9cf4fc98830230d4cd",
-      "name": "Vos places pour FOREVER - THE BEST SHOW ABOUT THE KING OF POP à gagner - TF1+",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxONVRUamlSSEx5aExtWGV4SkdPVXNZc1pNSUl5c0xTUHBpV3Z2WlB6SDIxbjFsRmRPOXE0R0pzOTZvTDUyNUlXckt4aUR3ZXBOeWRnMmR0ZG5pZ3RXekdtZWdlYUdJNVhPMzNyLWI4ei1MM3FZcVV1ejl5WWpKZW02S01pVnQ3cXBydHhNMGFOck1RU0dtbnQyVERPU3A0OFQwMjlhYWFranlSNV9aclFrVUdXamNrQTFWdUJaRTRPOHpDMDNDYUtnbUZRY1dBUU9zWFlfS0RPZkk2UzdybWVVazQxMXZLWHhN?oc=5",
-      "source": "TF1+",
       "language": "fr",
       "published": "2026-11-24",
       "verified": false
