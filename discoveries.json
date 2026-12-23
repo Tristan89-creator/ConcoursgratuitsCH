@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T10:12:57+00:00",
+  "updated": "2026-12-23T17:24:23+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
     {
@@ -30,15 +30,6 @@
       "verified": false
     },
     {
-      "id": "3b8363552628e73143",
-      "name": "Concours : gagne un set à fondue Heidi Berge et un pot moHA! - Wiamedia",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTWNXSGg3Tm1zaG44Um5UR2dReG5FalFyeXVmeWZMUFBhQWpwdUtIdmxjc0o0MlIwVzZ2MEFudnFfV3NyTU9sLWVDcndwZUJLVGxIYTFqZEFYYzBIQVRBMkVmLTdSb1NOOU9zMlR2Y3dYcjZfOEs4LUFfNzdpdElUWTY4TE5IYmxPWjRVMEl2RUFKazNCVDNOcWVGU0YyNFZv?oc=5",
-      "source": "Wiamedia",
-      "language": "fr",
-      "published": "2026-12-22",
-      "verified": false
-    },
-    {
       "id": "d39575d544e01dc9fb",
       "name": "Gagnez un séjour de rêve au palafitte - www.gaultmillau.ch",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORUpEamVFdFVaVWRGRDdVMG9BTzdxRmxDbENzcGVnSnVwNVhVUkYzbTl0c2hOa0p3WDRKMHZsY2E3V3pBd3hRcG5xdjkxUXlEN3dJZHlGbzRwZlhsTXVWR3RjdEc0QTZWQlE2VjJYR1JyS0l2SmVVWF94RFBTOUNlSFVLZ0pSaXQtVnEtVHRIZHdWUQ?oc=5",
@@ -48,11 +39,11 @@
       "verified": false
     },
     {
-      "id": "e68bcac9b2f75c05c4",
-      "name": "Gagnez une carte cadeau Coop d'une valeur de CHF 100.- - Concours.ch",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOLVJKQ1dTWjRyRUxzQ2Y5SDl6WC1NaXFvajROVDAzR2xHVVI0UGxSVDJKeWdLVGFzLWRZNHFXYlZiS29tX3VScFJ4U0MtU3YwMF9WcHZqR21RRGpkTVJUanFKdTltU0t3b0FUYm85YlotUE1PSDY1cHpfaFdiTFctSzl5M29qc2dwZEZFd3VLYUVMNmpUc3M4R24tR081VHRy?oc=5",
-      "source": "Concours.ch",
-      "language": "fr",
+      "id": "ea9689edf604fde420",
+      "name": "Heute zu gewinnen: Mini-Cocottes von Le Creuset - Zürioberland24: News vom Zürcher Oberland",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbUFUN01VOW5TNkp4YmlHaTZGYkxlZ1JTRjFLQXh1M09uQVhpMzVGX0lQdHhMaXpGNFRpZlBfbFBmb0F0RGhTM1A0UHRZN2RjdEx0cEphQ1FOSFZSTncxcHhvYjNTcXZTOWVEdGp0em9wcGptMWZKZi12X0NKSDUyd29kSTMyTlV3YUx5X3UwblFPbFk?oc=5",
+      "source": "Zürioberland24: News vom Zürcher Oberland",
+      "language": "de",
       "published": "2026-12-22",
       "verified": false
     },
@@ -70,15 +61,6 @@
       "name": "Concours de l’Avent du 15 au 21 décembre 2026 - Loisirs.ch",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOc0pJS0xwcUVGcXdBTVVMVU5acEx5dmlRemVEbDZyOVFrRGxmdVotWC0yNFdEeWRxZTBvM1Y3WHhxOFluV20yTVc1RVM4ZmpaZ1U4T3lac0tPdDBmbDRjWlVIRnNadTFpbTVmMFl0MGh3eG4zQURPR0xIXzYybUhTcjlKbVFKeWVvaEIwYmpB?oc=5",
       "source": "Loisirs.ch",
-      "language": "fr",
-      "published": "2026-12-21",
-      "verified": false
-    },
-    {
-      "id": "db32b6a3b6eed8159f",
-      "name": "Gagnez un voyage pour deux vers la destination de vos rêves ! ... - Radio LFM",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPM29ucGQ5TGRNaWhWU1ZwTWh3NzhpeGE3ZktTbXprVjRNTDFlMHpTY2ROdmJ1TUpVUFFONFBOR1E3Rmx6NmwtX0lwNEdyMVQ1X2Rwdi1sajlfd0Y0ZkszZEEtZV9YYzYxT3VocVo1UGNwMm1Rak5YRnd3eHVobGgzak5oc0QzT0dEZWo2Rmw3M2R2Zw?oc=5",
-      "source": "Radio LFM",
       "language": "fr",
       "published": "2026-12-21",
       "verified": false
@@ -183,24 +165,6 @@
       "verified": false
     },
     {
-      "id": "ea9689edf604fde420",
-      "name": "Heute zu gewinnen: Mini-Cocottes von Le Creuset - Zürioberland24: News vom Zürcher Oberland",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbUFUN01VOW5TNkp4YmlHaTZGYkxlZ1JTRjFLQXh1M09uQVhpMzVGX0lQdHhMaXpGNFRpZlBfbFBmb0F0RGhTM1A0UHRZN2RjdEx0cEphQ1FOSFZSTncxcHhvYjNTcXZTOWVEdGp0em9wcGptMWZKZi12X0NKSDUyd29kSTMyTlV3YUx5X3UwblFPbFk?oc=5",
-      "source": "Zürioberland24: News vom Zürcher Oberland",
-      "language": "de",
-      "published": "2026-12-18",
-      "verified": false
-    },
-    {
-      "id": "840feb7d05a1e12bf7",
-      "name": "Et si votre café crème du matin portait la signature d'un chef 19 points? Deux coffrets Nespresso à gagner! - www.gaultmillau.ch",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdXZ4bGo1VG4zbXkwemNKWTJySklBSXJlUWgtT3ZhVkY1Tmc1dnUyUUEzTXNFYWQydXFTVzgyQ25kQkF5dWNDeHBvSmNKcmhLc3JlLW5KWk5YWG9PSlItSnExR2dCN3l6WGFXZmdlMTczSFctX3ZqenU0dXVqb0VhZkhidGJOM09UNjdla0tLQWtraHBOampLeXVUMDM5dFAyNWRXXzBLUk5odDBO?oc=5",
-      "source": "www.gaultmillau.ch",
-      "language": "fr",
-      "published": "2026-12-17",
-      "verified": false
-    },
-    {
       "id": "0c6bdc7e94b7a28326",
       "name": "Töff Awards 2027 – mitmachen und gewinnen! - moto.ch",
       "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE85dTdzLURUTkFhR2ttelp6WVh2WGNXQkNnYzdJdkRqbTEyTi14U1FDZ21DVVB0R0lxaEVQYVo4UjBJaTA1RlE?oc=5",
@@ -219,10 +183,10 @@
       "verified": false
     },
     {
-      "id": "012c5c32c7f4a8c707",
-      "name": "Gagnez 2 cartes cadeaux Migros d'une valeur de CHF 100.- chacune - Concours.ch",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbURzMDNNd1lUQjFxc1EyZFlhZUI5NFktNXR5YW1jOWp0b1c5NUllS3NrQ01BTlRMV01VOGpVN3I5UUVnXzgzTGFCYTBkTkE4QTBnZEVDbkRmXy1tZHdyUEpkMHg4U3ZKNDczanRMYVlmaXNDcFBxTXVQNVlSdTYyM0NZNEtIYzdVbVJaUUwxNk16OURUcGxhUDNnRDFwZzJyYjBfM05OZFMtY3JiMngtX05IYUpQcUE?oc=5",
-      "source": "Concours.ch",
+      "id": "f1293a24cad6067faf",
+      "name": "Concours : Gagnez des invitations pour le film « DUNE – TROISIEME PARTIE » - Daily Movies",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPc2dsMkduQ1p4Qkpua2RxQmFRcXJzUGpuaGpNUzhUSldJbDVRTDBrWVB0eEs5bzJiVUFjNEttUXVRT2dxNnp5RVptSElPM2IwRlkyRDZ0czh5dmlvRThycnh0WktSYm5wLXRaM2d4dGpHNDZGYnZRM1ZVbUJDamVtM1hvbHJRNDhkZl91TS1tZkrSAZYBQVVfeXFMTVBkWXNmRzlpakxKdlVRckFsSkxDQ3pMWmZfZldXOGN2QVVuZ2o2dDFKUHFLVEZNc2JRVHpNZVRlZkNYSFFPYWhGcXZROFg3STBsMERwMEsyWHgtQ0FOVFE1ZlhueHdlblBDb0tkYWdVV2lyRGNDQ05TcFV6VFNYUUVzSnFiWDZlRkFNV3RTVTBMZjBOcjRB?oc=5",
+      "source": "Daily Movies",
       "language": "fr",
       "published": "2026-12-16",
       "verified": false
@@ -273,10 +237,10 @@
       "verified": false
     },
     {
-      "id": "a29ce5f2894e19b848",
-      "name": "EVZ vs. Genève-Servette HC: Stehplatz-Tickets zu gewinnen - Urner Zeitung",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUWNBWmZpcnZsTDctVEtKRDZiTFlSSjJKWW9EbkdUYnExSkFqUnZtSmtDcmVhSGVKNC1FWS1qNTN4c3IwY0FObFRRVE43MkVxLVNmSFRzbDQyYUswQWZBT1NRQkNWSExFY0trclpfUXRxWFRKdjBtQ1Y4X05WeXFjdjZ1d0lhYmxja0tUUms1clg3TS1qbURmSEV4ei1jLW1LeVR3QVE3dXRqYjVQbXgtNkV3?oc=5",
-      "source": "Urner Zeitung",
+      "id": "57151cfd13308d3ae5",
+      "name": "EVZ vs. Genève-Servette HC: Stehplatz-Tickets zu gewinnen - Zuger Zeitung",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTFdJZU9Wdnc3UUJycWFqSHF3aGsyOUZNMXdXUWZyS1JVc2xCUUNEZVh3X3JKbWc2Z3VJQ081Qloyc3Mwa1AyWHU2bzdoOVk3WlJIM3ctWGh0VjRXaTZVUXlEQkxDTUZOa043SEtyMFUtdlRkZEZ5SmVXVFBMelphWVU0ZGZYOThkVkZ3Vzg1UnJJVlJ2Vl9aekg3Z2U3QVpnaXVDSHV6VjJ4QXZXQWFKZ1B3?oc=5",
+      "source": "Zuger Zeitung",
       "language": "de",
       "published": "2026-12-11",
       "verified": false
@@ -291,11 +255,11 @@
       "verified": false
     },
     {
-      "id": "f922e37ef429692456",
-      "name": "HCAP vs. ZSC Lions: Sitzplatz-Tickets zu gewinnen - Luzerner Zeitung",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAzVVp0UVBCYjlWWFRkWTJ6SVcyc2xMWnNrck44ZUZiQ0FoMnVDc0tNZ1M4SFBwT2F4cDcxWUVPNDNMdy11ODZSbWRISF9UVml5VmdUenZTWkZPWFRYTDlYYmV3ajR0N2pBaHpHOVIxVjhpaGpOa1dNeg?oc=5",
-      "source": "Luzerner Zeitung",
-      "language": "de",
+      "id": "4084b9e1ceb053d7c8",
+      "name": "Deux artistes, une soirée et des places à gagner! - Frapp",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcDhYbDhhWWpHdDNYV2JEUmYtUE1MSmdXOHFpRUQwekhRLUNXQS1JYkdwNHFfa0ZvOV96ci1kYm9LUzBKQ1VyTVdXcjdGcGpQWV9NR0FlRXlTN3JtV2hLeWFSN01RcmJpWHJTODlicDg2UDk4c0ozN05RclhvTHNoYURLWEt0Y09hT0pWQ01JWEg?oc=5",
+      "source": "Frapp",
+      "language": "fr",
       "published": "2026-12-09",
       "verified": false
     },
@@ -417,6 +381,15 @@
       "verified": false
     },
     {
+      "id": "f63ebe7a7c0c7d2a11",
+      "name": "Participez à notre grand concours de fin d’année et tentez de gagner l’un des prix mis en jeu ! - Garage Guex",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBxWkNLUE5ZX0pGVXRScFZDZzVOSHBKc2N1c29hXzQ4UlRKamFvNHpCZ0hObFZTd0loYjVZNTBFZXZFOGxGZVZsdkdIa2doeUU?oc=5",
+      "source": "Garage Guex",
+      "language": "fr",
+      "published": "2026-12-03",
+      "verified": false
+    },
+    {
       "id": "165b83724f20d343fb",
       "name": "Concours de Noël - animalia.ch",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE52aXBMVzc2S1JKXzNvMWpKUmhfLUw0Q1ZPbEFlY0hGaG1JNWlYaDZadHpya2ZZNlp0bEJ1OUJKUy03R2R1T3VXMFlJZWpkbjBRaTQtMHFhYzI?oc=5",
@@ -475,6 +448,15 @@
       "name": "Calendrier de l’Avent – Gagnez un billet à gratter « Calendrier de l’Avent » avec plus de 54 MILLIONS DE FRANCS de gains - Avantages Familles",
       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxORHJ0cVA0OFRxT1QtNjlhWlc1X1Y0MThYNmVtM2lGZzRKZ1VKbm9rdGlUeHYyRjRvRVBlWWY4QWxJeFFfMUpWYmF2QWNRSFNLb29VdWtlVE5PZXlnbWpIUTM3NVo1NTZaN29TNmVESkZheHM5VGRDcnRPV1RuejU3UDFfTWY2RGx5YkVfX095d0Z2NWxFWHI5UzdXVExPWVZZb3lVbWJNWUJqTHQzQzNRM05fYllvRHduRUpZdUhWX28yaWxzTGJsM01IZU9pSVF1Wk9NR2w4YlFyN3dpNVhvbTJDMkdlQmc?oc=5",
       "source": "Avantages Familles",
+      "language": "fr",
+      "published": "2026-12-01",
+      "verified": false
+    },
+    {
+      "id": "7e0e25c1e53b716150",
+      "name": "Concours : Gagnez des invitations pour le film » ASTERIX – LE ROYAUME DE NUBIE » - Daily Movies",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSUs5bi05bDQ1VURNVW0yWFRRX0w4dkpVODdSVHU3S2JtWHByNGF5dXFzcHpZZjJQcWhJNW94WHJtcVlEQk5PQ3BFaGxWWmhwa3cxY2FUZkgyaXZkWHlyNVFzZ1BkMzZGY2swVl9IaERUUnhKVEVNQ2UwQVFfcEIwbzJXNmpnTjVMYXhFYWZPMErSAZYBQVVfeXFMT2Vrcl9NdS1vUFN0R2xuRGZpcjVvclI0ZmNxdk5FVDFJUlRiSFg4ODUtYk80R2JvWlYzQUEzenpub1M5VjRDQWtzRVA1ZjRZSVpJaFZlZ3lRaWVnTXAxUUhNUzRuZDVpZGthQjlNUDZEd21vTjVPZHphSHNFc3BuZlZFTHJUdklrdmRCZWZQSE1jLWU1MzRB?oc=5",
+      "source": "Daily Movies",
       "language": "fr",
       "published": "2026-12-01",
       "verified": false
@@ -552,6 +534,15 @@
       "verified": false
     },
     {
+      "id": "b63e618b6351fa5b46",
+      "name": "Concours: Dessine ton Noël de rêve - La Côte",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcDNKR0g1RTN2cG1qVEdEczFhSTRPWFFhZjZYZ0tub2xnTmt1YXR0aEsxcEk2YmZFQ2JJLTJhMUVTQWo4VVBuMFJ0MUxnSnBZWFMwQWRHQ25UYU9Hd1N6UHVxUVppbVRwVnlxTlMxelJiMkFFUFZLdnhEUzR2dmVrR0NFOVBHMUJfN1h1Vg?oc=5",
+      "source": "La Côte",
+      "language": "fr",
+      "published": "2026-11-26",
+      "verified": false
+    },
+    {
       "id": "e0f5f8fe38ecd06dc7",
       "name": "Gewinnen Sie ein Familienticket für die Eispaläste Schwarzsee! - freizeit.ch",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPN3lnalU0Qzc4NzFPd0J2Y1NSSGQyVXBJclBQbGZlaFZCTjRzUC03eHVkSmZRVHgxUUt6SlpFRDg0VWE4NjdwZlFYSXZGb0hzVHBjWWx2VG9OLUFGWDRNQ1FiUkRPdlMzVzc0SXgzRktPNDIwV1FoZlNTRXdtY0tyM1NhYzZNX1RGUmxyVGIyM0JYdEpHYUtGejl1c2M1Q1BS?oc=5",
@@ -574,6 +565,15 @@
       "name": "Coupe du monde de ski 2026/2027 : participez au concours RTS - rts.ch",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPa2RZVDQ1bGFJQ2JVZjZYd3V4bEh3SVdZU1RFVW9IREhaN0JqNnRBUzlILVVYMkI3OFhrQ2QyLWEyOEUzVFVZLUJNRFhCLVdyNlF1WjBBWnp6a1VQRlJLd0gzdUt5a2FKQks2WUp2T0ltRUNORHVya0ZCS284NS1LU0FYWGR1MGdRZzdFWXJ1OUZULVpJY3dYWkMtRHFNd29YTXpNVEpjMWZVMmZBTUFLU092NA?oc=5",
       "source": "rts.ch",
+      "language": "fr",
+      "published": "2026-11-24",
+      "verified": false
+    },
+    {
+      "id": "8dc457807fabe80efd",
+      "name": "Tirage au sort pour gagner un aspirateur - Landi",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdHQ0by1SS1UtcTFfWjIxUTByMVI0ZzFienliRENhb0xpY2w4bGpPOTlWLXBoc3dua2dkajBiVDR2b0FPX0RFQmlrTElHSXlZMHoyb3hFVWE0bkI4Q2ctaUZnbE5kWjc2VUdHX0xnQUt2WUNUVUpJcWU5Ympuel83S0ZsTUU3Zw?oc=5",
+      "source": "Landi",
       "language": "fr",
       "published": "2026-11-24",
       "verified": false
