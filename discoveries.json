@@ -1,7 +1,16 @@
 {
-  "updated": "2026-12-23T17:24:23+00:00",
+  "updated": "2026-12-23T23:02:56+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
+    {
+      "id": "f7909e09ceb53b233a",
+      "name": "Concours : gagne le robot aspirateur Roborock Qrevo 2 ProX - Wiamedia",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRVpWWmp5SUZFRmdNRjB5Yk5qM2lRd0hwcFd1QjkwMmRWamtKYzEzcWF0TWxrdFBraXB2ekVRZzlTZXNZSUtXLURKclh2ZG9wV0NPcnFvQ09TQjFPOUxvVU5meDI3Uk51VkJxZmtKQnJQcDVoMEd3d1RLNlA2dG9rZ2hvV1h5VmJ0eGF4bw?oc=5",
+      "source": "Wiamedia",
+      "language": "fr",
+      "published": "2026-12-23",
+      "verified": false
+    },
     {
       "id": "d12beb2f14bba179f9",
       "name": "EVZ vs. Fribourg-Gottéron: Stehplatz-Tickets zu gewinnen - Luzerner Zeitung",
@@ -66,10 +75,10 @@
       "verified": false
     },
     {
-      "id": "413065da1eecb69604",
-      "name": "Concours Nestlé THOMY - Gagnez 24x 2 billets pour la coupe du monde de Ski - Concours.ch",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaDEtNEVwQkhlZjdIOTBhdFZUd1hYVHl6NHQ0UUotWE9OalZaRGkzYm5hdUJWZkl4ZlktUkNnWmxVX2lGMHZTS2tTRWdiZjNfVllUVng2c3ltdjh5M05wMEFGeGZUVVBZYjRIUkY0VUlDdW9BWlA3T21mbEZobnVPN3Z3SlJreUFNWHNhYy1HaTh1RjMxdHN5cnZn?oc=5",
-      "source": "Concours.ch",
+      "id": "db32b6a3b6eed8159f",
+      "name": "Gagnez un voyage pour deux vers la destination de vos rêves ! ... - Radio LFM",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPM29ucGQ5TGRNaWhWU1ZwTWh3NzhpeGE3ZktTbXprVjRNTDFlMHpTY2ROdmJ1TUpVUFFONFBOR1E3Rmx6NmwtX0lwNEdyMVQ1X2Rwdi1sajlfd0Y0ZkszZEEtZV9YYzYxT3VocVo1UGNwMm1Rak5YRnd3eHVobGgzak5oc0QzT0dEZWo2Rmw3M2R2Zw?oc=5",
+      "source": "Radio LFM",
       "language": "fr",
       "published": "2026-12-21",
       "verified": false
@@ -99,15 +108,6 @@
       "source": "Zürioberland24: News vom Zürcher Oberland",
       "language": "de",
       "published": "2026-12-21",
-      "verified": false
-    },
-    {
-      "id": "2302738e4179fb9941",
-      "name": "Naples n'arrive plus à gagner, Allegri en danger - RFJ",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcWt2bWd5Mm5zNUxjM3p5N3ZTblJwNU1MOVc2UG5nUzFlWHR3VldSTlFIdnVfcGVGODM5cmt2d0JQdEJ3dWtqeUJHcHFDTzNIaDlBNWExM3ZSb2FrZFlUUGJ6aWppY0V3RnF5Ujhha3RndUdNZDlJcWN4Z3JkakxORDlrYVd6ekkxT3BYNmx1OHRWMkwweHRxdW1Vc1BQMHdV?oc=5",
-      "source": "RFJ",
-      "language": "fr",
-      "published": "2026-12-20",
       "verified": false
     },
     {
@@ -156,6 +156,15 @@
       "verified": false
     },
     {
+      "id": "77eb0b06e7ec58046e",
+      "name": "Fondation Pierre Gianadda 2 places à gagner - Concours.ch",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdnEtV3pLOEotbVhsQko3RnBEcVM0SmdDVTFNUE9qak1nSWNDZXBscFk2MHJGTzU1N0gxTTlYMUp5WDFpbzFCNVA2VXIzR1JJVng3ZjJyOEFMTVpvelU5UWM1aHpRZ1hLelMyem9ndncwN2tNNGJlcFFhSXJaU1o5MlNvU0lvSDFaWlNRQzduVUFPc0ItTUVDWVpDSURzaUc4dGx2b19vQXNucEcxeE51Vw?oc=5",
+      "source": "Concours.ch",
+      "language": "fr",
+      "published": "2026-12-18",
+      "verified": false
+    },
+    {
       "id": "28e3a5a52da01f3cbb",
       "name": "Zürcher Geigenbauer gewinnen international Gold - SRF",
       "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPMXVZb3JLX0tkczY4UWFEX2JqTFpxNGREb2kyczI0U1JfOEJkV3RxdjNDaWw3U1ZrQWtkUE42TVdDSm1xdE9YeDdnclpTaldXT3ZuNV9RMzhGbFo2OFdqZlgyejVWWTZkcXhVS1lUUUtCWVlnbTBkZGU3Y2hMZWpIeEpLcFFzMW5YMnhxVld6YzZjQnVzdWFYT2taZzVOWndlSlBhSUg5SGkyVG5kSmRrZGdpaThOQUpBb01qdEx1RzY3MjBnSVZ2WU1BQUtmVHpiQmZpWlg5RlBlX3NxRWEtbWs3OW11cnV4Q2Y5MmJ0OA?oc=5",
@@ -192,6 +201,15 @@
       "verified": false
     },
     {
+      "id": "b4f3418cdfdcd3aa43",
+      "name": "Concours: Gagnez des invitations pour l’Exposition « MINALIMA » à La Tour du Fantastique de Neuchâtel - Daily Movies",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYkxabXlaRTlCS3pFempubktwcXViVlowZDJfNkRXaVBtQjlGZkdZb3RwZk41dTlKSENzVTIwN1ZxdmFNYnlkN2JLbmpaanVlc3B2OTlpMmNLMjE3bHFWWmdXY2lIS2dIbFl5bHlFc0o2dmc2U1JFMHRqMk5qZkk0ZmxKWDU5d9IBiwFBVV95cUxQSUxxLXh0R19mQnRxSzcya2Iza0UxX3U1bVI0NFFwMk1KX1NGeGJ4dXA4OXJRX3V0VFBfQTdXRDJzaTA2X2NuT1NETG9IcGVPdUc4S0RHOWNWcS1pX0VEdDJvY1NHdzhacFJvb0JtMEtYSkRmTW1neThwRTdhcE93cEhzY3c2WFRUcmdv?oc=5",
+      "source": "Daily Movies",
+      "language": "fr",
+      "published": "2026-12-15",
+      "verified": false
+    },
+    {
       "id": "b3aa0af95198eb1aca",
       "name": "Heute zu gewinnen: Gutschein vom Landgasthof Hasenstrick - Zürioberland24: News vom Zürcher Oberland",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWUtwNENwZWFUX21XcGFOdlVqa0NkeHNBbFdKdHlpbnRSeWtLdFdQUnc2Y0czQ1RsVmx5blMyOTFtOHhEQmhULXV3SGttUW1HeWt1b1h3ekVINUV1YktPY0x2WnlMX0hTaXJKY1JkV3NlVFJTQjlqbndpaTRkdTJqWWw0UWZPSWtFOEFHMjRIOXE5bGZPVThRaDV5ZlNWNDg?oc=5",
@@ -205,15 +223,6 @@
       "name": "Gewinnen Sie Tickets für einen Chomedy-Abend mit Judith Bach und Les Papillons - Nidwaldner Zeitung",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdGc4cERGRzJpb3pZbnNrRmNUNS04UG4wdFRoRktNMGJzLVdCOE80ZHRaejlDNVBBVW9FYXV1clVpb0NwRzdQZ0FYNjFwQkpGczd1RktCSV9NM19VNXFwSFJOdGJSVzJnX2RNOGlxcGVzaFFRTkRrN3FldVkycGtMVmxRYm8tb3hiV3c?oc=5",
       "source": "Nidwaldner Zeitung",
-      "language": "de",
-      "published": "2026-12-15",
-      "verified": false
-    },
-    {
-      "id": "4f4cb4f0e519979f94",
-      "name": "Heute zu gewinnen: 2 Kinderbücher «Olli sucht das Glück» - Zürioberland24: News vom Zürcher Oberland",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZlpJbW91WXk0elNac2hPRHZGclBlZFpLUVhCNmpIN0ZSYXV4cUpGRnREdGl2UFFCakg5d2IwZ1lrZ1JpaFVmalZjT3VncWZMOVFBN1duRGJvei11TXA1eUVQTWk3N2lPeTJ3cmdzNUhmUTdFRGpsbzZDUUZuRER5Ymd4d1NRTngycUdCcGZVV3BCLWpCd2tIWFVxUEpIV2s?oc=5",
-      "source": "Zürioberland24: News vom Zürcher Oberland",
       "language": "de",
       "published": "2026-12-15",
       "verified": false
@@ -237,10 +246,10 @@
       "verified": false
     },
     {
-      "id": "57151cfd13308d3ae5",
-      "name": "EVZ vs. Genève-Servette HC: Stehplatz-Tickets zu gewinnen - Zuger Zeitung",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTFdJZU9Wdnc3UUJycWFqSHF3aGsyOUZNMXdXUWZyS1JVc2xCUUNEZVh3X3JKbWc2Z3VJQ081Qloyc3Mwa1AyWHU2bzdoOVk3WlJIM3ctWGh0VjRXaTZVUXlEQkxDTUZOa043SEtyMFUtdlRkZEZ5SmVXVFBMelphWVU0ZGZYOThkVkZ3Vzg1UnJJVlJ2Vl9aekg3Z2U3QVpnaXVDSHV6VjJ4QXZXQWFKZ1B3?oc=5",
-      "source": "Zuger Zeitung",
+      "id": "a29ce5f2894e19b848",
+      "name": "EVZ vs. Genève-Servette HC: Stehplatz-Tickets zu gewinnen - Urner Zeitung",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUWNBWmZpcnZsTDctVEtKRDZiTFlSSjJKWW9EbkdUYnExSkFqUnZtSmtDcmVhSGVKNC1FWS1qNTN4c3IwY0FObFRRVE43MkVxLVNmSFRzbDQyYUswQWZBT1NRQkNWSExFY0trclpfUXRxWFRKdjBtQ1Y4X05WeXFjdjZ1d0lhYmxja0tUUms1clg3TS1qbURmSEV4ei1jLW1LeVR3QVE3dXRqYjVQbXgtNkV3?oc=5",
+      "source": "Urner Zeitung",
       "language": "de",
       "published": "2026-12-11",
       "verified": false
@@ -277,6 +286,15 @@
       "name": "«La force du Concours hippique de Genève, c’est de réunir les Romands» - Tribune de Genève",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOREFaUXRnckt1dU1VSV9ORl9tRUwwZXRFbFM0VjZlaF9mVUxSWE1GZ0lhSmZ1UGFuTWxtbEVGVmQxMlJ6ekdzaUgybGI5MjdocWlOa3JpSmlJb2luTE50Mm8wX1F3VlhnM0FXeWpVY1c4YTlUVi1oc1k0RzJKNHhuR2VNcE54X2d2QlQ2Vw?oc=5",
       "source": "Tribune de Genève",
+      "language": "fr",
+      "published": "2026-12-08",
+      "verified": false
+    },
+    {
+      "id": "463677e37d9f7273c3",
+      "name": "Concours : Gagnez des invitations pour le film « WILDWOOD, LA PROPHETIE DE LA FORET » : - Daily Movies",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPLUVKZ1FoMGdpMUs2OUpnSFNEdU95bkwwUEtaSklEXzBmZ1FBajZuT0dIMW1PSjRFdXBic29wYjNLOUt1bXdnVFdvc09aNmhFaGVwQl9XdXFRTEZrTERCd1g0UVpYUldJMmtjelV3dWNiSS1pOUFBUzZ4MmVzeDBMTkFjTU9KdVpDd2kyQjVGazFfRHNtWGNMaGR5MVB2NGI3ajB2LUNuSm95Z9IBrwFBVV95cUxNa0g1dUVHeXEwYWJMNDcxVmhsSWF3T0xlalFoY0gtUzRnZEhSMG9EbVZRdG9jU0t5cTJjSjBDQkNDRUhxZ2dxeWk1WVdSektmQU1ySnVjV0VXaGZhNy0ySUdCSVJDQkNncnVKQjhLV1N6UGQxMnJONjBqd29sS1NwbW1oUGQ4SGNMVDVBYjliaHhPRndtcWlJTVFaRkFCSktRRjRZOWJfR2hpRzZveXlV?oc=5",
+      "source": "Daily Movies",
       "language": "fr",
       "published": "2026-12-08",
       "verified": false
@@ -594,6 +612,15 @@
       "source": "Avenches Tattoo",
       "language": "fr",
       "published": "2026-11-20",
+      "verified": false
+    },
+    {
+      "id": "3a26765d9c2c6df553",
+      "name": "On t’invite au Montreux Comedy. 10 × 2 billets à gagner. - Socialize Magazine",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9KQ1BDT3otdnpCd0ppX2ctNGY0TndIR1E1cExnUWhIQUdtOERCcFBSYmxNeW5LVC0xbF9oSjNVU1FzV1M3ZDFBNGsyc1VYT3YtSzNyQVlLRUpGT25IRm9fSS1fdkg5ZEtZVzFhcw?oc=5",
+      "source": "Socialize Magazine",
+      "language": "fr",
+      "published": "2026-11-17",
       "verified": false
     },
     {
