@@ -1,7 +1,25 @@
 {
-  "updated": "2026-12-24T03:20:38+00:00",
+  "updated": "2026-12-24T11:34:19+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
+    {
+      "id": "beec07a7bbb47b5ac4",
+      "name": "Concours : gagne une carte cadeau Coop de 300 francs - Wiamedia",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUkhndDZ6Tm5aR3dsX09YREpKdzc2ZHB6RF9nRkdPOGpTRnUzdy1faFRGd09RNkpRM1Zsa29zbVlRekVJbW5zVFd2Ul9DWXZkLWlSZjRMbHpMcm9vUnVFa2VFR3dpMHhyWmNTZUI2X3hSdlNzQzZyNUY0LU5DcFZ4YzN3?oc=5",
+      "source": "Wiamedia",
+      "language": "fr",
+      "published": "2026-12-24",
+      "verified": false
+    },
+    {
+      "id": "791b5c34b1a6946f6e",
+      "name": "Gagnez 2 cartes cadeaux Migros de CHF 100.- chacune - Concours.ch",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQ1dJQWpIVThkV3d5VWhOVlNHNUtPal8zYTdNRmgxRDktV0hPV3p3Z0VRTmRNOGFpU25wWnRpWEcwRmU2TkgzczdoNko5a19lZ0RYQjRCZm9tVHBTUl9RTU54YnRxZHZuMWgzZ2YwTmxKcE8yd1ZfTEhyWGNuVnJfLUtjNEdPaXExLVN6eUM3YUQtNnJZeWxDUmQ2SXpfbVVOT0VzdUxvSW1VVUpwenc?oc=5",
+      "source": "Concours.ch",
+      "language": "fr",
+      "published": "2026-12-23",
+      "verified": false
+    },
     {
       "id": "f7909e09ceb53b233a",
       "name": "Concours : gagne le robot aspirateur Roborock Qrevo 2 ProX - Wiamedia",
@@ -39,18 +57,18 @@
       "verified": false
     },
     {
-      "id": "ca74d590acd334f97d",
-      "name": "Heute zu gewinnen: Haarpflegeset - Zürioberland24: News vom Zürcher Oberland",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB1ZTVTU3hfU0RlSklJYlNEc0VUUUJVTGtrRng2bVZkNlJfTEg5X080cHlVdGxNYlZ3OTdHWmFwV3ZENl9LME5mT1FyR2dCRHJjbE44Q0U2U0p0X2IwNGNTUU9HVEx3cWlnaVdnRmFydzdOY3VUUURQU295RENPaFE?oc=5",
-      "source": "Zürioberland24: News vom Zürcher Oberland",
+      "id": "0d47bfd351863c23bb",
+      "name": "Zuschauer-Wettbewerb «Ski Alpin Weltcup» Saison 2026/2027 - SRF",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNnItNnB4SGRXaHN1blBpMjlEY3U2QWRlQVhybm8yZWdsY1B3amhLRWlFVllwamtVcjRwTEJKWkpxSk5jZ1o0cGNnZnhwZFJlVDktOWNaMGNIdWtvMnFSRWtXSUtMMF9YcC05ektQV3NKUUdEQmItdklqeG13UzNUQnBybGIwNUktUmJURkx1YWhFYzFKV3V3REs1bHFwVVRGTWZHeWxFSG1PLUlJ?oc=5",
+      "source": "SRF",
       "language": "de",
       "published": "2026-12-22",
       "verified": false
     },
     {
-      "id": "ea9689edf604fde420",
-      "name": "Heute zu gewinnen: Mini-Cocottes von Le Creuset - Zürioberland24: News vom Zürcher Oberland",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbUFUN01VOW5TNkp4YmlHaTZGYkxlZ1JTRjFLQXh1M09uQVhpMzVGX0lQdHhMaXpGNFRpZlBfbFBmb0F0RGhTM1A0UHRZN2RjdEx0cEphQ1FOSFZSTncxcHhvYjNTcXZTOWVEdGp0em9wcGptMWZKZi12X0NKSDUyd29kSTMyTlV3YUx5X3UwblFPbFk?oc=5",
+      "id": "ca74d590acd334f97d",
+      "name": "Heute zu gewinnen: Haarpflegeset - Zürioberland24: News vom Zürcher Oberland",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB1ZTVTU3hfU0RlSklJYlNEc0VUUUJVTGtrRng2bVZkNlJfTEg5X080cHlVdGxNYlZ3OTdHWmFwV3ZENl9LME5mT1FyR2dCRHJjbE44Q0U2U0p0X2IwNGNTUU9HVEx3cWlnaVdnRmFydzdOY3VUUURQU295RENPaFE?oc=5",
       "source": "Zürioberland24: News vom Zürcher Oberland",
       "language": "de",
       "published": "2026-12-22",
@@ -102,12 +120,30 @@
       "verified": false
     },
     {
+      "id": "00927e52caa9f34bfa",
+      "name": "Gewinnen Sie Tickets für das Heimspiel des EHC Olten gegen die GCK Lions - Luzerner Zeitung",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOckRvS3BEVWdRd2J3MXkzejlOSzNDdWVENHN2VWZOOTVHUF9iNEFfOHpXVVpmS1BzbUdsMG1IMUYzQXBxU1VLcWRIVWRyVWlvZkhTVnZSWVhzeExQOFVySmxaR2E2c25iWHJ6clNtZnhvVlBlNWZCa1pfeDIwWHQ3cnpkMGU1RWRnTHNTeDRqTmhYeVRsanphcHBkcERSeWx2SVJ5NFZRNldPTmVOZ1pObFhMRTNRbXhnaVRxOFh4cW9YQlJRRU1BdXNsUlZpM2tT?oc=5",
+      "source": "Luzerner Zeitung",
+      "language": "de",
+      "published": "2026-12-21",
+      "verified": false
+    },
+    {
       "id": "cb6258b0d72c55fced",
       "name": "Heute zu gewinnen: Gutscheine von la dolce vita - Zürioberland24: News vom Zürcher Oberland",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUUZQVWVLNVhLU1g1Y05oYnM5RnBxRTg4OWxWb0RRT2pjSjVGTThTSDZYUXRKWWZJWTdXYjhPT3NHRnJTNDFzTmFwb3BmZGNfMWdZR0U4R2toTHpZU25mQVBUZG1HeUppTVd5ZUR1YkYzQnR2cWFvMi1KN2xySG5yX2k1SldoWGRyb1Y5bG5DX2MxcWxEdGtUdQ?oc=5",
       "source": "Zürioberland24: News vom Zürcher Oberland",
       "language": "de",
       "published": "2026-12-21",
+      "verified": false
+    },
+    {
+      "id": "2302738e4179fb9941",
+      "name": "Naples n'arrive plus à gagner, Allegri en danger - RFJ",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcWt2bWd5Mm5zNUxjM3p5N3ZTblJwNU1MOVc2UG5nUzFlWHR3VldSTlFIdnVfcGVGODM5cmt2d0JQdEJ3dWtqeUJHcHFDTzNIaDlBNWExM3ZSb2FrZFlUUGJ6aWppY0V3RnF5Ujhha3RndUdNZDlJcWN4Z3JkakxORDlrYVd6ekkxT3BYNmx1OHRWMkwweHRxdW1Vc1BQMHdV?oc=5",
+      "source": "RFJ",
+      "language": "fr",
+      "published": "2026-12-20",
       "verified": false
     },
     {
@@ -124,6 +160,15 @@
       "name": "Des cartes cadeaux Migros à gagner | Famigros - migros.ch",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9lM2gtQ1ZvWU5GMGx4UGJUTjl5ci12a1VmTUlpU2llS3ZxTTVnbDZvWmpGMUVSdmFWTGdfX29COHhPSHNmRmRuaGFhYXdBMVBmQ2xxR2JTU0dNck5iTjd5VXJ0cl9MX19OcWxWeEhoMFMzc1ZCUk5laGZ3?oc=5",
       "source": "migros.ch",
+      "language": "fr",
+      "published": "2026-12-20",
+      "verified": false
+    },
+    {
+      "id": "5eb41c609af7fe70ba",
+      "name": "Concours : gagne le casque Logitech G522 LIGHTSPEED - Wiamedia",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVm5EMDNPUVlmWEsxU1NjN0dUNVlGNEM3ejFvaG02N0o4dnlJeUhvWmpsdkpRV3c1VkZkNGVHdUQ4MlU4X0FfM0hvaXUyNGVEMC1xd2lnbEE1RGpxU3AyUGxXNHd3T3ZtUktsaFRjcDBZN2t0eWh5ZG5DTFJjYVVLV0pHOA?oc=5",
+      "source": "Wiamedia",
       "language": "fr",
       "published": "2026-12-20",
       "verified": false
@@ -165,19 +210,19 @@
       "verified": false
     },
     {
+      "id": "0e6990c1fb05d9714a",
+      "name": "Heute zu gewinnen: ein Gutschein vom Panorama-Restaurant Bachtel Kulm - Zürioberland24: News vom Zürcher Oberland",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOFlMSEdDeTNzcG80cHJnSDlJbDFyWHhERGlfRWw4ZjJSMHJlV1NUSFBqbnNDc3FadzBfcU1wdWFzX2RVTlUxTkQ2QmRmT2VaSnM1djFSZ3YtWkN3NzV3QkRBeVZKOEgwUVZiMVFNSTRwbURMUDNONGRZNm5NcDNmYTI4cXNXUzQwVE9GeUdIWVA0eWlfd0Q1UHpnNXZBSUtVQ3JQQjBtS2c5alQ1XzdwTw?oc=5",
+      "source": "Zürioberland24: News vom Zürcher Oberland",
+      "language": "de",
+      "published": "2026-12-18",
+      "verified": false
+    },
+    {
       "id": "0c6bdc7e94b7a28326",
       "name": "Töff Awards 2027 – mitmachen und gewinnen! - moto.ch",
       "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE85dTdzLURUTkFhR2ttelp6WVh2WGNXQkNnYzdJdkRqbTEyTi14U1FDZ21DVVB0R0lxaEVQYVo4UjBJaTA1RlE?oc=5",
       "source": "moto.ch",
-      "language": "de",
-      "published": "2026-12-17",
-      "verified": false
-    },
-    {
-      "id": "1db2452b04899f32b0",
-      "name": "Riesa: Spaß-Wettbewerb „HeiSZ auf Eis“ sucht Teilnehmer – 100 Euro zu gewinnen - Sächsische Zeitung",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQT3cwa19rdVEwenZaY1dGNTlWTDZNZlFDQ0tlQm1PR3JEekZ5UWhIamRpRTNOOVNPNHhvU2ZaeDRQVTg4a3RGZmg3bWJKSUdNRVF2QmJhOFRfbHptQW53Y3JxVHVadF9aOHdNVnc0bHI1d0drWUJGMDMzNGpCWmFaZEVTcnBacHhkbk5qNFoxblQ5WkxVVUt5bnhfMEZ6RkIwMi1GTDlQUzR3NDk5U0tPclZlT3hyR2pWZWFiX3hTTGl2S2pZZ3JLeUhGNjN6a3VKbFZOSV9wazZsYnRDN0VCdzZILWxrbnItNUxNcklNZ9IBiwJBVV95cUxPV2dxOUM4WXFZdFJoNS00WEVmb05kTDYwUEpCQWUyWkgzNXYzUkZ1eGxVc0QxZmVvNEliYm43SW91S2Q3NVhGMjlnOGlOdXNIQ0VHTi1uT1RMR3ZXY3J1cG9DOHd5TjJ4aHJYZS1VYTJhZkhzLUw2aDZrVGZIVU9CeWpTbnBDcGE1b0hlRHZWaTNKWTFZUEU4bnQ0U1ZCVG13OWhoQmZBNXpIY29zWlNXMkx2Rlpvckw2MHZLTmRRSndlUVpRVjZpZ0Iza1puODJwRjk0SC1nMEJ1QTIzclRTSGVHbDg5Z01mOENRcWtGZWtOYndKZVZLZmhPUzNsUVg2SjNiSUQyQkc0aW8?oc=5",
-      "source": "Sächsische Zeitung",
       "language": "de",
       "published": "2026-12-17",
       "verified": false
@@ -233,7 +278,16 @@
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBDMEdXNjdyUk95MU1aY2xOTG1uZmJIYzNkU283cmFJZ0tRSnRtRFFBMUgwUmVnanJtZ1RhQlFxWk80RUlJUGFXQ0NwVFNsYjh2X1IzeUQ4cGJTZw?oc=5",
       "source": "OutNow",
       "language": "fr",
-      "published": "2026-12-11",
+      "published": "2026-12-12",
+      "verified": false
+    },
+    {
+      "id": "9c8ea854312db036ce",
+      "name": "Heute zu gewinnen: Wohlfühl-Geschenkboxen - Zürioberland24: News vom Zürcher Oberland",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZnUwaGJkdUxpVXBFc3FjU2lVclF2NzdYbTNzRlRZTUd6N1dMQnBDUVB6eUZkazhpbEoyUUk3R2VWRnlraDI4MC1sbVdZWWxqLUFCeUdLMHZfSmRWT3c3SDZob1FLRFp4c19DRGNpODZETmZETmhRRVFFaGJRX09VcEl6blExQ3ZINVpvcjlvMEhUZw?oc=5",
+      "source": "Zürioberland24: News vom Zürcher Oberland",
+      "language": "de",
+      "published": "2026-12-12",
       "verified": false
     },
     {
@@ -282,15 +336,6 @@
       "verified": false
     },
     {
-      "id": "463677e37d9f7273c3",
-      "name": "Concours : Gagnez des invitations pour le film « WILDWOOD, LA PROPHETIE DE LA FORET » : - Daily Movies",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPLUVKZ1FoMGdpMUs2OUpnSFNEdU95bkwwUEtaSklEXzBmZ1FBajZuT0dIMW1PSjRFdXBic29wYjNLOUt1bXdnVFdvc09aNmhFaGVwQl9XdXFRTEZrTERCd1g0UVpYUldJMmtjelV3dWNiSS1pOUFBUzZ4MmVzeDBMTkFjTU9KdVpDd2kyQjVGazFfRHNtWGNMaGR5MVB2NGI3ajB2LUNuSm95Z9IBrwFBVV95cUxNa0g1dUVHeXEwYWJMNDcxVmhsSWF3T0xlalFoY0gtUzRnZEhSMG9EbVZRdG9jU0t5cTJjSjBDQkNDRUhxZ2dxeWk1WVdSektmQU1ySnVjV0VXaGZhNy0ySUdCSVJDQkNncnVKQjhLV1N6UGQxMnJONjBqd29sS1NwbW1oUGQ4SGNMVDVBYjliaHhPRndtcWlJTVFaRkFCSktRRjRZOWJfR2hpRzZveXlV?oc=5",
-      "source": "Daily Movies",
-      "language": "fr",
-      "published": "2026-12-08",
-      "verified": false
-    },
-    {
       "id": "ae8fe07a0c108a7b9e",
       "name": "Concorso di Natale Famigros - migros.ch",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8yRXhJUWxPSGlwSkdPUnRURjBqMWI0Z1VNTjFPOGdVV1QyQmJObXRfN1ZpOWlnaEJ3eXBaVDBYeW1jZGVCR054SWt4VjU1NG1xd0o1MzNHeE1fNVhyN3dCNXBzbkJmZE9HdTNQTWFwWkd4dw?oc=5",
@@ -309,10 +354,10 @@
       "verified": false
     },
     {
-      "id": "80b3f9e98c21ae38c3",
-      "name": "ROUGE T'OFFRE 2000 CHF CASH - Concours terminés - rouge.ch",
+      "id": "b1c2e3b2c045623201",
+      "name": "ROUGE T'OFFRE 2000 CHF CASH - Concours terminés - Radio Rouge CH",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE03ZUsyYnQ2d01RWm5xN1EwRkdvMDRzaktMV09Ja0EtQzNkSzJ4RGFuR1NCQ1hINnI1SFdMQTVicWVaZ1lCYWRhZTVmUUtwa21tcFRYSHlIelVRb1B1b1c2YkV4VQ?oc=5",
-      "source": "rouge.ch",
+      "source": "Radio Rouge CH",
       "language": "fr",
       "published": "2026-12-07",
       "verified": false
@@ -498,19 +543,19 @@
       "verified": false
     },
     {
-      "id": "f27d13d125fa8ec21a",
-      "name": "Le grand concours de Noël : 24 cadeaux à gagner ! - Terre&Nature",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQl9idHpFMDFZeU1DaXdfWTI1ZDNzWTJ0OFRFRjU2el9yLWd6X3Z4by12b1JHZF9BU0tXazdXenFTb2RlRGUxSUlIZ3ByVFA0RnNUVzl6SzJjTHZqUHVwLUZaUUlQbkY2Rm5mcUdfNFE0Q3pYdkVwVV9MVGxmRlAyNWd0amU5VzVwLXc?oc=5",
-      "source": "Terre&Nature",
+      "id": "3036a90fa0c5e23ca0",
+      "name": "Concours: jeux vidéo et places de match à gagner pour Noël - Tribune de Genève",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPb0dyYThvbHdFaDk5MUxjVk5oSnlDOEZCTWVqZWU5WVhWRkhHYjFhcXVFWk4yT1VRSXhsc2YyZEV5NURFYUFrWU5ESEEyZnhXVDVqNUdka0h1OU1sRFdOMFJPNlpEYVMtWjl4LVZJVm1Gbkx4QmlWS2l6aUpCaXFhLTlmLTJNeVhRR2NHUVN5SzRHM00?oc=5",
+      "source": "Tribune de Genève",
       "language": "fr",
       "published": "2026-11-30",
       "verified": false
     },
     {
-      "id": "3036a90fa0c5e23ca0",
-      "name": "Concours: jeux vidéo et places de match à gagner pour Noël - Tribune de Genève",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPb0dyYThvbHdFaDk5MUxjVk5oSnlDOEZCTWVqZWU5WVhWRkhHYjFhcXVFWk4yT1VRSXhsc2YyZEV5NURFYUFrWU5ESEEyZnhXVDVqNUdka0h1OU1sRFdOMFJPNlpEYVMtWjl4LVZJVm1Gbkx4QmlWS2l6aUpCaXFhLTlmLTJNeVhRR2NHUVN5SzRHM00?oc=5",
-      "source": "Tribune de Genève",
+      "id": "f27d13d125fa8ec21a",
+      "name": "Le grand concours de Noël : 24 cadeaux à gagner ! - Terre&Nature",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQl9idHpFMDFZeU1DaXdfWTI1ZDNzWTJ0OFRFRjU2el9yLWd6X3Z4by12b1JHZF9BU0tXazdXenFTb2RlRGUxSUlIZ3ByVFA0RnNUVzl6SzJjTHZqUHVwLUZaUUlQbkY2Rm5mcUdfNFE0Q3pYdkVwVV9MVGxmRlAyNWd0amU5VzVwLXc?oc=5",
+      "source": "Terre&Nature",
       "language": "fr",
       "published": "2026-11-30",
       "verified": false
@@ -576,33 +621,6 @@
       "source": "Sächsische Zeitung",
       "language": "de",
       "published": "2026-11-25",
-      "verified": false
-    },
-    {
-      "id": "7ba53f7e79289d58bf",
-      "name": "Coupe du monde de ski 2026/2027 : participez au concours RTS - rts.ch",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPa2RZVDQ1bGFJQ2JVZjZYd3V4bEh3SVdZU1RFVW9IREhaN0JqNnRBUzlILVVYMkI3OFhrQ2QyLWEyOEUzVFVZLUJNRFhCLVdyNlF1WjBBWnp6a1VQRlJLd0gzdUt5a2FKQks2WUp2T0ltRUNORHVya0ZCS284NS1LU0FYWGR1MGdRZzdFWXJ1OUZULVpJY3dYWkMtRHFNd29YTXpNVEpjMWZVMmZBTUFLU092NA?oc=5",
-      "source": "rts.ch",
-      "language": "fr",
-      "published": "2026-11-24",
-      "verified": false
-    },
-    {
-      "id": "8dc457807fabe80efd",
-      "name": "Tirage au sort pour gagner un aspirateur - Landi",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdHQ0by1SS1UtcTFfWjIxUTByMVI0ZzFienliRENhb0xpY2w4bGpPOTlWLXBoc3dua2dkajBiVDR2b0FPX0RFQmlrTElHSXlZMHoyb3hFVWE0bkI4Q2ctaUZnbE5kWjc2VUdHX0xnQUt2WUNUVUpJcWU5Ympuel83S0ZsTUU3Zw?oc=5",
-      "source": "Landi",
-      "language": "fr",
-      "published": "2026-11-24",
-      "verified": false
-    },
-    {
-      "id": "0c35eaa68639f564b9",
-      "name": "Verlosung zum FC Basel: Gewinnen Sie Tickets für das FCB-Spiel gegen Servette im Joggeli - Basler Zeitung",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWFdlT2VHbnBZcWZ4amRqM1N4LVJGcGtCYkFuTzlwaGgwdkdRR1RsTDZ6Rl9rVUNFSzRodnVjTzF6MExjMGxXQVFpVnJTQWdMWTFlc2ZtMmtDY3NzUGFFUm9zR3QxNEYzNVdKZ280ZkMtcnc5aWl3alI3WUliNzRlWUQyVVU5OXdVd0VQT2JSVEx3d1JCUkk4ZG9VbFhiUQ?oc=5",
-      "source": "Basler Zeitung",
-      "language": "de",
-      "published": "2026-11-24",
       "verified": false
     },
     {
