@@ -1,7 +1,16 @@
 {
-  "updated": "2026-12-24T18:49:31+00:00",
+  "updated": "2026-12-24T23:29:46+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
+    {
+      "id": "a555c7b32583b7692f",
+      "name": "GRAND JEU DODO : gagnez une carte cadeau de 500€ DODO - TF1+",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNWw5cHNjODFla1BQMUQ3WTNuYkhUa0pZWTlTTlFTM1FObFJKU2k1WTBTdXhLbjdScDItUkcwWWp0RU5kMm9SaFRlbkV1eDdsYTZWamRTN05OVXFKbjFLR19ON3lsRlUyU3BsSEhET2tud3RJMy1UNC1Ha29YRWdXa3pTLWlLOG9QcFVMc3V1Z3pYb3drclNTT0xWaGVQZEFOMnh3ZWZTVS0taEdwZjNid2JaU042UFZPRGg4US1wTDBBQQ?oc=5",
+      "source": "TF1+",
+      "language": "fr",
+      "published": "2026-12-24",
+      "verified": false
+    },
     {
       "id": "beec07a7bbb47b5ac4",
       "name": "Concours : gagne une carte cadeau Coop de 300 francs - Wiamedia",
@@ -30,19 +39,19 @@
       "verified": false
     },
     {
-      "id": "012c5c32c7f4a8c707",
-      "name": "Gagnez 2 cartes cadeaux Migros d'une valeur de CHF 100.- chacune - Concours.ch",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWXZ5SDJtYktpU2hKR2hwWlhjcUdTSU45NlVJN1hJdlpPem1BUjNSSkMwME8yZXQzQmYtUDVEQ2hYbDkyM1NaYzVLZXplbFU5MU9NZ0dES21yT2JickZ2dXhsSkNOSHhVaVd3YnlkRXJ6REV2MVI1bTRlMm5DbG5Lc1Z2OGNERFU4VmRhcHR0ektfWlBoMXBNTWN3cERLWng0dHoycmtETkJxdkR2UUtTemhHdDlVa2EwVXBHWWZRQ2RRNDR4WnNJ?oc=5",
-      "source": "Concours.ch",
+      "id": "f7909e09ceb53b233a",
+      "name": "Concours : gagne le robot aspirateur Roborock Qrevo 2 ProX - Wiamedia",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRVpWWmp5SUZFRmdNRjB5Yk5qM2lRd0hwcFd1QjkwMmRWamtKYzEzcWF0TWxrdFBraXB2ekVRZzlTZXNZSUtXLURKclh2ZG9wV0NPcnFvQ09TQjFPOUxvVU5meDI3Uk51VkJxZmtKQnJQcDVoMEd3d1RLNlA2dG9rZ2hvV1h5VmJ0eGF4bw?oc=5",
+      "source": "Wiamedia",
       "language": "fr",
       "published": "2026-12-23",
       "verified": false
     },
     {
-      "id": "f7909e09ceb53b233a",
-      "name": "Concours : gagne le robot aspirateur Roborock Qrevo 2 ProX - Wiamedia",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRVpWWmp5SUZFRmdNRjB5Yk5qM2lRd0hwcFd1QjkwMmRWamtKYzEzcWF0TWxrdFBraXB2ekVRZzlTZXNZSUtXLURKclh2ZG9wV0NPcnFvQ09TQjFPOUxvVU5meDI3Uk51VkJxZmtKQnJQcDVoMEd3d1RLNlA2dG9rZ2hvV1h5VmJ0eGF4bw?oc=5",
-      "source": "Wiamedia",
+      "id": "012c5c32c7f4a8c707",
+      "name": "Gagnez 2 cartes cadeaux Migros d'une valeur de CHF 100.- chacune - Concours.ch",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWXZ5SDJtYktpU2hKR2hwWlhjcUdTSU45NlVJN1hJdlpPem1BUjNSSkMwME8yZXQzQmYtUDVEQ2hYbDkyM1NaYzVLZXplbFU5MU9NZ0dES21yT2JickZ2dXhsSkNOSHhVaVd3YnlkRXJ6REV2MVI1bTRlMm5DbG5Lc1Z2OGNERFU4VmRhcHR0ektfWlBoMXBNTWN3cERLWng0dHoycmtETkJxdkR2UUtTemhHdDlVa2EwVXBHWWZRQ2RRNDR4WnNJ?oc=5",
+      "source": "Concours.ch",
       "language": "fr",
       "published": "2026-12-23",
       "verified": false
@@ -183,15 +192,6 @@
       "verified": false
     },
     {
-      "id": "80eb39172ffc9e7052",
-      "name": "Des cartes cadeaux Migros à gagner | Famigros - migros.ch",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9lM2gtQ1ZvWU5GMGx4UGJUTjl5ci12a1VmTUlpU2llS3ZxTTVnbDZvWmpGMUVSdmFWTGdfX29COHhPSHNmRmRuaGFhYXdBMVBmQ2xxR2JTU0dNck5iTjd5VXJ0cl9MX19OcWxWeEhoMFMzc1ZCUk5laGZ3?oc=5",
-      "source": "migros.ch",
-      "language": "fr",
-      "published": "2026-12-20",
-      "verified": false
-    },
-    {
       "id": "5eb41c609af7fe70ba",
       "name": "Concours : gagne le casque Logitech G522 LIGHTSPEED - Wiamedia",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVm5EMDNPUVlmWEsxU1NjN0dUNVlGNEM3ejFvaG02N0o4dnlJeUhvWmpsdkpRV3c1VkZkNGVHdUQ4MlU4X0FfM0hvaXUyNGVEMC1xd2lnbEE1RGpxU3AyUGxXNHd3T3ZtUktsaFRjcDBZN2t0eWh5ZG5DTFJjYVVLV0pHOA?oc=5",
@@ -210,12 +210,12 @@
       "verified": false
     },
     {
-      "id": "a555c7b32583b7692f",
-      "name": "GRAND JEU DODO : gagnez une carte cadeau de 500€ DODO - TF1+",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOclB1ZWlOQ3JneE9ucUdGVWtNZWU4RVQyaHdqSEVjM0RZWllmRlMybTg2dXZxMFRvTnRQc1JYa0l5aFVVLVVlczAtMURhS0cxd0ItQ1VZZWJfSmxmbFBrVWRoYmR6dUFIUzkwMFR2UDJNS1BXSWhyLXdKZzNBUGFXa0Fjei10R29aMG5VYkVGNFZGY0RNaGFNbEM3dFY4a1lZLVpad0RmWGxZMUtRSW0ydlFGTGJtSFZ0?oc=5",
-      "source": "TF1+",
+      "id": "80eb39172ffc9e7052",
+      "name": "Des cartes cadeaux Migros à gagner | Famigros - migros.ch",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9lM2gtQ1ZvWU5GMGx4UGJUTjl5ci12a1VmTUlpU2llS3ZxTTVnbDZvWmpGMUVSdmFWTGdfX29COHhPSHNmRmRuaGFhYXdBMVBmQ2xxR2JTU0dNck5iTjd5VXJ0cl9MX19OcWxWeEhoMFMzc1ZCUk5laGZ3?oc=5",
+      "source": "migros.ch",
       "language": "fr",
-      "published": "2026-12-18",
+      "published": "2026-12-19",
       "verified": false
     },
     {
@@ -237,18 +237,18 @@
       "verified": false
     },
     {
-      "id": "f1293a24cad6067faf",
-      "name": "Concours : Gagnez des invitations pour le film « DUNE – TROISIEME PARTIE » - Daily Movies",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPc2dsMkduQ1p4Qkpua2RxQmFRcXJzUGpuaGpNUzhUSldJbDVRTDBrWVB0eEs5bzJiVUFjNEttUXVRT2dxNnp5RVptSElPM2IwRlkyRDZ0czh5dmlvRThycnh0WktSYm5wLXRaM2d4dGpHNDZGYnZRM1ZVbUJDamVtM1hvbHJRNDhkZl91TS1tZkrSAZYBQVVfeXFMTVBkWXNmRzlpakxKdlVRckFsSkxDQ3pMWmZfZldXOGN2QVVuZ2o2dDFKUHFLVEZNc2JRVHpNZVRlZkNYSFFPYWhGcXZROFg3STBsMERwMEsyWHgtQ0FOVFE1ZlhueHdlblBDb0tkYWdVV2lyRGNDQ05TcFV6VFNYUUVzSnFiWDZlRkFNV3RTVTBMZjBOcjRB?oc=5",
-      "source": "Daily Movies",
-      "language": "fr",
-      "published": "2026-12-16",
-      "verified": false
-    },
-    {
       "id": "b3aa0af95198eb1aca",
       "name": "Heute zu gewinnen: Gutschein vom Landgasthof Hasenstrick - Zürioberland24: News vom Zürcher Oberland",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWUtwNENwZWFUX21XcGFOdlVqa0NkeHNBbFdKdHlpbnRSeWtLdFdQUnc2Y0czQ1RsVmx5blMyOTFtOHhEQmhULXV3SGttUW1HeWt1b1h3ekVINUV1YktPY0x2WnlMX0hTaXJKY1JkV3NlVFJTQjlqbndpaTRkdTJqWWw0UWZPSWtFOEFHMjRIOXE5bGZPVThRaDV5ZlNWNDg?oc=5",
+      "source": "Zürioberland24: News vom Zürcher Oberland",
+      "language": "de",
+      "published": "2026-12-15",
+      "verified": false
+    },
+    {
+      "id": "4f4cb4f0e519979f94",
+      "name": "Heute zu gewinnen: 2 Kinderbücher «Olli sucht das Glück» - Zürioberland24: News vom Zürcher Oberland",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZlpJbW91WXk0elNac2hPRHZGclBlZFpLUVhCNmpIN0ZSYXV4cUpGRnREdGl2UFFCakg5d2IwZ1lrZ1JpaFVmalZjT3VncWZMOVFBN1duRGJvei11TXA1eUVQTWk3N2lPeTJ3cmdzNUhmUTdFRGpsbzZDUUZuRER5Ymd4d1NRTngycUdCcGZVV3BCLWpCd2tIWFVxUEpIV2s?oc=5",
       "source": "Zürioberland24: News vom Zürcher Oberland",
       "language": "de",
       "published": "2026-12-15",
@@ -327,15 +327,6 @@
       "verified": false
     },
     {
-      "id": "463677e37d9f7273c3",
-      "name": "Concours : Gagnez des invitations pour le film « WILDWOOD, LA PROPHETIE DE LA FORET » : - Daily Movies",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPLUVKZ1FoMGdpMUs2OUpnSFNEdU95bkwwUEtaSklEXzBmZ1FBajZuT0dIMW1PSjRFdXBic29wYjNLOUt1bXdnVFdvc09aNmhFaGVwQl9XdXFRTEZrTERCd1g0UVpYUldJMmtjelV3dWNiSS1pOUFBUzZ4MmVzeDBMTkFjTU9KdVpDd2kyQjVGazFfRHNtWGNMaGR5MVB2NGI3ajB2LUNuSm95Z9IBrwFBVV95cUxNa0g1dUVHeXEwYWJMNDcxVmhsSWF3T0xlalFoY0gtUzRnZEhSMG9EbVZRdG9jU0t5cTJjSjBDQkNDRUhxZ2dxeWk1WVdSektmQU1ySnVjV0VXaGZhNy0ySUdCSVJDQkNncnVKQjhLV1N6UGQxMnJONjBqd29sS1NwbW1oUGQ4SGNMVDVBYjliaHhPRndtcWlJTVFaRkFCSktRRjRZOWJfR2hpRzZveXlV?oc=5",
-      "source": "Daily Movies",
-      "language": "fr",
-      "published": "2026-12-08",
-      "verified": false
-    },
-    {
       "id": "ae8fe07a0c108a7b9e",
       "name": "Concorso di Natale Famigros - migros.ch",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8yRXhJUWxPSGlwSkdPUnRURjBqMWI0Z1VNTjFPOGdVV1QyQmJObXRfN1ZpOWlnaEJ3eXBaVDBYeW1jZGVCR054SWt4VjU1NG1xd0o1MzNHeE1fNVhyN3dCNXBzbkJmZE9HdTNQTWFwWkd4dw?oc=5",
@@ -390,19 +381,19 @@
       "verified": false
     },
     {
-      "id": "46161245f609d63aa5",
-      "name": "Concours Calendrier de l'Avent MIGROL - Gagnez des beaux cadeaux - Concours.ch",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZzdCbVFTT3dSOHNFaUlIY0EwVmZsUDJlOUdvQXVMMWdvTEZRQXlFalJFVWg2RGJ5aTY2MGpHWUU0eGlLM2I5UUo3al9veTBGVlh0UUtGdmhLRGFNRW1iaGlCOFNQbmVpVUFfd2h0Z0U0b1d0VmxUaWRHZGZDQXVsZ3c2TzJvejNmZzY4Sg?oc=5",
-      "source": "Concours.ch",
+      "id": "59716f071060713e85",
+      "name": "Le Servette Chênois Féminin face au Paris FC deux places à gagner! - Radio Lac",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYm80RndPN2VoVDRma0NuNWExd2Fja3BxQVd2Vmo1dDhuQ3lVUDZFSDBQY19LejFsYWFpN2JuOV9SSjNVaG9IRXktdEpIZF9YWE5QQ2N5RF9YZS1yXzhOQlZpUWRCNk5VRFdrOC1mWTBpWU5hdG5qbS1LQ2pEbEJHQUx5cGNNRFFzdG9EdmtWUjIwSnJmbS14UENzblYyTTZM?oc=5",
+      "source": "Radio Lac",
       "language": "fr",
       "published": "2026-12-06",
       "verified": false
     },
     {
-      "id": "59716f071060713e85",
-      "name": "Le Servette Chênois Féminin face au Paris FC deux places à gagner! - Radio Lac",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYm80RndPN2VoVDRma0NuNWExd2Fja3BxQVd2Vmo1dDhuQ3lVUDZFSDBQY19LejFsYWFpN2JuOV9SSjNVaG9IRXktdEpIZF9YWE5QQ2N5RF9YZS1yXzhOQlZpUWRCNk5VRFdrOC1mWTBpWU5hdG5qbS1LQ2pEbEJHQUx5cGNNRFFzdG9EdmtWUjIwSnJmbS14UENzblYyTTZM?oc=5",
-      "source": "Radio Lac",
+      "id": "46161245f609d63aa5",
+      "name": "Concours Calendrier de l'Avent MIGROL - Gagnez des beaux cadeaux - Concours.ch",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZzdCbVFTT3dSOHNFaUlIY0EwVmZsUDJlOUdvQXVMMWdvTEZRQXlFalJFVWg2RGJ5aTY2MGpHWUU0eGlLM2I5UUo3al9veTBGVlh0UUtGdmhLRGFNRW1iaGlCOFNQbmVpVUFfd2h0Z0U0b1d0VmxUaWRHZGZDQXVsZ3c2TzJvejNmZzY4Sg?oc=5",
+      "source": "Concours.ch",
       "language": "fr",
       "published": "2026-12-06",
       "verified": false
@@ -471,15 +462,6 @@
       "verified": false
     },
     {
-      "id": "076c887c480ffadd05",
-      "name": "Concours: «Ray Gunn» - OutNow",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1jNHVmaC1uVDlGTV9sbzc4eVlhR3dfcHBsc1NZVVRnX1ZhbWhWVHdURFV6S05lckNXOElTdVRCNF9HS0VOMkgyTW1qSzdtLW1MU294Q3I0Z1hPZ3JsYWc?oc=5",
-      "source": "OutNow",
-      "language": "fr",
-      "published": "2026-12-02",
-      "verified": false
-    },
-    {
       "id": "e816b8e86c456a60fe",
       "name": "Jeu-concours de l'Avent 2026 : quatre lots à gagner - Alja.ch",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zM3FaTzVaTU82ZjY0dF9qWGYzR2l1WHR0VVBTWjdNSDBva1FrQTFNak50YXF5aUpQTFBOUmF3eHVCeURJVXNuVjRWTlhINFJUOEFtdURLbkdqTTQ?oc=5",
@@ -525,15 +507,6 @@
       "verified": false
     },
     {
-      "id": "7e0e25c1e53b716150",
-      "name": "Concours : Gagnez des invitations pour le film » ASTERIX – LE ROYAUME DE NUBIE » - Daily Movies",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSUs5bi05bDQ1VURNVW0yWFRRX0w4dkpVODdSVHU3S2JtWHByNGF5dXFzcHpZZjJQcWhJNW94WHJtcVlEQk5PQ3BFaGxWWmhwa3cxY2FUZkgyaXZkWHlyNVFzZ1BkMzZGY2swVl9IaERUUnhKVEVNQ2UwQVFfcEIwbzJXNmpnTjVMYXhFYWZPMErSAZYBQVVfeXFMT2Vrcl9NdS1vUFN0R2xuRGZpcjVvclI0ZmNxdk5FVDFJUlRiSFg4ODUtYk80R2JvWlYzQUEzenpub1M5VjRDQWtzRVA1ZjRZSVpJaFZlZ3lRaWVnTXAxUUhNUzRuZDVpZGthQjlNUDZEd21vTjVPZHphSHNFc3BuZlZFTHJUdklrdmRCZWZQSE1jLWU1MzRB?oc=5",
-      "source": "Daily Movies",
-      "language": "fr",
-      "published": "2026-12-01",
-      "verified": false
-    },
-    {
       "id": "b20060ebca272f0304",
       "name": "Tickets für den Famigros-Tag im Europa-Park 2027 gewinnen! - www.migros.ch",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1mRENPdnYyNTZxQUNyUms2YXBoczdGZlJwaVVaaWQ0Sjh4bDNYYWJ3WDhudTA4cHMxcXdSNnBQTUc1dUNzLUZNQzdfUk1lOEw3NDZNd1c0TFZMVFhGV1BjS2V3dDFmcTI2?oc=5",
@@ -552,19 +525,19 @@
       "verified": false
     },
     {
-      "id": "f27d13d125fa8ec21a",
-      "name": "Le grand concours de Noël : 24 cadeaux à gagner ! - Terre&Nature",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQl9idHpFMDFZeU1DaXdfWTI1ZDNzWTJ0OFRFRjU2el9yLWd6X3Z4by12b1JHZF9BU0tXazdXenFTb2RlRGUxSUlIZ3ByVFA0RnNUVzl6SzJjTHZqUHVwLUZaUUlQbkY2Rm5mcUdfNFE0Q3pYdkVwVV9MVGxmRlAyNWd0amU5VzVwLXc?oc=5",
-      "source": "Terre&Nature",
+      "id": "3036a90fa0c5e23ca0",
+      "name": "Concours: jeux vidéo et places de match à gagner pour Noël - Tribune de Genève",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPb0dyYThvbHdFaDk5MUxjVk5oSnlDOEZCTWVqZWU5WVhWRkhHYjFhcXVFWk4yT1VRSXhsc2YyZEV5NURFYUFrWU5ESEEyZnhXVDVqNUdka0h1OU1sRFdOMFJPNlpEYVMtWjl4LVZJVm1Gbkx4QmlWS2l6aUpCaXFhLTlmLTJNeVhRR2NHUVN5SzRHM00?oc=5",
+      "source": "Tribune de Genève",
       "language": "fr",
       "published": "2026-11-30",
       "verified": false
     },
     {
-      "id": "3036a90fa0c5e23ca0",
-      "name": "Concours: jeux vidéo et places de match à gagner pour Noël - Tribune de Genève",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPb0dyYThvbHdFaDk5MUxjVk5oSnlDOEZCTWVqZWU5WVhWRkhHYjFhcXVFWk4yT1VRSXhsc2YyZEV5NURFYUFrWU5ESEEyZnhXVDVqNUdka0h1OU1sRFdOMFJPNlpEYVMtWjl4LVZJVm1Gbkx4QmlWS2l6aUpCaXFhLTlmLTJNeVhRR2NHUVN5SzRHM00?oc=5",
-      "source": "Tribune de Genève",
+      "id": "f27d13d125fa8ec21a",
+      "name": "Le grand concours de Noël : 24 cadeaux à gagner ! - Terre&Nature",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQl9idHpFMDFZeU1DaXdfWTI1ZDNzWTJ0OFRFRjU2el9yLWd6X3Z4by12b1JHZF9BU0tXazdXenFTb2RlRGUxSUlIZ3ByVFA0RnNUVzl6SzJjTHZqUHVwLUZaUUlQbkY2Rm5mcUdfNFE0Q3pYdkVwVV9MVGxmRlAyNWd0amU5VzVwLXc?oc=5",
+      "source": "Terre&Nature",
       "language": "fr",
       "published": "2026-11-30",
       "verified": false
