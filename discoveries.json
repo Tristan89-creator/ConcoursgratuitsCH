@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T06:11:21+00:00",
+  "updated": "2026-12-25T13:55:35+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
     {
@@ -66,6 +66,15 @@
       "verified": false
     },
     {
+      "id": "d39575d544e01dc9fb",
+      "name": "Gagnez un séjour de rêve au palafitte - www.gaultmillau.ch",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORUpEamVFdFVaVWRGRDdVMG9BTzdxRmxDbENzcGVnSnVwNVhVUkYzbTl0c2hOa0p3WDRKMHZsY2E3V3pBd3hRcG5xdjkxUXlEN3dJZHlGbzRwZlhsTXVWR3RjdEc0QTZWQlE2VjJYR1JyS0l2SmVVWF94RFBTOUNlSFVLZ0pSaXQtVnEtVHRIZHdWUQ?oc=5",
+      "source": "www.gaultmillau.ch",
+      "language": "fr",
+      "published": "2026-12-22",
+      "verified": false
+    },
+    {
       "id": "36f86a85131fc4656e",
       "name": "Concours & Shopping - carteb.ch",
       "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE16Sk0xak5mdjcweWN2ZVEwMVlFbWpJeU5Kdkd5enVfODRlZ1NzaFUyWUFkRFo3RzFCVEZjOWZHZjdpWXhI?oc=5",
@@ -120,18 +129,18 @@
       "verified": false
     },
     {
-      "id": "650b37a3ecfa83c676",
-      "name": "Gagnez 2x 1 carte cadeau Coop de CHF 250.- - Concours.ch",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQT24tMXlHVF9LalhRVzdDZDlmTnotdFpPSkZ6NGZTZkY5QjRGaTVXbGxnX0hfSmtCeHVSYWxiR0xTeXlidTE5NjQtaHRpNXdubVFXdEJxQjl2UmpFSnFMYTFFM2pqVDhfMkNfQWRtTEEya21BdDE4WV9OYTREQTNsWDFPQ2k5VGpydlJKa0t5RmNzcjlTa1ZTUDU0QU1uR1dPNlBZRUJHd1lIb3Ru?oc=5",
+      "id": "413065da1eecb69604",
+      "name": "Concours Nestlé THOMY - Gagnez 24x 2 billets pour la coupe du monde de Ski - Concours.ch",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaDEtNEVwQkhlZjdIOTBhdFZUd1hYVHl6NHQ0UUotWE9OalZaRGkzYm5hdUJWZkl4ZlktUkNnWmxVX2lGMHZTS2tTRWdiZjNfVllUVng2c3ltdjh5M05wMEFGeGZUVVBZYjRIUkY0VUlDdW9BWlA3T21mbEZobnVPN3Z3SlJreUFNWHNhYy1HaTh1RjMxdHN5cnZn?oc=5",
       "source": "Concours.ch",
       "language": "fr",
       "published": "2026-12-21",
       "verified": false
     },
     {
-      "id": "413065da1eecb69604",
-      "name": "Concours Nestlé THOMY - Gagnez 24x 2 billets pour la coupe du monde de Ski - Concours.ch",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaDEtNEVwQkhlZjdIOTBhdFZUd1hYVHl6NHQ0UUotWE9OalZaRGkzYm5hdUJWZkl4ZlktUkNnWmxVX2lGMHZTS2tTRWdiZjNfVllUVng2c3ltdjh5M05wMEFGeGZUVVBZYjRIUkY0VUlDdW9BWlA3T21mbEZobnVPN3Z3SlJreUFNWHNhYy1HaTh1RjMxdHN5cnZn?oc=5",
+      "id": "650b37a3ecfa83c676",
+      "name": "Gagnez 2x 1 carte cadeau Coop de CHF 250.- - Concours.ch",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQT24tMXlHVF9LalhRVzdDZDlmTnotdFpPSkZ6NGZTZkY5QjRGaTVXbGxnX0hfSmtCeHVSYWxiR0xTeXlidTE5NjQtaHRpNXdubVFXdEJxQjl2UmpFSnFMYTFFM2pqVDhfMkNfQWRtTEEya21BdDE4WV9OYTREQTNsWDFPQ2k5VGpydlJKa0t5RmNzcjlTa1ZTUDU0QU1uR1dPNlBZRUJHd1lIb3Ru?oc=5",
       "source": "Concours.ch",
       "language": "fr",
       "published": "2026-12-21",
@@ -183,29 +192,20 @@
       "verified": false
     },
     {
-      "id": "5eb41c609af7fe70ba",
-      "name": "Concours : gagne le casque Logitech G522 LIGHTSPEED - Wiamedia",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVm5EMDNPUVlmWEsxU1NjN0dUNVlGNEM3ejFvaG02N0o4dnlJeUhvWmpsdkpRV3c1VkZkNGVHdUQ4MlU4X0FfM0hvaXUyNGVEMC1xd2lnbEE1RGpxU3AyUGxXNHd3T3ZtUktsaFRjcDBZN2t0eWh5ZG5DTFJjYVVLV0pHOA?oc=5",
-      "source": "Wiamedia",
-      "language": "fr",
-      "published": "2026-12-20",
-      "verified": false
-    },
-    {
-      "id": "80c6a77aa24e9bf4ef",
-      "name": "Heute zu gewinnen: elegantes Schreibset - Zürioberland24: News vom Zürcher Oberland",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOd0Eza3FWZThYMURpelU2V1gxbXFVOU1GQktLY09lbm5Jb3A5alAyXzNveU43RkJMQ3pYeWMxMjFwZEUzUklydm5LOWgzaVN2MnViVjhzSzBxeko0al9iOG0wY0xQN1NJRWczMUdKZ0ZWdjllY3kxbXExRUVGWTNfbVZaUGFPU3lIX3BEQVp3?oc=5",
-      "source": "Zürioberland24: News vom Zürcher Oberland",
-      "language": "de",
-      "published": "2026-12-20",
-      "verified": false
-    },
-    {
       "id": "80eb39172ffc9e7052",
       "name": "Des cartes cadeaux Migros à gagner | Famigros - migros.ch",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9lM2gtQ1ZvWU5GMGx4UGJUTjl5ci12a1VmTUlpU2llS3ZxTTVnbDZvWmpGMUVSdmFWTGdfX29COHhPSHNmRmRuaGFhYXdBMVBmQ2xxR2JTU0dNck5iTjd5VXJ0cl9MX19OcWxWeEhoMFMzc1ZCUk5laGZ3?oc=5",
       "source": "migros.ch",
       "language": "fr",
+      "published": "2026-12-19",
+      "verified": false
+    },
+    {
+      "id": "e122aa35b23ebe0461",
+      "name": "Adventswettbewerb – 4. Advent - BauernZeitung",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1rWDV3am5vRE5HcTBIZ1J5UDc1SnFlTGU5aGZDNk15dm43anB1UmoyclRadkJFSkpuSlNlX1RHWmh5TW1GTGl0a01wMlpQbFpsdVJWdmRQMDhTdENnWkhYQnhERlZYam5nQWxZWTJBVGd5dS1vSnE3Rl9uVXIydw?oc=5",
+      "source": "BauernZeitung",
+      "language": "de",
       "published": "2026-12-19",
       "verified": false
     },
@@ -225,15 +225,6 @@
       "source": "moto.ch",
       "language": "de",
       "published": "2026-12-17",
-      "verified": false
-    },
-    {
-      "id": "f1293a24cad6067faf",
-      "name": "Concours : Gagnez des invitations pour le film « DUNE – TROISIEME PARTIE » - Daily Movies",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPc2dsMkduQ1p4Qkpua2RxQmFRcXJzUGpuaGpNUzhUSldJbDVRTDBrWVB0eEs5bzJiVUFjNEttUXVRT2dxNnp5RVptSElPM2IwRlkyRDZ0czh5dmlvRThycnh0WktSYm5wLXRaM2d4dGpHNDZGYnZRM1ZVbUJDamVtM1hvbHJRNDhkZl91TS1tZkrSAZYBQVVfeXFMTVBkWXNmRzlpakxKdlVRckFsSkxDQ3pMWmZfZldXOGN2QVVuZ2o2dDFKUHFLVEZNc2JRVHpNZVRlZkNYSFFPYWhGcXZROFg3STBsMERwMEsyWHgtQ0FOVFE1ZlhueHdlblBDb0tkYWdVV2lyRGNDQ05TcFV6VFNYUUVzSnFiWDZlRkFNV3RTVTBMZjBOcjRB?oc=5",
-      "source": "Daily Movies",
-      "language": "fr",
-      "published": "2026-12-16",
       "verified": false
     },
     {
@@ -264,12 +255,30 @@
       "verified": false
     },
     {
+      "id": "770810dc57ce189d1b",
+      "name": "Das Buch «Endlich Frieden am Hof» gewinnen - BauernZeitung",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOU2xEZFZoNFRZYXVhUnVqV2lDN2x2TlZPakc3SUtoOFhiREl4WkZGN0QxYWp0WEZPaWJra3V2ZV9XSmxTaDRRTWJBeS0wek95RkxwbkFGNGFwR3lOdFA1ZFl0THllaGFNWGt0QndkZkR6Q1lrMllUUWVQbFhwNHdHZ2duSkkyMVpDYXlLaVpjTTRjaFk1RFdV?oc=5",
+      "source": "BauernZeitung",
+      "language": "de",
+      "published": "2026-12-14",
+      "verified": false
+    },
+    {
       "id": "745a7fd7bdd5537e16",
       "name": "Miles & More Weihnachtsgewinnspiel 2026 – Lufthansa-Fluggutscheine im Wert von je 5.000 Euro - meilenoptimieren",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5PSUZYUFZzRHk0S18yN1d4cUlaSzJQQ09aaVZnNUQ3anVtWGNQam9LQlhtdVA3bFVnUHl6Sm1YU0xscnBYVk0zaUR3Mi16VHJRNFl5ems1OUctQjJZTUFkUDFhNnFxV0U?oc=5",
       "source": "meilenoptimieren",
       "language": "de",
       "published": "2026-12-13",
+      "verified": false
+    },
+    {
+      "id": "645bbca7e1311a0185",
+      "name": "Concours: «EA Sports FC 27» - OutNow",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBDMEdXNjdyUk95MU1aY2xOTG1uZmJIYzNkU283cmFJZ0tRSnRtRFFBMUgwUmVnanJtZ1RhQlFxWk80RUlJUGFXQ0NwVFNsYjh2X1IzeUQ4cGJTZw?oc=5",
+      "source": "OutNow",
+      "language": "fr",
+      "published": "2026-12-12",
       "verified": false
     },
     {
@@ -507,15 +516,6 @@
       "verified": false
     },
     {
-      "id": "7e0e25c1e53b716150",
-      "name": "Concours : Gagnez des invitations pour le film » ASTERIX – LE ROYAUME DE NUBIE » - Daily Movies",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSUs5bi05bDQ1VURNVW0yWFRRX0w4dkpVODdSVHU3S2JtWHByNGF5dXFzcHpZZjJQcWhJNW94WHJtcVlEQk5PQ3BFaGxWWmhwa3cxY2FUZkgyaXZkWHlyNVFzZ1BkMzZGY2swVl9IaERUUnhKVEVNQ2UwQVFfcEIwbzJXNmpnTjVMYXhFYWZPMErSAZYBQVVfeXFMT2Vrcl9NdS1vUFN0R2xuRGZpcjVvclI0ZmNxdk5FVDFJUlRiSFg4ODUtYk80R2JvWlYzQUEzenpub1M5VjRDQWtzRVA1ZjRZSVpJaFZlZ3lRaWVnTXAxUUhNUzRuZDVpZGthQjlNUDZEd21vTjVPZHphSHNFc3BuZlZFTHJUdklrdmRCZWZQSE1jLWU1MzRB?oc=5",
-      "source": "Daily Movies",
-      "language": "fr",
-      "published": "2026-12-01",
-      "verified": false
-    },
-    {
       "id": "b20060ebca272f0304",
       "name": "Tickets für den Famigros-Tag im Europa-Park 2027 gewinnen! - www.migros.ch",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1mRENPdnYyNTZxQUNyUms2YXBoczdGZlJwaVVaaWQ0Sjh4bDNYYWJ3WDhudTA4cHMxcXdSNnBQTUc1dUNzLUZNQzdfUk1lOEw3NDZNd1c0TFZMVFhGV1BjS2V3dDFmcTI2?oc=5",
@@ -606,30 +606,12 @@
       "verified": false
     },
     {
-      "id": "0135ba65ee2d85d25f",
-      "name": "Architekturbüros aus Leipzig und Stuttgart gewinnen Wettbewerb für Niesky - Sächsische Zeitung",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNZHhPOGpsZFhnVVFoRmF4dXZwS3hUOWNqOFJLbFc1SjZadG9fbEZ2cUl2TFpVSW1xZkdBT0F1V2RIbkNJZ0w4YTZIQVJqdnE0c3pJczV5SUh4SDJvZnlHN0FnVnpvX3QwYWtuOExOeVR4RlY2UDNoeVFsOXZXWWNWNzZObFJZQjliTmtMZ1VJUmhLX19udzY1SnpnREZBQkUwN1VQRlRsUXVqRXU4Sk9hZ0N6c29RSW9OdHdjT3hvY2hKX25fLXJINmE1amprdEtZcmdHanZaZDdtanBIckhOT2pJMFBCbDV3TGdNNlFPbGFIaXljYmfSAZICQVVfeXFMT09PcS1QX09iZDd3YXBKM1ZLUTAyRWVBZnlJVHlicTJSTG92clc3WHFmQmcyNENZQ0FSQTZoT3A4ZjMwejU3ajVEVFYzT0dvS000RFBCVUlmQ21UN1lXYlVRLThmXzhHQzR0azNXSkF1X0tlRl9iOGtDd3dzZW8ta29id0Q5VjJfT2RhTTY1cXBSb2haMzd4LW1POW4xdFJ2M2VMU0JLTzkwWXlOZDA1ejBkRXZzVXFIeW5obmtOa09DeGF5OHI4NHBIS1hnTTc4WnNqMkVrOGVBZFItS3BmOHhrNGZ3Zk1ta3V1aWVJQ2Z5TV9rUTdqYnlmSjBHblhfNUF4TnV5bHlCWXZ6QXlMNllMdw?oc=5",
-      "source": "Sächsische Zeitung",
-      "language": "de",
-      "published": "2026-11-25",
-      "verified": false
-    },
-    {
       "id": "ee7abcde861e0973a6",
       "name": "CONCOURS de l’avent - Avenches Tattoo",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9PbVJvVzA4RW5QTG5SNG1MaU9LZVB1WXBJcnlGaG96WDgtLUJzTmRjVllmSnVnX05fc2lXc05KUWw2eG1ncU1WVkYtYw?oc=5",
       "source": "Avenches Tattoo",
       "language": "fr",
       "published": "2026-11-20",
-      "verified": false
-    },
-    {
-      "id": "3a26765d9c2c6df553",
-      "name": "On t’invite au Montreux Comedy. 10 × 2 billets à gagner. - Socialize Magazine",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9KQ1BDT3otdnpCd0ppX2ctNGY0TndIR1E1cExnUWhIQUdtOERCcFBSYmxNeW5LVC0xbF9oSjNVU1FzV1M3ZDFBNGsyc1VYT3YtSzNyQVlLRUpGT25IRm9fSS1fdkg5ZEtZVzFhcw?oc=5",
-      "source": "Socialize Magazine",
-      "language": "fr",
-      "published": "2026-11-17",
       "verified": false
     },
     {
