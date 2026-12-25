@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T23:29:46+00:00",
+  "updated": "2026-12-25T06:11:21+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
     {
@@ -30,9 +30,9 @@
       "verified": false
     },
     {
-      "id": "791b5c34b1a6946f6e",
-      "name": "Gagnez 2 cartes cadeaux Migros de CHF 100.- chacune - Concours.ch",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQ1dJQWpIVThkV3d5VWhOVlNHNUtPal8zYTdNRmgxRDktV0hPV3p3Z0VRTmRNOGFpU25wWnRpWEcwRmU2TkgzczdoNko5a19lZ0RYQjRCZm9tVHBTUl9RTU54YnRxZHZuMWgzZ2YwTmxKcE8yd1ZfTEhyWGNuVnJfLUtjNEdPaXExLVN6eUM3YUQtNnJZeWxDUmQ2SXpfbVVOT0VzdUxvSW1VVUpwenc?oc=5",
+      "id": "012c5c32c7f4a8c707",
+      "name": "Gagnez 2 cartes cadeaux Migros d'une valeur de CHF 100.- chacune - Concours.ch",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWXZ5SDJtYktpU2hKR2hwWlhjcUdTSU45NlVJN1hJdlpPem1BUjNSSkMwME8yZXQzQmYtUDVEQ2hYbDkyM1NaYzVLZXplbFU5MU9NZ0dES21yT2JickZ2dXhsSkNOSHhVaVd3YnlkRXJ6REV2MVI1bTRlMm5DbG5Lc1Z2OGNERFU4VmRhcHR0ektfWlBoMXBNTWN3cERLWng0dHoycmtETkJxdkR2UUtTemhHdDlVa2EwVXBHWWZRQ2RRNDR4WnNJ?oc=5",
       "source": "Concours.ch",
       "language": "fr",
       "published": "2026-12-23",
@@ -43,15 +43,6 @@
       "name": "Concours : gagne le robot aspirateur Roborock Qrevo 2 ProX - Wiamedia",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRVpWWmp5SUZFRmdNRjB5Yk5qM2lRd0hwcFd1QjkwMmRWamtKYzEzcWF0TWxrdFBraXB2ekVRZzlTZXNZSUtXLURKclh2ZG9wV0NPcnFvQ09TQjFPOUxvVU5meDI3Uk51VkJxZmtKQnJQcDVoMEd3d1RLNlA2dG9rZ2hvV1h5VmJ0eGF4bw?oc=5",
       "source": "Wiamedia",
-      "language": "fr",
-      "published": "2026-12-23",
-      "verified": false
-    },
-    {
-      "id": "012c5c32c7f4a8c707",
-      "name": "Gagnez 2 cartes cadeaux Migros d'une valeur de CHF 100.- chacune - Concours.ch",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWXZ5SDJtYktpU2hKR2hwWlhjcUdTSU45NlVJN1hJdlpPem1BUjNSSkMwME8yZXQzQmYtUDVEQ2hYbDkyM1NaYzVLZXplbFU5MU9NZ0dES21yT2JickZ2dXhsSkNOSHhVaVd3YnlkRXJ6REV2MVI1bTRlMm5DbG5Lc1Z2OGNERFU4VmRhcHR0ektfWlBoMXBNTWN3cERLWng0dHoycmtETkJxdkR2UUtTemhHdDlVa2EwVXBHWWZRQ2RRNDR4WnNJ?oc=5",
-      "source": "Concours.ch",
       "language": "fr",
       "published": "2026-12-23",
       "verified": false
@@ -72,15 +63,6 @@
       "source": "Zürioberland24: News vom Zürcher Oberland",
       "language": "de",
       "published": "2026-12-23",
-      "verified": false
-    },
-    {
-      "id": "d39575d544e01dc9fb",
-      "name": "Gagnez un séjour de rêve au palafitte - www.gaultmillau.ch",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORUpEamVFdFVaVWRGRDdVMG9BTzdxRmxDbENzcGVnSnVwNVhVUkYzbTl0c2hOa0p3WDRKMHZsY2E3V3pBd3hRcG5xdjkxUXlEN3dJZHlGbzRwZlhsTXVWR3RjdEc0QTZWQlE2VjJYR1JyS0l2SmVVWF94RFBTOUNlSFVLZ0pSaXQtVnEtVHRIZHdWUQ?oc=5",
-      "source": "www.gaultmillau.ch",
-      "language": "fr",
-      "published": "2026-12-22",
       "verified": false
     },
     {
@@ -133,6 +115,15 @@
       "name": "Gagnez un voyage pour deux vers la destination de vos rêves ! ... - Radio LFM",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPM29ucGQ5TGRNaWhWU1ZwTWh3NzhpeGE3ZktTbXprVjRNTDFlMHpTY2ROdmJ1TUpVUFFONFBOR1E3Rmx6NmwtX0lwNEdyMVQ1X2Rwdi1sajlfd0Y0ZkszZEEtZV9YYzYxT3VocVo1UGNwMm1Rak5YRnd3eHVobGgzak5oc0QzT0dEZWo2Rmw3M2R2Zw?oc=5",
       "source": "Radio LFM",
+      "language": "fr",
+      "published": "2026-12-21",
+      "verified": false
+    },
+    {
+      "id": "650b37a3ecfa83c676",
+      "name": "Gagnez 2x 1 carte cadeau Coop de CHF 250.- - Concours.ch",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQT24tMXlHVF9LalhRVzdDZDlmTnotdFpPSkZ6NGZTZkY5QjRGaTVXbGxnX0hfSmtCeHVSYWxiR0xTeXlidTE5NjQtaHRpNXdubVFXdEJxQjl2UmpFSnFMYTFFM2pqVDhfMkNfQWRtTEEya21BdDE4WV9OYTREQTNsWDFPQ2k5VGpydlJKa0t5RmNzcjlTa1ZTUDU0QU1uR1dPNlBZRUJHd1lIb3Ru?oc=5",
+      "source": "Concours.ch",
       "language": "fr",
       "published": "2026-12-21",
       "verified": false
@@ -203,7 +194,7 @@
     {
       "id": "80c6a77aa24e9bf4ef",
       "name": "Heute zu gewinnen: elegantes Schreibset - Zürioberland24: News vom Zürcher Oberland",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMS0yc1V2R1E1U1FPNFV6czg0aEtRZ1c3bTVRZkVfSGMzUzZodWZSZi1oeFdjOU5SeURZdzBIRFBVbGZYOUkwWTJJRnBwVjVlbjhQNkVHU1ZocGZRd0FOM2pZZzRWcGRlcmlqcEJETXVRanVMNldEcDI5Y0RJczE5X1o4cDQwWHUz?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOd0Eza3FWZThYMURpelU2V1gxbXFVOU1GQktLY09lbm5Jb3A5alAyXzNveU43RkJMQ3pYeWMxMjFwZEUzUklydm5LOWgzaVN2MnViVjhzSzBxeko0al9iOG0wY0xQN1NJRWczMUdKZ0ZWdjllY3kxbXExRUVGWTNfbVZaUGFPU3lIX3BEQVp3?oc=5",
       "source": "Zürioberland24: News vom Zürcher Oberland",
       "language": "de",
       "published": "2026-12-20",
@@ -234,6 +225,15 @@
       "source": "moto.ch",
       "language": "de",
       "published": "2026-12-17",
+      "verified": false
+    },
+    {
+      "id": "f1293a24cad6067faf",
+      "name": "Concours : Gagnez des invitations pour le film « DUNE – TROISIEME PARTIE » - Daily Movies",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPc2dsMkduQ1p4Qkpua2RxQmFRcXJzUGpuaGpNUzhUSldJbDVRTDBrWVB0eEs5bzJiVUFjNEttUXVRT2dxNnp5RVptSElPM2IwRlkyRDZ0czh5dmlvRThycnh0WktSYm5wLXRaM2d4dGpHNDZGYnZRM1ZVbUJDamVtM1hvbHJRNDhkZl91TS1tZkrSAZYBQVVfeXFMTVBkWXNmRzlpakxKdlVRckFsSkxDQ3pMWmZfZldXOGN2QVVuZ2o2dDFKUHFLVEZNc2JRVHpNZVRlZkNYSFFPYWhGcXZROFg3STBsMERwMEsyWHgtQ0FOVFE1ZlhueHdlblBDb0tkYWdVV2lyRGNDQ05TcFV6VFNYUUVzSnFiWDZlRkFNV3RTVTBMZjBOcjRB?oc=5",
+      "source": "Daily Movies",
+      "language": "fr",
+      "published": "2026-12-16",
       "verified": false
     },
     {
@@ -507,6 +507,15 @@
       "verified": false
     },
     {
+      "id": "7e0e25c1e53b716150",
+      "name": "Concours : Gagnez des invitations pour le film » ASTERIX – LE ROYAUME DE NUBIE » - Daily Movies",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSUs5bi05bDQ1VURNVW0yWFRRX0w4dkpVODdSVHU3S2JtWHByNGF5dXFzcHpZZjJQcWhJNW94WHJtcVlEQk5PQ3BFaGxWWmhwa3cxY2FUZkgyaXZkWHlyNVFzZ1BkMzZGY2swVl9IaERUUnhKVEVNQ2UwQVFfcEIwbzJXNmpnTjVMYXhFYWZPMErSAZYBQVVfeXFMT2Vrcl9NdS1vUFN0R2xuRGZpcjVvclI0ZmNxdk5FVDFJUlRiSFg4ODUtYk80R2JvWlYzQUEzenpub1M5VjRDQWtzRVA1ZjRZSVpJaFZlZ3lRaWVnTXAxUUhNUzRuZDVpZGthQjlNUDZEd21vTjVPZHphSHNFc3BuZlZFTHJUdklrdmRCZWZQSE1jLWU1MzRB?oc=5",
+      "source": "Daily Movies",
+      "language": "fr",
+      "published": "2026-12-01",
+      "verified": false
+    },
+    {
       "id": "b20060ebca272f0304",
       "name": "Tickets für den Famigros-Tag im Europa-Park 2027 gewinnen! - www.migros.ch",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1mRENPdnYyNTZxQUNyUms2YXBoczdGZlJwaVVaaWQ0Sjh4bDNYYWJ3WDhudTA4cHMxcXdSNnBQTUc1dUNzLUZNQzdfUk1lOEw3NDZNd1c0TFZMVFhGV1BjS2V3dDFmcTI2?oc=5",
@@ -552,19 +561,19 @@
       "verified": false
     },
     {
-      "id": "b8fa0881fe270a7671",
-      "name": "Zürich: Junge Musiktalente gewinnen den MKZ Förderpreis Klassik - Nau.ch",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNenRvYWpkREk0SzViS3B6NU1UcG9JRndzZ3hZamRjN1dhS3BWWHp1VDU1dk15YWlIUTV6dllaR25oTmxIcGQzYWZGQXFkSXdxRC1pRUx2TFVlVHpoOVlfaUxhV2RlYmRxeVVpYzF3MXl4X0FSaG5pMDdqTjU4WWZNMHZxWC1Ua0xuZ0thYlNneUFjdnNqbDVkU1ZwemxDSGVDbGZn?oc=5",
-      "source": "Nau.ch",
+      "id": "97f6b20c22ac5d9a8c",
+      "name": "J Gewinnspiel - Jetzt VIP-Party-Tickets für die Stadtgeflüster-Party im Kursaal gewinnen - Plattform J",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBoR1lxNm5sZmNGOGw4dUY4eDNhVVJJbGduZWFPbEFReEJiMXN4Z2o2SGw0aUc1ZkpmWFNnYVIya1NON3dKQVpGODRHaFM1UXhWeDJB?oc=5",
+      "source": "Plattform J",
       "language": "de",
       "published": "2026-11-30",
       "verified": false
     },
     {
-      "id": "97f6b20c22ac5d9a8c",
-      "name": "J Gewinnspiel - Jetzt VIP-Party-Tickets für die Stadtgeflüster-Party im Kursaal gewinnen - Plattform J",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBoR1lxNm5sZmNGOGw4dUY4eDNhVVJJbGduZWFPbEFReEJiMXN4Z2o2SGw0aUc1ZkpmWFNnYVIya1NON3dKQVpGODRHaFM1UXhWeDJB?oc=5",
-      "source": "Plattform J",
+      "id": "b8fa0881fe270a7671",
+      "name": "Zürich: Junge Musiktalente gewinnen den MKZ Förderpreis Klassik - Nau.ch",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNenRvYWpkREk0SzViS3B6NU1UcG9JRndzZ3hZamRjN1dhS3BWWHp1VDU1dk15YWlIUTV6dllaR25oTmxIcGQzYWZGQXFkSXdxRC1pRUx2TFVlVHpoOVlfaUxhV2RlYmRxeVVpYzF3MXl4X0FSaG5pMDdqTjU4WWZNMHZxWC1Ua0xuZ0thYlNneUFjdnNqbDVkU1ZwemxDSGVDbGZn?oc=5",
+      "source": "Nau.ch",
       "language": "de",
       "published": "2026-11-30",
       "verified": false
@@ -612,6 +621,15 @@
       "source": "Avenches Tattoo",
       "language": "fr",
       "published": "2026-11-20",
+      "verified": false
+    },
+    {
+      "id": "3a26765d9c2c6df553",
+      "name": "On t’invite au Montreux Comedy. 10 × 2 billets à gagner. - Socialize Magazine",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9KQ1BDT3otdnpCd0ppX2ctNGY0TndIR1E1cExnUWhIQUdtOERCcFBSYmxNeW5LVC0xbF9oSjNVU1FzV1M3ZDFBNGsyc1VYT3YtSzNyQVlLRUpGT25IRm9fSS1fdkg5ZEtZVzFhcw?oc=5",
+      "source": "Socialize Magazine",
+      "language": "fr",
+      "published": "2026-11-17",
       "verified": false
     },
     {
