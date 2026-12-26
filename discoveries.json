@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T19:53:28+00:00",
+  "updated": "2026-12-26T00:05:48+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
     {
@@ -36,6 +36,15 @@
       "source": "Zürioberland24: News vom Zürcher Oberland",
       "language": "de",
       "published": "2026-12-24",
+      "verified": false
+    },
+    {
+      "id": "c6c5fb65e6a143304b",
+      "name": "Bons d'achat supermarché à gagner : CHF 1'500. - win4win.ch",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB3VjRmWV9ac0J3amRjX0g2ZlZwSnlTaUliQnUzT2M3UEZYR08zR0JJcFliUkZvUEt3Z3NvMGdNZzBhTl84NzZPWlVac0piZDkyZkZfSE96dnpTRkpyMERhaHBKeVVtUQ?oc=5",
+      "source": "win4win.ch",
+      "language": "fr",
+      "published": "2026-12-23",
       "verified": false
     },
     {
@@ -194,7 +203,7 @@
     {
       "id": "28e3a5a52da01f3cbb",
       "name": "Zürcher Geigenbauer gewinnen international Gold - SRF",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPMXVZb3JLX0tkczY4UWFEX2JqTFpxNGREb2kyczI0U1JfOEJkV3RxdjNDaWw3U1ZrQWtkUE42TVdDSm1xdE9YeDdnclpTaldXT3ZuNV9RMzhGbFo2OFdqZlgyejVWWTZkcXhVS1lUUUtCWVlnbTBkZGU3Y2hMZWpIeEpLcFFzMW5YMnhxVld6YzZjQnVzdWFYT2taZzVOWndlSlBhSUg5SGkyVG5kSmRrZGdpaThOQUpBb01qdEx1RzY3MjBnSVZ2WU1BQUtmVHpiQmZpWlg5RlBlX3NxRWEtbWs3OW11cnV4Q2Y5MmJ0OA?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPWUZTQjJ2M1RxNEN2U0RsYzZEb1NRaUhIUjFzdFVkUTZ1c1dXQXVzclhyaS1HQXJOUE1PajdwaDZxQ1lZLU5rU1E2bUtOcGVqSXRtalNqUlozX3J6LU53NnZlSl95XzhfUTNzRFljUFdUSkxmaEpybkwyOTQ5dktTYktSY0VjR1lXdzNUajdCa0VXdE5vSXFjZEE0cXVoa2xVTE10X09VVXNjVHdCQ3lubFN5QXdoY3VmNjVHcjV4OTdDMXJCQUJnOXk0ekVfUmMwVVJqVld4OHRaUnltdmNxcTFJMTNzdEE?oc=5",
       "source": "SRF",
       "language": "de",
       "published": "2026-12-18",
@@ -251,15 +260,6 @@
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPb3hsSXVvM25iTWljanllQTBoenNNWjdUOGp6NFFXcERqak41X21RT2hmNDgwc3pOUldyWlc5ekRtTFlIUWliU1lKWVR6Q203UVdpb0tULUVtbUViMVJBZ0g1LWxfanUzSVFCenFNaFR6S2NMZ2lRdWFMMHNXQXY3VDd6eVdsX0FKaVZjT3dYMHQ?oc=5",
       "source": "Blick",
       "language": "fr",
-      "published": "2026-12-14",
-      "verified": false
-    },
-    {
-      "id": "770810dc57ce189d1b",
-      "name": "Das Buch «Endlich Frieden am Hof» gewinnen - BauernZeitung",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOU2xEZFZoNFRZYXVhUnVqV2lDN2x2TlZPakc3SUtoOFhiREl4WkZGN0QxYWp0WEZPaWJra3V2ZV9XSmxTaDRRTWJBeS0wek95RkxwbkFGNGFwR3lOdFA1ZFl0THllaGFNWGt0QndkZkR6Q1lrMllUUWVQbFhwNHdHZ2duSkkyMVpDYXlLaVpjTTRjaFk1RFdV?oc=5",
-      "source": "BauernZeitung",
-      "language": "de",
       "published": "2026-12-14",
       "verified": false
     },
@@ -423,6 +423,15 @@
       "source": "Concours.ch",
       "language": "fr",
       "published": "2026-12-06",
+      "verified": false
+    },
+    {
+      "id": "28610c3d15f4dd4a5f",
+      "name": "Heute zu gewinnen: Restaurant-Gutschein - Zürioberland24: News vom Zürcher Oberland",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPd3BPRnVpemNkUkh5b0NzSlRueHRveEszaVlwRTEzUVJ3ZzFLWGhNRGtHWnZvaUlMaXBTLV95T0pqazlBWE1WeDRHMmxqaUFDeVA2dE11UDZrZHBRSm53ejFDTTVPMXlXOHgySS1FVFVJdGRkOFdMTFJZT3VVNUJWS3RhT1hXWU91?oc=5",
+      "source": "Zürioberland24: News vom Zürcher Oberland",
+      "language": "de",
+      "published": "2026-12-05",
       "verified": false
     },
     {
