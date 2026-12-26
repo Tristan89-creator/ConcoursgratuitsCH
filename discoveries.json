@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T00:05:48+00:00",
+  "updated": "2026-12-26T05:59:35+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
     {
@@ -36,6 +36,15 @@
       "source": "Zürioberland24: News vom Zürcher Oberland",
       "language": "de",
       "published": "2026-12-24",
+      "verified": false
+    },
+    {
+      "id": "008cc0882a1917c8aa",
+      "name": "Mots fléchés, sudoku et jeux-concours | Migros Magazine - Migros - Corporate",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5XTVp1VjdBMnBZYkR5V20taklmODB1cEl1QlZ0UzdMUVg4ZXJFYTAzLW5NcU9PbWJZVzFxOEh1S3RkQi1SMzM1Sk45NjhXYzNxMkJkd2o2R3lrNlZ1VV9NUmlBejF4N0pfVEY4THk4eG0?oc=5",
+      "source": "Migros - Corporate",
+      "language": "fr",
+      "published": "2026-12-23",
       "verified": false
     },
     {
@@ -147,15 +156,6 @@
       "verified": false
     },
     {
-      "id": "413065da1eecb69604",
-      "name": "Concours Nestlé THOMY - Gagnez 24x 2 billets pour la coupe du monde de Ski - Concours.ch",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaDEtNEVwQkhlZjdIOTBhdFZUd1hYVHl6NHQ0UUotWE9OalZaRGkzYm5hdUJWZkl4ZlktUkNnWmxVX2lGMHZTS2tTRWdiZjNfVllUVng2c3ltdjh5M05wMEFGeGZUVVBZYjRIUkY0VUlDdW9BWlA3T21mbEZobnVPN3Z3SlJreUFNWHNhYy1HaTh1RjMxdHN5cnZn?oc=5",
-      "source": "Concours.ch",
-      "language": "fr",
-      "published": "2026-12-21",
-      "verified": false
-    },
-    {
       "id": "e3fb254a2d1427ee45",
       "name": "Gewinnen Sie Tickets für das Heimspiel des EHC Olten gegen die EHC Chur - Aargauer Zeitung",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQYWtNWUItejB1M0JtVTNKODNHc1hLNUQ3b0FySXF3eFhXTWEzQUFsZGIyYy1XZ0w0WnpXSm9EbHI4b0tsaHFsRWRpc1BfNFFtczFicW0teE5iZllRWFlxQlk4MzRPSy1yX1VxWkkwTHh0djc1eFVaNEYxRzU2eHRWSXZxY0JWdW8tUm9vUzlTdF9ncjA5WmNUdVRHcVlybkRpcnNPa0R5OG9TMnNaT1hNdHR6X3BZU2FGZ2JNMWhteTVvLW9mSWpfWUt0WFpyWHc?oc=5",
@@ -180,6 +180,15 @@
       "source": "Aargauer Zeitung",
       "language": "de",
       "published": "2026-12-21",
+      "verified": false
+    },
+    {
+      "id": "2302738e4179fb9941",
+      "name": "Naples n'arrive plus à gagner, Allegri en danger - RFJ",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcWt2bWd5Mm5zNUxjM3p5N3ZTblJwNU1MOVc2UG5nUzFlWHR3VldSTlFIdnVfcGVGODM5cmt2d0JQdEJ3dWtqeUJHcHFDTzNIaDlBNWExM3ZSb2FrZFlUUGJ6aWppY0V3RnF5Ujhha3RndUdNZDlJcWN4Z3JkakxORDlrYVd6ekkxT3BYNmx1OHRWMkwweHRxdW1Vc1BQMHdV?oc=5",
+      "source": "RFJ",
+      "language": "fr",
+      "published": "2026-12-20",
       "verified": false
     },
     {
@@ -639,15 +648,6 @@
       "source": "win4win.ch",
       "language": "fr",
       "published": "2026-11-28",
-      "verified": false
-    },
-    {
-      "id": "b63e618b6351fa5b46",
-      "name": "Concours: Dessine ton Noël de rêve - La Côte",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcDNKR0g1RTN2cG1qVEdEczFhSTRPWFFhZjZYZ0tub2xnTmt1YXR0aEsxcEk2YmZFQ2JJLTJhMUVTQWo4VVBuMFJ0MUxnSnBZWFMwQWRHQ25UYU9Hd1N6UHVxUVppbVRwVnlxTlMxelJiMkFFUFZLdnhEUzR2dmVrR0NFOVBHMUJfN1h1Vg?oc=5",
-      "source": "La Côte",
-      "language": "fr",
-      "published": "2026-11-26",
       "verified": false
     },
     {
