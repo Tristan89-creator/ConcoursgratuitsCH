@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T13:14:30+00:00",
+  "updated": "2026-12-26T18:11:03+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
     {
@@ -25,6 +25,15 @@
       "name": "Concours : gagne une carte cadeau Coop de 300 francs - Wiamedia",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUkhndDZ6Tm5aR3dsX09YREpKdzc2ZHB6RF9nRkdPOGpTRnUzdy1faFRGd09RNkpRM1Zsa29zbVlRekVJbW5zVFd2Ul9DWXZkLWlSZjRMbHpMcm9vUnVFa2VFR3dpMHhyWmNTZUI2X3hSdlNzQzZyNUY0LU5DcFZ4YzN3?oc=5",
       "source": "Wiamedia",
+      "language": "fr",
+      "published": "2026-12-24",
+      "verified": false
+    },
+    {
+      "id": "c200961bacde88e609",
+      "name": "Du 10.11.2026 au 24.12.2026, Gagnez chaque jour des cadeaux ou des offres (Concours journalier) - Concours.ch",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNR01ad2VNcWxtRVFicEt0UnIwQm5xWDNjSXQ2WlY1YUYwQUhxNkVZUTNiRGVJb0JPUXFRRkVCMFg4aVY3alQyZXRra041WHVwVU1BN1BSUHlLVjRSRHhVVURtLXBfbHZSaTcyYUNXcEF4T3g3YU5uc3dSYVFSX08tc1JwQUs4MUdQYjNPSm5BQTVOVkxTXzMzdFhsUm5BWnRvdGVoZTAwMFhBdU5PRmZtYWFvelI4b3AxcjhVYmluSmVlOUhsSTdjbDR5SXF3NmljMV9Tel9mVkh1bVg4cUNYaDZUVEd6bUUwaWFsUWFB?oc=5",
+      "source": "Concours.ch",
       "language": "fr",
       "published": "2026-12-24",
       "verified": false
@@ -75,6 +84,15 @@
       "verified": false
     },
     {
+      "id": "1796e1b4e7b27522b7",
+      "name": "Calendrier de l’Avent – 23 décembre : Gagnez 4 entrées aux Grottes de Vallorbe ! - Avantages Familles",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdlUzZ082anR3SFpQTUVlZDBFX2RpMDZySW5jYWx3dFFCTlctclBYLWx0bnBpT0FlbWJoaFQ3ZlJYRWhOVHI3ZFNmbEFIQ1dIWUQ0WXAxM2w1SHZvbzlxekRtSlFoTU5JTzhaRDMyVHRsOFNkYXJMUGZmX2d1VlMtbWhnNW1ZYk96elQycXFQQ0ZzcUpyS3QxZEY0V2V5bWVIcEE0MGJRc1hBeFhobk1QaVpSZw?oc=5",
+      "source": "Avantages Familles",
+      "language": "fr",
+      "published": "2026-12-23",
+      "verified": false
+    },
+    {
       "id": "cf09af210a49d054f0",
       "name": "EVZ vs. Fribourg-Gottéron: Stehplatz-Tickets zu gewinnen - St. Galler Tagblatt",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNS1F3bFFoTEdXNDRjenljZmJ1NFNucGRTa2psM2RDWnhpckVSTlIySjd0NzMzUmwxVkttVVBOMFZscHktLWZzZnpfb0J4bG1GMWJEX1V4aTJkT0ZxU09ubTF5U2F0NUI0NjFQYjVqTVZQU21pNE92UHZQWEttQkI5c0piN2hWUVpoMW10emxXR0pNVGFrOGNKODRuTUUtQWZwNHgtbDlKYWlzNHJR?oc=5",
@@ -111,18 +129,18 @@
       "verified": false
     },
     {
-      "id": "0d47bfd351863c23bb",
-      "name": "Zuschauer-Wettbewerb «Ski Alpin Weltcup» Saison 2026/2027 - SRF",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNnItNnB4SGRXaHN1blBpMjlEY3U2QWRlQVhybm8yZWdsY1B3amhLRWlFVllwamtVcjRwTEJKWkpxSk5jZ1o0cGNnZnhwZFJlVDktOWNaMGNIdWtvMnFSRWtXSUtMMF9YcC05ektQV3NKUUdEQmItdklqeG13UzNUQnBybGIwNUktUmJURkx1YWhFYzFKV3V3REs1bHFwVVRGTWZHeWxFSG1PLUlJ?oc=5",
+      "id": "4ea565870069716dad",
+      "name": "Zuschauer-Wettbewerb «Spengler Cup 2026» - SRF",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTGpFSXZGSjlPY0diQlZ5NjI0TW9TUkxyM0txdEdDTjNGeVdEV3ZGSXRyZGpidlc2YkhvVGVST1BWNVVqM2R3bGJYalNNUUgwSnc4cERsTUcwSTBXbVRndlpGQzBRTGFnMzJza3h1R1dFaVhrM2h5bHhDSHI2eUprRzRSVm8xSUlwR2dFMFV1TlVSS1RkZGt0bG9GOWRPNy1m?oc=5",
       "source": "SRF",
       "language": "de",
       "published": "2026-12-22",
       "verified": false
     },
     {
-      "id": "4ea565870069716dad",
-      "name": "Zuschauer-Wettbewerb «Spengler Cup 2026» - SRF",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTGpFSXZGSjlPY0diQlZ5NjI0TW9TUkxyM0txdEdDTjNGeVdEV3ZGSXRyZGpidlc2YkhvVGVST1BWNVVqM2R3bGJYalNNUUgwSnc4cERsTUcwSTBXbVRndlpGQzBRTGFnMzJza3h1R1dFaVhrM2h5bHhDSHI2eUprRzRSVm8xSUlwR2dFMFV1TlVSS1RkZGt0bG9GOWRPNy1m?oc=5",
+      "id": "0d47bfd351863c23bb",
+      "name": "Zuschauer-Wettbewerb «Ski Alpin Weltcup» Saison 2026/2027 - SRF",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNnItNnB4SGRXaHN1blBpMjlEY3U2QWRlQVhybm8yZWdsY1B3amhLRWlFVllwamtVcjRwTEJKWkpxSk5jZ1o0cGNnZnhwZFJlVDktOWNaMGNIdWtvMnFSRWtXSUtMMF9YcC05ektQV3NKUUdEQmItdklqeG13UzNUQnBybGIwNUktUmJURkx1YWhFYzFKV3V3REs1bHFwVVRGTWZHeWxFSG1PLUlJ?oc=5",
       "source": "SRF",
       "language": "de",
       "published": "2026-12-22",
@@ -147,6 +165,15 @@
       "verified": false
     },
     {
+      "id": "3043140641e72b8d5b",
+      "name": "Concours | Des cadeaux à gagner à Genève et en Suisse romande - onefm.ch",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9uN3JPRE5kZ2lxS2Y1M3RmMWEteHBfR1hfb1JXOHRZbmxGR3VHbkxYZWNXRFdoenN5NmRxZk5Ja09tbUZZdXBqY19uSDk4ak9HUkt3?oc=5",
+      "source": "onefm.ch",
+      "language": "fr",
+      "published": "2026-12-21",
+      "verified": false
+    },
+    {
       "id": "413065da1eecb69604",
       "name": "Concours Nestlé THOMY - Gagnez 24x 2 billets pour la coupe du monde de Ski - Concours.ch",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaDEtNEVwQkhlZjdIOTBhdFZUd1hYVHl6NHQ0UUotWE9OalZaRGkzYm5hdUJWZkl4ZlktUkNnWmxVX2lGMHZTS2tTRWdiZjNfVllUVng2c3ltdjh5M05wMEFGeGZUVVBZYjRIUkY0VUlDdW9BWlA3T21mbEZobnVPN3Z3SlJreUFNWHNhYy1HaTh1RjMxdHN5cnZn?oc=5",
@@ -165,18 +192,18 @@
       "verified": false
     },
     {
-      "id": "e3fb254a2d1427ee45",
-      "name": "Gewinnen Sie Tickets für das Heimspiel des EHC Olten gegen die EHC Chur - Aargauer Zeitung",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQYWtNWUItejB1M0JtVTNKODNHc1hLNUQ3b0FySXF3eFhXTWEzQUFsZGIyYy1XZ0w0WnpXSm9EbHI4b0tsaHFsRWRpc1BfNFFtczFicW0teE5iZllRWFlxQlk4MzRPSy1yX1VxWkkwTHh0djc1eFVaNEYxRzU2eHRWSXZxY0JWdW8tUm9vUzlTdF9ncjA5WmNUdVRHcVlybkRpcnNPa0R5OG9TMnNaT1hNdHR6X3BZU2FGZ2JNMWhteTVvLW9mSWpfWUt0WFpyWHc?oc=5",
-      "source": "Aargauer Zeitung",
-      "language": "de",
+      "id": "f156a0a8592ee4a86e",
+      "name": "Concours Coopzeitung - \"Kinder\" - Gagnez 5x 1 cadeau surprise - Concours.ch",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcUJKQTIxbUVaOUhtdHBabnktbVRtRTlwR0l0M0d4TmlQcDlHNkY5RDNNZ3EwZWlFak5EU3hhTFJLeXJISS1iUGIxYVVmYUg4c1VNNmt2MzFoM0JOYXFYLU5pT2tmMDlwc0RTbmRaNmw3RU5aVzVIRVdkdHBKbVlvUTVBTQ?oc=5",
+      "source": "Concours.ch",
+      "language": "fr",
       "published": "2026-12-21",
       "verified": false
     },
     {
-      "id": "664a85aab6a2bf8145",
-      "name": "Gewinnen Sie Tickets für das Heimspiel des EHC Olten gegen den HC Thurgau - Aargauer Zeitung",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPMWd0blB6SHB1Q3VibVRZdXpxbUN3RW5NYXRfYUxveXpWak5CQjZYTHFpOHNjcXh5blNrcmJmNHlyRi00Si1TeUxOcV9tTU9WbmZZV2NQSlFEZHZnZE1MR3FYdkJFR1ZKeWhoc0QzMUhPM3ZKTkNvNGpXODVNQnRsRjI1Z3BSS1ZvMGQyZlhGeGhFS2IwTk1VRXFQQkpfdHBIMTU4RjktTTQ5ejlsM1o2S29JaktvNFZGVnA0SjYtXzZxVDRfYXZOV0h3VjJKQ2VhM1E?oc=5",
+      "id": "e3fb254a2d1427ee45",
+      "name": "Gewinnen Sie Tickets für das Heimspiel des EHC Olten gegen die EHC Chur - Aargauer Zeitung",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQYWtNWUItejB1M0JtVTNKODNHc1hLNUQ3b0FySXF3eFhXTWEzQUFsZGIyYy1XZ0w0WnpXSm9EbHI4b0tsaHFsRWRpc1BfNFFtczFicW0teE5iZllRWFlxQlk4MzRPSy1yX1VxWkkwTHh0djc1eFVaNEYxRzU2eHRWSXZxY0JWdW8tUm9vUzlTdF9ncjA5WmNUdVRHcVlybkRpcnNPa0R5OG9TMnNaT1hNdHR6X3BZU2FGZ2JNMWhteTVvLW9mSWpfWUt0WFpyWHc?oc=5",
       "source": "Aargauer Zeitung",
       "language": "de",
       "published": "2026-12-21",
@@ -279,6 +306,15 @@
       "source": "meilenoptimieren",
       "language": "de",
       "published": "2026-12-13",
+      "verified": false
+    },
+    {
+      "id": "85b464a97651f17e2c",
+      "name": "Calendrier de l’Avent – 12 décembre : Gagnez une carte cadeau Coop de CHF 50.– ! - Avantages Familles",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNEZma2pEOGhzb2p5VW1EOTRVSXUzNlpnczhST0Zfa2tLRHNlZnRxS3N6MXpkdzZOZDN0SklNWHl5WTM5TnZRX0lMdi14c09NQVdoZUtZUURSR3VVbzlHd0gtVUdEWVl0LVNBME5pa3ZvcDBzUmlLMlpxb2RxOVFoT2NQejJtUmRieHBUMnVMWHdrLUUzQ0oxZzlNMWpMTGJUS1ZXb3FXMk5KUTFGODBpQw?oc=5",
+      "source": "Avantages Familles",
+      "language": "fr",
+      "published": "2026-12-12",
       "verified": false
     },
     {
@@ -414,15 +450,6 @@
       "source": "Plattform J",
       "language": "de",
       "published": "2026-12-07",
-      "verified": false
-    },
-    {
-      "id": "59716f071060713e85",
-      "name": "Le Servette Chênois Féminin face au Paris FC deux places à gagner! - Radio Lac",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYm80RndPN2VoVDRma0NuNWExd2Fja3BxQVd2Vmo1dDhuQ3lVUDZFSDBQY19LejFsYWFpN2JuOV9SSjNVaG9IRXktdEpIZF9YWE5QQ2N5RF9YZS1yXzhOQlZpUWRCNk5VRFdrOC1mWTBpWU5hdG5qbS1LQ2pEbEJHQUx5cGNNRFFzdG9EdmtWUjIwSnJmbS14UENzblYyTTZM?oc=5",
-      "source": "Radio Lac",
-      "language": "fr",
-      "published": "2026-12-06",
       "verified": false
     },
     {
@@ -648,15 +675,6 @@
       "source": "win4win.ch",
       "language": "fr",
       "published": "2026-11-28",
-      "verified": false
-    },
-    {
-      "id": "534e8079a90a9418f8",
-      "name": "Participer au concours - UCOM Martigny",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE51WWEtZFJmbGZsYlRjQkliNDFoR0tEMXhjNGVMZERHYzR6Tlg0SGlXQlFXaWZXYXRZVXlGeWJLTlpRV1ZXVUplQ2R5Ymh2OHExbEJFcDZYVWdMT0Fz?oc=5",
-      "source": "UCOM Martigny",
-      "language": "fr",
-      "published": "2026-11-26",
       "verified": false
     },
     {
