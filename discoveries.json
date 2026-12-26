@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T05:59:35+00:00",
+  "updated": "2026-12-26T13:14:30+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
     {
@@ -66,6 +66,15 @@
       "verified": false
     },
     {
+      "id": "f51baec372fbcb8995",
+      "name": "Gagnez un BON CADEAU DE CHF 100.- au Restaurant de Châtonneyre - Concours.ch",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPLTh0bkdZSmtmelJNMUI3aHNWT1hFcURlSldUSEJzNVBhXzBRQVJlMzJUa0cxenA3eHpZd1BxSlVBZDg0bWxPWllYU3p5M3Q2OTRhWkE2aDhkYkFDNVVnMGpqRnVySHROZjBLSmdiOFlMc2ZXUmpvSVJiMHlja0ZNdzVvRUZaYjZnM3djOGlqS1ZYU3BxZnVqeFVSV2VDTTZUSEZZdF90djhZWnBlSGRLTVM3dHY5QQ?oc=5",
+      "source": "Concours.ch",
+      "language": "fr",
+      "published": "2026-12-23",
+      "verified": false
+    },
+    {
       "id": "cf09af210a49d054f0",
       "name": "EVZ vs. Fribourg-Gottéron: Stehplatz-Tickets zu gewinnen - St. Galler Tagblatt",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNS1F3bFFoTEdXNDRjenljZmJ1NFNucGRTa2psM2RDWnhpckVSTlIySjd0NzMzUmwxVkttVVBOMFZscHktLWZzZnpfb0J4bG1GMWJEX1V4aTJkT0ZxU09ubTF5U2F0NUI0NjFQYjVqTVZQU21pNE92UHZQWEttQkI5c0piN2hWUVpoMW10emxXR0pNVGFrOGNKODRuTUUtQWZwNHgtbDlKYWlzNHJR?oc=5",
@@ -81,15 +90,6 @@
       "source": "Zürioberland24: News vom Zürcher Oberland",
       "language": "de",
       "published": "2026-12-23",
-      "verified": false
-    },
-    {
-      "id": "d39575d544e01dc9fb",
-      "name": "Gagnez un séjour de rêve au palafitte - www.gaultmillau.ch",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORUpEamVFdFVaVWRGRDdVMG9BTzdxRmxDbENzcGVnSnVwNVhVUkYzbTl0c2hOa0p3WDRKMHZsY2E3V3pBd3hRcG5xdjkxUXlEN3dJZHlGbzRwZlhsTXVWR3RjdEc0QTZWQlE2VjJYR1JyS0l2SmVVWF94RFBTOUNlSFVLZ0pSaXQtVnEtVHRIZHdWUQ?oc=5",
-      "source": "www.gaultmillau.ch",
-      "language": "fr",
-      "published": "2026-12-22",
       "verified": false
     },
     {
@@ -147,10 +147,19 @@
       "verified": false
     },
     {
-      "id": "c007b6404b856b0b6b",
-      "name": "Concours de l’Avent du 15 au 21 décembre 2026 - Loisirs.ch",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOc0pJS0xwcUVGcXdBTVVMVU5acEx5dmlRemVEbDZyOVFrRGxmdVotWC0yNFdEeWRxZTBvM1Y3WHhxOFluV20yTVc1RVM4ZmpaZ1U4T3lac0tPdDBmbDRjWlVIRnNadTFpbTVmMFl0MGh3eG4zQURPR0xIXzYybUhTcjlKbVFKeWVvaEIwYmpB?oc=5",
-      "source": "Loisirs.ch",
+      "id": "413065da1eecb69604",
+      "name": "Concours Nestlé THOMY - Gagnez 24x 2 billets pour la coupe du monde de Ski - Concours.ch",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaDEtNEVwQkhlZjdIOTBhdFZUd1hYVHl6NHQ0UUotWE9OalZaRGkzYm5hdUJWZkl4ZlktUkNnWmxVX2lGMHZTS2tTRWdiZjNfVllUVng2c3ltdjh5M05wMEFGeGZUVVBZYjRIUkY0VUlDdW9BWlA3T21mbEZobnVPN3Z3SlJreUFNWHNhYy1HaTh1RjMxdHN5cnZn?oc=5",
+      "source": "Concours.ch",
+      "language": "fr",
+      "published": "2026-12-21",
+      "verified": false
+    },
+    {
+      "id": "afa61534c7be325dd8",
+      "name": "Concours Coopération - \"des Juniors\" - Gagnez 5x 1 cadeau surprise - Concours.ch",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdGNFUnFkR284d3k3ZzBEWDRRbE5LbkpCTHBnRjV4LWIwM0lxeVUxMjB0clJ4OENtZ1pGSGsxYzJqcFVSOTVpZDk2b2dnRGFpY2VwSU5PWlIyc21jVmhVcV9FVEgtTHZXT3d5ZndzRzFVN09HN3JHb3RiSWgtcnc1UEFack1RQndNaVE?oc=5",
+      "source": "Concours.ch",
       "language": "fr",
       "published": "2026-12-21",
       "verified": false
@@ -160,15 +169,6 @@
       "name": "Gewinnen Sie Tickets für das Heimspiel des EHC Olten gegen die EHC Chur - Aargauer Zeitung",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQYWtNWUItejB1M0JtVTNKODNHc1hLNUQ3b0FySXF3eFhXTWEzQUFsZGIyYy1XZ0w0WnpXSm9EbHI4b0tsaHFsRWRpc1BfNFFtczFicW0teE5iZllRWFlxQlk4MzRPSy1yX1VxWkkwTHh0djc1eFVaNEYxRzU2eHRWSXZxY0JWdW8tUm9vUzlTdF9ncjA5WmNUdVRHcVlybkRpcnNPa0R5OG9TMnNaT1hNdHR6X3BZU2FGZ2JNMWhteTVvLW9mSWpfWUt0WFpyWHc?oc=5",
       "source": "Aargauer Zeitung",
-      "language": "de",
-      "published": "2026-12-21",
-      "verified": false
-    },
-    {
-      "id": "00927e52caa9f34bfa",
-      "name": "Gewinnen Sie Tickets für das Heimspiel des EHC Olten gegen die GCK Lions - Luzerner Zeitung",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOckRvS3BEVWdRd2J3MXkzejlOSzNDdWVENHN2VWZOOTVHUF9iNEFfOHpXVVpmS1BzbUdsMG1IMUYzQXBxU1VLcWRIVWRyVWlvZkhTVnZSWVhzeExQOFVySmxaR2E2c25iWHJ6clNtZnhvVlBlNWZCa1pfeDIwWHQ3cnpkMGU1RWRnTHNTeDRqTmhYeVRsanphcHBkcERSeWx2SVJ5NFZRNldPTmVOZ1pObFhMRTNRbXhnaVRxOFh4cW9YQlJRRU1BdXNsUlZpM2tT?oc=5",
-      "source": "Luzerner Zeitung",
       "language": "de",
       "published": "2026-12-21",
       "verified": false
@@ -354,15 +354,6 @@
       "verified": false
     },
     {
-      "id": "463677e37d9f7273c3",
-      "name": "Concours : Gagnez des invitations pour le film « WILDWOOD, LA PROPHETIE DE LA FORET » : - Daily Movies",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPLUVKZ1FoMGdpMUs2OUpnSFNEdU95bkwwUEtaSklEXzBmZ1FBajZuT0dIMW1PSjRFdXBic29wYjNLOUt1bXdnVFdvc09aNmhFaGVwQl9XdXFRTEZrTERCd1g0UVpYUldJMmtjelV3dWNiSS1pOUFBUzZ4MmVzeDBMTkFjTU9KdVpDd2kyQjVGazFfRHNtWGNMaGR5MVB2NGI3ajB2LUNuSm95Z9IBrwFBVV95cUxNa0g1dUVHeXEwYWJMNDcxVmhsSWF3T0xlalFoY0gtUzRnZEhSMG9EbVZRdG9jU0t5cTJjSjBDQkNDRUhxZ2dxeWk1WVdSektmQU1ySnVjV0VXaGZhNy0ySUdCSVJDQkNncnVKQjhLV1N6UGQxMnJONjBqd29sS1NwbW1oUGQ4SGNMVDVBYjliaHhPRndtcWlJTVFaRkFCSktRRjRZOWJfR2hpRzZveXlV?oc=5",
-      "source": "Daily Movies",
-      "language": "fr",
-      "published": "2026-12-08",
-      "verified": false
-    },
-    {
       "id": "ae8fe07a0c108a7b9e",
       "name": "Concorso di Natale Famigros - migros.ch",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8yRXhJUWxPSGlwSkdPUnRURjBqMWI0Z1VNTjFPOGdVV1QyQmJObXRfN1ZpOWlnaEJ3eXBaVDBYeW1jZGVCR054SWt4VjU1NG1xd0o1MzNHeE1fNVhyN3dCNXBzbkJmZE9HdTNQTWFwWkd4dw?oc=5",
@@ -403,6 +394,15 @@
       "name": "Concours organisé par les commerçant·e·s de Montreux - Commune de Montreux",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdlRmSnRQSjBmRjdQM3ItZkRZazJPanhHX1gzZG03LW94dkVUTi1tYzhsOFJJZDIzS2hCb1I1REtlaC01SzNjbkhmMjlRZk9zSXhGUkZSM0ktaThpb0h2QWF4UzBRVGtET3ZtWDNHRy1qR215c1h6ZVpoQXhiR1hKSFQ0VXRFdnkzb1FlSkp4SXFtRXhkNHc?oc=5",
       "source": "Commune de Montreux",
+      "language": "fr",
+      "published": "2026-12-07",
+      "verified": false
+    },
+    {
+      "id": "6f5caa896b8416e639",
+      "name": "125 ans des CFF: concours «Voyages découvertes historiques. - SBB",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBObUdHc0FGc01oS25mZ2JaMXNuQk1ZenRfbmtIXzJ3a3ZIVTk5SkJWM0phUHlqWWM4dWdqU0s1aEg5YnowdmdTYl9QaWxXYVpJWTFITVpka3ZSUXVaV0VhMjVmMktqQmhhZDFHWjZoanE2NU1UY2hmWGE0X2dxZw?oc=5",
+      "source": "SBB",
       "language": "fr",
       "published": "2026-12-07",
       "verified": false
@@ -651,29 +651,11 @@
       "verified": false
     },
     {
-      "id": "ca4f9ca5c8650471ad",
-      "name": "Gagnez vos places pour les 100 ans du CHI de Genève - Leman bleu",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQWW1DdEQyMTRPUnZLbDF4RkxfNmVzdkttX3Y5VGdvSThFZTRKSlF1Z3M4Tk9OVUktbm1pWmFQRFltejNHcDBKSWxqam91SnJSSklPYk5oZ3NtX2owbjlnbWdUSzNRQkhBbDJPd0F1Q01MQ19oTi0xOFl0TENyOHdYVHZTamN1TjNMWXc3QUI3ZVdqajhXby0tQkxCeHJPMC1TVHgzdkt6TExUQWlaUENna0tOek5GUnBPYTI4amhfYVhBSS1pOHJsSks3WEZEb2EwT2k1VW5xMlVBdWJwRzlPYnhhLUlDQ2IwQXc?oc=5",
-      "source": "Leman bleu",
-      "language": "fr",
-      "published": "2026-11-26",
-      "verified": false
-    },
-    {
       "id": "534e8079a90a9418f8",
       "name": "Participer au concours - UCOM Martigny",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE51WWEtZFJmbGZsYlRjQkliNDFoR0tEMXhjNGVMZERHYzR6Tlg0SGlXQlFXaWZXYXRZVXlGeWJLTlpRV1ZXVUplQ2R5Ymh2OHExbEJFcDZYVWdMT0Fz?oc=5",
       "source": "UCOM Martigny",
       "language": "fr",
-      "published": "2026-11-26",
-      "verified": false
-    },
-    {
-      "id": "e0f5f8fe38ecd06dc7",
-      "name": "Gewinnen Sie ein Familienticket für die Eispaläste Schwarzsee! - freizeit.ch",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPN3lnalU0Qzc4NzFPd0J2Y1NSSGQyVXBJclBQbGZlaFZCTjRzUC03eHVkSmZRVHgxUUt6SlpFRDg0VWE4NjdwZlFYSXZGb0hzVHBjWWx2VG9OLUFGWDRNQ1FiUkRPdlMzVzc0SXgzRktPNDIwV1FoZlNTRXdtY0tyM1NhYzZNX1RGUmxyVGIyM0JYdEpHYUtGejl1c2M1Q1BS?oc=5",
-      "source": "freizeit.ch",
-      "language": "de",
       "published": "2026-11-26",
       "verified": false
     },
