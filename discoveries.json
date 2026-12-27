@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T01:34:59+00:00",
+  "updated": "2026-12-27T08:54:57+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
     {
@@ -25,6 +25,15 @@
       "name": "Concours : gagne une carte cadeau Coop de 300 francs - Wiamedia",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUkhndDZ6Tm5aR3dsX09YREpKdzc2ZHB6RF9nRkdPOGpTRnUzdy1faFRGd09RNkpRM1Zsa29zbVlRekVJbW5zVFd2Ul9DWXZkLWlSZjRMbHpMcm9vUnVFa2VFR3dpMHhyWmNTZUI2X3hSdlNzQzZyNUY0LU5DcFZ4YzN3?oc=5",
       "source": "Wiamedia",
+      "language": "fr",
+      "published": "2026-12-24",
+      "verified": false
+    },
+    {
+      "id": "c200961bacde88e609",
+      "name": "Du 10.11.2026 au 24.12.2026, Gagnez chaque jour des cadeaux ou des offres (Concours journalier) - Concours.ch",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNR01ad2VNcWxtRVFicEt0UnIwQm5xWDNjSXQ2WlY1YUYwQUhxNkVZUTNiRGVJb0JPUXFRRkVCMFg4aVY3alQyZXRra041WHVwVU1BN1BSUHlLVjRSRHhVVURtLXBfbHZSaTcyYUNXcEF4T3g3YU5uc3dSYVFSX08tc1JwQUs4MUdQYjNPSm5BQTVOVkxTXzMzdFhsUm5BWnRvdGVoZTAwMFhBdU5PRmZtYWFvelI4b3AxcjhVYmluSmVlOUhsSTdjbDR5SXF3NmljMV9Tel9mVkh1bVg4cUNYaDZUVEd6bUUwaWFsUWFB?oc=5",
+      "source": "Concours.ch",
       "language": "fr",
       "published": "2026-12-24",
       "verified": false
@@ -129,15 +138,6 @@
       "verified": false
     },
     {
-      "id": "ca74d590acd334f97d",
-      "name": "Heute zu gewinnen: Haarpflegeset - Zürioberland24: News vom Zürcher Oberland",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPT2ZtZ2xwNlF4X2F3Mnl6dVlYRERvMVNES2VKU3JJZzZJdHcwYWJURnFCWWJIaXI2RVhJV3BHUExZN0ZLMEtXWWxibEtlU0FFa25ZZy1HTXZOWm9vRGJhYUlOQm1keDF3c3I1cUdiWHVNcUFHVFdLeWRqSV9lMVVTN1RGWnY?oc=5",
-      "source": "Zürioberland24: News vom Zürcher Oberland",
-      "language": "de",
-      "published": "2026-12-22",
-      "verified": false
-    },
-    {
       "id": "db32b6a3b6eed8159f",
       "name": "Gagnez un voyage pour deux vers la destination de vos rêves ! ... - Radio LFM",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPM29ucGQ5TGRNaWhWU1ZwTWh3NzhpeGE3ZktTbXprVjRNTDFlMHpTY2ROdmJ1TUpVUFFONFBOR1E3Rmx6NmwtX0lwNEdyMVQ1X2Rwdi1sajlfd0Y0ZkszZEEtZV9YYzYxT3VocVo1UGNwMm1Rak5YRnd3eHVobGgzak5oc0QzT0dEZWo2Rmw3M2R2Zw?oc=5",
@@ -165,9 +165,27 @@
       "verified": false
     },
     {
+      "id": "f156a0a8592ee4a86e",
+      "name": "Concours Coopzeitung - \"Kinder\" - Gagnez 5x 1 cadeau surprise - Concours.ch",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcUJKQTIxbUVaOUhtdHBabnktbVRtRTlwR0l0M0d4TmlQcDlHNkY5RDNNZ3EwZWlFak5EU3hhTFJLeXJISS1iUGIxYVVmYUg4c1VNNmt2MzFoM0JOYXFYLU5pT2tmMDlwc0RTbmRaNmw3RU5aVzVIRVdkdHBKbVlvUTVBTQ?oc=5",
+      "source": "Concours.ch",
+      "language": "fr",
+      "published": "2026-12-21",
+      "verified": false
+    },
+    {
       "id": "e3fb254a2d1427ee45",
       "name": "Gewinnen Sie Tickets für das Heimspiel des EHC Olten gegen die EHC Chur - Aargauer Zeitung",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQYWtNWUItejB1M0JtVTNKODNHc1hLNUQ3b0FySXF3eFhXTWEzQUFsZGIyYy1XZ0w0WnpXSm9EbHI4b0tsaHFsRWRpc1BfNFFtczFicW0teE5iZllRWFlxQlk4MzRPSy1yX1VxWkkwTHh0djc1eFVaNEYxRzU2eHRWSXZxY0JWdW8tUm9vUzlTdF9ncjA5WmNUdVRHcVlybkRpcnNPa0R5OG9TMnNaT1hNdHR6X3BZU2FGZ2JNMWhteTVvLW9mSWpfWUt0WFpyWHc?oc=5",
+      "source": "Aargauer Zeitung",
+      "language": "de",
+      "published": "2026-12-21",
+      "verified": false
+    },
+    {
+      "id": "664a85aab6a2bf8145",
+      "name": "Gewinnen Sie Tickets für das Heimspiel des EHC Olten gegen den HC Thurgau - Aargauer Zeitung",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPMWd0blB6SHB1Q3VibVRZdXpxbUN3RW5NYXRfYUxveXpWak5CQjZYTHFpOHNjcXh5blNrcmJmNHlyRi00Si1TeUxOcV9tTU9WbmZZV2NQSlFEZHZnZE1MR3FYdkJFR1ZKeWhoc0QzMUhPM3ZKTkNvNGpXODVNQnRsRjI1Z3BSS1ZvMGQyZlhGeGhFS2IwTk1VRXFQQkpfdHBIMTU4RjktTTQ5ejlsM1o2S29JaktvNFZGVnA0SjYtXzZxVDRfYXZOV0h3VjJKQ2VhM1E?oc=5",
       "source": "Aargauer Zeitung",
       "language": "de",
       "published": "2026-12-21",
@@ -189,6 +207,15 @@
       "source": "Watson",
       "language": "fr",
       "published": "2026-12-20",
+      "verified": false
+    },
+    {
+      "id": "e122aa35b23ebe0461",
+      "name": "Adventswettbewerb – 4. Advent - BauernZeitung",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1rWDV3am5vRE5HcTBIZ1J5UDc1SnFlTGU5aGZDNk15dm43anB1UmoyclRadkJFSkpuSlNlX1RHWmh5TW1GTGl0a01wMlpQbFpsdVJWdmRQMDhTdENnWkhYQnhERlZYam5nQWxZWTJBVGd5dS1vSnE3Rl9uVXIydw?oc=5",
+      "source": "BauernZeitung",
+      "language": "de",
+      "published": "2026-12-19",
       "verified": false
     },
     {
@@ -237,6 +264,24 @@
       "verified": false
     },
     {
+      "id": "4f4cb4f0e519979f94",
+      "name": "Heute zu gewinnen: 2 Kinderbücher «Olli sucht das Glück» - Zürioberland24: News vom Zürcher Oberland",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZlpJbW91WXk0elNac2hPRHZGclBlZFpLUVhCNmpIN0ZSYXV4cUpGRnREdGl2UFFCakg5d2IwZ1lrZ1JpaFVmalZjT3VncWZMOVFBN1duRGJvei11TXA1eUVQTWk3N2lPeTJ3cmdzNUhmUTdFRGpsbzZDUUZuRER5Ymd4d1NRTngycUdCcGZVV3BCLWpCd2tIWFVxUEpIV2s?oc=5",
+      "source": "Zürioberland24: News vom Zürcher Oberland",
+      "language": "de",
+      "published": "2026-12-15",
+      "verified": false
+    },
+    {
+      "id": "a96fedf90a158e890a",
+      "name": "Concours Let’s Go – 3 abonnements d’un mois à gagner - malleylumieres.ch",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObGNWUm5KZDg4dnpfaTZ3RXJnMnNaajdZNUhzSkJSN0hyUDRpTldqUUtuXzVnX1JSQ0JUUDg3VTRrZlh4VXhDNUZVTnRPelBpdFRFMmZGSVdkeUwzN3lhNE9fRHV6M3BqcXRfeXk3azZsZVllQmN0SUliRi1OdzV1WmFlaE1XTWozbEtsWTVfb1gxR0t1WjFRNlRB?oc=5",
+      "source": "malleylumieres.ch",
+      "language": "fr",
+      "published": "2026-12-14",
+      "verified": false
+    },
+    {
       "id": "926d58b0394f3bb806",
       "name": "Concours: Gagnez l'un des 10 iPhone et recevez-le avant Noël - Blick",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPb3hsSXVvM25iTWljanllQTBoenNNWjdUOGp6NFFXcERqak41X21RT2hmNDgwc3pOUldyWlc5ekRtTFlIUWliU1lKWVR6Q203UVdpb0tULUVtbUViMVJBZ0g1LWxfanUzSVFCenFNaFR6S2NMZ2lRdWFMMHNXQXY3VDd6eVdsX0FKaVZjT3dYMHQ?oc=5",
@@ -270,15 +315,6 @@
       "source": "Zürioberland24: News vom Zürcher Oberland",
       "language": "de",
       "published": "2026-12-12",
-      "verified": false
-    },
-    {
-      "id": "645bbca7e1311a0185",
-      "name": "Concours: «EA Sports FC 27» - OutNow",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBDMEdXNjdyUk95MU1aY2xOTG1uZmJIYzNkU283cmFJZ0tRSnRtRFFBMUgwUmVnanJtZ1RhQlFxWk80RUlJUGFXQ0NwVFNsYjh2X1IzeUQ4cGJTZw?oc=5",
-      "source": "OutNow",
-      "language": "fr",
-      "published": "2026-12-11",
       "verified": false
     },
     {
@@ -529,15 +565,6 @@
       "name": "Calendrier de l’Avent – Gagnez un billet à gratter « Calendrier de l’Avent » avec plus de 54 MILLIONS DE FRANCS de gains - Avantages Familles",
       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxORHJ0cVA0OFRxT1QtNjlhWlc1X1Y0MThYNmVtM2lGZzRKZ1VKbm9rdGlUeHYyRjRvRVBlWWY4QWxJeFFfMUpWYmF2QWNRSFNLb29VdWtlVE5PZXlnbWpIUTM3NVo1NTZaN29TNmVESkZheHM5VGRDcnRPV1RuejU3UDFfTWY2RGx5YkVfX095d0Z2NWxFWHI5UzdXVExPWVZZb3lVbWJNWUJqTHQzQzNRM05fYllvRHduRUpZdUhWX28yaWxzTGJsM01IZU9pSVF1Wk9NR2w4YlFyN3dpNVhvbTJDMkdlQmc?oc=5",
       "source": "Avantages Familles",
-      "language": "fr",
-      "published": "2026-12-01",
-      "verified": false
-    },
-    {
-      "id": "7e0e25c1e53b716150",
-      "name": "Concours : Gagnez des invitations pour le film » ASTERIX – LE ROYAUME DE NUBIE » - Daily Movies",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSUs5bi05bDQ1VURNVW0yWFRRX0w4dkpVODdSVHU3S2JtWHByNGF5dXFzcHpZZjJQcWhJNW94WHJtcVlEQk5PQ3BFaGxWWmhwa3cxY2FUZkgyaXZkWHlyNVFzZ1BkMzZGY2swVl9IaERUUnhKVEVNQ2UwQVFfcEIwbzJXNmpnTjVMYXhFYWZPMErSAZYBQVVfeXFMT2Vrcl9NdS1vUFN0R2xuRGZpcjVvclI0ZmNxdk5FVDFJUlRiSFg4ODUtYk80R2JvWlYzQUEzenpub1M5VjRDQWtzRVA1ZjRZSVpJaFZlZ3lRaWVnTXAxUUhNUzRuZDVpZGthQjlNUDZEd21vTjVPZHphSHNFc3BuZlZFTHJUdklrdmRCZWZQSE1jLWU1MzRB?oc=5",
-      "source": "Daily Movies",
       "language": "fr",
       "published": "2026-12-01",
       "verified": false
