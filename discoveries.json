@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T21:55:51+00:00",
+  "updated": "2026-12-27T01:34:59+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
     {
@@ -165,15 +165,6 @@
       "verified": false
     },
     {
-      "id": "f156a0a8592ee4a86e",
-      "name": "Concours Coopzeitung - \"Kinder\" - Gagnez 5x 1 cadeau surprise - Concours.ch",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcUJKQTIxbUVaOUhtdHBabnktbVRtRTlwR0l0M0d4TmlQcDlHNkY5RDNNZ3EwZWlFak5EU3hhTFJLeXJISS1iUGIxYVVmYUg4c1VNNmt2MzFoM0JOYXFYLU5pT2tmMDlwc0RTbmRaNmw3RU5aVzVIRVdkdHBKbVlvUTVBTQ?oc=5",
-      "source": "Concours.ch",
-      "language": "fr",
-      "published": "2026-12-21",
-      "verified": false
-    },
-    {
       "id": "e3fb254a2d1427ee45",
       "name": "Gewinnen Sie Tickets für das Heimspiel des EHC Olten gegen die EHC Chur - Aargauer Zeitung",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQYWtNWUItejB1M0JtVTNKODNHc1hLNUQ3b0FySXF3eFhXTWEzQUFsZGIyYy1XZ0w0WnpXSm9EbHI4b0tsaHFsRWRpc1BfNFFtczFicW0teE5iZllRWFlxQlk4MzRPSy1yX1VxWkkwTHh0djc1eFVaNEYxRzU2eHRWSXZxY0JWdW8tUm9vUzlTdF9ncjA5WmNUdVRHcVlybkRpcnNPa0R5OG9TMnNaT1hNdHR6X3BZU2FGZ2JNMWhteTVvLW9mSWpfWUt0WFpyWHc?oc=5",
@@ -198,15 +189,6 @@
       "source": "Watson",
       "language": "fr",
       "published": "2026-12-20",
-      "verified": false
-    },
-    {
-      "id": "e122aa35b23ebe0461",
-      "name": "Adventswettbewerb – 4. Advent - BauernZeitung",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1rWDV3am5vRE5HcTBIZ1J5UDc1SnFlTGU5aGZDNk15dm43anB1UmoyclRadkJFSkpuSlNlX1RHWmh5TW1GTGl0a01wMlpQbFpsdVJWdmRQMDhTdENnWkhYQnhERlZYam5nQWxZWTJBVGd5dS1vSnE3Rl9uVXIydw?oc=5",
-      "source": "BauernZeitung",
-      "language": "de",
-      "published": "2026-12-19",
       "verified": false
     },
     {
@@ -255,24 +237,6 @@
       "verified": false
     },
     {
-      "id": "4f4cb4f0e519979f94",
-      "name": "Heute zu gewinnen: 2 Kinderbücher «Olli sucht das Glück» - Zürioberland24: News vom Zürcher Oberland",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZlpJbW91WXk0elNac2hPRHZGclBlZFpLUVhCNmpIN0ZSYXV4cUpGRnREdGl2UFFCakg5d2IwZ1lrZ1JpaFVmalZjT3VncWZMOVFBN1duRGJvei11TXA1eUVQTWk3N2lPeTJ3cmdzNUhmUTdFRGpsbzZDUUZuRER5Ymd4d1NRTngycUdCcGZVV3BCLWpCd2tIWFVxUEpIV2s?oc=5",
-      "source": "Zürioberland24: News vom Zürcher Oberland",
-      "language": "de",
-      "published": "2026-12-15",
-      "verified": false
-    },
-    {
-      "id": "a96fedf90a158e890a",
-      "name": "Concours Let’s Go – 3 abonnements d’un mois à gagner - malleylumieres.ch",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObGNWUm5KZDg4dnpfaTZ3RXJnMnNaajdZNUhzSkJSN0hyUDRpTldqUUtuXzVnX1JSQ0JUUDg3VTRrZlh4VXhDNUZVTnRPelBpdFRFMmZGSVdkeUwzN3lhNE9fRHV6M3BqcXRfeXk3azZsZVllQmN0SUliRi1OdzV1WmFlaE1XTWozbEtsWTVfb1gxR0t1WjFRNlRB?oc=5",
-      "source": "malleylumieres.ch",
-      "language": "fr",
-      "published": "2026-12-14",
-      "verified": false
-    },
-    {
       "id": "926d58b0394f3bb806",
       "name": "Concours: Gagnez l'un des 10 iPhone et recevez-le avant Noël - Blick",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPb3hsSXVvM25iTWljanllQTBoenNNWjdUOGp6NFFXcERqak41X21RT2hmNDgwc3pOUldyWlc5ekRtTFlIUWliU1lKWVR6Q203UVdpb0tULUVtbUViMVJBZ0g1LWxfanUzSVFCenFNaFR6S2NMZ2lRdWFMMHNXQXY3VDd6eVdsX0FKaVZjT3dYMHQ?oc=5",
@@ -306,6 +270,15 @@
       "source": "Zürioberland24: News vom Zürcher Oberland",
       "language": "de",
       "published": "2026-12-12",
+      "verified": false
+    },
+    {
+      "id": "645bbca7e1311a0185",
+      "name": "Concours: «EA Sports FC 27» - OutNow",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBDMEdXNjdyUk95MU1aY2xOTG1uZmJIYzNkU283cmFJZ0tRSnRtRFFBMUgwUmVnanJtZ1RhQlFxWk80RUlJUGFXQ0NwVFNsYjh2X1IzeUQ4cGJTZw?oc=5",
+      "source": "OutNow",
+      "language": "fr",
+      "published": "2026-12-11",
       "verified": false
     },
     {
@@ -426,15 +399,6 @@
       "verified": false
     },
     {
-      "id": "59716f071060713e85",
-      "name": "Le Servette Chênois Féminin face au Paris FC deux places à gagner! - Radio Lac",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYm80RndPN2VoVDRma0NuNWExd2Fja3BxQVd2Vmo1dDhuQ3lVUDZFSDBQY19LejFsYWFpN2JuOV9SSjNVaG9IRXktdEpIZF9YWE5QQ2N5RF9YZS1yXzhOQlZpUWRCNk5VRFdrOC1mWTBpWU5hdG5qbS1LQ2pEbEJHQUx5cGNNRFFzdG9EdmtWUjIwSnJmbS14UENzblYyTTZM?oc=5",
-      "source": "Radio Lac",
-      "language": "fr",
-      "published": "2026-12-06",
-      "verified": false
-    },
-    {
       "id": "28610c3d15f4dd4a5f",
       "name": "Heute zu gewinnen: Restaurant-Gutschein - Zürioberland24: News vom Zürcher Oberland",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPd3BPRnVpemNkUkh5b0NzSlRueHRveEszaVlwRTEzUVJ3ZzFLWGhNRGtHWnZvaUlMaXBTLV95T0pqazlBWE1WeDRHMmxqaUFDeVA2dE11UDZrZHBRSm53ejFDTTVPMXlXOHgySS1FVFVJdGRkOFdMTFJZT3VVNUJWS3RhT1hXWU91?oc=5",
@@ -513,6 +477,15 @@
       "source": "OutNow",
       "language": "fr",
       "published": "2026-12-02",
+      "verified": false
+    },
+    {
+      "id": "8879420a742d43d037",
+      "name": "Concours l’Agenda du Mois : Décembre 2026 - www.loisirs.ch",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9QNWpXTG5RVkwzS0NmRVoyYk9vejVnaHZoRmYtMlU4a0I1MnJUQ1E2dWlUUXh4cWd3dW1LeVEtZkp3aTZIT1pnV3NqaXFucld4clBzeWZuYkU1LVctNmpXU1NtSFZTV2M?oc=5",
+      "source": "www.loisirs.ch",
+      "language": "fr",
+      "published": "2026-12-01",
       "verified": false
     },
     {
