@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T01:14:01+00:00",
+  "updated": "2026-12-28T08:17:55+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
     {
@@ -50,7 +50,7 @@
     {
       "id": "a8bd61589fb80a7e46",
       "name": "Zu gewinnen: Gutschein vom Panorama-Restaurant Bachtel Kulm - Zürioberland24: News vom Zürcher Oberland",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMUhKWXdmTXpBUEhHRGZQSHZOOFhlNjhGbHBqeWdvbG1Fa3ZsR0FYX1Zoc1hJdURCQmNNZVR3a2pMSV9PcFFkY1FVSzVrODgyOWRsWFF1XzItUmxpcllzNDBZUlNfTGNFeXRpTlIzZnpDWUI5Umd0U1FKU0pQTmJfLWpsaDVxSXg0LXBCczM5REpSRWFTQ1NCejhFR1VxQ3BVWTBxODNPQTc?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWTNFZm9lbVdFYy1ubXdQa095YnoyNVp3c3o1VDNUa19fb2NOcnpFTGM2Mk5JQU9SNENqOFVwZlJGcFhBSUVzbkI3UTFBNldWdUU0NkZrWkUzMmZlajFEUFUyaHRGNDh3YThBX3I2R1pNYU5aQzVySnhVeW1NeXZSZk1PekVxMlFoRkNhTWVISDk2M3haMXhmdWllWmcwRFk3SzFJ?oc=5",
       "source": "Zürioberland24: News vom Zürcher Oberland",
       "language": "de",
       "published": "2026-12-24",
@@ -102,15 +102,6 @@
       "verified": false
     },
     {
-      "id": "15f22424c89c6d9a99",
-      "name": "Heute zu gewinnen: ein Stanley-Thermobecher - Zürioberland24: News vom Zürcher Oberland",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVE9RNVdLUVQ3ekVmejJMc2ZNYUk4bm5nUFl2QWEwUE1PeU42dDVCM2FCWEw0OUFiQ3VYTzMwdjhZZFp2RG1sbGZmQzI5TVRCeVlWaGRFMnVCTXJYaTV0a0trVThkYkM1cG15QzJZTXJRWXQ3YWxqMHJYeWdzRTNqb1podGJhbVkxdzBBckVR?oc=5",
-      "source": "Zürioberland24: News vom Zürcher Oberland",
-      "language": "de",
-      "published": "2026-12-23",
-      "verified": false
-    },
-    {
       "id": "36f86a85131fc4656e",
       "name": "Concours & Shopping - carteb.ch",
       "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE16Sk0xak5mdjcweWN2ZVEwMVlFbWpJeU5Kdkd5enVfODRlZ1NzaFUyWUFkRFo3RzFCVEZjOWZHZjdpWXhI?oc=5",
@@ -156,6 +147,15 @@
       "verified": false
     },
     {
+      "id": "413065da1eecb69604",
+      "name": "Concours Nestlé THOMY - Gagnez 24x 2 billets pour la coupe du monde de Ski - Concours.ch",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaDEtNEVwQkhlZjdIOTBhdFZUd1hYVHl6NHQ0UUotWE9OalZaRGkzYm5hdUJWZkl4ZlktUkNnWmxVX2lGMHZTS2tTRWdiZjNfVllUVng2c3ltdjh5M05wMEFGeGZUVVBZYjRIUkY0VUlDdW9BWlA3T21mbEZobnVPN3Z3SlJreUFNWHNhYy1HaTh1RjMxdHN5cnZn?oc=5",
+      "source": "Concours.ch",
+      "language": "fr",
+      "published": "2026-12-21",
+      "verified": false
+    },
+    {
       "id": "afa61534c7be325dd8",
       "name": "Concours Coopération - \"des Juniors\" - Gagnez 5x 1 cadeau surprise - Concours.ch",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdGNFUnFkR284d3k3ZzBEWDRRbE5LbkpCTHBnRjV4LWIwM0lxeVUxMjB0clJ4OENtZ1pGSGsxYzJqcFVSOTVpZDk2b2dnRGFpY2VwSU5PWlIyc21jVmhVcV9FVEgtTHZXT3d5ZndzRzFVN09HN3JHb3RiSWgtcnc1UEFack1RQndNaVE?oc=5",
@@ -174,30 +174,12 @@
       "verified": false
     },
     {
-      "id": "e3fb254a2d1427ee45",
-      "name": "Gewinnen Sie Tickets für das Heimspiel des EHC Olten gegen die EHC Chur - Aargauer Zeitung",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQYWtNWUItejB1M0JtVTNKODNHc1hLNUQ3b0FySXF3eFhXTWEzQUFsZGIyYy1XZ0w0WnpXSm9EbHI4b0tsaHFsRWRpc1BfNFFtczFicW0teE5iZllRWFlxQlk4MzRPSy1yX1VxWkkwTHh0djc1eFVaNEYxRzU2eHRWSXZxY0JWdW8tUm9vUzlTdF9ncjA5WmNUdVRHcVlybkRpcnNPa0R5OG9TMnNaT1hNdHR6X3BZU2FGZ2JNMWhteTVvLW9mSWpfWUt0WFpyWHc?oc=5",
-      "source": "Aargauer Zeitung",
-      "language": "de",
-      "published": "2026-12-21",
-      "verified": false
-    },
-    {
       "id": "664a85aab6a2bf8145",
       "name": "Gewinnen Sie Tickets für das Heimspiel des EHC Olten gegen den HC Thurgau - Aargauer Zeitung",
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPMWd0blB6SHB1Q3VibVRZdXpxbUN3RW5NYXRfYUxveXpWak5CQjZYTHFpOHNjcXh5blNrcmJmNHlyRi00Si1TeUxOcV9tTU9WbmZZV2NQSlFEZHZnZE1MR3FYdkJFR1ZKeWhoc0QzMUhPM3ZKTkNvNGpXODVNQnRsRjI1Z3BSS1ZvMGQyZlhGeGhFS2IwTk1VRXFQQkpfdHBIMTU4RjktTTQ5ejlsM1o2S29JaktvNFZGVnA0SjYtXzZxVDRfYXZOV0h3VjJKQ2VhM1E?oc=5",
       "source": "Aargauer Zeitung",
       "language": "de",
       "published": "2026-12-21",
-      "verified": false
-    },
-    {
-      "id": "e093686c793ac01eb3",
-      "name": "Gagnez des moments lumineux au Lilu – Festival des lumières de Lucerne - Watson",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNLXpnS0NUYzl6ZG1MakNVNm9Gd2FZbllRa3ZYWmlRRmQtZnEyaGMtTUdobi1BVGdYVmxRR3Q5a0I5eFBvb2ptTWI2SkFqRGR4QXRsUmJvV0JaOHBZcHlGUXIzQTFTV1NSQ19JaXhqZXNzWFowZzU2R18zeFdKbWJIOWRtM0E3VnZxcExUamllMGhpREw3Y0QwOTdVZkhWZ0RXZGhWZVNURjNXWVlvVjBzcDVCdw?oc=5",
-      "source": "Watson",
-      "language": "fr",
-      "published": "2026-12-20",
       "verified": false
     },
     {
@@ -234,6 +216,15 @@
       "source": "moto.ch",
       "language": "de",
       "published": "2026-12-17",
+      "verified": false
+    },
+    {
+      "id": "ead7f4ebf81587e6e7",
+      "name": "Tous nos articles \"Concours\" - Terre&Nature",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE43YzRFRWdLV1g2cndmRzlWVnRvR3Q2c3FoclJhNlh1UjVzWHZ6a043aVNSTzNUQlNXN3hOUXYwOE9rS1Jaa0kwRENuZHJoUEIxczlCcnFVRHEzQQ?oc=5",
+      "source": "Terre&Nature",
+      "language": "fr",
+      "published": "2026-12-16",
       "verified": false
     },
     {
@@ -282,21 +273,21 @@
       "verified": false
     },
     {
+      "id": "ab9632573a2a29ef69",
+      "name": "Calendrier de l’Avent – 14 décembre : Gagnez un bon Coop de 50 CHF ! 🎄 - Avantages Familles",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdjNkMDlnMzN1Vjl5TEtISXdFcEVGRFRnN0NNaWF1SjY1Mml4bVkzVjNzMWhIM2lKQVhPYl93U2VRd2FxTG1YZ2pEeGVHbTlHYnlPU0RPTk9zNnpnbnNSdWJDVmtOMFRzT2NtYUdMMjV2V1Y1Z1FxYXNfWUFaMHIzRjQzNjMzUnRDdmR4YUFmZEJjWExxNS15Z1hWeWw5Wk00Vzkw?oc=5",
+      "source": "Avantages Familles",
+      "language": "fr",
+      "published": "2026-12-14",
+      "verified": false
+    },
+    {
       "id": "770810dc57ce189d1b",
       "name": "Das Buch «Endlich Frieden am Hof» gewinnen - BauernZeitung",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOU2xEZFZoNFRZYXVhUnVqV2lDN2x2TlZPakc3SUtoOFhiREl4WkZGN0QxYWp0WEZPaWJra3V2ZV9XSmxTaDRRTWJBeS0wek95RkxwbkFGNGFwR3lOdFA1ZFl0THllaGFNWGt0QndkZkR6Q1lrMllUUWVQbFhwNHdHZ2duSkkyMVpDYXlLaVpjTTRjaFk1RFdV?oc=5",
       "source": "BauernZeitung",
       "language": "de",
       "published": "2026-12-14",
-      "verified": false
-    },
-    {
-      "id": "79c8ed0b297a7c9cf7",
-      "name": "Concours Salt Samsung S26 Ultra - win4win.ch",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5mQUxqZS0zY2FDRGpSN3VqZ3F2WHVOZElzd0JTWDNRUW5QVDBXdndNX3lOcUotY2xzcUN6VFo3enBqTnc4cG9jcmlWQW5QVTVhNU5DNVRienRiVlR1Wi1yN1pRbWtSTE9SUXVGRQ?oc=5",
-      "source": "win4win.ch",
-      "language": "fr",
-      "published": "2026-12-13",
       "verified": false
     },
     {
@@ -483,6 +474,15 @@
       "id": "dfdf87db8872a7b337",
       "name": "Concours Lindt : une Fiat 500e et des boules LINDOR - Avantages Familles",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQU13RDFHZ1FqdE1YWUs3ajJCTWhuNFozM0N2aFdCT1lHWVh0eHBTSkRoeElIU1hoRmpqNHI4MDhQam0wMDlsU042V3FNYm90VEFxNlUxVlp0TjFJY0JDcmI2M2MzNVZIR09mN0NmMms4OFVKbzVKejF1MzNlWTNob2F4ZEZJNTB4YkRNMlE5VQ?oc=5",
+      "source": "Avantages Familles",
+      "language": "fr",
+      "published": "2026-12-03",
+      "verified": false
+    },
+    {
+      "id": "2709b0dacbe068972f",
+      "name": "Concours Suisse Tourisme : une escapade hivernale pour deux - Avantages Familles",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdmkwWW5uRjdMNzBMckNDcFdpanFVQVQyTWNrdWlDLVhXQzJpVGJ3em1IWXJyTUJiemdLM2tabDhBV3ctTFVrX3JLWnRQalp0TzE2VTB6WTF2Ull2Q3JTQnN1TW9reVZzbW5LbGJzcWIwYWpiYklYTTZjUWVxMHo0X1BVSmJzQUMtdkt3dUFSSnQxYjcwMm5WVExXNFQ?oc=5",
       "source": "Avantages Familles",
       "language": "fr",
       "published": "2026-12-03",
