@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T08:17:55+00:00",
+  "updated": "2026-12-28T20:04:51+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
     {
@@ -66,15 +66,6 @@
       "verified": false
     },
     {
-      "id": "f7909e09ceb53b233a",
-      "name": "Concours : gagne le robot aspirateur Roborock Qrevo 2 ProX - Wiamedia",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRVpWWmp5SUZFRmdNRjB5Yk5qM2lRd0hwcFd1QjkwMmRWamtKYzEzcWF0TWxrdFBraXB2ekVRZzlTZXNZSUtXLURKclh2ZG9wV0NPcnFvQ09TQjFPOUxvVU5meDI3Uk51VkJxZmtKQnJQcDVoMEd3d1RLNlA2dG9rZ2hvV1h5VmJ0eGF4bw?oc=5",
-      "source": "Wiamedia",
-      "language": "fr",
-      "published": "2026-12-23",
-      "verified": false
-    },
-    {
       "id": "f51baec372fbcb8995",
       "name": "Gagnez un BON CADEAU DE CHF 100.- au Restaurant de Châtonneyre - Concours.ch",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPLTh0bkdZSmtmelJNMUI3aHNWT1hFcURlSldUSEJzNVBhXzBRQVJlMzJUa0cxenA3eHpZd1BxSlVBZDg0bWxPWllYU3p5M3Q2OTRhWkE2aDhkYkFDNVVnMGpqRnVySHROZjBLSmdiOFlMc2ZXUmpvSVJiMHlja0ZNdzVvRUZaYjZnM3djOGlqS1ZYU3BxZnVqeFVSV2VDTTZUSEZZdF90djhZWnBlSGRLTVM3dHY5QQ?oc=5",
@@ -88,6 +79,15 @@
       "name": "Calendrier de l’Avent – 23 décembre : Gagnez 4 entrées aux Grottes de Vallorbe ! - Avantages Familles",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdlUzZ082anR3SFpQTUVlZDBFX2RpMDZySW5jYWx3dFFCTlctclBYLWx0bnBpT0FlbWJoaFQ3ZlJYRWhOVHI3ZFNmbEFIQ1dIWUQ0WXAxM2w1SHZvbzlxekRtSlFoTU5JTzhaRDMyVHRsOFNkYXJMUGZmX2d1VlMtbWhnNW1ZYk96elQycXFQQ0ZzcUpyS3QxZEY0V2V5bWVIcEE0MGJRc1hBeFhobk1QaVpSZw?oc=5",
       "source": "Avantages Familles",
+      "language": "fr",
+      "published": "2026-12-23",
+      "verified": false
+    },
+    {
+      "id": "7250314cabad178804",
+      "name": "Gagnez bon cadeau de CHF 400.– chez Waldstätten, boutique de vêtements et d'autre lots... - Concours.ch",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUWV1aWJrc2J6d2M1MVpNV3pieU84ZWtNaGp6UzE0OEdsTDFaQ3RzdVl1U0FnMDdmbDA5R1RKV2Jhal83OVFNUWNZWFpKRER0XzVoMHBwdXdISG1Mb2VmbDZVTXdoUE8xSlRCWk55STA2TGRpNU5IUWc0LTU1RzBSVDJOb1IzSVE2cnNGeXJycnRnUnFxM3N1RU1pa0hYbHhnNHIwLVNoMjJJZnFvbGhfRmRFZk9xTzRSYUY2TERrM1JSZw?oc=5",
+      "source": "Concours.ch",
       "language": "fr",
       "published": "2026-12-23",
       "verified": false
@@ -120,15 +120,6 @@
       "verified": false
     },
     {
-      "id": "0d47bfd351863c23bb",
-      "name": "Zuschauer-Wettbewerb «Ski Alpin Weltcup» Saison 2026/2027 - SRF",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNnItNnB4SGRXaHN1blBpMjlEY3U2QWRlQVhybm8yZWdsY1B3amhLRWlFVllwamtVcjRwTEJKWkpxSk5jZ1o0cGNnZnhwZFJlVDktOWNaMGNIdWtvMnFSRWtXSUtMMF9YcC05ektQV3NKUUdEQmItdklqeG13UzNUQnBybGIwNUktUmJURkx1YWhFYzFKV3V3REs1bHFwVVRGTWZHeWxFSG1PLUlJ?oc=5",
-      "source": "SRF",
-      "language": "de",
-      "published": "2026-12-22",
-      "verified": false
-    },
-    {
       "id": "db32b6a3b6eed8159f",
       "name": "Gagnez un voyage pour deux vers la destination de vos rêves ! ... - Radio LFM",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPM29ucGQ5TGRNaWhWU1ZwTWh3NzhpeGE3ZktTbXprVjRNTDFlMHpTY2ROdmJ1TUpVUFFONFBOR1E3Rmx6NmwtX0lwNEdyMVQ1X2Rwdi1sajlfd0Y0ZkszZEEtZV9YYzYxT3VocVo1UGNwMm1Rak5YRnd3eHVobGgzak5oc0QzT0dEZWo2Rmw3M2R2Zw?oc=5",
@@ -147,18 +138,18 @@
       "verified": false
     },
     {
-      "id": "413065da1eecb69604",
-      "name": "Concours Nestlé THOMY - Gagnez 24x 2 billets pour la coupe du monde de Ski - Concours.ch",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaDEtNEVwQkhlZjdIOTBhdFZUd1hYVHl6NHQ0UUotWE9OalZaRGkzYm5hdUJWZkl4ZlktUkNnWmxVX2lGMHZTS2tTRWdiZjNfVllUVng2c3ltdjh5M05wMEFGeGZUVVBZYjRIUkY0VUlDdW9BWlA3T21mbEZobnVPN3Z3SlJreUFNWHNhYy1HaTh1RjMxdHN5cnZn?oc=5",
+      "id": "afa61534c7be325dd8",
+      "name": "Concours Coopération - \"des Juniors\" - Gagnez 5x 1 cadeau surprise - Concours.ch",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdGNFUnFkR284d3k3ZzBEWDRRbE5LbkpCTHBnRjV4LWIwM0lxeVUxMjB0clJ4OENtZ1pGSGsxYzJqcFVSOTVpZDk2b2dnRGFpY2VwSU5PWlIyc21jVmhVcV9FVEgtTHZXT3d5ZndzRzFVN09HN3JHb3RiSWgtcnc1UEFack1RQndNaVE?oc=5",
       "source": "Concours.ch",
       "language": "fr",
       "published": "2026-12-21",
       "verified": false
     },
     {
-      "id": "afa61534c7be325dd8",
-      "name": "Concours Coopération - \"des Juniors\" - Gagnez 5x 1 cadeau surprise - Concours.ch",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdGNFUnFkR284d3k3ZzBEWDRRbE5LbkpCTHBnRjV4LWIwM0lxeVUxMjB0clJ4OENtZ1pGSGsxYzJqcFVSOTVpZDk2b2dnRGFpY2VwSU5PWlIyc21jVmhVcV9FVEgtTHZXT3d5ZndzRzFVN09HN3JHb3RiSWgtcnc1UEFack1RQndNaVE?oc=5",
+      "id": "413065da1eecb69604",
+      "name": "Concours Nestlé THOMY - Gagnez 24x 2 billets pour la coupe du monde de Ski - Concours.ch",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaDEtNEVwQkhlZjdIOTBhdFZUd1hYVHl6NHQ0UUotWE9OalZaRGkzYm5hdUJWZkl4ZlktUkNnWmxVX2lGMHZTS2tTRWdiZjNfVllUVng2c3ltdjh5M05wMEFGeGZUVVBZYjRIUkY0VUlDdW9BWlA3T21mbEZobnVPN3Z3SlJreUFNWHNhYy1HaTh1RjMxdHN5cnZn?oc=5",
       "source": "Concours.ch",
       "language": "fr",
       "published": "2026-12-21",
@@ -196,6 +187,15 @@
       "name": "Decathlon dévoile une carte cadeau en fonte de cinq kilos, l'enseigne lance un jeu-concours inédit pour Noël à destination de ses clients - ladepeche.fr",
       "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxPT1NhdEdweVNjWTJ3QzA4LUxkSWw3QW9mWm8yYlNTbjZNa3o4bENpdVZ3aFNIS1VtM3YxbGVjNU1rTHQ4anIzTXlhZEZsUHZfSlFOLXl0dEZXNi1ENWloaEJ0bEdqbzNDNGIxV0JQYzJFUWdrVTV4Q3UxbWEwcWxxSUdEb0Z6bXUwYmVhRTJPRlY4QXRNLUhtN2U5WndsUHVJMUl1SUNWMWpqN0hXUHZZamFPMjlYQ2NGdk9ueDB5WFRpQXFSak8tblR2MEtqbmlMRTFESkJ1V3UyZk54M3FkajdueEdyQmlMZXhhQWgxd0dReHV4ZkEtS0YzTklJemdKeHhJMnh4UzB6SkViRnIzWkoyamJUOFd5LXRPLXJR?oc=5",
       "source": "ladepeche.fr",
+      "language": "fr",
+      "published": "2026-12-18",
+      "verified": false
+    },
+    {
+      "id": "77eb0b06e7ec58046e",
+      "name": "Fondation Pierre Gianadda 2 places à gagner - Concours.ch",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdnEtV3pLOEotbVhsQko3RnBEcVM0SmdDVTFNUE9qak1nSWNDZXBscFk2MHJGTzU1N0gxTTlYMUp5WDFpbzFCNVA2VXIzR1JJVng3ZjJyOEFMTVpvelU5UWM1aHpRZ1hLelMyem9ndncwN2tNNGJlcFFhSXJaU1o5MlNvU0lvSDFaWlNRQzduVUFPc0ItTUVDWVpDSURzaUc4dGx2b19vQXNucEcxeE51Vw?oc=5",
+      "source": "Concours.ch",
       "language": "fr",
       "published": "2026-12-18",
       "verified": false
@@ -297,15 +297,6 @@
       "source": "meilenoptimieren",
       "language": "de",
       "published": "2026-12-13",
-      "verified": false
-    },
-    {
-      "id": "85b464a97651f17e2c",
-      "name": "Calendrier de l’Avent – 12 décembre : Gagnez une carte cadeau Coop de CHF 50.– ! - Avantages Familles",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNEZma2pEOGhzb2p5VW1EOTRVSXUzNlpnczhST0Zfa2tLRHNlZnRxS3N6MXpkdzZOZDN0SklNWHl5WTM5TnZRX0lMdi14c09NQVdoZUtZUURSR3VVbzlHd0gtVUdEWVl0LVNBME5pa3ZvcDBzUmlLMlpxb2RxOVFoT2NQejJtUmRieHBUMnVMWHdrLUUzQ0oxZzlNMWpMTGJUS1ZXb3FXMk5KUTFGODBpQw?oc=5",
-      "source": "Avantages Familles",
-      "language": "fr",
-      "published": "2026-12-12",
       "verified": false
     },
     {
@@ -507,6 +498,15 @@
       "verified": false
     },
     {
+      "id": "ff4d914d408b1d0fbe",
+      "name": "Gewinnen Sie zwei VIP-Tickets für das Heimspiel des FCL gegen den Servette FC - Zuger Zeitung",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1BWVB0T05UWVFqbE1JWk5tLWFYdWkxbS1YUElLN1B5bUc3U2FtS1p5WlB4TVhIQjNvZ1BJSXFFX3VHeEpRY2NlbkRtOHpCN3RiVTBaOWVmSWNNQ0FuajNYMVJOMHRXbnlBSnpaWXZSazZiOTJX?oc=5",
+      "source": "Zuger Zeitung",
+      "language": "de",
+      "published": "2026-12-03",
+      "verified": false
+    },
+    {
       "id": "165b83724f20d343fb",
       "name": "Concours de Noël - animalia.ch",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE52aXBMVzc2S1JKXzNvMWpKUmhfLUw0Q1ZPbEFlY0hGaG1JNWlYaDZadHpya2ZZNlp0bEJ1OUJKUy03R2R1T3VXMFlJZWpkbjBRaTQtMHFhYzI?oc=5",
@@ -606,19 +606,19 @@
       "verified": false
     },
     {
-      "id": "3036a90fa0c5e23ca0",
-      "name": "Concours: jeux vidéo et places de match à gagner pour Noël - Tribune de Genève",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPb0dyYThvbHdFaDk5MUxjVk5oSnlDOEZCTWVqZWU5WVhWRkhHYjFhcXVFWk4yT1VRSXhsc2YyZEV5NURFYUFrWU5ESEEyZnhXVDVqNUdka0h1OU1sRFdOMFJPNlpEYVMtWjl4LVZJVm1Gbkx4QmlWS2l6aUpCaXFhLTlmLTJNeVhRR2NHUVN5SzRHM00?oc=5",
-      "source": "Tribune de Genève",
+      "id": "f27d13d125fa8ec21a",
+      "name": "Le grand concours de Noël : 24 cadeaux à gagner ! - Terre&Nature",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQl9idHpFMDFZeU1DaXdfWTI1ZDNzWTJ0OFRFRjU2el9yLWd6X3Z4by12b1JHZF9BU0tXazdXenFTb2RlRGUxSUlIZ3ByVFA0RnNUVzl6SzJjTHZqUHVwLUZaUUlQbkY2Rm5mcUdfNFE0Q3pYdkVwVV9MVGxmRlAyNWd0amU5VzVwLXc?oc=5",
+      "source": "Terre&Nature",
       "language": "fr",
       "published": "2026-11-30",
       "verified": false
     },
     {
-      "id": "f27d13d125fa8ec21a",
-      "name": "Le grand concours de Noël : 24 cadeaux à gagner ! - Terre&Nature",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQl9idHpFMDFZeU1DaXdfWTI1ZDNzWTJ0OFRFRjU2el9yLWd6X3Z4by12b1JHZF9BU0tXazdXenFTb2RlRGUxSUlIZ3ByVFA0RnNUVzl6SzJjTHZqUHVwLUZaUUlQbkY2Rm5mcUdfNFE0Q3pYdkVwVV9MVGxmRlAyNWd0amU5VzVwLXc?oc=5",
-      "source": "Terre&Nature",
+      "id": "3036a90fa0c5e23ca0",
+      "name": "Concours: jeux vidéo et places de match à gagner pour Noël - Tribune de Genève",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPb0dyYThvbHdFaDk5MUxjVk5oSnlDOEZCTWVqZWU5WVhWRkhHYjFhcXVFWk4yT1VRSXhsc2YyZEV5NURFYUFrWU5ESEEyZnhXVDVqNUdka0h1OU1sRFdOMFJPNlpEYVMtWjl4LVZJVm1Gbkx4QmlWS2l6aUpCaXFhLTlmLTJNeVhRR2NHUVN5SzRHM00?oc=5",
+      "source": "Tribune de Genève",
       "language": "fr",
       "published": "2026-11-30",
       "verified": false
