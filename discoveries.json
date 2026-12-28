@@ -1,7 +1,16 @@
 {
-  "updated": "2026-12-27T20:46:51+00:00",
+  "updated": "2026-12-28T01:14:01+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
+    {
+      "id": "671c133207b02d3a91",
+      "name": "Adventswettbewerb 2026 - TierWelt – Das Tier- und Naturmagazin",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBJM0pZc0E4YTN0aFdIVElxMUVvSFlsS01jeWRja1hGTGhfaTdRdnNEUTFmTDdiVnE3NkMyckVaam41Vi1COExIenE2QkdDVHlyRzlncjRtQlBfdw?oc=5",
+      "source": "TierWelt – Das Tier- und Naturmagazin",
+      "language": "de",
+      "published": "2026-12-25",
+      "verified": false
+    },
     {
       "id": "a555c7b32583b7692f",
       "name": "GRAND JEU DODO : gagnez une carte cadeau de 500€ DODO - TF1+",
@@ -52,6 +61,15 @@
       "name": "Bons d'achat supermarché à gagner : CHF 1'500. - win4win.ch",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB3VjRmWV9ac0J3amRjX0g2ZlZwSnlTaUliQnUzT2M3UEZYR08zR0JJcFliUkZvUEt3Z3NvMGdNZzBhTl84NzZPWlVac0piZDkyZkZfSE96dnpTRkpyMERhaHBKeVVtUQ?oc=5",
       "source": "win4win.ch",
+      "language": "fr",
+      "published": "2026-12-23",
+      "verified": false
+    },
+    {
+      "id": "f7909e09ceb53b233a",
+      "name": "Concours : gagne le robot aspirateur Roborock Qrevo 2 ProX - Wiamedia",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRVpWWmp5SUZFRmdNRjB5Yk5qM2lRd0hwcFd1QjkwMmRWamtKYzEzcWF0TWxrdFBraXB2ekVRZzlTZXNZSUtXLURKclh2ZG9wV0NPcnFvQ09TQjFPOUxvVU5meDI3Uk51VkJxZmtKQnJQcDVoMEd3d1RLNlA2dG9rZ2hvV1h5VmJ0eGF4bw?oc=5",
+      "source": "Wiamedia",
       "language": "fr",
       "published": "2026-12-23",
       "verified": false
@@ -165,12 +183,12 @@
       "verified": false
     },
     {
-      "id": "2302738e4179fb9941",
-      "name": "Naples n'arrive plus à gagner, Allegri en danger - RFJ",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcWt2bWd5Mm5zNUxjM3p5N3ZTblJwNU1MOVc2UG5nUzFlWHR3VldSTlFIdnVfcGVGODM5cmt2d0JQdEJ3dWtqeUJHcHFDTzNIaDlBNWExM3ZSb2FrZFlUUGJ6aWppY0V3RnF5Ujhha3RndUdNZDlJcWN4Z3JkakxORDlrYVd6ekkxT3BYNmx1OHRWMkwweHRxdW1Vc1BQMHdV?oc=5",
-      "source": "RFJ",
-      "language": "fr",
-      "published": "2026-12-20",
+      "id": "664a85aab6a2bf8145",
+      "name": "Gewinnen Sie Tickets für das Heimspiel des EHC Olten gegen den HC Thurgau - Aargauer Zeitung",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPMWd0blB6SHB1Q3VibVRZdXpxbUN3RW5NYXRfYUxveXpWak5CQjZYTHFpOHNjcXh5blNrcmJmNHlyRi00Si1TeUxOcV9tTU9WbmZZV2NQSlFEZHZnZE1MR3FYdkJFR1ZKeWhoc0QzMUhPM3ZKTkNvNGpXODVNQnRsRjI1Z3BSS1ZvMGQyZlhGeGhFS2IwTk1VRXFQQkpfdHBIMTU4RjktTTQ5ejlsM1o2S29JaktvNFZGVnA0SjYtXzZxVDRfYXZOV0h3VjJKQ2VhM1E?oc=5",
+      "source": "Aargauer Zeitung",
+      "language": "de",
+      "published": "2026-12-21",
       "verified": false
     },
     {
