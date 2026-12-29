@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T11:08:44+00:00",
+  "updated": "2026-12-29T18:53:34+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
     {
@@ -21,12 +21,21 @@
       "verified": false
     },
     {
-      "id": "212f745f7c1cb1fe13",
-      "name": "10x Une carte journalière à gagner pour le domaine skiable San Bernardo - www.loisirs.ch",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVFl2bWVfNUI1R0llTHRCYUowYXlaaVZzdjVCeHgyalVkT0NqYXB2cGhwUnRtOXd4MEhDS3JhTTg5aVd2Mm5BYmhvY3M4OTY2ZTlDNDZkdXlSaGRnRV9hMzJVbk04Z1JsNHpocUUwbjktcGVxZThWcmptUFFyLUhZTHgzUXAtbGlMT19DbVdUY2NSU0pOV0lHUWhkOVBpb1Nwa29ITmVZYnB0aVBxdHh5R2RB?oc=5",
-      "source": "www.loisirs.ch",
+      "id": "f2cea9f7870bd1014a",
+      "name": "Concours \"Mots fléchés\" Magazine Coopération des Fêtes - Gagnez 1 carte cadeau Coop d’une valeur de CHF 500. - Concours.ch",
+      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPUDRSbGdPOERVbUZFOU5sNlhxUmx3bEpXdU5mMUFlVUlBQzhlT3Y2QWtRR0VDVHNiVGtpczcxbENOZDVQdHNpYkpUa25MbzhGV2pQRDh1UFJtdkF3NXI1NjNtVU1WSHhWZkZXY2dfN0RfR2NoNVMxdnNmeXdGd3hGTWJ4WmpVb2dkdWt1YlhyTEhWcy13aFJZd0JhWnpjX0hOd292MWtyRGRIaFFDanktaGVvdUhkYk5rVlo4TnMwMVRaZUxWNnhQRk8wazEwc0ZvdjB0Slk1a3RxenJCTlBzRU9JOHVtQ3VUd0xVYS1oSERnVllzd1dfTEUwSHhjZEFEckUzUjU2WXJuOUd6ZXd1NHA2WQ?oc=5",
+      "source": "Concours.ch",
       "language": "fr",
-      "published": "2026-12-29",
+      "published": "2026-12-28",
+      "verified": false
+    },
+    {
+      "id": "22c5d893e9024c26a7",
+      "name": "Gagnez l'une des 5 cartes cadeaux Coop d'une valeur de CHF 50.- chacune - Concours.ch",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUkNEV0lIcFJrUlBvd01aN281T0R0SzA4Ym9LN3dKOFZGZXExZWxCekhVOGpwWUhJMkxQSTdibExZNnpkRXdKbE9kdUI4ZkJ4Z2NBeG1jbnMyVkhpZjZ2dDVuUGZpZENXRGN2TnBtN1BjV2dGSGU0VlZrNkxPUjFZaWRNNXRaNTUzTi1ERkdzYkVsTEpfSWpXUWwyRTViZWY1RzMzNGw2eFFZRDFaVHhSRWlYMVdlNXZjZUQyQw?oc=5",
+      "source": "Concours.ch",
+      "language": "fr",
+      "published": "2026-12-28",
       "verified": false
     },
     {
@@ -102,15 +111,6 @@
       "verified": false
     },
     {
-      "id": "7250314cabad178804",
-      "name": "Gagnez bon cadeau de CHF 400.– chez Waldstätten, boutique de vêtements et d'autre lots... - Concours.ch",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUWV1aWJrc2J6d2M1MVpNV3pieU84ZWtNaGp6UzE0OEdsTDFaQ3RzdVl1U0FnMDdmbDA5R1RKV2Jhal83OVFNUWNZWFpKRER0XzVoMHBwdXdISG1Mb2VmbDZVTXdoUE8xSlRCWk55STA2TGRpNU5IUWc0LTU1RzBSVDJOb1IzSVE2cnNGeXJycnRnUnFxM3N1RU1pa0hYbHhnNHIwLVNoMjJJZnFvbGhfRmRFZk9xTzRSYUY2TERrM1JSZw?oc=5",
-      "source": "Concours.ch",
-      "language": "fr",
-      "published": "2026-12-23",
-      "verified": false
-    },
-    {
       "id": "36f86a85131fc4656e",
       "name": "Concours & Shopping - carteb.ch",
       "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE16Sk0xak5mdjcweWN2ZVEwMVlFbWpJeU5Kdkd5enVfODRlZ1NzaFUyWUFkRFo3RzFCVEZjOWZHZjdpWXhI?oc=5",
@@ -141,15 +141,6 @@
       "id": "afa61534c7be325dd8",
       "name": "Concours Coopération - \"des Juniors\" - Gagnez 5x 1 cadeau surprise - Concours.ch",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdGNFUnFkR284d3k3ZzBEWDRRbE5LbkpCTHBnRjV4LWIwM0lxeVUxMjB0clJ4OENtZ1pGSGsxYzJqcFVSOTVpZDk2b2dnRGFpY2VwSU5PWlIyc21jVmhVcV9FVEgtTHZXT3d5ZndzRzFVN09HN3JHb3RiSWgtcnc1UEFack1RQndNaVE?oc=5",
-      "source": "Concours.ch",
-      "language": "fr",
-      "published": "2026-12-21",
-      "verified": false
-    },
-    {
-      "id": "f156a0a8592ee4a86e",
-      "name": "Concours Coopzeitung - \"Kinder\" - Gagnez 5x 1 cadeau surprise - Concours.ch",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcUJKQTIxbUVaOUhtdHBabnktbVRtRTlwR0l0M0d4TmlQcDlHNkY5RDNNZ3EwZWlFak5EU3hhTFJLeXJISS1iUGIxYVVmYUg4c1VNNmt2MzFoM0JOYXFYLU5pT2tmMDlwc0RTbmRaNmw3RU5aVzVIRVdkdHBKbVlvUTVBTQ?oc=5",
       "source": "Concours.ch",
       "language": "fr",
       "published": "2026-12-21",
@@ -264,30 +255,12 @@
       "verified": false
     },
     {
-      "id": "ab9632573a2a29ef69",
-      "name": "Calendrier de l’Avent – 14 décembre : Gagnez un bon Coop de 50 CHF ! 🎄 - Avantages Familles",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdjNkMDlnMzN1Vjl5TEtISXdFcEVGRFRnN0NNaWF1SjY1Mml4bVkzVjNzMWhIM2lKQVhPYl93U2VRd2FxTG1YZ2pEeGVHbTlHYnlPU0RPTk9zNnpnbnNSdWJDVmtOMFRzT2NtYUdMMjV2V1Y1Z1FxYXNfWUFaMHIzRjQzNjMzUnRDdmR4YUFmZEJjWExxNS15Z1hWeWw5Wk00Vzkw?oc=5",
-      "source": "Avantages Familles",
-      "language": "fr",
-      "published": "2026-12-14",
-      "verified": false
-    },
-    {
       "id": "770810dc57ce189d1b",
       "name": "Das Buch «Endlich Frieden am Hof» gewinnen - BauernZeitung",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOU2xEZFZoNFRZYXVhUnVqV2lDN2x2TlZPakc3SUtoOFhiREl4WkZGN0QxYWp0WEZPaWJra3V2ZV9XSmxTaDRRTWJBeS0wek95RkxwbkFGNGFwR3lOdFA1ZFl0THllaGFNWGt0QndkZkR6Q1lrMllUUWVQbFhwNHdHZ2duSkkyMVpDYXlLaVpjTTRjaFk1RFdV?oc=5",
       "source": "BauernZeitung",
       "language": "de",
       "published": "2026-12-14",
-      "verified": false
-    },
-    {
-      "id": "2beea5db22450e365d",
-      "name": "Concours Salt Switch 2 + Mario Kart World Bundle MAIN | Win4 - win4win.ch",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8xSXVNd29mNjdULXo2QTF4eFJ6Wm9BS1F5cEdSRDlZU1FWbTFwZm1LOXktOHZlVThUZjBuVkF5Q0R0MXFIX3piMHQ5d3N1cmpEUnREZnR1b0FLVVBWQVNfM0dEVE5mTUZtbkE?oc=5",
-      "source": "win4win.ch",
-      "language": "fr",
-      "published": "2026-12-13",
       "verified": false
     },
     {
@@ -309,19 +282,19 @@
       "verified": false
     },
     {
-      "id": "6da69c5e34695086c8",
-      "name": "Adventskalender Tag 11: «Reniala R1» in Ihrer Wunschfarbe gewinnen - Falstaff",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORk5yYTc4bWhIR2dtOUM1X0hzVDk3OUlvM0I3VG5HTG9hSkpac0lpOURxbzNqaFNlSG9wbHpuS0dtTDBZbXJGdzlsSUpSVHRYM3NpRDlEWWVtZUZNSGNWb1FHX1BheDRRYS1lUHRaWUhFMDNYWTVZeHpLUEdSVkdyRzMyYnVYSlY4d1B1b3B0SWxVMmVwbnpCWUIxNkE?oc=5",
-      "source": "Falstaff",
+      "id": "9a434dd01786aca21b",
+      "name": "Schweden gewinnt weiter, während Dahlqvist und Svahn den Teamsprint von Davos gewinnen - ProXCskiing",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOcVV6UzlZYVA0SU42c3A0RWZmcDJZc2VnMjZrUTBEcFFiVUotbkxtd1pzMDRoRFNid25nWUQzY3RCamFSei1ZVUotU1k3SDJHZk40M2Jlc0l1dGJvSnVJR19oVVBFZzhRYjJWWXBnTFhydDI1VkFhdWptZERWc1VGTzNoUjFQMVVJMjlDMEhfMG8wNmhEcFFnZ0VjeTRHdFdqaUMwX3dyMFJEa1NWN0tNX0ZqYWhZLURpTnZKX043VlRUN2pwMVFLQTRZR2JxQjNBVWc?oc=5",
+      "source": "ProXCskiing",
       "language": "de",
       "published": "2026-12-11",
       "verified": false
     },
     {
-      "id": "9a434dd01786aca21b",
-      "name": "Schweden gewinnt weiter, während Dahlqvist und Svahn den Teamsprint von Davos gewinnen - ProXCskiing",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOcVV6UzlZYVA0SU42c3A0RWZmcDJZc2VnMjZrUTBEcFFiVUotbkxtd1pzMDRoRFNid25nWUQzY3RCamFSei1ZVUotU1k3SDJHZk40M2Jlc0l1dGJvSnVJR19oVVBFZzhRYjJWWXBnTFhydDI1VkFhdWptZERWc1VGTzNoUjFQMVVJMjlDMEhfMG8wNmhEcFFnZ0VjeTRHdFdqaUMwX3dyMFJEa1NWN0tNX0ZqYWhZLURpTnZKX043VlRUN2pwMVFLQTRZR2JxQjNBVWc?oc=5",
-      "source": "ProXCskiing",
+      "id": "6da69c5e34695086c8",
+      "name": "Adventskalender Tag 11: «Reniala R1» in Ihrer Wunschfarbe gewinnen - Falstaff",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORk5yYTc4bWhIR2dtOUM1X0hzVDk3OUlvM0I3VG5HTG9hSkpac0lpOURxbzNqaFNlSG9wbHpuS0dtTDBZbXJGdzlsSUpSVHRYM3NpRDlEWWVtZUZNSGNWb1FHX1BheDRRYS1lUHRaWUhFMDNYWTVZeHpLUEdSVkdyRzMyYnVYSlY4d1B1b3B0SWxVMmVwbnpCWUIxNkE?oc=5",
+      "source": "Falstaff",
       "language": "de",
       "published": "2026-12-11",
       "verified": false
@@ -444,6 +417,15 @@
       "verified": false
     },
     {
+      "id": "8fad9519941100ddb4",
+      "name": "Concours: \"Week-ends de rêve à Genève - des étoiles plein les yeux\" - ge.ch",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVXJxWmdMR2s1LVRFWlNuazk4Nm84eWRqN1Y4MHp4dVlQek9QWHRMUXA2SnZzR2ZYa0MxMGs5QW14dEx5a0hFa01LdnMzS1M3TUxnRFhmVnA4RWZVS2w1NU41TTJkVF9ITU9nNk9CZ2lzSFdraWduV093bjdMeGZsTEJB?oc=5",
+      "source": "ge.ch",
+      "language": "fr",
+      "published": "2026-12-04",
+      "verified": false
+    },
+    {
       "id": "5811299e0d0fef1ee9",
       "name": "Gewinnen! 500-Franken-Gutschein von LUMA Delikatessen - Gault Millau",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcGRTc1ZLR1lIQkc1TTl6UDY2S3U3UXVPdlRYMi1qVTFCUWtjUW10ZnZOV1FiZlVWNDNkR0JOLXhBcDZKb3Y3RVktQWdXZEFPVmh4WUhtZmktUWlXTEJFTXc0c2NjaEt0WW1fanExeWhnZDN1dTdaaWFUU0hwUl94ckktYlY?oc=5",
@@ -534,15 +516,6 @@
       "verified": false
     },
     {
-      "id": "b49a05b94fc63923af",
-      "name": "Des spectacles incroyables et une Citroën C3 à gagner ! - Littoral Centre",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9oR3Y5dktqRnNia0hFcnhWZjgwaTlQQ1FsZG80LVpETVV3dWFJUld4bU1NMUk4NFR4VTI0ekw3eTcyM0t1bHN1ZnR1UlJqT1dnSFFQTlZlem5MaFdwQTU3S3FrODFYdDBzR2JPVFhsT0s?oc=5",
-      "source": "Littoral Centre",
-      "language": "fr",
-      "published": "2026-12-02",
-      "verified": false
-    },
-    {
       "id": "8879420a742d43d037",
       "name": "Concours l’Agenda du Mois : Décembre 2026 - www.loisirs.ch",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9QNWpXTG5RVkwzS0NmRVoyYk9vejVnaHZoRmYtMlU4a0I1MnJUQ1E2dWlUUXh4cWd3dW1LeVEtZkp3aTZIT1pnV3NqaXFucld4clBzeWZuYkU1LVctNmpXU1NtSFZTV2M?oc=5",
@@ -628,15 +601,6 @@
       "name": "Le grand concours de Noël : 24 cadeaux à gagner ! - Terre&Nature",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQl9idHpFMDFZeU1DaXdfWTI1ZDNzWTJ0OFRFRjU2el9yLWd6X3Z4by12b1JHZF9BU0tXazdXenFTb2RlRGUxSUlIZ3ByVFA0RnNUVzl6SzJjTHZqUHVwLUZaUUlQbkY2Rm5mcUdfNFE0Q3pYdkVwVV9MVGxmRlAyNWd0amU5VzVwLXc?oc=5",
       "source": "Terre&Nature",
-      "language": "fr",
-      "published": "2026-11-30",
-      "verified": false
-    },
-    {
-      "id": "4df6af4244e8a52332",
-      "name": "*TERMINÉ* Gagnez votre marmite de l’Escalade La Bonbonnière avec Radio Lac! - Radio Lac",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOLUdiWkNYbmxUbDZuUlV2ZnI1ZjVGamZIbHRMRTdDcENwMjRxUmRuOXcxR3NDeDNaSWJQYTdpNUpVTW1JdVRyU3NFWFIwb0VBT2drajNxMjBDSEVNZU14R2pFTndFbU0tckZXMkEyektvMmNSZWhjQnEyaFdYX0g2SW1qLTNRbW5zVnpNRS1GZTFLbFAwZmkwNWlxWklrb3h6LWN1TjIwbkRBZw?oc=5",
-      "source": "Radio Lac",
       "language": "fr",
       "published": "2026-11-30",
       "verified": false
