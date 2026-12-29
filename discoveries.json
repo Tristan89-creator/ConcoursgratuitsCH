@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T20:04:51+00:00",
+  "updated": "2026-12-29T02:59:42+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
     {
@@ -120,6 +120,24 @@
       "verified": false
     },
     {
+      "id": "ca9d79a69d331dead5",
+      "name": "Concours lg_switzerland - Gagnez un nouveau frigo LG - Concours.ch",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBZWDlKRHROYmlwNXUxdEg3R2hBTGlLR3NOYnE1SWF3WlRBaG9EajlnalQ1aVR5TkJSd3pvMFFwdFdwQVdOcnlOSk1NakRKbVo4ZHNDRmpkLXhZeTYydnN6Y18zNGp2YU1YeF9XcG82Vkplb3B4QS1fdzJETEo?oc=5",
+      "source": "Concours.ch",
+      "language": "fr",
+      "published": "2026-12-22",
+      "verified": false
+    },
+    {
+      "id": "e68bcac9b2f75c05c4",
+      "name": "Gagnez une carte cadeau Coop d'une valeur de CHF 100.- - Concours.ch",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOLVJKQ1dTWjRyRUxzQ2Y5SDl6WC1NaXFvajROVDAzR2xHVVI0UGxSVDJKeWdLVGFzLWRZNHFXYlZiS29tX3VScFJ4U0MtU3YwMF9WcHZqR21RRGpkTVJUanFKdTltU0t3b0FUYm85YlotUE1PSDY1cHpfaFdiTFctSzl5M29qc2dwZEZFd3VLYUVMNmpUc3M4R24tR081VHRy?oc=5",
+      "source": "Concours.ch",
+      "language": "fr",
+      "published": "2026-12-22",
+      "verified": false
+    },
+    {
       "id": "db32b6a3b6eed8159f",
       "name": "Gagnez un voyage pour deux vers la destination de vos rêves ! ... - Radio LFM",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPM29ucGQ5TGRNaWhWU1ZwTWh3NzhpeGE3ZktTbXprVjRNTDFlMHpTY2ROdmJ1TUpVUFFONFBOR1E3Rmx6NmwtX0lwNEdyMVQ1X2Rwdi1sajlfd0Y0ZkszZEEtZV9YYzYxT3VocVo1UGNwMm1Rak5YRnd3eHVobGgzak5oc0QzT0dEZWo2Rmw3M2R2Zw?oc=5",
@@ -147,18 +165,18 @@
       "verified": false
     },
     {
-      "id": "413065da1eecb69604",
-      "name": "Concours Nestlé THOMY - Gagnez 24x 2 billets pour la coupe du monde de Ski - Concours.ch",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaDEtNEVwQkhlZjdIOTBhdFZUd1hYVHl6NHQ0UUotWE9OalZaRGkzYm5hdUJWZkl4ZlktUkNnWmxVX2lGMHZTS2tTRWdiZjNfVllUVng2c3ltdjh5M05wMEFGeGZUVVBZYjRIUkY0VUlDdW9BWlA3T21mbEZobnVPN3Z3SlJreUFNWHNhYy1HaTh1RjMxdHN5cnZn?oc=5",
+      "id": "f156a0a8592ee4a86e",
+      "name": "Concours Coopzeitung - \"Kinder\" - Gagnez 5x 1 cadeau surprise - Concours.ch",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcUJKQTIxbUVaOUhtdHBabnktbVRtRTlwR0l0M0d4TmlQcDlHNkY5RDNNZ3EwZWlFak5EU3hhTFJLeXJISS1iUGIxYVVmYUg4c1VNNmt2MzFoM0JOYXFYLU5pT2tmMDlwc0RTbmRaNmw3RU5aVzVIRVdkdHBKbVlvUTVBTQ?oc=5",
       "source": "Concours.ch",
       "language": "fr",
       "published": "2026-12-21",
       "verified": false
     },
     {
-      "id": "f156a0a8592ee4a86e",
-      "name": "Concours Coopzeitung - \"Kinder\" - Gagnez 5x 1 cadeau surprise - Concours.ch",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcUJKQTIxbUVaOUhtdHBabnktbVRtRTlwR0l0M0d4TmlQcDlHNkY5RDNNZ3EwZWlFak5EU3hhTFJLeXJISS1iUGIxYVVmYUg4c1VNNmt2MzFoM0JOYXFYLU5pT2tmMDlwc0RTbmRaNmw3RU5aVzVIRVdkdHBKbVlvUTVBTQ?oc=5",
+      "id": "e277b94c082cc2d55e",
+      "name": "Gagnez 2 cartes cadeaux Coop de CHF 250.- chacune - Concours.ch",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWnlValBlU2ZURS1BcDRMWUlqZXlWY2xtS1ZfdDdTVGtGaTY0emZrNExBb2RCN1NiNUZoZXdnOExUUjJWVjRaODk3bEZrWDdLNURRNGVRUFR0YUhGWnNGS2d3X0F3d1FMOHpUSjBUcF82LUxiZGJyMkR4UURSbzgya0lrT1F4WGdsSV90Z2c1NWE5WGVwSDZmSThBMnQ3UEtXTGJHenlreWRYUzBzV1ByUUpB?oc=5",
       "source": "Concours.ch",
       "language": "fr",
       "published": "2026-12-21",
@@ -309,10 +327,28 @@
       "verified": false
     },
     {
+      "id": "44ebfbebd5b6ec44ac",
+      "name": "Gagnez des beaux cadeaux - Concours.ch",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQLUd3M251eFlyeWhwX3VacUliWTBOQ2p4WktSaENxbVhxNEw1WnhoVUY4SVppUC05RmlNR3lTSlNfSUZGZklBR3NsMnhuem9EcGhMeERPTENFSzZuZU1ydE9lZV9tZXFKcWFWem5zTmN1aElqX29UWWE5dWs2QVRxNkYwN3dOSFZlbnhRZ3UyUlJsRHN2Y3kzQ2JmeXp4VTRvVXFSbHhteHEyYTRTdzd0NQ?oc=5",
+      "source": "Concours.ch",
+      "language": "fr",
+      "published": "2026-12-11",
+      "verified": false
+    },
+    {
       "id": "a29ce5f2894e19b848",
       "name": "EVZ vs. Genève-Servette HC: Stehplatz-Tickets zu gewinnen - Urner Zeitung",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUWNBWmZpcnZsTDctVEtKRDZiTFlSSjJKWW9EbkdUYnExSkFqUnZtSmtDcmVhSGVKNC1FWS1qNTN4c3IwY0FObFRRVE43MkVxLVNmSFRzbDQyYUswQWZBT1NRQkNWSExFY0trclpfUXRxWFRKdjBtQ1Y4X05WeXFjdjZ1d0lhYmxja0tUUms1clg3TS1qbURmSEV4ei1jLW1LeVR3QVE3dXRqYjVQbXgtNkV3?oc=5",
       "source": "Urner Zeitung",
+      "language": "de",
+      "published": "2026-12-11",
+      "verified": false
+    },
+    {
+      "id": "6da69c5e34695086c8",
+      "name": "Adventskalender Tag 11: «Reniala R1» in Ihrer Wunschfarbe gewinnen - Falstaff",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORk5yYTc4bWhIR2dtOUM1X0hzVDk3OUlvM0I3VG5HTG9hSkpac0lpOURxbzNqaFNlSG9wbHpuS0dtTDBZbXJGdzlsSUpSVHRYM3NpRDlEWWVtZUZNSGNWb1FHX1BheDRRYS1lUHRaWUhFMDNYWTVZeHpLUEdSVkdyRzMyYnVYSlY4d1B1b3B0SWxVMmVwbnpCWUIxNkE?oc=5",
+      "source": "Falstaff",
       "language": "de",
       "published": "2026-12-11",
       "verified": false
@@ -448,15 +484,6 @@
       "name": "Gewinnen! 500-Franken-Gutschein von LUMA Delikatessen - Gault Millau",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcGRTc1ZLR1lIQkc1TTl6UDY2S3U3UXVPdlRYMi1qVTFCUWtjUW10ZnZOV1FiZlVWNDNkR0JOLXhBcDZKb3Y3RVktQWdXZEFPVmh4WUhtZmktUWlXTEJFTXc0c2NjaEt0WW1fanExeWhnZDN1dTdaaWFUU0hwUl94ckktYlY?oc=5",
       "source": "Gault Millau",
-      "language": "de",
-      "published": "2026-12-04",
-      "verified": false
-    },
-    {
-      "id": "d607c731e6f8d46919",
-      "name": "Google Shopping im EWR: CSS sollen ganze Karussells gewinnen - NeoTeo",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONk9lbFcwTmdOM3NtbF92RU9FT0pHQXQ5TFYtX2VNZGszNXJGNHM0VGtVTVctcHRiU2JRZVA5ZWxUWXZkbzR1MGhQVnZkbk1PNEZ1azBkbklHUDdaYkVfeU1nVzRGSmhmLVduMUJOci1xQ2NtWlJIUk9fYjhmVWpyMXE4MEFwYlFzcG56SFV3?oc=5",
-      "source": "NeoTeo",
       "language": "de",
       "published": "2026-12-04",
       "verified": false
@@ -606,6 +633,15 @@
       "verified": false
     },
     {
+      "id": "3036a90fa0c5e23ca0",
+      "name": "Concours: jeux vidéo et places de match à gagner pour Noël - Tribune de Genève",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPb0dyYThvbHdFaDk5MUxjVk5oSnlDOEZCTWVqZWU5WVhWRkhHYjFhcXVFWk4yT1VRSXhsc2YyZEV5NURFYUFrWU5ESEEyZnhXVDVqNUdka0h1OU1sRFdOMFJPNlpEYVMtWjl4LVZJVm1Gbkx4QmlWS2l6aUpCaXFhLTlmLTJNeVhRR2NHUVN5SzRHM00?oc=5",
+      "source": "Tribune de Genève",
+      "language": "fr",
+      "published": "2026-11-30",
+      "verified": false
+    },
+    {
       "id": "f27d13d125fa8ec21a",
       "name": "Le grand concours de Noël : 24 cadeaux à gagner ! - Terre&Nature",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQl9idHpFMDFZeU1DaXdfWTI1ZDNzWTJ0OFRFRjU2el9yLWd6X3Z4by12b1JHZF9BU0tXazdXenFTb2RlRGUxSUlIZ3ByVFA0RnNUVzl6SzJjTHZqUHVwLUZaUUlQbkY2Rm5mcUdfNFE0Q3pYdkVwVV9MVGxmRlAyNWd0amU5VzVwLXc?oc=5",
@@ -615,10 +651,10 @@
       "verified": false
     },
     {
-      "id": "3036a90fa0c5e23ca0",
-      "name": "Concours: jeux vidéo et places de match à gagner pour Noël - Tribune de Genève",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPb0dyYThvbHdFaDk5MUxjVk5oSnlDOEZCTWVqZWU5WVhWRkhHYjFhcXVFWk4yT1VRSXhsc2YyZEV5NURFYUFrWU5ESEEyZnhXVDVqNUdka0h1OU1sRFdOMFJPNlpEYVMtWjl4LVZJVm1Gbkx4QmlWS2l6aUpCaXFhLTlmLTJNeVhRR2NHUVN5SzRHM00?oc=5",
-      "source": "Tribune de Genève",
+      "id": "4df6af4244e8a52332",
+      "name": "*TERMINÉ* Gagnez votre marmite de l’Escalade La Bonbonnière avec Radio Lac! - Radio Lac",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOLUdiWkNYbmxUbDZuUlV2ZnI1ZjVGamZIbHRMRTdDcENwMjRxUmRuOXcxR3NDeDNaSWJQYTdpNUpVTW1JdVRyU3NFWFIwb0VBT2drajNxMjBDSEVNZU14R2pFTndFbU0tckZXMkEyektvMmNSZWhjQnEyaFdYX0g2SW1qLTNRbW5zVnpNRS1GZTFLbFAwZmkwNWlxWklrb3h6LWN1TjIwbkRBZw?oc=5",
+      "source": "Radio Lac",
       "language": "fr",
       "published": "2026-11-30",
       "verified": false
@@ -657,15 +693,6 @@
       "source": "win4win.ch",
       "language": "fr",
       "published": "2026-11-28",
-      "verified": false
-    },
-    {
-      "id": "ee7abcde861e0973a6",
-      "name": "CONCOURS de l’avent - Avenches Tattoo",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9PbVJvVzA4RW5QTG5SNG1MaU9LZVB1WXBJcnlGaG96WDgtLUJzTmRjVllmSnVnX05fc2lXc05KUWw2eG1ncU1WVkYtYw?oc=5",
-      "source": "Avenches Tattoo",
-      "language": "fr",
-      "published": "2026-11-20",
       "verified": false
     }
   ]
