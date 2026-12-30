@@ -1,7 +1,34 @@
 {
-  "updated": "2026-12-30T07:58:14+00:00",
+  "updated": "2026-12-30T17:27:42+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
+    {
+      "id": "fd6cdb98e860123ba4",
+      "name": "Concours de tirs à trois points : la Vaudoise Évita Herminjard triomphe en Italie - 20 Minuten",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeXFNLTZVRnd5c0Y1OHVvQ0cybHhiN05EZkZKQlZ1a2hPMDYydmR3YXNQaC1pMl8tSGNVb0o4d0dvdV91SUVTU2JtQTFSRzRIQktNbU1xcDJxd212SUV5TlJndWNaVkJpVm1EdTZaZ3hsTEo3S2lLSF9XbDlPOEEwZE1LYzI4bTBCcElwNGF4VmUxbS12ZmltN1h4b25XdzEwSktxcUF3MjE5Q0k?oc=5",
+      "source": "20 Minuten",
+      "language": "fr",
+      "published": "2026-12-30",
+      "verified": false
+    },
+    {
+      "id": "89e6cce58e6d3d7c19",
+      "name": "Steve Guerdat a parfaitement conclu son année 2026. Le Jurassien a remporté le concours de Malines, en Belgique. Martin Fuchs a pris le 7e rang - rts.ch",
+      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxONEttcEs2dkVaMG41WEk1V3o2eUFKMlY3QkJoWXdJdnJYT3U2QWNCb2FnSXhUWEhjSHBTNHFjMXQwWEZhT08wR1pWbGdIQnZBWkFoeU5yZVF3Mzg2YW5GNU10bldMeXU0cjlsZm01aWlGT3cwRGlzckhhRTZ6MVcwRmVkeFNJcGt0Z0ZlTFlfS0pMaGJtMjQwTVJmY1VJWU9IbENiQWhzVHhFSmM4aFNwUlljVUpNSXEwaUhORnlGdnl2ZlNuZmw1cF90cm1JOTJDdk1faFk0eWt3Q0tWVkRhQ2pVTndlTGlWc0RLNmJEaTF1WjkxR3BMRnZKdDU2cjNId0pyWEg5VU9VYWlBX1NQUmhLYlVoT1RqbEMzdw?oc=5",
+      "source": "rts.ch",
+      "language": "fr",
+      "published": "2026-12-30",
+      "verified": false
+    },
+    {
+      "id": "283dc5f0ca8570c0bd",
+      "name": "Concours Passeport Gourmand & Concordia - Une escapade gourmande à gagner au Moulin d’Assens - Concours.ch",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZEswVkhRa0dtTjdoalJobTk5aUV3SFlLOTlqYVRmZGhZbzNZZmVQb1Z3T1lvb0ZmRy1iX01MdkJrMWxweWtRaWxxS0FMSEJHOXVpbmwwaV9KbzBsa0g2T2d4ck5taVVGd0d5V2hHU1MxYVd3Q0Fwa2VXSW94Y0kyX2s0TzRFb3U5aER1dkFLNDI5aHAzU2g4R0xXbHpUZ0lnalE1MU9fVmpURTdRRFRB?oc=5",
+      "source": "Concours.ch",
+      "language": "fr",
+      "published": "2026-12-30",
+      "verified": false
+    },
     {
       "id": "ea1c5942846ae08b71",
       "name": "HCAP vs. EVZ: Sitzplatz-Tickets zu gewinnen - Nidwaldner Zeitung",
@@ -39,15 +66,6 @@
       "verified": false
     },
     {
-      "id": "176b745a386f30a830",
-      "name": "Gagnez l'une des 2 cartes-cadeaux CHRIST d'une valeur de CHF 200.- chacune - Concours.ch",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSVRjNFhzV0ozZ3FaU1lxT1JZVDJQY3ZYSkNsSFA1alJDWmNpcnc0eDdvR3JNSUdqVVNIczdNcE12RDN3NnBzVE9waDU3WUpHbGEtY0JSMGxCbzJVbWM2OWllX0NTeHdZbGNZYl9xTkYwalhHQk45UjJJM2dVeU94SU1iUVh0ZVZBSk5KZnE5SU5QT2kyRVYwM2RFMmV6NGVPcXlzd0dILVJfdHNzNkRN?oc=5",
-      "source": "Concours.ch",
-      "language": "fr",
-      "published": "2026-12-29",
-      "verified": false
-    },
-    {
       "id": "22c5d893e9024c26a7",
       "name": "Gagnez l'une des 5 cartes cadeaux Coop d'une valeur de CHF 50.- chacune - Concours.ch",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUkNEV0lIcFJrUlBvd01aN281T0R0SzA4Ym9LN3dKOFZGZXExZWxCekhVOGpwWUhJMkxQSTdibExZNnpkRXdKbE9kdUI4ZkJ4Z2NBeG1jbnMyVkhpZjZ2dDVuUGZpZENXRGN2TnBtN1BjV2dGSGU0VlZrNkxPUjFZaWRNNXRaNTUzTi1ERkdzYkVsTEpfSWpXUWwyRTViZWY1RzMzNGw2eFFZRDFaVHhSRWlYMVdlNXZjZUQyQw?oc=5",
@@ -57,20 +75,20 @@
       "verified": false
     },
     {
-      "id": "6255c71c2aafeddb3f",
-      "name": "Concours Coopération - \"des Juniors\" - Gagnez 5x 1 cadeau suprise - Concours.ch",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOY1o0N1EyVjB1TG9VZHUzUEpTaHVKZDhGMDkwdm1jR19pRllMSzdUNnhfek5hUFE2eEtBUXA2WGpzMUZXUERKUFhUbkt2OXNsUmJCcHc3R0U5TmtBdnEwNlhEVU5TNWlXTHJEdGNyeVV4MXg4Zng4cGZOZU1rVFFIWnFqeHlhVUdf?oc=5",
-      "source": "Concours.ch",
+      "id": "0a47ab5c0958659266",
+      "name": "Concours Gottéron: gagne tes places! - Frapp",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE16Ny1WdDJuNUY4Mkx2cDdQTHBYWjBreHF6MGtNc1QtVW9WNVBLQlJlS1pfTEpBUm56OHNxQkRwWWROMkJGdDhraU00MjJ6Nk9jSmFUcXFqMTdtM1JCTG5RaGZ3N1RXTDh3b1ZJRDd3RlZ6c3YtM2k5ejNaYi0?oc=5",
+      "source": "Frapp",
       "language": "fr",
       "published": "2026-12-28",
       "verified": false
     },
     {
-      "id": "a40181ddf57b66ffda",
-      "name": "Gagnez un coffret cadeau AFTER-CHRISTMAS - Concours.ch",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQY01PcmlJLUpmbkgtZEhIMXg5U2lHQ2tVU0wyQUFMaXI5dUtUdjF5LWdwUWFNRk5qX2VHd2NIcUduZkxfWWxrQXdNTzF5dWVGZ3dNdWZjUkVEMllRY3hIZjlaMU5WNkdKVE5kUmZwMEpNNHpTR0thUWh1dmN3N2cwQ3Fhcks4bThqRnFHSUpR?oc=5",
-      "source": "Concours.ch",
-      "language": "fr",
+      "id": "0d47bfd351863c23bb",
+      "name": "Zuschauer-Wettbewerb «Ski Alpin Weltcup» Saison 2026/2027 - SRF",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNnItNnB4SGRXaHN1blBpMjlEY3U2QWRlQVhybm8yZWdsY1B3amhLRWlFVllwamtVcjRwTEJKWkpxSk5jZ1o0cGNnZnhwZFJlVDktOWNaMGNIdWtvMnFSRWtXSUtMMF9YcC05ektQV3NKUUdEQmItdklqeG13UzNUQnBybGIwNUktUmJURkx1YWhFYzFKV3V3REs1bHFwVVRGTWZHeWxFSG1PLUlJ?oc=5",
+      "source": "SRF",
+      "language": "de",
       "published": "2026-12-28",
       "verified": false
     },
@@ -125,15 +143,6 @@
       "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNR01ad2VNcWxtRVFicEt0UnIwQm5xWDNjSXQ2WlY1YUYwQUhxNkVZUTNiRGVJb0JPUXFRRkVCMFg4aVY3alQyZXRra041WHVwVU1BN1BSUHlLVjRSRHhVVURtLXBfbHZSaTcyYUNXcEF4T3g3YU5uc3dSYVFSX08tc1JwQUs4MUdQYjNPSm5BQTVOVkxTXzMzdFhsUm5BWnRvdGVoZTAwMFhBdU5PRmZtYWFvelI4b3AxcjhVYmluSmVlOUhsSTdjbDR5SXF3NmljMV9Tel9mVkh1bVg4cUNYaDZUVEd6bUUwaWFsUWFB?oc=5",
       "source": "Concours.ch",
       "language": "fr",
-      "published": "2026-12-24",
-      "verified": false
-    },
-    {
-      "id": "a8bd61589fb80a7e46",
-      "name": "Zu gewinnen: Gutschein vom Panorama-Restaurant Bachtel Kulm - Zürioberland24: News vom Zürcher Oberland",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWTNFZm9lbVdFYy1ubXdQa095YnoyNVp3c3o1VDNUa19fb2NOcnpFTGM2Mk5JQU9SNENqOFVwZlJGcFhBSUVzbkI3UTFBNldWdUU0NkZrWkUzMmZlajFEUFUyaHRGNDh3YThBX3I2R1pNYU5aQzVySnhVeW1NeXZSZk1PekVxMlFoRkNhTWVISDk2M3haMXhmdWllWmcwRFk3SzFJ?oc=5",
-      "source": "Zürioberland24: News vom Zürcher Oberland",
-      "language": "de",
       "published": "2026-12-24",
       "verified": false
     },
@@ -250,15 +259,6 @@
       "name": "Heute zu gewinnen: Gutschein vom Landgasthof Hasenstrick - Zürioberland24: News vom Zürcher Oberland",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWUtwNENwZWFUX21XcGFOdlVqa0NkeHNBbFdKdHlpbnRSeWtLdFdQUnc2Y0czQ1RsVmx5blMyOTFtOHhEQmhULXV3SGttUW1HeWt1b1h3ekVINUV1YktPY0x2WnlMX0hTaXJKY1JkV3NlVFJTQjlqbndpaTRkdTJqWWw0UWZPSWtFOEFHMjRIOXE5bGZPVThRaDV5ZlNWNDg?oc=5",
       "source": "Zürioberland24: News vom Zürcher Oberland",
-      "language": "de",
-      "published": "2026-12-15",
-      "verified": false
-    },
-    {
-      "id": "e7498bdf3233fb3532",
-      "name": "Gewinnen Sie Tickets für einen Chomedy-Abend mit Judith Bach und Les Papillons - Luzerner Zeitung",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQ0w5YXB3dGVzMnA1R1A0X3hsMFZ2N1JvZ01vQVlnMWNINXBXWFJXdEVJYWhNbkgycFRaUGdBX1B1eVpYbWxrSjhLRG1JYzJxLWl5aWZWeVMzRHpqMHRDSXlTRFBBeUVuc0F4cVB3Nl84WlQzUzMzc0NmUGFwNXo2YnV3MEU5cVU?oc=5",
-      "source": "Luzerner Zeitung",
       "language": "de",
       "published": "2026-12-15",
       "verified": false
@@ -408,8 +408,8 @@
       "verified": false
     },
     {
-      "id": "7af923ab365de958d9",
-      "name": "Calendrier de l’Avent One FM, des cadeaux à gagner jusqu’à Noël - www.onefm.ch",
+      "id": "82e2860e7c08de7306",
+      "name": "*TERMINÉ* Calendrier de l’Avent One FM, des cadeaux à gagner jusqu’à Noël - www.onefm.ch",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMmJacHY3U1NodWZmdVZYMG9lRjdHanFkUmNhaTRiZThaZlBQOW9UdGJ2Q3RoU1NTWUpqQ2RkMnVoazFMSFFVRS1xeVZUQnJ3RXI3Y0tCdXlOSXYyT2Q0QmxyU2YtbmdHRVhHUVU2dHBneW53c2loQ2tyenRZVU1zSXdaSE12Sl9tSmtEeTAtR1huZnB4SUE?oc=5",
       "source": "www.onefm.ch",
       "language": "fr",
@@ -462,18 +462,18 @@
       "verified": false
     },
     {
-      "id": "0207d9873b53492616",
-      "name": "Concours Famigros : 3 cartes cadeaux Migros de CHF 1 000 - Avantages Familles",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPV3F4VTd0dFM1VFhZTW83M2puR29TSG9CcmtWdTJ1aFhiWWVvc2I0eDBmR0NaLURvRV9ZbUU0TnltNnJhYWo1aW1yWm15SXBySXhsVGxOaDhaa3BWSWZqMmc3TXZnbUlycTRzUjd4djRSbHFzVnJicS1QeWp2d0p4VXJ5dURPcnNwR1BJRDYwQUVnYUFSdzhB?oc=5",
+      "id": "2709b0dacbe068972f",
+      "name": "Concours Suisse Tourisme : une escapade hivernale pour deux - Avantages Familles",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdmkwWW5uRjdMNzBMckNDcFdpanFVQVQyTWNrdWlDLVhXQzJpVGJ3em1IWXJyTUJiemdLM2tabDhBV3ctTFVrX3JLWnRQalp0TzE2VTB6WTF2Ull2Q3JTQnN1TW9reVZzbW5LbGJzcWIwYWpiYklYTTZjUWVxMHo0X1BVSmJzQUMtdkt3dUFSSnQxYjcwMm5WVExXNFQ?oc=5",
       "source": "Avantages Familles",
       "language": "fr",
       "published": "2026-12-03",
       "verified": false
     },
     {
-      "id": "2709b0dacbe068972f",
-      "name": "Concours Suisse Tourisme : une escapade hivernale pour deux - Avantages Familles",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdmkwWW5uRjdMNzBMckNDcFdpanFVQVQyTWNrdWlDLVhXQzJpVGJ3em1IWXJyTUJiemdLM2tabDhBV3ctTFVrX3JLWnRQalp0TzE2VTB6WTF2Ull2Q3JTQnN1TW9reVZzbW5LbGJzcWIwYWpiYklYTTZjUWVxMHo0X1BVSmJzQUMtdkt3dUFSSnQxYjcwMm5WVExXNFQ?oc=5",
+      "id": "0207d9873b53492616",
+      "name": "Concours Famigros : 3 cartes cadeaux Migros de CHF 1 000 - Avantages Familles",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPV3F4VTd0dFM1VFhZTW83M2puR29TSG9CcmtWdTJ1aFhiWWVvc2I0eDBmR0NaLURvRV9ZbUU0TnltNnJhYWo1aW1yWm15SXBySXhsVGxOaDhaa3BWSWZqMmc3TXZnbUlycTRzUjd4djRSbHFzVnJicS1QeWp2d0p4VXJ5dURPcnNwR1BJRDYwQUVnYUFSdzhB?oc=5",
       "source": "Avantages Familles",
       "language": "fr",
       "published": "2026-12-03",
@@ -511,15 +511,6 @@
       "name": "Concours de Noël - animalia.ch",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE52aXBMVzc2S1JKXzNvMWpKUmhfLUw0Q1ZPbEFlY0hGaG1JNWlYaDZadHpya2ZZNlp0bEJ1OUJKUy03R2R1T3VXMFlJZWpkbjBRaTQtMHFhYzI?oc=5",
       "source": "animalia.ch",
-      "language": "fr",
-      "published": "2026-12-02",
-      "verified": false
-    },
-    {
-      "id": "dd54a3b164c3ab08fe",
-      "name": "Concours annuel Fondation Pierre Gianadda - Loisirs.ch",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBleFFwTXFHX21CVTdtM1h6RTlzc3VwdHhMNDZiZS0tdVhKelpVTnV2cnhBZzNJcnBiaFJMRzRBcmdoV00yc3pxZlhvZkVPQ2VLMFJqSloxNGM0YmJtTVRJbk91N1ZiSmVHVVE?oc=5",
-      "source": "Loisirs.ch",
       "language": "fr",
       "published": "2026-12-02",
       "verified": false
@@ -612,60 +603,6 @@
       "source": "Schaffhausen24",
       "language": "de",
       "published": "2026-12-01",
-      "verified": false
-    },
-    {
-      "id": "f27d13d125fa8ec21a",
-      "name": "Le grand concours de Noël : 24 cadeaux à gagner ! - Terre&Nature",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQl9idHpFMDFZeU1DaXdfWTI1ZDNzWTJ0OFRFRjU2el9yLWd6X3Z4by12b1JHZF9BU0tXazdXenFTb2RlRGUxSUlIZ3ByVFA0RnNUVzl6SzJjTHZqUHVwLUZaUUlQbkY2Rm5mcUdfNFE0Q3pYdkVwVV9MVGxmRlAyNWd0amU5VzVwLXc?oc=5",
-      "source": "Terre&Nature",
-      "language": "fr",
-      "published": "2026-11-30",
-      "verified": false
-    },
-    {
-      "id": "3036a90fa0c5e23ca0",
-      "name": "Concours: jeux vidéo et places de match à gagner pour Noël - Tribune de Genève",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPb0dyYThvbHdFaDk5MUxjVk5oSnlDOEZCTWVqZWU5WVhWRkhHYjFhcXVFWk4yT1VRSXhsc2YyZEV5NURFYUFrWU5ESEEyZnhXVDVqNUdka0h1OU1sRFdOMFJPNlpEYVMtWjl4LVZJVm1Gbkx4QmlWS2l6aUpCaXFhLTlmLTJNeVhRR2NHUVN5SzRHM00?oc=5",
-      "source": "Tribune de Genève",
-      "language": "fr",
-      "published": "2026-11-30",
-      "verified": false
-    },
-    {
-      "id": "4df6af4244e8a52332",
-      "name": "*TERMINÉ* Gagnez votre marmite de l’Escalade La Bonbonnière avec Radio Lac! - Radio Lac",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOLUdiWkNYbmxUbDZuUlV2ZnI1ZjVGamZIbHRMRTdDcENwMjRxUmRuOXcxR3NDeDNaSWJQYTdpNUpVTW1JdVRyU3NFWFIwb0VBT2drajNxMjBDSEVNZU14R2pFTndFbU0tckZXMkEyektvMmNSZWhjQnEyaFdYX0g2SW1qLTNRbW5zVnpNRS1GZTFLbFAwZmkwNWlxWklrb3h6LWN1TjIwbkRBZw?oc=5",
-      "source": "Radio Lac",
-      "language": "fr",
-      "published": "2026-11-30",
-      "verified": false
-    },
-    {
-      "id": "4f0130832c9970e68b",
-      "name": "«Mit diesem Erfolg haben wir nicht gerechnet»: Zürcher Geigenbauer gewinnen in Cleveland zweimal Doppelgold - 20 Minuten",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObTdiMUVkVlljMGJid0FBUi02UDRDVkVhOEo5NjBVNVZ5MEQ1UDFpYm5KZ2pBWGEyeVhqNFhqa1hMWlY0SUdMT0JNWHhhQlJBN1hnaVRmTXJ0Qjh1VFFKaGxnUS1GRi1TeXhLVUt3Tk1iQi11TEVIVmt6Tkc4dHNZRU1kdUhCSlJ4NzNiOGJ5dC1FRmU0WkdIak1DWmNGd2thTUhDUnhQT1lIUTQ?oc=5",
-      "source": "20 Minuten",
-      "language": "de",
-      "published": "2026-11-30",
-      "verified": false
-    },
-    {
-      "id": "b8fa0881fe270a7671",
-      "name": "Zürich: Junge Musiktalente gewinnen den MKZ Förderpreis Klassik - Nau.ch",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNenRvYWpkREk0SzViS3B6NU1UcG9JRndzZ3hZamRjN1dhS3BWWHp1VDU1dk15YWlIUTV6dllaR25oTmxIcGQzYWZGQXFkSXdxRC1pRUx2TFVlVHpoOVlfaUxhV2RlYmRxeVVpYzF3MXl4X0FSaG5pMDdqTjU4WWZNMHZxWC1Ua0xuZ0thYlNneUFjdnNqbDVkU1ZwemxDSGVDbGZn?oc=5",
-      "source": "Nau.ch",
-      "language": "de",
-      "published": "2026-11-30",
-      "verified": false
-    },
-    {
-      "id": "97f6b20c22ac5d9a8c",
-      "name": "J Gewinnspiel - Jetzt VIP-Party-Tickets für die Stadtgeflüster-Party im Kursaal gewinnen - Plattform J",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBoR1lxNm5sZmNGOGw4dUY4eDNhVVJJbGduZWFPbEFReEJiMXN4Z2o2SGw0aUc1ZkpmWFNnYVIya1NON3dKQVpGODRHaFM1UXhWeDJB?oc=5",
-      "source": "Plattform J",
-      "language": "de",
-      "published": "2026-11-30",
       "verified": false
     },
     {
