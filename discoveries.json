@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T18:53:34+00:00",
+  "updated": "2026-12-30T00:45:00+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
     {
@@ -7,6 +7,15 @@
       "name": "Gagnez un voyage pour deux vers la destination de vos rêves ! ... - Radio LFM",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPM29ucGQ5TGRNaWhWU1ZwTWh3NzhpeGE3ZktTbXprVjRNTDFlMHpTY2ROdmJ1TUpVUFFONFBOR1E3Rmx6NmwtX0lwNEdyMVQ1X2Rwdi1sajlfd0Y0ZkszZEEtZV9YYzYxT3VocVo1UGNwMm1Rak5YRnd3eHVobGgzak5oc0QzT0dEZWo2Rmw3M2R2Zw?oc=5",
       "source": "Radio LFM",
+      "language": "fr",
+      "published": "2026-12-29",
+      "verified": false
+    },
+    {
+      "id": "bedc8927c4afaffa50",
+      "name": "Gregor Deschwanden est parfaitement entré dans la Tournée des 4 Tremplins. Le Lucernois a pris la 4e place du concours d'Oberstdorf, survolé par le Norvégien Marius Lindvik - rts.c",
+      "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxOX3QwMmlwSVdjYkhmdzhVNGdmdm1zX1M1ek41Ul9Ma3BRa05QN3g2Q3ZuOEZaMlFQb0tmQUZTajN1SFhlaXJ5cUJvVnc0YmEwYU5oekZmNDF4eG1MY3RRUmZnZV9ULUFULURyUkk3c1ZxcDgyU0pSNmpEcVdIVkI2UWxiLVdiTlNaN0hMVWFNZ3VFVUl5Zm9fN0RYVE1LT29kaHFJeTlpRGh5eDRHSHU5SEFMME1PWGNiUllQbUE0RlRZaTBERHByZkJyaUR0a1Y1U3liaGllZ1ljT001Vkd2b2NqcjZ5VFNWR01ocFFuTl9TNjVDcGppSEJHaUpNQ3RWVUQwY2U3UDI4UEhtNmRUZnJHbGVZNXFleER2SjlyeGdGSEc5ZVBCTG1aci1Eb2VCc0gxdGtrWDdiZ09hQjFPVkx0T0s5QjFILXc?oc=5",
+      "source": "rts.ch",
       "language": "fr",
       "published": "2026-12-29",
       "verified": false
@@ -48,12 +57,12 @@
       "verified": false
     },
     {
-      "id": "a555c7b32583b7692f",
-      "name": "GRAND JEU DODO : gagnez une carte cadeau de 500€ DODO - TF1+",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNWw5cHNjODFla1BQMUQ3WTNuYkhUa0pZWTlTTlFTM1FObFJKU2k1WTBTdXhLbjdScDItUkcwWWp0RU5kMm9SaFRlbkV1eDdsYTZWamRTN05OVXFKbjFLR19ON3lsRlUyU3BsSEhET2tud3RJMy1UNC1Ha29YRWdXa3pTLWlLOG9QcFVMc3V1Z3pYb3drclNTT0xWaGVQZEFOMnh3ZWZTVS0taEdwZjNid2JaU042UFZPRGg4US1wTDBBQQ?oc=5",
-      "source": "TF1+",
-      "language": "fr",
-      "published": "2026-12-24",
+      "id": "d59572b51fb1817bc6",
+      "name": "Mitmachen und gewinnen – das «Schaffhausen24»-Kreuzworträtsel - Schaffhausen24",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSHJIUW03eHhHaWMxRWMzNk1nNmY4TFFBUkhIZEljRnVHRk5VYkFuSXZmbF9uTG9qNEtNWkVydkRzemtScWtTdVJkcmEyNFhHdXNKWGtOajZIVDl2S2RoY2FVWi05SlZYZHBycm1lZ1Roei02ZGN0bXZsYVpuanpVMXJuMkp3NmtHcGxuMVBPNXlhNERVTTl2aFdOeE9vZHNhdC1zTVlpUQ?oc=5",
+      "source": "Schaffhausen24",
+      "language": "de",
+      "published": "2026-12-25",
       "verified": false
     },
     {
@@ -156,48 +165,12 @@
       "verified": false
     },
     {
-      "id": "e122aa35b23ebe0461",
-      "name": "Adventswettbewerb – 4. Advent - BauernZeitung",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1rWDV3am5vRE5HcTBIZ1J5UDc1SnFlTGU5aGZDNk15dm43anB1UmoyclRadkJFSkpuSlNlX1RHWmh5TW1GTGl0a01wMlpQbFpsdVJWdmRQMDhTdENnWkhYQnhERlZYam5nQWxZWTJBVGd5dS1vSnE3Rl9uVXIydw?oc=5",
-      "source": "BauernZeitung",
-      "language": "de",
-      "published": "2026-12-19",
-      "verified": false
-    },
-    {
-      "id": "aabfb8405613548517",
-      "name": "Decathlon dévoile une carte cadeau en fonte de cinq kilos, l'enseigne lance un jeu-concours inédit pour Noël à destination de ses clients - ladepeche.fr",
-      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxPT1NhdEdweVNjWTJ3QzA4LUxkSWw3QW9mWm8yYlNTbjZNa3o4bENpdVZ3aFNIS1VtM3YxbGVjNU1rTHQ4anIzTXlhZEZsUHZfSlFOLXl0dEZXNi1ENWloaEJ0bEdqbzNDNGIxV0JQYzJFUWdrVTV4Q3UxbWEwcWxxSUdEb0Z6bXUwYmVhRTJPRlY4QXRNLUhtN2U5WndsUHVJMUl1SUNWMWpqN0hXUHZZamFPMjlYQ2NGdk9ueDB5WFRpQXFSak8tblR2MEtqbmlMRTFESkJ1V3UyZk54M3FkajdueEdyQmlMZXhhQWgxd0dReHV4ZkEtS0YzTklJemdKeHhJMnh4UzB6SkViRnIzWkoyamJUOFd5LXRPLXJR?oc=5",
-      "source": "ladepeche.fr",
-      "language": "fr",
-      "published": "2026-12-18",
-      "verified": false
-    },
-    {
-      "id": "77eb0b06e7ec58046e",
-      "name": "Fondation Pierre Gianadda 2 places à gagner - Concours.ch",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdnEtV3pLOEotbVhsQko3RnBEcVM0SmdDVTFNUE9qak1nSWNDZXBscFk2MHJGTzU1N0gxTTlYMUp5WDFpbzFCNVA2VXIzR1JJVng3ZjJyOEFMTVpvelU5UWM1aHpRZ1hLelMyem9ndncwN2tNNGJlcFFhSXJaU1o5MlNvU0lvSDFaWlNRQzduVUFPc0ItTUVDWVpDSURzaUc4dGx2b19vQXNucEcxeE51Vw?oc=5",
-      "source": "Concours.ch",
-      "language": "fr",
-      "published": "2026-12-18",
-      "verified": false
-    },
-    {
       "id": "28e3a5a52da01f3cbb",
       "name": "Zürcher Geigenbauer gewinnen international Gold - SRF",
       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPWUZTQjJ2M1RxNEN2U0RsYzZEb1NRaUhIUjFzdFVkUTZ1c1dXQXVzclhyaS1HQXJOUE1PajdwaDZxQ1lZLU5rU1E2bUtOcGVqSXRtalNqUlozX3J6LU53NnZlSl95XzhfUTNzRFljUFdUSkxmaEpybkwyOTQ5dktTYktSY0VjR1lXdzNUajdCa0VXdE5vSXFjZEE0cXVoa2xVTE10X09VVXNjVHdCQ3lubFN5QXdoY3VmNjVHcjV4OTdDMXJCQUJnOXk0ekVfUmMwVVJqVld4OHRaUnltdmNxcTFJMTNzdEE?oc=5",
       "source": "SRF",
       "language": "de",
       "published": "2026-12-18",
-      "verified": false
-    },
-    {
-      "id": "0c6bdc7e94b7a28326",
-      "name": "Töff Awards 2027 – mitmachen und gewinnen! - moto.ch",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE85dTdzLURUTkFhR2ttelp6WVh2WGNXQkNnYzdJdkRqbTEyTi14U1FDZ21DVVB0R0lxaEVQYVo4UjBJaTA1RlE?oc=5",
-      "source": "moto.ch",
-      "language": "de",
-      "published": "2026-12-17",
       "verified": false
     },
     {
@@ -336,6 +309,15 @@
       "verified": false
     },
     {
+      "id": "f5f915ba51900f2a1a",
+      "name": "Klassiker im Joggeli: Gewinnen Sie zwei Tickets für FCB gegen FCZ - Basler Zeitung",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbDIzNU5oeWVjQmtXRjhXRjdkM3YwU1NrTm9RQmRNNGxlYXh6dll2VEV2WHZsMGdxUS15akJLVFF1TjFPbHpEU0ZORGhPTWlKY1NncXEwVUpLY2pPdEx2LUgzSDVmNUkwUm9LQjBCTVBLQ181c01LYmIwWU9ENFNybDhtT0Jrc094NGd6dnNYdmNfamVqMzZoOGxZQnBmejF6?oc=5",
+      "source": "Basler Zeitung",
+      "language": "de",
+      "published": "2026-12-08",
+      "verified": false
+    },
+    {
       "id": "ae8fe07a0c108a7b9e",
       "name": "Concorso di Natale Famigros - migros.ch",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8yRXhJUWxPSGlwSkdPUnRURjBqMWI0Z1VNTjFPOGdVV1QyQmJObXRfN1ZpOWlnaEJ3eXBaVDBYeW1jZGVCR054SWt4VjU1NG1xd0o1MzNHeE1fNVhyN3dCNXBzbkJmZE9HdTNQTWFwWkd4dw?oc=5",
@@ -399,30 +381,12 @@
       "verified": false
     },
     {
-      "id": "a0ef24089b9f3b2e12",
-      "name": "*TERMINÉ* Le Servette Chênois Féminin face au Paris FC deux places à gagner! - Radio Lac",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbHotSmdnOXlMWlNvLTQtVnREUHZYZlhkVVFvdU5hSk9pOFN6Uy1uMnpfWlNCZHRvdnNDX3B3cFpLTXZlSWJZX1F6cXd5QTF6Q3AwMnBpaVA0Q2lvbmJIQzlFQzRJNEwwXzd0Z2I0SmZYWkswRm9IZTV2bm84UFZCODVyTE5YNE9CdVhMZklwZTRTZUhWMXFHVXRDTUJhTkg1LVVlRnlZeVowaDlU?oc=5",
-      "source": "Radio Lac",
-      "language": "fr",
-      "published": "2026-12-05",
-      "verified": false
-    },
-    {
       "id": "28610c3d15f4dd4a5f",
       "name": "Heute zu gewinnen: Restaurant-Gutschein - Zürioberland24: News vom Zürcher Oberland",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPd3BPRnVpemNkUkh5b0NzSlRueHRveEszaVlwRTEzUVJ3ZzFLWGhNRGtHWnZvaUlMaXBTLV95T0pqazlBWE1WeDRHMmxqaUFDeVA2dE11UDZrZHBRSm53ejFDTTVPMXlXOHgySS1FVFVJdGRkOFdMTFJZT3VVNUJWS3RhT1hXWU91?oc=5",
       "source": "Zürioberland24: News vom Zürcher Oberland",
       "language": "de",
       "published": "2026-12-05",
-      "verified": false
-    },
-    {
-      "id": "8fad9519941100ddb4",
-      "name": "Concours: \"Week-ends de rêve à Genève - des étoiles plein les yeux\" - ge.ch",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVXJxWmdMR2s1LVRFWlNuazk4Nm84eWRqN1Y4MHp4dVlQek9QWHRMUXA2SnZzR2ZYa0MxMGs5QW14dEx5a0hFa01LdnMzS1M3TUxnRFhmVnA4RWZVS2w1NU41TTJkVF9ITU9nNk9CZ2lzSFdraWduV093bjdMeGZsTEJB?oc=5",
-      "source": "ge.ch",
-      "language": "fr",
-      "published": "2026-12-04",
       "verified": false
     },
     {
