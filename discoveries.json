@@ -1,12 +1,21 @@
 {
-  "updated": "2026-12-31T11:05:46+00:00",
+  "updated": "2026-12-31T18:50:08+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
     {
-      "id": "1ccbfa6ecc1bb1db51",
-      "name": "Jeu-concours L'Équipe : deux places pour le NBA Paris Game présenté par Tissot à gagner ce jeudi - L'Équipe",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQQVhINTAxYk9pTTZKRjQxdTZVWXU2WEJQenVOcjhMWmpxWXhJb21Eelc1amhVcXpYRlEwV1RnVXFCTlU0allaMUhuQTF5anNhVGhCUVpGLTR0cmc4RkpqVG9zY3Z2ekpVM2hoM05fYVlLMVVmWmY2R0p2eHR0RUpwOVpRODduOURUNXY4aFluSjEwbi12bWh2UmhsWVUwMjdoTU5tZXhLT2xvazJnOWZhRm9oY3Fyd1FXN3BOdi0zRExTa0l0VWtLUXFJZEZBSzNqLWhVVzMyREFzb1U3NXFZYWR3?oc=5",
-      "source": "L'Équipe",
+      "id": "01e605fb63c251f331",
+      "name": "Le quintette suisse a réussi à se qualifier pour le concours du nouvel-An à Garmisch - rts.ch",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOUHcyczdQTUtNc1RxNk1tS0NjUThmSlFaMnQxejh4NjR6eWNZYW1zVE9HOENkOFJxSHNBdkFpNXd4MHNHRXBDZU9FMzNnZk13dW1DbFptdXlrMjd2aEx3M01HaGNoVkpxQ3FCZzhRV21scnloR1JCazc0TG00Q2l5d0F5cDZ0ZnI1Zzk4RWZUS0hrLTMwWVhhcGN1VmV2VW1CNnY0Wno4VWVMemZ2UTNFUFZMUUhmWmt1Nnl3OTFja2EtNy04b21oS0lkb0Y0OUtWempOX1l6SQ?oc=5",
+      "source": "rts.ch",
+      "language": "fr",
+      "published": "2026-12-31",
+      "verified": false
+    },
+    {
+      "id": "dda8246cf0df039d03",
+      "name": "Carton plein pour les Suisses lors de la Tournée des 4 Tremplins masculine. Les cinq Helvètes en lice se sont qualifiés pour le concours principal à Oberstdorf - rts.ch",
+      "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPUUdBTGtidWd3TUJCOVJyaEJ3TS0xUEJXV1EzTG5RbjBXWmdWUWJSWHJhYWFNVzBhRGhTcEVTdG9fMXFsZ3hTWFIzTGxrNVJUQW5sNGNkWVEzdmwtcDM4QjJjSHMwb3FJVUUwaS15QVNDZFNGM3E0WkFDRnkzUElrWUwtQ3hGM3BTc1VxUTlXRERud0hHX2xYUVk3ODcteFlLSVVsY1BkbHh2aDdGXzd6TGdHbmZYQzNEWkdqRVRpV2xpUXhHcGxxX3pfcnYzRk9wTWJlR1lZUUZQU09LdEpkNnYzU21ZOVlHc09uc2lqUXZBcEVIZDVxbll4S2IzUkpoN1lWemNJQkFYSXdQeDMxaGZXcDYxdFk3ZzROVlZQQXJzTmZuZGNoQ3huM2FjbnI1QjZxOVowdl9IQQ?oc=5",
+      "source": "rts.ch",
       "language": "fr",
       "published": "2026-12-31",
       "verified": false
@@ -48,17 +57,8 @@
       "verified": false
     },
     {
-      "id": "dda8246cf0df039d03",
-      "name": "Carton plein pour les Suisses lors de la Tournée des 4 Tremplins masculine. Les cinq Helvètes en lice se sont qualifiés pour le concours principal à Oberstdorf - rts.ch",
-      "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPUUdBTGtidWd3TUJCOVJyaEJ3TS0xUEJXV1EzTG5RbjBXWmdWUWJSWHJhYWFNVzBhRGhTcEVTdG9fMXFsZ3hTWFIzTGxrNVJUQW5sNGNkWVEzdmwtcDM4QjJjSHMwb3FJVUUwaS15QVNDZFNGM3E0WkFDRnkzUElrWUwtQ3hGM3BTc1VxUTlXRERud0hHX2xYUVk3ODcteFlLSVVsY1BkbHh2aDdGXzd6TGdHbmZYQzNEWkdqRVRpV2xpUXhHcGxxX3pfcnYzRk9wTWJlR1lZUUZQU09LdEpkNnYzU21ZOVlHc09uc2lqUXZBcEVIZDVxbll4S2IzUkpoN1lWemNJQkFYSXdQeDMxaGZXcDYxdFk3ZzROVlZQQXJzTmZuZGNoQ3huM2FjbnI1QjZxOVowdl9IQQ?oc=5",
-      "source": "rts.ch",
-      "language": "fr",
-      "published": "2026-12-30",
-      "verified": false
-    },
-    {
-      "id": "87113207e26f6b8e59",
-      "name": "Gagnez un cadeau surprise BCJ - Concours.ch",
+      "id": "6b9584a424f458d5b6",
+      "name": "Concours BCJ - Gagnez un cadeau surprise BCJ - Concours.ch",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5tVDFHU1ZCY2w5b192bWUwWHBIWGU1T3ZNejNRVE5kS0hpSVpRbV85MFAyT1A1RUJQUU9Eb25XcHBYMmlGV0JBdjhBVWQtaTBqWkFveTVBVTd3T3hzWW5kRXdiUTVWcDJiTEpneGRJNzF2Zw?oc=5",
       "source": "Concours.ch",
       "language": "fr",
@@ -84,12 +84,12 @@
       "verified": false
     },
     {
-      "id": "bedc8927c4afaffa50",
-      "name": "Gregor Deschwanden est parfaitement entré dans la Tournée des 4 Tremplins. Le Lucernois a pris la 4e place du concours d'Oberstdorf, survolé par le Norvégien Marius Lindvik - rts.c",
-      "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxOX3QwMmlwSVdjYkhmdzhVNGdmdm1zX1M1ek41Ul9Ma3BRa05QN3g2Q3ZuOEZaMlFQb0tmQUZTajN1SFhlaXJ5cUJvVnc0YmEwYU5oekZmNDF4eG1MY3RRUmZnZV9ULUFULURyUkk3c1ZxcDgyU0pSNmpEcVdIVkI2UWxiLVdiTlNaN0hMVWFNZ3VFVUl5Zm9fN0RYVE1LT29kaHFJeTlpRGh5eDRHSHU5SEFMME1PWGNiUllQbUE0RlRZaTBERHByZkJyaUR0a1Y1U3liaGllZ1ljT001Vkd2b2NqcjZ5VFNWR01ocFFuTl9TNjVDcGppSEJHaUpNQ3RWVUQwY2U3UDI4UEhtNmRUZnJHbGVZNXFleER2SjlyeGdGSEc5ZVBCTG1aci1Eb2VCc0gxdGtrWDdiZ09hQjFPVkx0T0s5QjFILXc?oc=5",
-      "source": "rts.ch",
+      "id": "cb02552630d2c61896",
+      "name": "Jeu-concours L'Équipe : le puzzle de la Une de L'Équipe et des goodies Ballon d'Or à gagner ce jeudi - L'Équipe",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNRUxCRExBWnJkLXVreE5USHR6cnVjY29BM05rYXE2N0pQNGIxZklSa2hNQW03bjhoNE5UM3NOaHBBaXFaYVJCOW5KN19JaktiYXRvNnVUTVlhRWRMeHY3SF9UQXRWX05aTkFmNUhETEJnRTUzV0lkT2UzNHphWXJmTklGUTJobmozbEFLTG9US0o1bkRDc0t5b2tlNm1aRHhMd1JYb2E3YkZGcU1Rb0NRSzlpQ1cyVEU2WmtFT0ZzcFAyWDVWZFZUVXBjdTU1Q1NQOGpZRmpZZHZ6WGhobld2M3c0TXdPRUczM2RKN055dHRKamVPS1AtcDZtZnNDc01lSl9QUnA2QkQzbzNDY1k0?oc=5",
+      "source": "L'Équipe",
       "language": "fr",
-      "published": "2026-12-29",
+      "published": "2026-12-28",
       "verified": false
     },
     {
@@ -144,15 +144,6 @@
       "source": "TF1+",
       "language": "fr",
       "published": "2026-12-24",
-      "verified": false
-    },
-    {
-      "id": "c6c5fb65e6a143304b",
-      "name": "Bons d'achat supermarché à gagner : CHF 1'500. - win4win.ch",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB3VjRmWV9ac0J3amRjX0g2ZlZwSnlTaUliQnUzT2M3UEZYR08zR0JJcFliUkZvUEt3Z3NvMGdNZzBhTl84NzZPWlVac0piZDkyZkZfSE96dnpTRkpyMERhaHBKeVVtUQ?oc=5",
-      "source": "win4win.ch",
-      "language": "fr",
-      "published": "2026-12-23",
       "verified": false
     },
     {
@@ -219,6 +210,15 @@
       "verified": false
     },
     {
+      "id": "bf684a8d46fab9a868",
+      "name": "Schweizer IPO-Markt könnte 2027 an Schwung gewinnen | Künstliche Intelligenz | Dossiers | Services - investrends.ch",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQeDF2clJXTzgzdGZjOTEwOUw0RnYyVktwdGt0a1hrOWJiNnA5bS10LVZyUUw2MnQyYThBQmJmazhLdzI1SlRjNUdPa2xsRFpHMllHZlJyeXhEbkR5Q2ZJWTZUYkc4X0ZJSG1XU3p5QlVFeklrM3NqdVpveThJRFFnVjh3RWI0NHFJU1pwM2RzQm1ueVBuM0FmYlVEVUMxNklVWTdlZ2Zn?oc=5",
+      "source": "investrends.ch",
+      "language": "de",
+      "published": "2026-12-15",
+      "verified": false
+    },
+    {
       "id": "a96fedf90a158e890a",
       "name": "Concours Let’s Go – 3 abonnements d’un mois à gagner - malleylumieres.ch",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObGNWUm5KZDg4dnpfaTZ3RXJnMnNaajdZNUhzSkJSN0hyUDRpTldqUUtuXzVnX1JSQ0JUUDg3VTRrZlh4VXhDNUZVTnRPelBpdFRFMmZGSVdkeUwzN3lhNE9fRHV6M3BqcXRfeXk3azZsZVllQmN0SUliRi1OdzV1WmFlaE1XTWozbEtsWTVfb1gxR0t1WjFRNlRB?oc=5",
@@ -228,11 +228,11 @@
       "verified": false
     },
     {
-      "id": "926d58b0394f3bb806",
-      "name": "Concours: Gagnez l'un des 10 iPhone et recevez-le avant Noël - Blick",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPb3hsSXVvM25iTWljanllQTBoenNNWjdUOGp6NFFXcERqak41X21RT2hmNDgwc3pOUldyWlc5ekRtTFlIUWliU1lKWVR6Q203UVdpb0tULUVtbUViMVJBZ0g1LWxfanUzSVFCenFNaFR6S2NMZ2lRdWFMMHNXQXY3VDd6eVdsX0FKaVZjT3dYMHQ?oc=5",
-      "source": "Blick",
-      "language": "fr",
+      "id": "03fd5061a6c24416d9",
+      "name": "CHI Basel 2027 – Mitmachen und gewinnen! - Swiss Equestrian",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8zTEhpQ1BPRTZpU19oSks0M0E1VzVVWm5wTDZVQ3RqZ205dXlySjhlZ203TjNUaGd5UjlhM054MTZfSGRrNV9GcFZibmpQbFZxSTRDWHlTeDlmd3ZCWnRrZDhkbU9ra1dtem9XOHJJdDRURTQ?oc=5",
+      "source": "Swiss Equestrian",
+      "language": "de",
       "published": "2026-12-14",
       "verified": false
     },
@@ -273,15 +273,6 @@
       "verified": false
     },
     {
-      "id": "a29ce5f2894e19b848",
-      "name": "EVZ vs. Genève-Servette HC: Stehplatz-Tickets zu gewinnen - Urner Zeitung",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUWNBWmZpcnZsTDctVEtKRDZiTFlSSjJKWW9EbkdUYnExSkFqUnZtSmtDcmVhSGVKNC1FWS1qNTN4c3IwY0FObFRRVE43MkVxLVNmSFRzbDQyYUswQWZBT1NRQkNWSExFY0trclpfUXRxWFRKdjBtQ1Y4X05WeXFjdjZ1d0lhYmxja0tUUms1clg3TS1qbURmSEV4ei1jLW1LeVR3QVE3dXRqYjVQbXgtNkV3?oc=5",
-      "source": "Urner Zeitung",
-      "language": "de",
-      "published": "2026-12-11",
-      "verified": false
-    },
-    {
       "id": "9a434dd01786aca21b",
       "name": "Schweden gewinnt weiter, während Dahlqvist und Svahn den Teamsprint von Davos gewinnen - ProXCskiing",
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOcVV6UzlZYVA0SU42c3A0RWZmcDJZc2VnMjZrUTBEcFFiVUotbkxtd1pzMDRoRFNid25nWUQzY3RCamFSei1ZVUotU1k3SDJHZk40M2Jlc0l1dGJvSnVJR19oVVBFZzhRYjJWWXBnTFhydDI1VkFhdWptZERWc1VGTzNoUjFQMVVJMjlDMEhfMG8wNmhEcFFnZ0VjeTRHdFdqaUMwX3dyMFJEa1NWN0tNX0ZqYWhZLURpTnZKX043VlRUN2pwMVFLQTRZR2JxQjNBVWc?oc=5",
@@ -297,15 +288,6 @@
       "source": "Falstaff",
       "language": "de",
       "published": "2026-12-11",
-      "verified": false
-    },
-    {
-      "id": "5b5f85be5de8f709e2",
-      "name": "Heute zu gewinnen: 2 Bücher «Berufsalltag eines erfolgreichen Hauswarts» - Zürioberland24: News vom Zürcher Oberland",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcDZxLVFSdDl3dTZiTURCR0NoMXk4RGtEUk1iVGd4TVNkZzEwQU5jM2NYajlmdE85djgyMk5nX2Z2b1ViVW5YMVp6NVRIUVdfSWpKMU9tN0ZjRF9MQjh2LVFYcXZTOGtYZDM2RmhqTkJSbDBKb045RzRQT1c2MTloX3E5WExzU0pjRXJKYmFZZ1VZNUVrREVQenNNUjBEcVZ3LVNLNThpOE03RDZNRUVMcEZkMA?oc=5",
-      "source": "Zürioberland24: News vom Zürcher Oberland",
-      "language": "de",
-      "published": "2026-12-09",
       "verified": false
     },
     {
@@ -402,15 +384,6 @@
       "id": "2709b0dacbe068972f",
       "name": "Concours Suisse Tourisme : une escapade hivernale pour deux - Avantages Familles",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdmkwWW5uRjdMNzBMckNDcFdpanFVQVQyTWNrdWlDLVhXQzJpVGJ3em1IWXJyTUJiemdLM2tabDhBV3ctTFVrX3JLWnRQalp0TzE2VTB6WTF2Ull2Q3JTQnN1TW9reVZzbW5LbGJzcWIwYWpiYklYTTZjUWVxMHo0X1BVSmJzQUMtdkt3dUFSSnQxYjcwMm5WVExXNFQ?oc=5",
-      "source": "Avantages Familles",
-      "language": "fr",
-      "published": "2026-12-03",
-      "verified": false
-    },
-    {
-      "id": "0207d9873b53492616",
-      "name": "Concours Famigros : 3 cartes cadeaux Migros de CHF 1 000 - Avantages Familles",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPV3F4VTd0dFM1VFhZTW83M2puR29TSG9CcmtWdTJ1aFhiWWVvc2I0eDBmR0NaLURvRV9ZbUU0TnltNnJhYWo1aW1yWm15SXBySXhsVGxOaDhaa3BWSWZqMmc3TXZnbUlycTRzUjd4djRSbHFzVnJicS1QeWp2d0p4VXJ5dURPcnNwR1BJRDYwQUVnYUFSdzhB?oc=5",
       "source": "Avantages Familles",
       "language": "fr",
       "published": "2026-12-03",
