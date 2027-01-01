@@ -1,7 +1,16 @@
 {
-  "updated": "2026-12-31T18:50:08+00:00",
+  "updated": "2027-01-01T00:44:04+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
+    {
+      "id": "1ccbfa6ecc1bb1db51",
+      "name": "Jeu-concours L'Équipe : deux places pour le NBA Paris Game présenté par Tissot à gagner ce jeudi - L'Équipe",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQQVhINTAxYk9pTTZKRjQxdTZVWXU2WEJQenVOcjhMWmpxWXhJb21Eelc1amhVcXpYRlEwV1RnVXFCTlU0allaMUhuQTF5anNhVGhCUVpGLTR0cmc4RkpqVG9zY3Z2ekpVM2hoM05fYVlLMVVmWmY2R0p2eHR0RUpwOVpRODduOURUNXY4aFluSjEwbi12bWh2UmhsWVUwMjdoTU5tZXhLT2xvazJnOWZhRm9oY3Fyd1FXN3BOdi0zRExTa0l0VWtLUXFJZEZBSzNqLWhVVzMyREFzb1U3NXFZYWR3?oc=5",
+      "source": "L'Équipe",
+      "language": "fr",
+      "published": "2026-12-31",
+      "verified": false
+    },
     {
       "id": "01e605fb63c251f331",
       "name": "Le quintette suisse a réussi à se qualifier pour le concours du nouvel-An à Garmisch - rts.ch",
@@ -147,6 +156,24 @@
       "verified": false
     },
     {
+      "id": "08bd54e47d56875e5c",
+      "name": "Des cartes cadeaux Migros à gagner | Famigros • Migros Online - migros.ch",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQb2xkNzF5X2ZiNmJHOV9oOGZjRXlWZHYxcHB4bmdpUVFEeGZRbTNiUExRYURuLXN6WElDSmI1UDZ3ZXZKUlZmWEVjak40Q1BPOHdpbnliRDZiaGF2bzEwTnlXLVVmYjA1VUhDY3U2VnZWalhwSUdxRTNnblJUNF9aaGY3ZUxQN09SVjFzSmZvME1yQQ?oc=5",
+      "source": "migros.ch",
+      "language": "fr",
+      "published": "2026-12-24",
+      "verified": false
+    },
+    {
+      "id": "c6c5fb65e6a143304b",
+      "name": "Bons d'achat supermarché à gagner : CHF 1'500. - win4win.ch",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB3VjRmWV9ac0J3amRjX0g2ZlZwSnlTaUliQnUzT2M3UEZYR08zR0JJcFliUkZvUEt3Z3NvMGdNZzBhTl84NzZPWlVac0piZDkyZkZfSE96dnpTRkpyMERhaHBKeVVtUQ?oc=5",
+      "source": "win4win.ch",
+      "language": "fr",
+      "published": "2026-12-23",
+      "verified": false
+    },
+    {
       "id": "36f86a85131fc4656e",
       "name": "Concours & Shopping - carteb.ch",
       "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE16Sk0xak5mdjcweWN2ZVEwMVlFbWpJeU5Kdkd5enVfODRlZ1NzaFUyWUFkRFo3RzFCVEZjOWZHZjdpWXhI?oc=5",
@@ -165,10 +192,10 @@
       "verified": false
     },
     {
-      "id": "664a85aab6a2bf8145",
-      "name": "Gewinnen Sie Tickets für das Heimspiel des EHC Olten gegen den HC Thurgau - Aargauer Zeitung",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPMWd0blB6SHB1Q3VibVRZdXpxbUN3RW5NYXRfYUxveXpWak5CQjZYTHFpOHNjcXh5blNrcmJmNHlyRi00Si1TeUxOcV9tTU9WbmZZV2NQSlFEZHZnZE1MR3FYdkJFR1ZKeWhoc0QzMUhPM3ZKTkNvNGpXODVNQnRsRjI1Z3BSS1ZvMGQyZlhGeGhFS2IwTk1VRXFQQkpfdHBIMTU4RjktTTQ5ejlsM1o2S29JaktvNFZGVnA0SjYtXzZxVDRfYXZOV0h3VjJKQ2VhM1E?oc=5",
-      "source": "Aargauer Zeitung",
+      "id": "3794befa301643e1d7",
+      "name": "Gewinnen Sie Tickets für das Heimspiel des EHC Olten gegen den HC Thurgau - Luzerner Zeitung",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRE1oSnZPbWNQMmZyX2Y2SjRtX3VFeWR1cVFHYzFnaFE1T0R1Wk4tSndRVWdxa3g4RlB4R3hIemlxZDBwR25SRzJxZHkyNHJuT2c5bFRoM2RsTzRuSUZHNkFtT0VMN2F4Sy05OWl1aC1qR1A2R2xvVUxxMThWUUhoQ2Q1azAwUmNZc3FpeF9DN05iMlBrMXJJc3RDVmlsX05qLWpWUF81aDJfc0x6RU5GeWMwRnNmX1RFTWNEQmNZWVJoMHR4QlAtTTJwdHRvUjNvSEE?oc=5",
+      "source": "Luzerner Zeitung",
       "language": "de",
       "published": "2026-12-21",
       "verified": false
@@ -223,6 +250,15 @@
       "name": "Concours Let’s Go – 3 abonnements d’un mois à gagner - malleylumieres.ch",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObGNWUm5KZDg4dnpfaTZ3RXJnMnNaajdZNUhzSkJSN0hyUDRpTldqUUtuXzVnX1JSQ0JUUDg3VTRrZlh4VXhDNUZVTnRPelBpdFRFMmZGSVdkeUwzN3lhNE9fRHV6M3BqcXRfeXk3azZsZVllQmN0SUliRi1OdzV1WmFlaE1XTWozbEtsWTVfb1gxR0t1WjFRNlRB?oc=5",
       "source": "malleylumieres.ch",
+      "language": "fr",
+      "published": "2026-12-14",
+      "verified": false
+    },
+    {
+      "id": "926d58b0394f3bb806",
+      "name": "Concours: Gagnez l'un des 10 iPhone et recevez-le avant Noël - Blick",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPb3hsSXVvM25iTWljanllQTBoenNNWjdUOGp6NFFXcERqak41X21RT2hmNDgwc3pOUldyWlc5ekRtTFlIUWliU1lKWVR6Q203UVdpb0tULUVtbUViMVJBZ0g1LWxfanUzSVFCenFNaFR6S2NMZ2lRdWFMMHNXQXY3VDd6eVdsX0FKaVZjT3dYMHQ?oc=5",
+      "source": "Blick",
       "language": "fr",
       "published": "2026-12-14",
       "verified": false
@@ -390,6 +426,15 @@
       "verified": false
     },
     {
+      "id": "0207d9873b53492616",
+      "name": "Concours Famigros : 3 cartes cadeaux Migros de CHF 1 000 - Avantages Familles",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPV3F4VTd0dFM1VFhZTW83M2puR29TSG9CcmtWdTJ1aFhiWWVvc2I0eDBmR0NaLURvRV9ZbUU0TnltNnJhYWo1aW1yWm15SXBySXhsVGxOaDhaa3BWSWZqMmc3TXZnbUlycTRzUjd4djRSbHFzVnJicS1QeWp2d0p4VXJ5dURPcnNwR1BJRDYwQUVnYUFSdzhB?oc=5",
+      "source": "Avantages Familles",
+      "language": "fr",
+      "published": "2026-12-03",
+      "verified": false
+    },
+    {
       "id": "3e0d7c84bf6bb3809c",
       "name": "Adventskalender Tag 04: Weingenuss mit «La Maison Massy» gewinnen - Falstaff",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdlJfc2FIQXE5OThqU19GZmhfc3lLa3lrRFFsX1FBd2JIbFFGcGRrZV9hNjhKYkkyb1Zlb3JKU0JtZkotMll2TEctTVRiOVBSUVVoWVB4NXIyaGFwYXp2SjM2N0ZsV3VaQTdvMl9JWm95RXBiSTBXWGhZd1VkeW5UanFNTlRRRzVOVnY0bTNnR2JyM09DQVQ2eHlQcw?oc=5",
@@ -405,6 +450,15 @@
       "source": "Zuger Zeitung",
       "language": "de",
       "published": "2026-12-03",
+      "verified": false
+    },
+    {
+      "id": "165b83724f20d343fb",
+      "name": "Concours de Noël - animalia.ch",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE52aXBMVzc2S1JKXzNvMWpKUmhfLUw0Q1ZPbEFlY0hGaG1JNWlYaDZadHpya2ZZNlp0bEJ1OUJKUy03R2R1T3VXMFlJZWpkbjBRaTQtMHFhYzI?oc=5",
+      "source": "animalia.ch",
+      "language": "fr",
+      "published": "2026-12-02",
       "verified": false
     },
     {
