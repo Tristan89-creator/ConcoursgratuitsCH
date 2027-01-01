@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T17:30:04+00:00",
+  "updated": "2027-01-01T23:45:40+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
     {
@@ -7,6 +7,15 @@
       "name": "Gregor Deschwanden a remporté le 2e concours de la Tournée des 4 Tremplins, à Garmisch, dans une épreuve amputée de sa 2e manche en raison des conditions - rts.ch",
       "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxNbWhMRHN3a1UwT1VPVXZ0NHJCU041SUE4Y3MwTWc4VlpkVWNYS1NMOVNMNWwxaUNZRVJrMlVac1FtT21JZ25md1FGSnZHQ3pjVkMtTUZuc2s0SXVOV1FvM3NYUkp6b09ndURMb1dGY25SeDVNOGJlQkxLVThnWWMtazZ0SUNZeG81LTB6aDBQM0hDTHZUVnBNNEh3R1VJLW5HSGpEV3VkNGsxSVNpWlQ1Yzh4bGVwdFY0THNjb3JfdHFNLUdqX3NLbGNmVF9IT3ctM2E3THhPSm5QblI0QmdSeEEzeTVpMUxkRHlfTncxamJsQTl1LUZyTmdoVUFPYW5TWXJpY21CcG03WXdSTTNwM2FFYkI5SzdoejZmVDZqNE96RGdIT1NoZU9uTjBqWlEx?oc=5",
       "source": "rts.ch",
+      "language": "fr",
+      "published": "2027-01-01",
+      "verified": false
+    },
+    {
+      "id": "771cc5f44258fabf70",
+      "name": "Saut à ski: Gregor Deschwanden remporte le concours du Nouvel-An - 20 Minuten",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSTZqTnRUNmFYZDJ0X0FmVTg5czJTN2c2ZExfbWYzLWh4Z3g1eXVBX3lsak9tQ3RMSmg3MDFHTHIzU3dBcjFfSS1ISHBMc21ub0dpcHRCbXRJcDUwQ0lRUXhESV9XSGxVa0Z6dThybDRtZDU2VER6V3dzUlA2SlI1RjNZN2JUYklPYWxRb255QW5aNTlIaWMwYjhpMFd6Tnk0UFMzM21n?oc=5",
+      "source": "20 Minuten",
       "language": "fr",
       "published": "2027-01-01",
       "verified": false
@@ -84,15 +93,6 @@
       "verified": false
     },
     {
-      "id": "283dc5f0ca8570c0bd",
-      "name": "Concours Passeport Gourmand & Concordia - Une escapade gourmande à gagner au Moulin d’Assens - Concours.ch",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZEswVkhRa0dtTjdoalJobTk5aUV3SFlLOTlqYVRmZGhZbzNZZmVQb1Z3T1lvb0ZmRy1iX01MdkJrMWxweWtRaWxxS0FMSEJHOXVpbmwwaV9KbzBsa0g2T2d4ck5taVVGd0d5V2hHU1MxYVd3Q0Fwa2VXSW94Y0kyX2s0TzRFb3U5aER1dkFLNDI5aHAzU2g4R0xXbHpUZ0lnalE1MU9fVmpURTdRRFRB?oc=5",
-      "source": "Concours.ch",
-      "language": "fr",
-      "published": "2026-12-30",
-      "verified": false
-    },
-    {
       "id": "ea1c5942846ae08b71",
       "name": "HCAP vs. EVZ: Sitzplatz-Tickets zu gewinnen - Nidwaldner Zeitung",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5rRWp1VTJabkdjVGJLbUJWMDZpMFZUdWI1Ql9UVGl1OXNkYkhTSUNQSk15eUtETnVpUk96WUN4SnlTLUZHSDlEaWFyd2FBT1hsRTF4LVhrd2ZmYk9UWExUMWd3cTJHUk1ZR05CNldWYldRNllsbHViUmtsTQ?oc=5",
@@ -108,15 +108,6 @@
       "source": "Badener Tagblatt",
       "language": "de",
       "published": "2026-12-30",
-      "verified": false
-    },
-    {
-      "id": "cb02552630d2c61896",
-      "name": "Jeu-concours L'Équipe : le puzzle de la Une de L'Équipe et des goodies Ballon d'Or à gagner ce jeudi - L'Équipe",
-      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNRUxCRExBWnJkLXVreE5USHR6cnVjY29BM05rYXE2N0pQNGIxZklSa2hNQW03bjhoNE5UM3NOaHBBaXFaYVJCOW5KN19JaktiYXRvNnVUTVlhRWRMeHY3SF9UQXRWX05aTkFmNUhETEJnRTUzV0lkT2UzNHphWXJmTklGUTJobmozbEFLTG9US0o1bkRDc0t5b2tlNm1aRHhMd1JYb2E3YkZGcU1Rb0NRSzlpQ1cyVEU2WmtFT0ZzcFAyWDVWZFZUVXBjdTU1Q1NQOGpZRmpZZHZ6WGhobld2M3c0TXdPRUczM2RKN055dHRKamVPS1AtcDZtZnNDc01lSl9QUnA2QkQzbzNDY1k0?oc=5",
-      "source": "L'Équipe",
-      "language": "fr",
-      "published": "2026-12-28",
       "verified": false
     },
     {
@@ -169,15 +160,6 @@
       "name": "GRAND JEU DODO : gagnez une carte cadeau de 500€ DODO - TF1+",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNWw5cHNjODFla1BQMUQ3WTNuYkhUa0pZWTlTTlFTM1FObFJKU2k1WTBTdXhLbjdScDItUkcwWWp0RU5kMm9SaFRlbkV1eDdsYTZWamRTN05OVXFKbjFLR19ON3lsRlUyU3BsSEhET2tud3RJMy1UNC1Ha29YRWdXa3pTLWlLOG9QcFVMc3V1Z3pYb3drclNTT0xWaGVQZEFOMnh3ZWZTVS0taEdwZjNid2JaU042UFZPRGg4US1wTDBBQQ?oc=5",
       "source": "TF1+",
-      "language": "fr",
-      "published": "2026-12-24",
-      "verified": false
-    },
-    {
-      "id": "08bd54e47d56875e5c",
-      "name": "Des cartes cadeaux Migros à gagner | Famigros • Migros Online - migros.ch",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQb2xkNzF5X2ZiNmJHOV9oOGZjRXlWZHYxcHB4bmdpUVFEeGZRbTNiUExRYURuLXN6WElDSmI1UDZ3ZXZKUlZmWEVjak40Q1BPOHdpbnliRDZiaGF2bzEwTnlXLVVmYjA1VUhDY3U2VnZWalhwSUdxRTNnblJUNF9aaGY3ZUxQN09SVjFzSmZvME1yQQ?oc=5",
-      "source": "migros.ch",
       "language": "fr",
       "published": "2026-12-24",
       "verified": false
@@ -264,15 +246,6 @@
       "verified": false
     },
     {
-      "id": "926d58b0394f3bb806",
-      "name": "Concours: Gagnez l'un des 10 iPhone et recevez-le avant Noël - Blick",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPb3hsSXVvM25iTWljanllQTBoenNNWjdUOGp6NFFXcERqak41X21RT2hmNDgwc3pOUldyWlc5ekRtTFlIUWliU1lKWVR6Q203UVdpb0tULUVtbUViMVJBZ0g1LWxfanUzSVFCenFNaFR6S2NMZ2lRdWFMMHNXQXY3VDd6eVdsX0FKaVZjT3dYMHQ?oc=5",
-      "source": "Blick",
-      "language": "fr",
-      "published": "2026-12-14",
-      "verified": false
-    },
-    {
       "id": "03fd5061a6c24416d9",
       "name": "CHI Basel 2027 – Mitmachen und gewinnen! - Swiss Equestrian",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8zTEhpQ1BPRTZpU19oSks0M0E1VzVVWm5wTDZVQ3RqZ205dXlySjhlZ203TjNUaGd5UjlhM054MTZfSGRrNV9GcFZibmpQbFZxSTRDWHlTeDlmd3ZCWnRrZDhkbU9ra1dtem9XOHJJdDRURTQ?oc=5",
@@ -288,15 +261,6 @@
       "source": "BauernZeitung",
       "language": "de",
       "published": "2026-12-14",
-      "verified": false
-    },
-    {
-      "id": "2beea5db22450e365d",
-      "name": "Concours Salt Switch 2 + Mario Kart World Bundle MAIN | Win4 - win4win.ch",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8xSXVNd29mNjdULXo2QTF4eFJ6Wm9BS1F5cEdSRDlZU1FWbTFwZm1LOXktOHZlVThUZjBuVkF5Q0R0MXFIX3piMHQ5d3N1cmpEUnREZnR1b0FLVVBWQVNfM0dEVE5mTUZtbkE?oc=5",
-      "source": "win4win.ch",
-      "language": "fr",
-      "published": "2026-12-13",
       "verified": false
     },
     {
@@ -342,15 +306,6 @@
       "source": "Falstaff",
       "language": "de",
       "published": "2026-12-11",
-      "verified": false
-    },
-    {
-      "id": "4084b9e1ceb053d7c8",
-      "name": "Deux artistes, une soirée et des places à gagner! - Frapp",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcDhYbDhhWWpHdDNYV2JEUmYtUE1MSmdXOHFpRUQwekhRLUNXQS1JYkdwNHFfa0ZvOV96ci1kYm9LUzBKQ1VyTVdXcjdGcGpQWV9NR0FlRXlTN3JtV2hLeWFSN01RcmJpWHJTODlicDg2UDk4c0ozN05RclhvTHNoYURLWEt0Y09hT0pWQ01JWEg?oc=5",
-      "source": "Frapp",
-      "language": "fr",
-      "published": "2026-12-09",
       "verified": false
     },
     {
@@ -475,15 +430,6 @@
       "name": "Jeu-concours de l'Avent 2026 : quatre lots à gagner - Alja.ch",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zM3FaTzVaTU82ZjY0dF9qWGYzR2l1WHR0VVBTWjdNSDBva1FrQTFNak50YXF5aUpQTFBOUmF3eHVCeURJVXNuVjRWTlhINFJUOEFtdURLbkdqTTQ?oc=5",
       "source": "Alja.ch",
-      "language": "fr",
-      "published": "2026-12-01",
-      "verified": false
-    },
-    {
-      "id": "261f7cabd42fba3524",
-      "name": "Le jeu concours - Maître Macaron",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBkajN5NmtYbjR5MDFQRUdMbnJJYWc4eVJnTkFTck4xNlZxemNkTWgxczRpdEIwb0JVTG9RNE1iNjBLQ2dDc3VhbA?oc=5",
-      "source": "Maître Macaron",
       "language": "fr",
       "published": "2026-12-01",
       "verified": false
