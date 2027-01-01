@@ -1,7 +1,25 @@
 {
-  "updated": "2027-01-01T00:44:04+00:00",
+  "updated": "2027-01-01T17:30:04+00:00",
   "source": "Public RSS search candidates; NOT verified free Swiss contests",
   "items": [
+    {
+      "id": "4e89984c3735a88b5d",
+      "name": "Gregor Deschwanden a remporté le 2e concours de la Tournée des 4 Tremplins, à Garmisch, dans une épreuve amputée de sa 2e manche en raison des conditions - rts.ch",
+      "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxNbWhMRHN3a1UwT1VPVXZ0NHJCU041SUE4Y3MwTWc4VlpkVWNYS1NMOVNMNWwxaUNZRVJrMlVac1FtT21JZ25md1FGSnZHQ3pjVkMtTUZuc2s0SXVOV1FvM3NYUkp6b09ndURMb1dGY25SeDVNOGJlQkxLVThnWWMtazZ0SUNZeG81LTB6aDBQM0hDTHZUVnBNNEh3R1VJLW5HSGpEV3VkNGsxSVNpWlQ1Yzh4bGVwdFY0THNjb3JfdHFNLUdqX3NLbGNmVF9IT3ctM2E3THhPSm5QblI0QmdSeEEzeTVpMUxkRHlfTncxamJsQTl1LUZyTmdoVUFPYW5TWXJpY21CcG03WXdSTTNwM2FFYkI5SzdoejZmVDZqNE96RGdIT1NoZU9uTjBqWlEx?oc=5",
+      "source": "rts.ch",
+      "language": "fr",
+      "published": "2027-01-01",
+      "verified": false
+    },
+    {
+      "id": "dda8246cf0df039d03",
+      "name": "Carton plein pour les Suisses lors de la Tournée des 4 Tremplins masculine. Les cinq Helvètes en lice se sont qualifiés pour le concours principal à Oberstdorf - rts.ch",
+      "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPUUdBTGtidWd3TUJCOVJyaEJ3TS0xUEJXV1EzTG5RbjBXWmdWUWJSWHJhYWFNVzBhRGhTcEVTdG9fMXFsZ3hTWFIzTGxrNVJUQW5sNGNkWVEzdmwtcDM4QjJjSHMwb3FJVUUwaS15QVNDZFNGM3E0WkFDRnkzUElrWUwtQ3hGM3BTc1VxUTlXRERud0hHX2xYUVk3ODcteFlLSVVsY1BkbHh2aDdGXzd6TGdHbmZYQzNEWkdqRVRpV2xpUXhHcGxxX3pfcnYzRk9wTWJlR1lZUUZQU09LdEpkNnYzU21ZOVlHc09uc2lqUXZBcEVIZDVxbll4S2IzUkpoN1lWemNJQkFYSXdQeDMxaGZXcDYxdFk3ZzROVlZQQXJzTmZuZGNoQ3huM2FjbnI1QjZxOVowdl9IQQ?oc=5",
+      "source": "rts.ch",
+      "language": "fr",
+      "published": "2027-01-01",
+      "verified": false
+    },
     {
       "id": "1ccbfa6ecc1bb1db51",
       "name": "Jeu-concours L'Équipe : deux places pour le NBA Paris Game présenté par Tissot à gagner ce jeudi - L'Équipe",
@@ -12,20 +30,11 @@
       "verified": false
     },
     {
-      "id": "01e605fb63c251f331",
-      "name": "Le quintette suisse a réussi à se qualifier pour le concours du nouvel-An à Garmisch - rts.ch",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOUHcyczdQTUtNc1RxNk1tS0NjUThmSlFaMnQxejh4NjR6eWNZYW1zVE9HOENkOFJxSHNBdkFpNXd4MHNHRXBDZU9FMzNnZk13dW1DbFptdXlrMjd2aEx3M01HaGNoVkpxQ3FCZzhRV21scnloR1JCazc0TG00Q2l5d0F5cDZ0ZnI1Zzk4RWZUS0hrLTMwWVhhcGN1VmV2VW1CNnY0Wno4VWVMemZ2UTNFUFZMUUhmWmt1Nnl3OTFja2EtNy04b21oS0lkb0Y0OUtWempOX1l6SQ?oc=5",
-      "source": "rts.ch",
-      "language": "fr",
-      "published": "2026-12-31",
-      "verified": false
-    },
-    {
-      "id": "dda8246cf0df039d03",
-      "name": "Carton plein pour les Suisses lors de la Tournée des 4 Tremplins masculine. Les cinq Helvètes en lice se sont qualifiés pour le concours principal à Oberstdorf - rts.ch",
-      "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPUUdBTGtidWd3TUJCOVJyaEJ3TS0xUEJXV1EzTG5RbjBXWmdWUWJSWHJhYWFNVzBhRGhTcEVTdG9fMXFsZ3hTWFIzTGxrNVJUQW5sNGNkWVEzdmwtcDM4QjJjSHMwb3FJVUUwaS15QVNDZFNGM3E0WkFDRnkzUElrWUwtQ3hGM3BTc1VxUTlXRERud0hHX2xYUVk3ODcteFlLSVVsY1BkbHh2aDdGXzd6TGdHbmZYQzNEWkdqRVRpV2xpUXhHcGxxX3pfcnYzRk9wTWJlR1lZUUZQU09LdEpkNnYzU21ZOVlHc09uc2lqUXZBcEVIZDVxbll4S2IzUkpoN1lWemNJQkFYSXdQeDMxaGZXcDYxdFk3ZzROVlZQQXJzTmZuZGNoQ3huM2FjbnI1QjZxOVowdl9IQQ?oc=5",
-      "source": "rts.ch",
-      "language": "fr",
+      "id": "d85ddc52f067572e6b",
+      "name": "EVZ vs. EHC Kloten: Stehplatz-Tickets zu gewinnen - bz Basel",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMzI1UHVULWxoWmFxeENhSi1jcm05YnMxOTN6X01FZDdoOWFoWmJWMU9xbzdoX05mY191ZWc5VHR4dFZNUm9JcDlHM005WTZmaWl3XzRpRC1heTlMdGhHc2hHODNBdXhlTjF3X2hZTTMtMk13Wndfc3ZFMDlWRVpSTDVvNUJwSm15UGdLQXJkRXVJR1h5b3FLa3pfQThRU2ZKdDgxUWc3TDYtbkk?oc=5",
+      "source": "bz Basel",
+      "language": "de",
       "published": "2026-12-31",
       "verified": false
     },
@@ -34,15 +43,6 @@
       "name": "EVZ vs. EHC Kloten: Stehplatz-Tickets zu gewinnen - Aargauer Zeitung",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZTJCTS10UnFRV2NwRDBlX25ydGdsZkQ1TjJKdFJOa3VXZnZLN1FCMklwdjdSbWpIYms4ZjRPTGVFR2FiZU9sRThwc0VZeXdBQ1lhbmw5MzAtYkZXQjZyQmY4WV92bm01TWxzaDhIaVZGSzFwZmQzVTM0WFNveWI5UVM4cHRQZjVwNjQ1UWZQQS0yVEd6T3pCUVR6RmpONUlhUi1pMmpFSDlGNEhXWG40SFotRW5DZw?oc=5",
       "source": "Aargauer Zeitung",
-      "language": "de",
-      "published": "2026-12-31",
-      "verified": false
-    },
-    {
-      "id": "d85ddc52f067572e6b",
-      "name": "EVZ vs. EHC Kloten: Stehplatz-Tickets zu gewinnen - bz Basel",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMzI1UHVULWxoWmFxeENhSi1jcm05YnMxOTN6X01FZDdoOWFoWmJWMU9xbzdoX05mY191ZWc5VHR4dFZNUm9JcDlHM005WTZmaWl3XzRpRC1heTlMdGhHc2hHODNBdXhlTjF3X2hZTTMtMk13Wndfc3ZFMDlWRVpSTDVvNUJwSm15UGdLQXJkRXVJR1h5b3FLa3pfQThRU2ZKdDgxUWc3TDYtbkk?oc=5",
-      "source": "bz Basel",
       "language": "de",
       "published": "2026-12-31",
       "verified": false
@@ -69,6 +69,24 @@
       "id": "6b9584a424f458d5b6",
       "name": "Concours BCJ - Gagnez un cadeau surprise BCJ - Concours.ch",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5tVDFHU1ZCY2w5b192bWUwWHBIWGU1T3ZNejNRVE5kS0hpSVpRbV85MFAyT1A1RUJQUU9Eb25XcHBYMmlGV0JBdjhBVWQtaTBqWkFveTVBVTd3T3hzWW5kRXdiUTVWcDJiTEpneGRJNzF2Zw?oc=5",
+      "source": "Concours.ch",
+      "language": "fr",
+      "published": "2026-12-30",
+      "verified": false
+    },
+    {
+      "id": "012c5c32c7f4a8c707",
+      "name": "Gagnez 2 cartes cadeaux Migros d'une valeur de CHF 100.- chacune - Concours.ch",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdk5MRkZlbVdVa1RGUk03Q01ucU1xNXNabmxNcHgwbk1rNWk2bzBOR2VTRTBuMjQxMGI3OTFUYnh6b0JKWDhSMmFVRkdUZm43RS1zS0VzX291WVpfT2lSYmVQZ1FmMkE3VGpreC10RjZ5SlRzeTBNSE1WNWJMT3Fuby1rYjBvcGRzbmRWNE5sMGY5SXZGUm1sdzRjTkZBZDlXd3BYU1QxMTh1dkZwSkRGM1UtdE1IY0U?oc=5",
+      "source": "Concours.ch",
+      "language": "fr",
+      "published": "2026-12-30",
+      "verified": false
+    },
+    {
+      "id": "283dc5f0ca8570c0bd",
+      "name": "Concours Passeport Gourmand & Concordia - Une escapade gourmande à gagner au Moulin d’Assens - Concours.ch",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZEswVkhRa0dtTjdoalJobTk5aUV3SFlLOTlqYVRmZGhZbzNZZmVQb1Z3T1lvb0ZmRy1iX01MdkJrMWxweWtRaWxxS0FMSEJHOXVpbmwwaV9KbzBsa0g2T2d4ck5taVVGd0d5V2hHU1MxYVd3Q0Fwa2VXSW94Y0kyX2s0TzRFb3U5aER1dkFLNDI5aHAzU2g4R0xXbHpUZ0lnalE1MU9fVmpURTdRRFRB?oc=5",
       "source": "Concours.ch",
       "language": "fr",
       "published": "2026-12-30",
@@ -111,15 +129,6 @@
       "verified": false
     },
     {
-      "id": "22c5d893e9024c26a7",
-      "name": "Gagnez l'une des 5 cartes cadeaux Coop d'une valeur de CHF 50.- chacune - Concours.ch",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUkNEV0lIcFJrUlBvd01aN281T0R0SzA4Ym9LN3dKOFZGZXExZWxCekhVOGpwWUhJMkxQSTdibExZNnpkRXdKbE9kdUI4ZkJ4Z2NBeG1jbnMyVkhpZjZ2dDVuUGZpZENXRGN2TnBtN1BjV2dGSGU0VlZrNkxPUjFZaWRNNXRaNTUzTi1ERkdzYkVsTEpfSWpXUWwyRTViZWY1RzMzNGw2eFFZRDFaVHhSRWlYMVdlNXZjZUQyQw?oc=5",
-      "source": "Concours.ch",
-      "language": "fr",
-      "published": "2026-12-28",
-      "verified": false
-    },
-    {
       "id": "0a47ab5c0958659266",
       "name": "Concours Gottéron: gagne tes places! - Frapp",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE16Ny1WdDJuNUY4Mkx2cDdQTHBYWjBreHF6MGtNc1QtVW9WNVBLQlJlS1pfTEpBUm56OHNxQkRwWWROMkJGdDhraU00MjJ6Nk9jSmFUcXFqMTdtM1JCTG5RaGZ3N1RXTDh3b1ZJRDd3RlZ6c3YtM2k5ejNaYi0?oc=5",
@@ -135,6 +144,15 @@
       "source": "SRF",
       "language": "de",
       "published": "2026-12-28",
+      "verified": false
+    },
+    {
+      "id": "c8e70b844f14e4cc4a",
+      "name": "Jeu-concours L'Équipe : deux places pour France - Pays de Galles au Stade de France à gagner ce vendredi - L'Équipe",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQYzdwQVVYNzA4aEM3SFlyRkoxZlNTRFpmX2Q2dWdHS2lRMzMzRDFuZkNXU1dxcUFyUWFZY1dBY1FWMFJ4NXlFSHhSZE02d3NodHRiN1lyaU9uMXFPVm9ZOXU5R2pfS0QyYkFCNXJLNnlDWVlMdWVTNnpJamdDTGhNeDFqSHFIZnI5eGhrNU9aRlE0Q2NVaUhSTVAxNlNNS1lPYXNGMWlxSXRHUlBKcEwyWWc3b012UmdpNXhBdXV3NGdsYlB3VXViVENrVWVwVUFPRElFQVpCSGdyM0c1aGJMbGV4YURFUmRKLVE?oc=5",
+      "source": "L'Équipe",
+      "language": "fr",
+      "published": "2026-12-25",
       "verified": false
     },
     {
@@ -174,15 +192,6 @@
       "verified": false
     },
     {
-      "id": "36f86a85131fc4656e",
-      "name": "Concours & Shopping - carteb.ch",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE16Sk0xak5mdjcweWN2ZVEwMVlFbWpJeU5Kdkd5enVfODRlZ1NzaFUyWUFkRFo3RzFCVEZjOWZHZjdpWXhI?oc=5",
-      "source": "carteb.ch",
-      "language": "fr",
-      "published": "2026-12-22",
-      "verified": false
-    },
-    {
       "id": "3043140641e72b8d5b",
       "name": "Concours | Des cadeaux à gagner à Genève et en Suisse romande - onefm.ch",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9uN3JPRE5kZ2lxS2Y1M3RmMWEteHBfR1hfb1JXOHRZbmxGR3VHbkxYZWNXRFdoenN5NmRxZk5Ja09tbUZZdXBqY19uSDk4ak9HUkt3?oc=5",
@@ -192,12 +201,12 @@
       "verified": false
     },
     {
-      "id": "3794befa301643e1d7",
-      "name": "Gewinnen Sie Tickets für das Heimspiel des EHC Olten gegen den HC Thurgau - Luzerner Zeitung",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRE1oSnZPbWNQMmZyX2Y2SjRtX3VFeWR1cVFHYzFnaFE1T0R1Wk4tSndRVWdxa3g4RlB4R3hIemlxZDBwR25SRzJxZHkyNHJuT2c5bFRoM2RsTzRuSUZHNkFtT0VMN2F4Sy05OWl1aC1qR1A2R2xvVUxxMThWUUhoQ2Q1azAwUmNZc3FpeF9DN05iMlBrMXJJc3RDVmlsX05qLWpWUF81aDJfc0x6RU5GeWMwRnNmX1RFTWNEQmNZWVJoMHR4QlAtTTJwdHRvUjNvSEE?oc=5",
-      "source": "Luzerner Zeitung",
-      "language": "de",
-      "published": "2026-12-21",
+      "id": "0c1c8ad27f5963425c",
+      "name": "Jeu-concours L'Équipe : gagnez le Livre de l'année 2026 ce samedi 19 décembre - L'Équipe",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQaFQtdWRoX1FEelVJN1VSV3BxMEdVY3pJUEdOYXRyQVhmX2hqM3k5bTE2WVJ2ZXFUMXRJNHNlbGs0UFVLb1Z0XzBDTjhnWHh4UlFxZk5hdWZUaGpETHRoOWlqRFEtLVduYTA1WlNfczJnd2RsX1lJRWhScEE1N0g0MEdLMVd6Y2lkQy01MFJxaU00ay0walV4bVlrYkl2NUVPQXhiZE1kWXZ0RHNWbHFfZ3dvc1ZYTlZhdGZ5NGt2Zk15cGs5Nkc1NQ?oc=5",
+      "source": "L'Équipe",
+      "language": "fr",
+      "published": "2026-12-19",
       "verified": false
     },
     {
@@ -282,6 +291,15 @@
       "verified": false
     },
     {
+      "id": "2beea5db22450e365d",
+      "name": "Concours Salt Switch 2 + Mario Kart World Bundle MAIN | Win4 - win4win.ch",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8xSXVNd29mNjdULXo2QTF4eFJ6Wm9BS1F5cEdSRDlZU1FWbTFwZm1LOXktOHZlVThUZjBuVkF5Q0R0MXFIX3piMHQ5d3N1cmpEUnREZnR1b0FLVVBWQVNfM0dEVE5mTUZtbkE?oc=5",
+      "source": "win4win.ch",
+      "language": "fr",
+      "published": "2026-12-13",
+      "verified": false
+    },
+    {
       "id": "745a7fd7bdd5537e16",
       "name": "Miles & More Weihnachtsgewinnspiel 2026 – Lufthansa-Fluggutscheine im Wert von je 5.000 Euro - meilenoptimieren",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5PSUZYUFZzRHk0S18yN1d4cUlaSzJQQ09aaVZnNUQ3anVtWGNQam9LQlhtdVA3bFVnUHl6Sm1YU0xscnBYVk0zaUR3Mi16VHJRNFl5ems1OUctQjJZTUFkUDFhNnFxV0U?oc=5",
@@ -327,20 +345,20 @@
       "verified": false
     },
     {
+      "id": "4084b9e1ceb053d7c8",
+      "name": "Deux artistes, une soirée et des places à gagner! - Frapp",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcDhYbDhhWWpHdDNYV2JEUmYtUE1MSmdXOHFpRUQwekhRLUNXQS1JYkdwNHFfa0ZvOV96ci1kYm9LUzBKQ1VyTVdXcjdGcGpQWV9NR0FlRXlTN3JtV2hLeWFSN01RcmJpWHJTODlicDg2UDk4c0ozN05RclhvTHNoYURLWEt0Y09hT0pWQ01JWEg?oc=5",
+      "source": "Frapp",
+      "language": "fr",
+      "published": "2026-12-09",
+      "verified": false
+    },
+    {
       "id": "02a4230e21503c68a4",
       "name": "«La force du Concours hippique de Genève, c’est de réunir les Romands» - Tribune de Genève",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOREFaUXRnckt1dU1VSV9ORl9tRUwwZXRFbFM0VjZlaF9mVUxSWE1GZ0lhSmZ1UGFuTWxtbEVGVmQxMlJ6ekdzaUgybGI5MjdocWlOa3JpSmlJb2luTE50Mm8wX1F3VlhnM0FXeWpVY1c4YTlUVi1oc1k0RzJKNHhuR2VNcE54X2d2QlQ2Vw?oc=5",
       "source": "Tribune de Genève",
       "language": "fr",
-      "published": "2026-12-08",
-      "verified": false
-    },
-    {
-      "id": "f5f915ba51900f2a1a",
-      "name": "Klassiker im Joggeli: Gewinnen Sie zwei Tickets für FCB gegen FCZ - Basler Zeitung",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbDIzNU5oeWVjQmtXRjhXRjdkM3YwU1NrTm9RQmRNNGxlYXh6dll2VEV2WHZsMGdxUS15akJLVFF1TjFPbHpEU0ZORGhPTWlKY1NncXEwVUpLY2pPdEx2LUgzSDVmNUkwUm9LQjBCTVBLQ181c01LYmIwWU9ENFNybDhtT0Jrc094NGd6dnNYdmNfamVqMzZoOGxZQnBmejF6?oc=5",
-      "source": "Basler Zeitung",
-      "language": "de",
       "published": "2026-12-08",
       "verified": false
     },
@@ -453,19 +471,19 @@
       "verified": false
     },
     {
-      "id": "165b83724f20d343fb",
-      "name": "Concours de Noël - animalia.ch",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE52aXBMVzc2S1JKXzNvMWpKUmhfLUw0Q1ZPbEFlY0hGaG1JNWlYaDZadHpya2ZZNlp0bEJ1OUJKUy03R2R1T3VXMFlJZWpkbjBRaTQtMHFhYzI?oc=5",
-      "source": "animalia.ch",
-      "language": "fr",
-      "published": "2026-12-02",
-      "verified": false
-    },
-    {
       "id": "e816b8e86c456a60fe",
       "name": "Jeu-concours de l'Avent 2026 : quatre lots à gagner - Alja.ch",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zM3FaTzVaTU82ZjY0dF9qWGYzR2l1WHR0VVBTWjdNSDBva1FrQTFNak50YXF5aUpQTFBOUmF3eHVCeURJVXNuVjRWTlhINFJUOEFtdURLbkdqTTQ?oc=5",
       "source": "Alja.ch",
+      "language": "fr",
+      "published": "2026-12-01",
+      "verified": false
+    },
+    {
+      "id": "261f7cabd42fba3524",
+      "name": "Le jeu concours - Maître Macaron",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBkajN5NmtYbjR5MDFQRUdMbnJJYWc4eVJnTkFTck4xNlZxemNkTWgxczRpdEIwb0JVTG9RNE1iNjBLQ2dDc3VhbA?oc=5",
+      "source": "Maître Macaron",
       "language": "fr",
       "published": "2026-12-01",
       "verified": false
